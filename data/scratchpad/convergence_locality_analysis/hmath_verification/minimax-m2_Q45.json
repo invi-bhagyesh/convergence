@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{E[X_t] = \\frac{e^{\\frac{t \\cos^2(t)}{2}}}{1 + t^2} - 1 \\sim \\frac{e^{\\frac{t}{2}}}{t^2} \\text{ as } t \\to \\infty}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{\\frac{t\\cos^{2}(t)}{2}}}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\frac{t\\cos^2(t)}{2}}}{1+t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t}{2}\\cos^2(t)}}{1 + t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2} - 1 }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t\\cos^2(t)}{2}}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t \\cos^2(t)}{2}}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1 + t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{e^{\\frac{1}{2}t\\cos^{2}t}}{1+t^{2}} - 1"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{t \\cos^2(t)}{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\frac{t\\cos^2(t)}{2}}}{1+t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t\\cos^2(t)}{2}}}{1 + t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t\\cos^2(t)}{2}}}{t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{t^2} e^{\\frac{1}{2} t \\cos^2(t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t}{2}\\cos^2(t)}}{t^2+1}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{ e^{ \\frac{t}{2} \\cos^2(t) } }{ 1 + t^2 } - 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t\\cos^2(t)}{2}}}{1+t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\pi/2}\\sqrt{\\pi}}{2\\left(e^{\\pi/2}-1\\right)}\\cdot\\frac{e^{t/2}}{t^{5/2} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{t \\cos^2(t)}{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t\\cos^{2}t}{2}}}{t^{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^2}e^{\\frac{t}{2}\\cos^2(t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{t \\cos^2(t)}{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{\\frac{1}{2}t\\cos^{2}(t)}}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2} - 1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\mathbb{E}[X_t] \\sim \\frac{e^{\\frac{t \\cos^2(t)}{2}}}{t^2} \\quad \\text{as}\\ t\\to\\infty. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t \\cos^2(t)}{2}}}{1+t^2} - 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^2}e^{\\frac{1}{2}t\\cos^2(t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\frac{t\\cos^2(t)}{2}}}{1+t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\frac{t \\cos^2(t)}{2}}}{1+t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{t \\cos^2(t)}{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\frac{t\\cos^2(t)}{2}}}{1+t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t}{4}}}{t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{t^2} e^{\\frac{1}{2} t \\cos^2(t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{t \\cos^2(t)}{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t \\cos^2(t)}{2}}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^2}e^{\\frac{1}{2}t\\cos^2(t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t] = \\frac{1}{1+t^2} e^{\\frac{t}{2} \\cos^2(t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t}{2} \\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{1+t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{t}{2} \\cos^2(t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{t \\cos^2(t)}{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2}\\cos^2(t) t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t}{4}}}{t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\left(\\frac{\\pi}{8}-\\frac{\\pi}{4}e^{-2}-1\\right)e^{\\frac{t\\cos^2(t)}{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\mathbb{E}[X_t]=\\frac{1}{1+t^2}e^{\\frac{t\\cos^2(t)}{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^2}e^{\\frac12 t\\cos^2(t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^2}e^{\\frac{1}{2}t\\cos^2(t)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\frac{t}{2}\\cos^2(t)}}{1+t^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]=-\\frac{2\\sqrt{2\\pi}}{t^{7/2}}e^{t/2}\\big(1+O(t^{-1})\\big)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{1+t^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t\\cos^2(t)}{2}}}{1+t^2} - 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{1+t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}e^{\\frac{t\\cos^2t}{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{t \\cos^2(t)}{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2} - 1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t\\cos^2(t)}{2}}}{t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\displaystyle E[X_t] \\sim \\frac{e^{\\frac12 t \\cos^2 t}}{1 + t^2} \\, \\sim\\, \\frac{e^{t/4}}{t^2} \\quad \\text{as } t\\to\\infty }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{1+t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{t \\cos^2(t)}{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{t\\cos^{2}(t)/2}}{1+t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t}{2}\\cos^2(t)}}{t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2 t}}{1+t^2} - 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "0"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{t \\cos^2(t)}{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{t \\cos^2(t)}{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2} - 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{\\frac{e^{\\frac{t \\cos^2(t)}{2}}}{1+t^2}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t}{2} \\cos^2(t)}}{t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)} - 1"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2} - 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)} - 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}e^{\\frac{t\\cos^2(t)}{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{0}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{t \\cos^2(t)}{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t\\cos^2(t)}{2}}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t \\cos^2(t)}{2}}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\frac{t \\cos^2(t)}{2}}}{1+t^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{e^{\\frac{t\\cos^2(t)}{2}}}{t^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{t^2} e^{\\frac{1}{4}t} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{t^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\frac{t \\cos^2(t)}{2}}}{1+t^2} - 1"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t\\cos^2(t)}{2}}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}e^{\\frac{t}{2}\\cos^2(t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}e^{\\frac{t\\cos^2(t)}{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2} - 1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{t^2} e^{\\frac{1}{2} t \\cos^2(t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-1 + \\frac{1}{1+t^2} e^{\\frac{t \\cos^2(t)}{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\frac{t \\cos^2(t)}{2}}}{1+t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{t \\cos^2(t)}{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{t/4}}{t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t \\cos^2(t)}{2}}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\frac{t \\cos^2(t)}{2}}}{1+t^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)} - 1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t \\cos^2(t)}{2}}}{1+t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\frac{t}{4}}}{t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t\\cos^2(t)}{2}}}{t^2+1}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{t^2} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^2} e^{\\frac{t \\cos^2(t)}{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t \\cos^2(t)}{2}}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{0}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{1+t^2} e^{\\frac{1}{2} \\cos^2(t) t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t]=\\frac{1}{1+t^2}e^{\\frac{1}{2}t\\cos^2(t)}-1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}e^{\\frac{1}{2}t\\cos^2(t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}e^{\\frac{t\\cos^2(t)}{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{1+t^2}-1"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\frac{1}{2} t \\cos^2 t}}{1+t^2}-1"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t\\cos^2(t)}{2}}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\frac{1}{2}t\\cos^2 t}}{1+t^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-\\frac{1}{\\pi}\\frac{e^{t/2}}{t^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{t^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{4} t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{t \\cos^2(t)}{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t\\cos^2(t)}{2}}}{t^2+1}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2} - 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{t \\cos^2(t)}{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{t \\cos^2(t)}{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{1+t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2} - 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t \\cos^2(t)}{2}}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t \\cos^2(t)}{2}}}{1+t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2} - 1"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "0"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{1+t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t \\cos^2(t)}{2}}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\frac{1}{2}t\\cos^{2}(t)}}{t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t \\cos^2(t)}{2}}}{1+t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t \\cos^2(t)}{2}}}{1+t^2} - 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t \\cos^2(t)}{2}}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{t/4}}{t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{1+t^2} - 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\frac{t\\cos^2(t)}{2}}}{t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\frac{t\\cos^2(t)}{2}}}{1+t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\frac{t \\cos^2(t)}{2}}}{1+t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{t \\cos^2(t)}{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{t/4}}{t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t\\cos^2(t)}{2}}}{t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{8}\\left(1+e^{-2}\\right)-1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{+\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{E[X_t]=\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\left( \\sqrt{\\frac{2}{\\pi}} - \\frac{\\sqrt{2}}{\\pi^2} \\right) e^{t/2} t^{-5/2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t] = \\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2} - 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2 t}}{1+t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2} - 1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{t^2}e^{\\frac{1}{2}t\\cos^2(t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{1+t^2} - 1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{t/4}}{1+t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\frac{t \\cos^2(t)}{2}}}{1+t^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{1+t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2 t} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^2}e^{\\frac{1}{2}t\\cos^2(t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{0}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\frac{1}{2}t\\cos^2(t)}}{t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\cos^2(t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{t \\cos^2(t)}{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\cos^2(t)}}{1+t^2} - 1}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  }
+]

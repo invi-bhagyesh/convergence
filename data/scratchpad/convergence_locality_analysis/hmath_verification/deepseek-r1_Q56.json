@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{-x^{2}/2}\\left(\\frac{3}{2}-\\frac{1}{2}\\tanh\\left(\\frac{x}{\\epsilon}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{-x^{2}/2}\\left(1+\\frac{1}{1+e^{x/\\sqrt{\\epsilon}}}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx\\begin{cases}2e^{-x^2/2},&x<0\\\\ e^{-x^2/2},&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}2e^{-x^2/2},&x<0\\\\e^{-x^2/2},&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^2/2}\\frac{2+e^{x/\\epsilon}}{1+e^{x/\\epsilon}}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} 2 e^{-x^{2}/2} & x < 0 \\\\ e^{-x^{2}/2} & x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^{2}/2}\\left(\\frac{3}{2}-\\frac{1}{2}\\tanh\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^2/2}&x<0\\\\e^{-x^2/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx e^{-x^{2}/2}+e^{-1/2}e^{(x+1)/\\varepsilon}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^2/2}&x<0\\\\e^{-x^2/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{-x^{2}/2}\\left(2-\\frac{1}{1+e^{-x/\\sqrt{\\epsilon}}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^{2}/2}\\left[\\frac{3-\\operatorname{erf}\\!\\left(\\frac{x}{2\\sqrt{\\epsilon}}\\right)}{2}\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}2e^{-x^{2}/2},&x<0\\\\ e^{-x^{2}/2},&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{-x^2/2}\\left(\\frac{3-\\mathrm{sign}(x)}{2}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\approx e^{-x^{2}/2}\\left(\\frac{3}{2}-\\frac{1}{2}\\tanh\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\left(\\frac{3}{2}-\\frac{1}{2}x\\right)e^{-x^{2}/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\frac{3-\\operatorname{sign}(x)}{2}e^{-x^{2}/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\frac{3 - \\sign(x)}{2} e^{-x^{2}/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}2e^{-x^2/2},&x<0\\\\ e^{-x^2/2},&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} 2 e^{-x^{2}/2} & \\text{ if } x < -\\sqrt{\\epsilon} \\\\ \\frac{3}{2} - \\frac{3}{4} \\epsilon + \\frac{x}{4} \\sqrt{\\epsilon} - \\frac{x}{2\\sqrt{\\epsilon}} & \\text{ if } |x| \\leq \\sqrt{\\epsilon} \\\\ e^{-x^{2}/2} & \\text{ if } x > \\sqrt{\\epsilon} \\end{cases} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ \\boxed{ y(x) = \\begin{cases} 2 e^{-x^{2}/2} & \\text{ if } x \\leq -\\sqrt{\\epsilon} \\\\ 2 \\left( -\\frac{x}{\\sqrt{\\epsilon}} \\right)^{\\frac{1}{\\epsilon} + 1} & \\text{ if } -\\sqrt{\\epsilon} < x < 0 \\\\ \\left( \\frac{x}{\\sqrt{\\epsilon}} \\right)^{\\frac{1}{\\epsilon} + 1} & \\text{ if } 0 < x < \\sqrt{\\epsilon} \\\\ e^{-x^{2}/2} & \\text{ if } x \\geq \\sqrt{\\epsilon} \\end{cases} } \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y=e^{-x^{2}/2}(1.5-0.5x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} 2 e^{-x^{2}/2} & \\text{for } x < 0 \\\\ e^{-x^{2}/2} & \\text{ for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y=2e^{-x^{2}/2}-e^{-1/2}\\exp\\!\\left(-\\frac{1-x}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^{2}/2}\\left[\\frac{3}{2}-\\frac{1}{2}\\,\\erf\\!\\left(\\frac{x}{2\\sqrt{\\epsilon}}\\right)\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}2e^{-x^2/2}&x<0\\\\e^{-x^2/2}&x>0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=2e^{-x^2/2}\\text{ for }x<0,\\; y(x)=e^{-x^2/2}\\text{ for }x>0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\left(\\frac{3}{2}-\\frac{1}{2}\\operatorname{sign}(x)\\right)e^{-x^2/2}=\\frac{3-\\operatorname{sign}(x)}{2}e^{-x^2/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^{2}/2}\\left(\\frac{3}{2}-\\frac{1}{2}\\tanh\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ y(x)=\\begin{cases}2e^{-x^{2}/2},&x<0\\\\ e^{-x^{2}/2},&x>0\\end{cases} \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = e^{-x^{2}/2} \\left(1 + \\operatorname{H}(-x)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\left(\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\right)e^{-x^{2}/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y=\\left[\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\!\\left(\\frac{\\sqrt{\\pi}}{2}\\frac{x}{\\sqrt{\\epsilon}}\\right)\\right]e^{-x^{2}/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\left(\\frac{3}{2}-\\frac{1}{2}\\tanh\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\right)e^{-x^{2}/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\left(\\frac{3-\\sign(x)}{2}\\right)e^{-x^{2}/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\dfrac{3-\\operatorname{sign}(x)}{2}e^{-\\frac{x^2}{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{3 - x}{2} e^{-x^{2}/2} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{3-x}{2}e^{-x^{2}/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\begin{cases} e^{-x^2/2} & \\text{for } x > 0 \\\\ 2 e^{-x^2/2} & \\text{for } x \\le 0 \\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{app}}(x)=\\left(\\frac{3}{2}-\\frac{1}{2}\\tanh\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\right)e^{-x^{2}/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\approx e^{-x^2/2}\\left(\\frac{3}{2}-\\frac{1}{2}\\tanh\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{\\,y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\ e^{-x^{2}/2}&x>0\\end{cases}\\,}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\left(\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)e^{-x^{2}/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y=\\frac{e^{-x^{2}/2}}{2}\\left(3-\\erf\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\left(\\frac{3}{2}-\\frac{1}{2}\\operatorname{sign}(x)\\right)e^{-x^{2}/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\ e^{-x^{2}/2}&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ \\boxed{ y(x) = \\begin{cases} 2 e^{-x^{2}/2} & \\text{if } x \\leq -\\sqrt{\\epsilon} \\\\ e^{-x^{2}/2} \\left( \\frac{3}{2} - \\frac{x}{2\\sqrt{\\epsilon}} \\right) & \\text{if } |x| < \\sqrt{\\epsilon} \\\\ e^{-x^{2}/2} & \\text{if } x \\geq \\sqrt{\\epsilon} \\end{cases} } \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)=\\left(\\frac{3}{2}-\\frac{1}{2}\\tanh\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\right)e^{-x^{2}/2}}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^2/2}&x<0\\\\e^{-x^2/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} 2 e^{-x^{2}/2} & \\text{if } x < 0 \\\\ e^{-x^{2}/2} & \\text{if } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} 2 e^{-x^{2}/2} & \\text{ for } x < 0 \\\\ e^{-x^{2}/2} & \\text{ for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}\\frac{2e^{-1/2}}{x},&x<-\\sqrt{\\epsilon}\\\\-\\frac{e^{-1/2}}{2\\epsilon}x+\\frac{3e^{-1/2}}{2\\sqrt{\\epsilon}},&|x|<\\sqrt{\\epsilon}\\\\\\frac{e^{-1/2}}{x},&x>\\sqrt{\\epsilon}\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\approx \\begin{cases} 2 \\exp\\left(-\\frac{x^2}{2}\\right) & \\text{if } x < 0 \\\\ \\exp\\left(-\\frac{x^2}{2}\\right) & \\text{if } x > 0 \\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\frac{1}{2}\\left(3-\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)e^{-x^{2}/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^2/2}&x<0\\\\e^{-x^2/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} 2 e^{-x^{2}/2} & \\text{ if } x < 0 \\\\ e^{-x^{2}/2} & \\text{ if } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&\\text{if }x<0\\\\e^{-x^{2}/2}&\\text{if }x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^{2}/2}\\dfrac{2+e^{x/\\sqrt{\\epsilon}}}{1+e^{x/\\sqrt{\\epsilon}}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\frac{1}{2}\\bigl(3-\\operatorname{erf}(x/\\sqrt{2\\epsilon})\\bigr)e^{-x^{2}/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y = e^{-x^{2}/2} \\left( \\frac{3}{2} - \\frac{1}{2} \\tanh\\frac{x}{\\epsilon} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} 2 e^{-x^{2}/2} & \\text{for } x < 0 \\\\ e^{-x^{2}/2} & \\text{for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\left( \\frac{3}{2} - \\frac{x}{2} \\right) e^{-x^{2}/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}2e^{-x^{2}/2},&x<0\\\\ e^{-x^{2}/2},&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx\\begin{cases}2e^{-x^{2}/2}&x<0\\\\ e^{-x^{2}/2}&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ y(x)=\\begin{cases}2e^{-x^2/2}&x\\le0\\\\e^{-x^2/2}&x>0\\end{cases} \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{-x^2/2}\\left(\\frac{3}{2}-\\frac{1}{2}\\tanh\\left(\\frac{x}{\\epsilon^{1/2}}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^2/2}&x\\le 0\\\\e^{-x^2/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=\\frac{3-x}{2}e^{-x^{2}/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x)=\\begin{cases}2e^{-x^2/2}&x\\le0\\\\e^{-x^2/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ y(x) \\approx \\begin{cases} 2 e^{-x^2/2} + 0.5 e^{x/\\epsilon}\\left(\\frac{x}{\\epsilon}-1\\right) & x<0 \\\\ e^{-x^2/2} + 0.5 e^{-x/\\epsilon}\\left(\\frac{x}{\\epsilon}+1\\right) & x>0 \\end{cases} \\]"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}2e^{-x^{2}/2},&x\\le 0\\\\e^{-x^{2}/2},&x>0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{e^{-x^2/2} \\left(2 - \\frac{1}{1 + e^{x/\\epsilon}} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx 2e^{-x^{2}/2}\\text{ for }x\\le 0,\\;\\; y(x)\\approx e^{-x^{2}/2}\\text{ for }x\\ge 0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{-x^{2}/2}\\frac{1+e^{-(x+1)/\\epsilon}}{1+e^{-1/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^{2}/2}\\left(\\frac{3}{2}-\\frac{1}{2}\\tanh\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ y(x)=\\begin{cases}2e^{-x^{2}/2}&x<-\\epsilon\\\\ \\frac{3}{2}-\\frac{x}{2\\epsilon}&-\\epsilon\\le x\\le\\epsilon\\\\ e^{-x^{2}/2}&x>\\epsilon\\end{cases}\\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\left( \\frac{3}{2} - \\frac{1}{2} \\sign(x) \\right) e^{-x^{2}/2}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{-x^{2}/2}\\left(\\frac{3}{2}-\\frac{1}{2}\\tanh\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} 2 e^{-x^{2}/2} & \\text{if } x < 0 \\\\ e^{-x^{2}/2} & \\text{if } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=2e^{-x^{2}/2}-e^{-1/2}e^{(x-1)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^{2}/2}\\left(\\frac{3}{2}-\\frac{1}{2}\\operatorname{sign}(x)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}e^{-x^{2}/2}&x\\ge0\\\\2e^{-x^{2}/2}&x<0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y = e^{-x^{2}/2} \\left( \\frac{3}{2} - \\frac{1}{2} \\tanh \\frac{x}{\\sqrt{\\epsilon}} \\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{-x^{2}/2}\\left(\\frac{3}{2}-\\frac{1}{2}\\operatorname{sign}(x)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y=\\frac{1}{2}\\left(3-\\sign(x)\\right)e^{-x^{2}/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^{2}/2}\\left(\\frac{3}{2}-\\frac{1}{\\pi}\\arctan\\left(\\frac{x}{\\epsilon}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{-x^{2}/2}\\left(\\frac{3}{2}-\\frac{1}{2}\\tanh\\left(\\frac{x}{\\epsilon}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{3-x}{2}e^{-x^{2}/2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\frac{3-\\operatorname{sign}(x)}{2}e^{-x^{2}/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} 2 e^{-x^{2}/2} & \\text{for } x < 0 \\\\ e^{-x^{2}/2} & \\text{ for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} 2 e^{-x^{2}/2} & \\text{if } x < 0 \\\\ e^{-x^{2}/2} & \\text{if } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{1}{2}\\left(3-\\tanh\\left(\\dfrac{x}{\\sqrt{\\epsilon}}\\right)\\right)e^{-x^{2}/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{1}{2}e^{-x^{2}/2}\\left(3-\\erf\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\ e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\left(\\frac{3}{2}-\\frac{1}{2}\\tanh\\left(\\frac{x}{\\epsilon}\\right)\\right)e^{-x^{2}/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = e^{-x^2/2} \\left(1 + e^{-x/\\sqrt{\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)=\\left(\\frac{3}{2}-\\frac{1}{2}\\sign(x)\\right)e^{-x^{2}/2}|x|^{-\\epsilon}\\epsilon^{\\epsilon/2}\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y=\\begin{cases}2+2(e^{-1/2}-1)|x|^{1-1/\\epsilon},&x<0\\\\[2pt]1+(e^{-1/2}-1)|x|^{1-1/\\epsilon},&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\begin{cases} 2 e^{-x^{2}/2} & \\text{for } x < 0 \\\\ e^{-x^{2}/2} & \\text{for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}2e^{-x^{2}/2}&x\\le -\\sqrt{\\epsilon}\\\\ \\frac{3}{2}e^{-\\epsilon/2}-\\frac{1}{2\\sqrt{\\epsilon}}e^{-\\epsilon/2}x&|x|<\\sqrt{\\epsilon}\\\\ e^{-x^{2}/2}&x\\ge \\sqrt{\\epsilon}\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} 2 e^{-x^{2}/2} & \\text{ for } x < 0 \\\\ e^{-x^{2}/2} & \\text{ for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^{2}/2}\\left(\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^2/2}&x<0\\\\e^{-x^2/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{3-\\sign(x)}{2}e^{-x^{2}/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{-x^2/2}\\left(\\frac{3}{2}-\\frac{1}{2}\\,\\mathrm{erf}\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\right)=\\frac12 e^{-x^2/2}\\left(3-\\mathrm{erf}\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^{2}/2}+e^{-1/2}e^{-(x+1)/\\varepsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ y(x)=\\begin{cases}2e^{-x^2/2},&x<0\\\\e^{-x^2/2},&x>0\\end{cases}\\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{-\\frac{x^{2}}{2}}\\left(\\frac{2e^{-x/\\epsilon}+e^{x/\\epsilon}}{e^{1/\\epsilon}+e^{-1/\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\left(\\frac{3}{2}-\\frac{1}{2}\\operatorname{sign}(x)\\right)e^{-x^{2}/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{-x^{2}/2}\\left(\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[y(x)=\\begin{cases}2e^{-x^{2}/2}&x\\le0\\\\e^{-x^{2}/2}&x>0\\end{cases}\\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^{2}/2}\\frac{2+e^{x/\\epsilon}}{1+e^{x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&\\text{for }x<0\\\\e^{-x^{2}/2}&\\text{for }x>0\\end{cases}}\\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}e^{x}\\left[2e^{1/2}+\\left(1-2e^{1/2}\\right)e^{x/\\epsilon}\\right],&x\\le0\\\\ e^{-x^{2}/2},&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^2/2}&x<0\\\\e^{-x^2/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{-x^{2}/2}\\frac{e^{2x/\\epsilon}+2}{e^{2x/\\epsilon}+1}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{-x^{2}/2}\\left(\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2}\\,\\epsilon^{1/2}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{3-\\sign(x)}{2}e^{-x^{2}/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^{2}/2}\\left(1+\\tfrac12\\,\\operatorname{erfc}\\!\\left(\\frac{x}{2\\sqrt{\\epsilon}}\\right)\\right)=e^{-x^{2}/2}\\left(\\tfrac32-\\tfrac12\\,\\operatorname{erf}\\!\\left(\\frac{x}{2\\sqrt{\\epsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\left(\\frac{3}{2}-\\frac{1}{2}\\operatorname{sign}(x)\\right)e^{-x^{2}/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}\\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x\\le0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ y(x) = \\left( \\frac{3}{2} - \\frac{1}{2} \\erf\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right) \\right) e^{-x^2/2} \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\frac{1}{2} e^{-x^{2}/2} \\left( 3 - \\erf\\left( \\frac{x}{\\sqrt{2\\epsilon}} \\right) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}2e^{-x^2/2}&x<0\\\\e^{-x^2/2}&x>0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{-x^{2}/2}\\left(\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ \\boxed{y(x) = \\begin{cases} 2 e^{-x^{2}/2} & \\text{for } x < 0 \\\\ e^{-x^{2}/2} & \\text{for } x > 0 \\end{cases}} \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{-x^{2}/2}\\left(\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}2e^{-x^{2}/2},&x<0\\\\ e^{-x^{2}/2},&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y=\\frac{1}{2}(3-x)e^{-x^{2}/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\( y(x)=\\begin{cases}2e^{-x^2/2}&x<0\\\\ e^{-x^2/2}&x>0\\end{cases} \\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_o=2e^{-x^2/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{-x^2/2}\\left(\\frac{3}{2}-\\frac{1}{2}\\tanh\\left(\\frac{x}{\\epsilon^{1/2}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y=\\left(\\frac{3}{2}-\\frac{1}{2}x\\right)e^{-x^{2}/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\left(\\frac{3}{2}-\\frac{1}{2}\\erf\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\right)e^{-x^{2}/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} 2 e^{-x^{2}/2} & \\text{for } x < 0 \\\\ e^{-x^{2}/2} & \\text{ for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^2/2}&x<0\\\\e^{-x^2/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{3-x}{2}e^{-x^2/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{-x^{2}/2}\\left(\\frac{3}{2}-\\frac{1}{2}\\tanh\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&\\text{if }x<0\\\\e^{-x^{2}/2}&\\text{if }x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}2e^{-x^2/2},&x\\le-\\epsilon\\\\ \\frac{3}{2}-\\frac{x}{2\\epsilon},&-\\epsilon<x<\\epsilon\\\\ e^{-x^2/2},&x\\ge\\epsilon\\end{cases}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^2/2}&x<0\\\\e^{-x^2/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{-x^{2}/2}\\begin{cases}2&x\\le0\\\\1&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{-x^{2}/2}\\frac{2+e^{x/\\epsilon}}{1+e^{x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=2e^{-x^{2}/2}\\text{ for }-1\\le x<0,\\; y(x)=e^{-x^{2}/2}\\text{ for }0<x\\le1\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^{2}/2}\\begin{cases}2&x<0\\\\1&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x)=\\begin{cases}2e^{-x^2/2}&x<0\\\\e^{-x^2/2}&x>0\\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<-\\sqrt{\\epsilon}\\\\ \\frac{3}{2}-\\frac{x}{2\\sqrt{\\epsilon}}&|x|\\le\\sqrt{\\epsilon}\\\\ e^{-x^{2}/2}&x>\\sqrt{\\epsilon}\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ \\boxed{y(x) = \\begin{cases} 2 e^{-x^{2}/2} & \\text{if } x < 0 \\\\ e^{-x^{2}/2} & \\text{if } x > 0 \\end{cases}} \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^{2}/2} \\left( \\frac{3}{2} - \\frac{1}{2} \\tanh \\left( \\frac{2x}{\\epsilon^{1/2}} \\right) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ y(x) \\approx \\begin{cases} 2 e^{-x^2/2} & x<0 \\\\ e^{-x^2/2} & x>0 \\end{cases} \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\left(\\frac{3}{2}-\\frac{1}{2}\\tanh\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)e^{-x^{2}/2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y=\\dfrac{1}{2}(3-x)e^{-x^{2}/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^{2}/2}\\left(\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=2\\exp\\left(-\\frac{x^{2}}{2}\\right)-\\exp\\left(\\frac{x-1}{\\epsilon}-\\frac{1}{2}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^{2}/2}\\cdot\\frac{3-\\sign(x)}{2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} 2 e^{-\\frac{x^{2}}{2}} & \\text{ for } x < 0 \\\\ e^{-\\frac{x^{2}}{2}} & \\text{ for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\ e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=2e^{-x^2/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\ e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} 2 e^{-x^{2}/2} & \\text{for } x < 0 \\\\ e^{-x^{2}/2} & \\text{for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y\\left(x\\right) = \\begin{cases} 2e^{-\\frac{x^{2}}{2}} & \\text{if}\\ x < 0 \\\\ e^{-\\frac{x^{2}}{2}} & \\text{if}\\ x > 0 \\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{1}{2}e^{-x^{2}/2}\\left(3-\\tanh\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} 2 e^{-x^{2}/2} & \\text{for } x < 0 \\\\ e^{-x^{2}/2} & \\text{ for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim 2e^{-x^{2}/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^{2}/2}\\left(\\frac{3}{2}-\\frac{1}{2}\\tanh\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\dfrac{3-\\operatorname{sign}(x)}{2}e^{-x^{2}/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ \\boxed{ y(x) = \\begin{cases} 2 e^{-x^{2}/2} & \\text{ for } x < 0 \\\\ e^{-x^{2}/2} & \\text{ for } x > 0 \\end{cases} } \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ \\boxed{ y = e^{-\\frac{x^{2}}{2}} \\times \\begin{cases} 2 & \\text{ for } x < 0 \\\\ 1 & \\text{ for } x > 0 \\end{cases} } \\]"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{3-x}{2}e^{-x^2/2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=2e^{-x^{2}/2}-e^{-1/2}e^{-(1-x)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{(3-x)}{2}e^{-x^{2}/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)=\\begin{cases}2e^{-x^{2}/2}&x<0\\\\e^{-x^{2}/2}&x>0\\end{cases}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{-x^{2}/2}\\begin{cases}2,&x<0\\\\1,&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\frac{1}{2} e^{-\\frac{x^{2}}{2}} \\left( 3 - \\tanh \\left( \\frac{x}{\\sqrt{\\epsilon}} \\right) \\right) }"
+  }
+]

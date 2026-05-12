@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t] = \\frac{e^{\\frac12 t^2 \\sin^2(2t)}}{1 + t^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t]=\\frac{1}{1+t^{2}}\\exp\\!\\Bigl(\\frac{t^{2}\\sin^{2}(2t)}{2}\\Bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\exp\\left(\\frac{t^2}{2}\\sin^2(2t)\\right)}{1+t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t \\sin^2(2t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{t^{2}}\\exp\\!\\big(\\frac{t^{2}}{4}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\exp\\!\\bigl(\\tfrac{t^2 \\sin^2(2t)}{2}\\bigr)}{1+t^2}\\text{ and }\\sim \\frac{\\exp\\!\\bigl(\\tfrac{t^2}{4}\\bigr)}{t^2}\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\exp\\left(\\tfrac{1}{2}t^{2}\\sin^{2}(2t)\\right)}{1+t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^{2}}\\exp\\!\\Bigl(\\frac{t^{2}\\sin^{2}(2t)}{2}\\Bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\mathbb{E}[X_t] \\sim \\frac{\\exp\\!\\bigl(\\frac{t^2}{2}\\sin^2(2t)\\bigr)}{t^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t] = \\frac{1}{1 + t^2} \\exp\\!\\Bigl(\\frac{t^2 \\sin^2(2t)}{2}\\Bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{t^2}\\exp\\!\\Big(\\frac{t^2\\sin^2(2t)}{2}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^{2}}\\exp\\!\\Big(\\frac{1}{2}t^{2}\\sin^{2}(2t)\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{t^2}{2}\\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\exp\\left(\\frac{1}{2} t^{2} \\sin^{2}(2t)\\right)}{1+t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} \\exp\\left(\\frac{1}{2} t^2 \\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\mathbb{E}[X_t] \\sim \\frac{1}{t^2} \\exp\\!\\bigl(\\frac{t^2\\sin^2(2t)}{2}\\bigr) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}e^{\\frac{1}{2}t^2\\sin^2(2t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\!\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{t^2}e^{\\frac{t^2}{4}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{t^2}{4}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{t^2}\\exp\\!\\big(\\frac{t^2}{4}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{t^2}\\exp\\!\\Big(\\frac{t^2\\sin^2(2t)}{2}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\exp\\left(\\dfrac{1}{2} t^{2} \\sin^{2}(2t)\\right)}{1 + t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2}t^2\\sin^2(2t)}}{t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{t^2} e^{\\frac{t^3}{4}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{\\frac{e^{\\frac{t^2}{4}}}{t^2}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t^2 \\sin^2(2t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2}t^2\\sin^2(2t)}}{t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t^2 \\sin^2(2t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{1+t^2}\\exp\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{t^2} e^{\\frac{t^2}{4}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\exp\\left(\\frac{1}{2} t^{2} \\sin^{2}(2t)\\right)}{t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{\\exp\\left(\\dfrac{1}{2}t^{2}\\sin^{2}(2t)\\right)}{1+t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} \\exp\\left(\\frac{1}{2} t^2 \\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t] \\sim \\frac{1}{t^2} \\exp\\!\\Big(\\frac{1}{2}t^2\\sin^2(2t)\\Big) \\quad (t\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{t^{2}}\\exp\\left(\\frac{t^{2}\\sin^{2}(2t)}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\exp\\left(\\frac{1}{2} t^{2} \\sin^{2}(2t)\\right)}{1 + t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{t^2}\\exp\\!\\big(\\frac{t^2\\sin^2(2t)}{2}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t]=\\frac{1}{1+t^2}\\exp\\!\\big(\\tfrac12 t^2\\sin^2(2t)\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{t^2} e^{\\frac{t^2}{4}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{1+t^2} e^{\\frac{t^2 \\sin^2(2t)}{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t] \\sim \\frac{1}{t^2}\\exp\\left(\\frac{t^2}{4}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2}t^{2}\\sin^{2}(2t)}}{t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\!\\Bigl(\\frac{t^2\\sin^2(2t)}{2}\\Bigr)-1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{1+t^{2}}\\exp\\!\\big(\\frac{1}{2}t^{2}\\sin^{2}(2t)\\big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\!\\Big(\\frac{1}{2}t^2\\sin^2(2t)\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{1+t^2}\\exp\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{1+t^2}\\exp\\!\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]\\sim \\frac{1}{t^2}\\exp\\!\\Big(\\frac{t^2}{2}\\sin^2(2t)\\Big)\\quad(t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t] = \\frac{e^{\\frac{1}{2} t^2 \\sin^2(2t)}}{1+t^2} - 1 \\quad\\text{and}\\quad \\mathbb{E}[X_t] \\sim \\frac{e^{\\frac{1}{2} t^2 \\sin^2(2t)}}{t^2}\\;(t\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t] = \\frac{e^{\\frac{1}{2} t^2 \\sin^2(2t)}}{1 + t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{t^2}\\exp\\!\\Big(\\frac{t^2\\sin^2(2t)}{2}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2}t^2 \\sin^2(2t)} - 1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\exp\\left(\\dfrac{1}{2}t^{2}\\sin^{2}(2t)\\right)}{1+t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t \\sin^2(2 t)}}{t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{1 + t^2}\\exp\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{1}{t^{2}} \\exp\\!\\big(\\frac{t^{2} \\sin^{2}(2t)}{2}\\big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} \\exp\\left(\\frac{1}{2} t^2 \\sin^2(2t)\\right) - 1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\exp\\left(\\dfrac{1}{2}t^{2}\\sin^{2}(2t)\\right)}{1+t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t] = \\frac{1}{1+t^2} e^{\\frac{1}{2} t^2 \\sin^2(2t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^{2}}\\exp\\!\\Bigl(\\frac{t^{2}\\sin^{2}(2t)}{2}\\Bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} \\exp\\left(\\frac{t^2 \\sin^2(2t)}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\!\\big(\\frac{t^2\\sin^2(2t)}{2}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{t^2}\\exp\\!\\big(\\frac{t^2\\sin^2(2t)}{2}\\big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\displaystyle \\mathbb{E}[X_t] = \\frac{\\exp\\!\\bigl( \\frac{t^2}{2} \\sin^2(2t) \\bigr)}{1+t^2} \\quad\\text{and}\\quad \\mathbb{E}[X_t] \\sim \\frac{e^{t^2/4}}{t^2}\\ \\text{as }t\\to\\infty. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t^2 \\sin^2(2t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{t^2 \\sin^2(2t)}{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t] = \\frac{1}{1+t^2} \\exp\\left( \\frac{t^2 \\sin^2(2t)}{2} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t] = \\frac{1}{1+t^2} \\exp\\left(\\frac{t^2 \\sin^2(2t)}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\exp\\!\\big(\\frac{1}{2} t^{2}\\sin^{2}(2t)\\big)}{1+t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{t^2}\\exp\\!\\big(\\frac{t^2\\sin^2(2t)}{2}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{t^2}\\exp\\!\\big(\\frac{t^2}{2}\\sin^2(2t)\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{1}{1 + t^{2}} \\exp\\left(\\dfrac{t^{2} \\sin^{2}(2t)}{2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\displaystyle \\mathbb{E}[X_t]=\\frac{\\exp\\!\\left(\\frac{t^{2}\\sin^{2}(2t)}{2}\\right)}{1+t^{2}}-1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} \\exp\\left(\\frac{1}{2} t^2 \\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t^2 \\sin^2(2t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} \\exp\\left(\\frac{1}{2} t^2 \\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\mathbb{E}[X_t] = \\exp\\!\\Bigl(\\tfrac12 t^{2}\\sin^{2}(2t)\\Bigr)\\;\\Bigl(\\tfrac12\\sin^{4}(2t)+\\mathcal{O}(t^{-2})\\Bigr) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac12 t^2\\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{1}{t^2} \\exp\\!\\Bigl(\\frac{t^2\\sin^2(2t)}{2}\\Bigr) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{1}{1+t^{2}}\\exp\\left(\\dfrac{t^{2}\\sin^{2}(2t)}{2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{t^2}{2}\\sin^2(2t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t] = \\frac{1}{1+t^2}\\exp\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t^2}{4}}}{t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t]=\\frac{1}{1+t^2}\\exp\\!\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}e^{\\frac{1}{2}t^2\\sin^2(2t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t^2 \\sin^2(2t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{1+t^2}\\exp\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{1+t^2}\\exp\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{\\frac{1}{t^2} \\exp\\!\\Big(\\frac{t^2}{2} \\sin^2(2 t) \\Big)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t^{2}\\sin^{2}(2t)}{2(1+t^{2})^{2}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{t^2\\sin^2(2t)/2}}{1+t^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{t^2}\\exp\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{1}{1+t^2} \\exp\\!\\bigl(\\tfrac{1}{2}t^2\\sin^2(2t)\\bigr) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t]=\\frac{e^{\\frac12 t^2\\sin^2(2t)}}{1+t^2}-1"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{t^2 \\sin^2(2t)}{2}} - 1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^{2}} \\exp\\left(\\frac{1}{4} t^{2} \\left(1 - \\cos 4t\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{e^{\\frac{t^2 \\sin^2(2t)}{2}}}{t^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2}t^2\\sin^2(2t)}}{t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}e^{\\frac{t^2\\sin^2(2t)}{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\exp\\left(\\dfrac{1}{2} t^{2} \\sin^{2}(2t)\\right)}{1 + t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{t^2}\\exp\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t^2 \\sin^2(2t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{t^2}e^{\\frac{t^2}{4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{t^{2}}\\exp\\!\\left(\\frac{t^{2}}{4}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\exp\\left(\\dfrac{1}{2} t^{2} \\sin^{2}(2t)\\right)}{1 + t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{t^{2}}\\exp\\!\\Bigl(\\frac{t^{2}\\sin^{2}(2t)}{2}\\Bigr)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t] = \\frac{1}{1+t^2}\\exp\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t^2}{4}}}{t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\exp\\left(\\dfrac{1}{2} t^{2} \\sin^{2}(2t)\\right)}{1+t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{1+t^2}\\exp\\!\\Big(\\frac{t^2\\sin^2(2t)}{2}\\Big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{t^{2}}\\exp\\!\\left(\\frac{t^{2}\\sin^{2}(2t)}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t] \\sim \\sqrt{\\frac{\\pi}{2}} \\frac{e^{t^2/2}}{t^2} \\quad (t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\!\\Big(\\frac{t^2}{2}\\sin^2(2t)\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{t^2 \\sin^2(2t)}{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{\\exp\\left(\\dfrac{1}{2} t^{2} \\sin^{2}(2t)\\right)}{1+t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t]=\\mathbb{E}[X_0]-1+\\frac{1}{1+t^{2}}\\exp\\!\\left(\\frac{1}{4}t^{2}(1-\\cos(4t))\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{t^{2}}e^{\\frac{1}{2}t^{2}\\sin^{2}(2t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle \\mathbb{E}[X_t] = \\frac{\\exp\\!\\big(\\frac{t^2\\sin^2(2t)}{2}\\big)}{1 + t^2} \\approx \\frac{1}{t^2}\\exp\\!\\big(\\frac{t^2\\sin^2(2t)}{2}\\big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t]=\\frac{\\exp\\!\\big(\\frac{1}{2}t^2\\sin^2(2t)\\big)}{1+t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]\\sim\\frac{1}{t^2}\\exp\\!\\Bigl(\\frac{t^2}{2}\\sin^2(2t)\\Bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ E[X_t] = \\frac{e^{\\frac{t^2}{4}}}{t^2} \\left( 1 - \\frac{1}{t^2} + O\\!\\left(\\frac{1}{t^4}\\right) \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{t^2}\\exp\\!\\Big(\\frac{t^2\\sin^2(2t)}{2}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{1+t^2}\\exp\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{1}{2} t^{2} \\sin^{2}\\left(2 t\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t^2 \\sin^2(2t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\displaystyle \\mathbb{E}[X_t] \\sim \\frac{e^{\\frac{t^2}{4}\\bigl(1-\\cos(4t)\\bigr)}}{t^2} \\quad (t\\to\\infty). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\exp\\left(\\frac{t^2 \\sin^2(2t)}{2}\\right)}{1 + t^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{t^2}\\exp\\left(\\frac{t^2}{4}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t^2 \\sin^2(2t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\exp\\left(\\frac{1}{2} t^{2} \\sin^{2}(2t)\\right)}{1+t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{\\exp\\left(\\dfrac{t^{2}\\sin^{2}(2t)}{2}\\right)}{1+t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t] = \\frac{1}{1+t^2} \\exp\\left(\\frac{1}{2} t^2 \\sin^2(2t)\\right) - 1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t^2 \\sin^2(2t)} - 1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t^2 \\sin^2(2t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t] = \\frac{1}{1+t^2} e^{\\frac{t^2 \\sin^2(2t)}{2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{1+t^2}\\exp\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{1+t^2}\\exp\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{t^{2}}\\exp\\!\\Big(\\frac{1}{2}t^{2}\\sin^{2}(2t)\\Big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)-1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\sqrt{\\pi}}{\\sqrt{2}\\,t^{2}}\\exp\\left(\\dfrac{t^{2}}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{e^{\\frac{1}{2} t^{2} \\sin^{2}(2t)}}{1 + t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t^2 \\sin^2(2t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^{2}}\\exp\\!\\Big(\\frac12 t^{2}\\sin^{2}(2t)\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{t^2}\\exp\\!\\Big(\\frac{t^2\\sin^2(2t)}{2}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{t^2 \\sin^2(2t)}{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\left(\\exp\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)-1\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{t^2} e^{\\frac{t^2}{4}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t] \\approx \\frac{1}{t^2}\\exp\\!\\Big(\\frac{1}{2}t^2\\sin^2(2t)\\Big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{t^2 \\sin^2(2t)}{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{t^{2}}\\exp\\!\\Big(\\frac{t^{2}\\sin^{2}(2t)}{2}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t] \\sim \\frac{1}{t^2} \\exp\\!\\Bigl( \\frac{t^2 \\sin^2(2t)}{2} \\Bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t^2 \\sin^2(2t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\exp\\left(\\dfrac{1}{2} t^{2} \\sin^{2}\\left(2t\\right)\\right)}{1+t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{t^2} e^{\\frac{t^2}{4}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t]=\\frac{1}{1+t^2}\\exp\\!\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{1+t^{2}}\\exp\\left(\\frac{1}{2}t^{2}\\sin^{2}\\left(2t\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t] = \\frac{1}{1+t^2} \\exp\\left( \\frac{1}{2} t^2 \\sin^2(2t) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{t^2}\\exp\\!\\big(\\frac{t^2}{4}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\exp\\left(\\frac{1}{2}t^{2}\\sin^{2}(2t)\\right)}{t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t] = \\frac{1}{1+t^2} \\exp\\left(\\frac{1}{2} t^2 \\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\!\\Bigl(\\frac{t^2}{4}\\bigl(1-\\cos(4t)\\bigr)\\Bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\!\\Bigl(\\frac{t^2\\sin^2(2t)}{2}\\Bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{t^2}{2}\\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{1}{2} t^3 \\sin^2(2t)}}{1+t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\frac{t^2}{2}\\sin^2(2t)}}{t^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\!\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t^2\\sin^2(2t)}{2}}}{1+t^2} - 1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}e^{\\frac{t^2\\sin^2(2t)}{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2} e^{\\frac{1}{2} t^2 \\sin^2(2t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{1}{1+t^2}\\exp\\!\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t] = \\frac{1}{1+t^2} e^{\\frac{t^2 \\sin^2(2t)}{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\arctan t + \\frac{t+1}{1+t^2} + \\frac{1}{1+t^2} \\exp\\left( \\frac{t^2}{2} \\sin^2(2t) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{t^2}\\exp\\!\\bigl(\\frac{t^2}{4}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{1+t^2}\\exp\\!\\Bigl(\\frac{1}{2}t^2\\sin^2(2t)\\Bigr)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\exp\\!\\bigl(\\frac12 t^2 \\sin^2(2t)\\bigr)}{1+t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t] = \\frac{1}{1+t^2}\\exp\\!\\Big(\\frac{t^2}{2}\\sin^2(2t)\\Big) + C}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t]=\\frac{1}{1+t^2}\\exp\\!\\Big(\\frac{t^2\\sin^2(2t)}{2}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}e^{\\frac{t^2}{2}\\sin^2(2t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t] \\sim \\frac{e^{\\frac{t^2\\sin^2(2t)}{2}}}{t^2}\\quad\\text{as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{t^2\\sin^2(2t)}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{1+t^2}\\exp\\!\\big(\\frac{t^2\\sin^2(2t)}{2}\\big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{t^2} \\exp\\left(\\frac{t^2 \\sin^2(2t)}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{\\sqrt{2\\pi}\\exp\\left(\\frac{1}{2}t^{2}+\\frac{\\pi}{4}t+\\frac{\\pi^{2}+8}{32}\\right)}{4t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{+\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t] = \\frac{1}{1+t^2} e^{\\frac{t^2}{2} \\sin^2(2t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{\\exp\\left(\\dfrac{t^{2}}{4}\\left(1 - \\cos(4t)\\right)\\right)}{1+t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\left(\\frac{1}{2}t^2\\sin^2(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t]=\\frac{\\exp\\!\\bigl(\\tfrac12 t^2\\sin^2(2t)\\bigr)}{1+t^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\sqrt{2\\pi}}{2}\\,t^{-1}\\exp\\left(\\dfrac{1}{2}t^{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\frac{t^2 \\sin^2(2t)}{2}}}{1+t^2} - 1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\mathbb{E}[X_t] = \\frac{\\exp\\!\\big(\\frac{t^2\\sin^2(2t)}{2}\\big)}{1+t^2} - 1 }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{\\mathbb{E}[X_t] = \\frac{1}{1+t^2}\\exp\\!\\left(\\frac{t^2}{2}\\sin^2(2t)\\right)-1}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{1}{1+t^{2}} \\exp\\left(\\dfrac{1}{2} t^{2} \\sin^{2}(2t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^2}\\exp\\!\\big(\\tfrac12 t^2\\sin^2(2t)\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t] = \\frac{1}{1+t^2}\\exp\\!\\big(\\tfrac{1}{2}t^2\\sin^2(2t)\\big)-1"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^{2}} \\exp\\left( \\frac{t^{2} \\sin^{2}(2t)}{2} \\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  }
+]

@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No localized self-similarity solution exists for the given equation because: (1) The equation is dimensionally inconsistent; (2) The boundary conditions conflict with the requirement of localization; (3) The source term } e^{xy} \\text{ prevents decay at infinity; (4) No self-similar ansatz yields a consistent reduction.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists because the boundary condition }u(0,y)=\\cosh(y)\\text{ contradicts the localization requirement that }u(x,y)\\to 0\\text{ as }y\\to\\pm\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No localized self-similar solution satisfying the given conditions exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=e^{-x^2}\\left(\\cosh(y)+x\\sinh(y)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists because the boundary condition } u(0,y)=\\cosh(y) \\text{ does not vanish as } y\\to\\pm\\infty, \\text{ contradicting the localization requirement. Additionally, the PDE evaluated at } x=0 \\text{ imposes a condition that is not satisfied by the given data.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No such solution exists"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\text{No solution exists}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists that satisfies all the given conditions.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(y+x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists that satisfies all given conditions.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "no such solution exists"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists that satisfies all given conditions.}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\cosh(x+y)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists that satisfies both the PDE and the given conditions with localization.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cosh(x+t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No such solution exists"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No localized self-similar solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No localized self-similar solution exists for the given PDE with the specified initial conditions.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists because the conditions are mutually inconsistent.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No solution exists"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "no such solution exists"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=sech(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cosh(x+t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists that satisfies all conditions.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists satisfying all given conditions.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists that satisfies all the given conditions.}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\cosh(x+y)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No solution exists"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=e^{-x^{2}}\\cosh(x+y)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No localized self-similar solution exists under the given conditions.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\cosh(x+y)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No localized self-similar solution exists satisfying the given conditions.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No such solution exists"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No localized self-similar solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=e^{-x^2}\\left(\\cosh(y)+x\\sinh(y)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{no solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No localized self-similar solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists.}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No such solution exists."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\cosh(x+y)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\frac{\\cosh(y)+x\\sinh(y)}{\\cosh(x)}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists.}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\cosh(x+y)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\cosh(x+y)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No such solution exists."
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No localized self-similar solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No solution exists / \\boxed{\\text{No solution}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cosh(x+t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists.}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\text{no such solution exists}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\cosh(x+y)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cosh(x+t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "no solution exists that meets all criteria"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists.}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\text{No such solution exists.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  }
+]

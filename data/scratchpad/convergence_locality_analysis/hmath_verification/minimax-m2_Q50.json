@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\pi e^{-2\\sin x}+\\sqrt{2\\pi}\\int_{0}^{(\\pi-x)/\\sqrt{\\epsilon}}e^{-s^{2}/2}\\,ds-\\pi"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi\\left(e^{-2\\sin x}+\\operatorname{erf}\\!\\left(\\frac{\\pi-x}{\\sqrt{2\\epsilon}}\\right)-1\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim \\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)=\\pi\\,\\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1 - \\text{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 \u03c0(1 \u2212 erf(x/\u221a(2\u03b5)))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1 - \\operatorname{erf}\\left( \\frac{x}{\\sqrt{2\\epsilon}} \\right) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1 - \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1 - \\operatorname{erf}\\left( \\frac{x}{\\sqrt{2\\epsilon}} \\right) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left( e^{-2\\sin x} - 1 \\right) + \\pi \\operatorname{erf}\\left( \\frac{\\pi - x}{\\sqrt{2\\epsilon}} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi - \\sqrt{2\\pi} \\int_0^{x/\\sqrt{\\epsilon}} e^{-s^2/2} \\, ds}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1 - \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1 - \\mathrm{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi e^{-2\\sin x} + \\sqrt{2\\pi} \\int_0^{(\\pi - x)/\\sqrt{\\epsilon}} e^{-s^2/2} ds - \\pi}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{ y(x) \\sim \\pi\\Big[ e^{-2\\sin x} + \\operatorname{erf}\\!\\big(\\frac{\\pi - x}{\\sqrt{2\\epsilon}}\\big) - 1 \\Big] }\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1 - \\text{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)=\\pi\\,\\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1 - \\mathrm{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\left(e^{-2\\sin x}-1+\\operatorname{erf}\\left(\\frac{\\pi-x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim \\pi\\left(e^{-2\\sin x}+\\operatorname{erf}\\left(\\frac{\\pi-x}{\\sqrt{2\\epsilon}}\\right)-1\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left( e^{-2\\sin x} + \\text{erf}\\left( \\frac{\\pi-x}{\\sqrt{2\\epsilon}} \\right) - 1 \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\left(1-\\mathrm{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1 - \\operatorname{erf}\\left( \\frac{x}{\\sqrt{2\\epsilon}} \\right) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\pi\\Bigl(1-\\operatorname{erf}\\bigl(\\frac{x}{\\sqrt{2\\epsilon}}\\bigr)\\Bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 \u03c0(1 \u2212 erf(x/\u221a(2\u03b5)))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left( e^{-2\\sin x} + \\text{erf}\\left( \\frac{\\pi - x}{\\sqrt{2\\epsilon}} \\right) - 1 \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1 - \\text{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\pi e^{-2\\sin x}-\\frac{\\pi}{52}\\left(\\frac{\\pi-x}{\\varepsilon}+4\\right)\\left[\\left(\\frac{\\pi-x}{\\varepsilon}\\right)^2+8\\frac{\\pi-x}{\\varepsilon}+13\\right]\\exp\\!\\left(-\\frac12\\left(\\frac{\\pi-x}{\\varepsilon}\\right)^2-2\\frac{\\pi-x}{\\varepsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\pi e^{-2 \\sin x} - \\pi \\operatorname{erfc}\\!\\Big(\\frac{\\pi - x}{\\sqrt{2\\epsilon}}\\Big) + O(\\epsilon)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\pi\\left[1 - \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)\\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1 - \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left( e^{-2\\sin x} + \\operatorname{erf}\\left( \\frac{\\pi - x}{\\sqrt{2\\epsilon}} \\right) - 1 \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\pi-\\sqrt{2\\pi}\\int_{0}^{x/\\sqrt{\\epsilon}}e^{-s^{2}/2}\\,ds=\\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1 - \\mathrm{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1 - \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi e^{-2\\sin(x)} - \\pi e^{-\\frac{\\pi - x}{\\sqrt{\\epsilon}}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim \\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi e^{-2\\sin x}-\\pi e^{-2(\\pi-x)}+O(\\varepsilon)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim \\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2}\\,\\epsilon}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi e^{-2 \\sin x} + \\pi \\left( \\operatorname{erf}\\left( \\frac{\\pi - x}{\\sqrt{2\\epsilon}} \\right) - 1 \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi e^{-2\\sin x} - \\pi \\operatorname{erfc}\\left(\\frac{\\pi - x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi e^{-2\\sin x}+\\pi\\operatorname{erf}\\!\\left(\\frac{\\pi-x}{\\sqrt{2\\epsilon}}\\right)-\\pi}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\pi e^{-2\\sin x} - \\pi \\operatorname{erfc}\\left(\\frac{\\pi - x}{\\sqrt{\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\pi \\left( e^{-2\\sin x} + \\operatorname{erf}\\!\\left(\\frac{\\pi - x}{\\sqrt{2\\varepsilon}}\\right) - 1 \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{\\,y(x)\\approx \\pi\\big(e^{-2\\sin x}-1+\\operatorname{erf}(\\tfrac{\\pi-x}{\\sqrt{2\\epsilon}})\\big)\\,}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\pi \\Big( e^{-2\\sin x} - 1 + \\operatorname{erf}\\Big(\\frac{\\pi - x}{\\sqrt{2\\epsilon}}\\Big) \\Big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{-2\\sin x}+(1-\\pi)\\,\\mathrm{erf}\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)+\\pi+\\mathrm{erf}\\!\\left(\\frac{\\pi-x}{\\sqrt{\\epsilon}}\\right)-2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left( e^{-2\\sin x} + \\operatorname{erf}\\left( \\frac{\\pi - x}{\\sqrt{2\\epsilon}} \\right) - 1 \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\pi\\left(1-\\erf\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi e^{-2\\sin x} + \\pi \\operatorname{erf}\\left( \\frac{\\pi - x}{\\sqrt{2\\epsilon}} \\right) - \\pi}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\pi e^{-2 \\sin(x)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_U(x)=\\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1 - \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left( e^{-2\\sin x} + \\operatorname{erf}\\left( \\frac{\\pi - x}{\\sqrt{2\\epsilon}} \\right) - 1 \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\pi e^{-2\\sin x} - \\pi \\operatorname{erfc}\\!\\left(\\frac{\\pi - x}{\\sqrt{2\\epsilon}}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim \\pi \\left( e^{-2\\sin x} - 1 + \\operatorname{erf}\\left( \\frac{\\pi - x}{\\sqrt{2\\epsilon}} \\right) \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1 - \\text{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx \\pi\\big(e^{-2\\sin x}-e^{-2(\\pi-x)}\\big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\pi - \\sqrt{2\\pi} \\int_0^{x/\\sqrt{\\epsilon}} e^{-t^2/2} \\, dt}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left( e^{-2\\sin x} - 1 + \\operatorname{erf}\\left( \\frac{\\pi - x}{\\sqrt{2\\epsilon}} \\right) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 \u03c0(1 \u2212 erf(x/\u221a(2\u03b5)))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1 - \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1 - \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\pi \\left(1 - \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\pi e^{-2\\sin x}-\\pi\\frac{D_{-4}\\!\\left(\\frac{\\pi-x}{\\epsilon^{1/3}}-4\\right)}{D_{-4}(-4)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi e^{-2\\sin x} + \\sqrt{2\\pi} \\int_0^{(\\pi-x)/\\sqrt{\\epsilon}} e^{-s^2/2} ds - \\pi}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left( e^{-2\\sin x} - 1 + \\operatorname{erf}\\left( \\frac{\\pi - x}{\\sqrt{2\\epsilon}} \\right) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx \\pi e^{-2\\sin x}-\\pi\\,\\operatorname{erfc}\\!\\big(\\frac{\\pi-x}{\\sqrt{2\\epsilon}}\\big)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx \\pi e^{-2\\sin x}\\left(1 - e^{-(\\pi-x)/\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y = \\pi \\frac{\\sin(x)}{x} e^{-2 \\sin(x)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\, \\text{erfc}\\left( \\frac{x}{\\sqrt{2\\epsilon}} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\pi e^{-2\\sin x}+\\pi\\,\\operatorname{erf}\\!\\left(\\frac{\\pi-x}{\\sqrt{2\\epsilon}}\\right)-\\pi}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\pi e^{-2\\sin x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1 - \\text{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\frac{\\pi}{2}e^{-2\\sin x}+\\frac{\\pi}{2}\\operatorname{erf}\\!\\left(\\frac{\\pi-x}{\\sqrt{2\\epsilon}}\\right)-\\frac{\\pi}{2}\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\pi e^{-2\\sin x}-\\pi e^{-(\\pi-x)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1 - \\text{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi\\left(e^{-2\\sin x}-1+\\operatorname{erf}\\!\\left(\\frac{\\pi-x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1 - \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim \\pi \\exp\\left(-\\frac{1}{\\epsilon}\\int_0^x e^{2\\sin t}\\sin t\\,dt\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1 - \\text{erf}\\left( \\frac{x}{\\sqrt{2\\epsilon}} \\right) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pi e^{-2 \\sin x} \\frac{\\sin x}{x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx\\pi\\left(e^{-2\\sin x}+\\operatorname{erf}\\!\\left(\\frac{\\pi-x}{\\sqrt{2\\epsilon}}\\right)-1\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi\\left(e^{-2\\sin x}+\\operatorname{erf}\\left(\\frac{\\pi-x}{\\sqrt{2\\epsilon}}\\right)-1\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1 - \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\pi \\left( e^{-2\\sin x} - 1 + \\operatorname{erf}\\left( \\frac{\\pi - x}{\\sqrt{2\\epsilon}} \\right) \\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left( e^{-2\\sin x} + \\text{erf}\\left( \\frac{\\pi - x}{\\sqrt{2\\epsilon}} \\right) - 1 \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left( e^{-2\\sin(x)} + \\text{erf}\\left( \\frac{\\pi - x}{\\sqrt{2} \\epsilon^{1/2}} \\right) - 1 \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\pi \\frac{\\sin x}{x} e^{-2 \\sin x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi e^{-2\\sin x}-\\pi\\,\\operatorname{erfc}\\!\\left(\\frac{\\pi-x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\pi \\left(1 - \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ y \\approx \\pi e^{-2 \\sin x} - \\pi + \\sqrt{2\\pi} \\int_0^{\\frac{\\pi - x}{\\epsilon^{1/2}}} e^{-s^2 / 2}\\, ds \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi\\left(e^{-2\\sin x}+\\operatorname{erf}\\left(\\frac{\\pi-x}{\\sqrt{2\\epsilon}}\\right)-1\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\pi\\big(e^{-2\\sin x} - 1 + \\operatorname{erf}(\\frac{\\pi - x}{\\sqrt{2\\epsilon}})\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi e^{-2\\sin(x)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1 - \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 \u03c0(1 \u2212 erf(x/\u221a(2\u03b5)))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi e^{-2\\sin(x)} \\left(1 - e^{-(\\pi - x)/\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1 - \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1 - \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\pi e^{-2\\sin x} - \\pi e^{-\\frac{(\\pi-x)^2}{2\\epsilon}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = (\\pi - x) e^{-2 \\sin x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi e^{-2\\sin x} + \\pi \\, \\text{erf}\\left(\\frac{\\pi - x}{\\sqrt{2\\epsilon}}\\right) - \\pi}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\pi e^{-2 \\sin x} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\pi \\left(1 - \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi e^{-2\\sin x} + \\pi \\operatorname{erf}\\left( \\frac{\\pi - x}{\\sqrt{2\\epsilon}} \\right) - \\pi}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\pi\\left(e^{-2\\sin x}-1+\\operatorname{erf}\\left(\\frac{\\pi-x}{\\sqrt{2}\\epsilon^{1/2}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\pi e^{-2\\sin x}\\operatorname{erf}\\!\\left(\\frac{\\pi-x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx\\pi\\left(e^{-2\\sin x}-\\operatorname{erfc}\\!\\left(\\frac{\\pi-x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi\\left(e^{-2\\sin x}-1+\\operatorname{erf}\\left(\\frac{\\pi-x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi e^{-2\\sin x}-\\pi e^{-(\\pi-x)/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\pi \\bigl[1 - \\operatorname{erf}\\bigl(\\frac{x}{\\sqrt{2\\epsilon}}\\bigr)\\bigr]}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2}\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\pi \\left(1 - \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi\\big(e^{-2\\sin x} - \\exp(-\\frac{(\\pi-x)^2}{2\\epsilon^2})\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\pi\\Big(e^{-2\\sin x}-1+\\operatorname{erf}\\big(\\frac{\\pi-x}{\\sqrt{2\\epsilon}}\\big)\\Big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\pi \\left( 1 - \\operatorname{erf}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big) \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\pi e^{-2\\sin x} - \\pi \\operatorname{erfc}\\!\\Big(\\frac{\\pi - x}{\\sqrt{2\\epsilon}}\\Big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi e^{-2\\sin x}-\\pi\\,\\operatorname{erfc}\\!\\left(\\frac{\\pi-x}{\\sqrt{\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\pi\\Big(e^{-2\\sin x} + \\operatorname{erf}\\!\\Big(\\frac{\\pi - x}{\\sqrt{2\\epsilon}}\\Big) - 1\\Big) \\quad \\text{as } \\epsilon\\to0^+ }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi e^{-2\\sin x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\pi e^{-2\\sin x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y = \\pi e^{-2\\sin x} - \\pi e^{-(\\pi-x)^2/(2\\epsilon)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1 - \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 \u03c0\u202ferfc(x/\u221a(2\u03b5))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)=\\pi\\,\\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\left( \\frac{x}{\\sqrt{2\\epsilon}} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left( e^{-2\\sin x} - 1 \\right) + \\pi \\operatorname{erf}\\left( \\frac{\\pi - x}{\\sqrt{2\\epsilon}} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\pi e^{-2\\sin x}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left( e^{-2 \\sin x} + \\operatorname{erf}\\left( \\frac{\\pi - x}{\\sqrt{2\\epsilon}} \\right) - 1 \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\, y(x) \\;\\approx\\; \\pi \\operatorname{erfc}\\!\\Bigl(\\frac{x}{\\sqrt{2\\epsilon}}\\Bigr) \\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y=\\pi\\big(e^{-2\\sin x}-1\\big)+\\pi\\,\\mathrm{erf}\\!\\left(\\frac{\\pi-x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\pi \\left(1 - \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\left( \\frac{x}{\\sqrt{2\\epsilon}} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1 - \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx\\begin{cases}\\pi e^{-2\\sin x},&0\\le x\\le\\pi-\\sqrt{\\epsilon},\\\\[6pt]\\pi\\frac{\\int_{0}^{(\\pi-x)/\\sqrt{\\epsilon}} e^{t^{2}/2}\\,dt}{\\int_{0}^{1} e^{t^{2}/2}\\,dt},&\\pi-\\sqrt{\\epsilon}\\le x\\le\\pi.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\pi\\left(e^{-2\\sin x}+\\operatorname{erf}\\left(\\frac{\\pi-x}{\\sqrt{2\\epsilon}}\\right)-1\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left( e^{-2\\sin(x)} - 1 + \\operatorname{erf}\\left( \\frac{\\pi - x}{\\sqrt{2\\epsilon}} \\right) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\left( \\frac{x}{\\sqrt{2\\epsilon}} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\pi e^{-2\\sin x}-\\pi+\\pi\\,\\operatorname{erf}\\!\\left(\\frac{\\pi-x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi\\left(1-\\mathrm{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi e^{-2\\sin x} + \\pi\\,\\mathrm{erf}\\!\\left(\\frac{\\pi-x}{\\sqrt{2\\epsilon}}\\right)-\\pi}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi e^{-2 \\sin x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1 - \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim \\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)=\\pi\\,\\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1 - \\text{erf}\\left( \\frac{x}{\\sqrt{2\\epsilon}} \\right) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\pi - \\sqrt{2\\pi} \\int_{0}^{x / \\sqrt{\\epsilon}} e^{-t^{2}/2} dt}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left( e^{-2 \\sin x} - 1 + \\operatorname{erf}\\left( \\frac{\\pi - x}{\\sqrt{2\\epsilon}} \\right) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\pi-\\sqrt{2\\pi}\\int_{0}^{x/\\epsilon^{1/2}}e^{-t^{2}/2}\\,dt\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi e^{-2\\sin x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\pi \\left(1 - \\text{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi e^{-2\\sin x} - \\pi e^{-2(\\pi - x)/\\epsilon} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi\\Big(e^{-2\\sin x}-1+\\operatorname{erf}\\!\\big(\\frac{\\pi-x}{\\sqrt{2\\epsilon}}\\big)\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\pi \\left( 1 - \\erf\\left( \\frac{x}{\\sqrt{\\epsilon}} \\right) \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi e^{-2\\sin x} + \\pi \\operatorname{erf}\\!\\left(\\frac{\\pi-x}{\\sqrt{2\\epsilon}}\\right) - \\pi}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\pi \\left(1 - \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\pi e^{-2 \\sin x} \\frac{1 - e^{-2(\\pi - x)}}{1 - e^{-2\\pi}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi e^{-2\\sin x} - \\pi \\operatorname{erfc}\\left(\\frac{\\pi - x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi\\left(e^{-2\\sin x}-e^{-2(\\pi-x)}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left( e^{-2 \\sin x} + \\operatorname{erf}\\left( \\frac{\\pi - x}{\\sqrt{2\\epsilon}} \\right) - 1 \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\pi e^{-2\\sin x} + \\pi\\,\\operatorname{erf}\\!\\Big(\\frac{\\pi-x}{\\sqrt{2\\epsilon}}\\Big) - \\pi,\\qquad 0\\le x\\le \\pi. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 \u03c0 (1 - erf(x/\u221a(2\u03b5)))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi e^{-2\\sin x}\\left(1-e^{-(\\pi-x)/\\epsilon^{1/3}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left( e^{-2\\sin x} - 1 + \\operatorname{erf}\\left( \\frac{\\pi - x}{\\sqrt{2\\epsilon}} \\right) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1 - \\text{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi e^{-2\\sin x}+\\pi\\left(\\operatorname{erf}\\!\\left(\\frac{\\pi-x}{\\sqrt{2\\epsilon}}\\right)-1\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi e^{-2\\sin x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi e^{-2\\sin x} - \\pi e^{-(\\pi - x)/\\sqrt{\\epsilon}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi e^{-2\\sin x}\\left[1-\\exp\\left(-\\frac{(\\pi-x)^2}{2\\epsilon}\\right)\\right]}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\pi \\left[ 1 - \\operatorname{erf}\\!\\left( \\frac{x}{\\sqrt{2 \\epsilon}} \\right) \\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi e^{-2\\sin x} + \\sqrt{2\\pi} \\int_0^{(\\pi-x)/\\sqrt{\\epsilon}} e^{-s^2/2} ds - \\pi}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim \\pi \\exp\\!\\left(-\\frac{2x}{\\sqrt{\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = e^{-2 \\sin x} \\left[ \\pi + (1 - \\pi) \\erf\\left( \\frac{x}{\\sqrt{2\\epsilon}} \\right) + \\frac{ \\erf\\left( \\frac{\\pi - x}{\\sqrt{2\\epsilon}} + \\sqrt{2} \\right) - \\erf(\\sqrt{2}) }{ 1 - \\erf(\\sqrt{2}) } - 1 \\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2}\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\Big(e^{-2\\sin x}-\\operatorname{erfc}\\!\\big(\\frac{\\pi-x}{\\sqrt{2\\epsilon}}\\big)\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{-2\\sin x}\\sqrt{\\frac{2\\pi}{\\epsilon}}\\int_{0}^{\\pi-x}e^{-s^{2}/(2\\epsilon)}\\,ds\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi e^{-2 \\sin x} \\erf\\left( \\frac{\\pi - x}{\\sqrt{2 \\epsilon}} \\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pi\\left(1-\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1 - \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right) - 2 \\sin x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\pi\\Big(e^{-2\\sin x}+ \\operatorname{erf}\\!\\big(\\frac{\\pi-x}{\\sqrt{2\\epsilon}}\\big)-1\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\pi e^{-2 \\sin x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx \\pi e^{-2\\sin x} - \\pi \\exp\\!\\Big(-\\frac{(\\pi-x)^2}{\\epsilon}\\Big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)=\\pi e^{-2\\sin x}-\\pi e^{-(\\pi-x)/\\epsilon}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\pi e^{-2\\sin(x)}\\,\\mathrm{erf}\\!\\left(\\frac{\\pi-x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx \\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi - \\sqrt{2\\pi} \\int_0^{x/\\sqrt{\\epsilon}} e^{-s^2/2} \\, ds}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi e^{-2\\sin x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2}\\,\\epsilon^{1/3}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\big( \\frac{x}{\\sqrt{2\\epsilon}} \\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi - \\sqrt{2\\pi} \\int_0^{\\frac{x}{\\sqrt{\\epsilon}}} e^{-\\frac{s^2}{2}} \\, ds}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx \\pi e^{-2\\sin x} - \\pi e^{-\\frac{(\\pi-x)^2}{2\\epsilon^2}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx \\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\sim \\pi e^{-2\\sin x} \\quad (\\epsilon \\to 0^+)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\pi \\left(1 - \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim \\pi e^{-2\\sin x} - \\pi \\operatorname{erfc}\\!\\left(\\frac{\\pi - x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\big(e^{-2\\sin x}-e^{-2(\\pi-x)}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi e^{-\\frac{2x}{\\sqrt{\\epsilon}}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left( e^{-2\\sin x} - 1 \\right) + \\pi \\, \\text{erf}\\left( \\frac{\\pi - x}{\\sqrt{2\\epsilon}} \\right)}"
+  }
+]

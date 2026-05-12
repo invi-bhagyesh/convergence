@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx-\\frac{e^{-1-x}}{x^3}\\) for \\(x\\in[-1,0)\\), and \\(y(x)\\approx\\frac{e^{1-x}}{x^3}\\) for \\(x\\in(0,1]\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u2248 e^{-(x + 1)/\u03b5} + e^{-(1 - x)/\u03b5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{cases}e^{-x-1}(-x)^{-3} & x<0\\\\ e^{1-x}x^{-3} & x>0\\end{cases}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\approx e^{-(x+1)/\\epsilon}+e^{-(1-x)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-\\dfrac{e^{-(x+1)}}{x^3},&-1\\le x<0\\\\[4pt]\\dfrac{e^{-(x-1)}}{x^3},&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}\\dfrac{e^{1-x}}{x^3}&x>0,\\\\[2mm]\\dfrac{e^{-x-1}}{(-x)^3}&x<0.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\approx\\begin{cases}-\\dfrac{e^{-1-x}}{x^3},&x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^3},&x>0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-e^{-(x+1)}x^{-3},&-1\\le x<0\\\\ e^{1-x}x^{-3},&0<x\\le 1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{e^{-1 - x} (-x)^{-3} + e^{1 - x} x^{-3} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}\\dfrac{e^{-x-1}}{(-x)^3},&x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^3},&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\displaystyle y(x)\\approx \\frac{e^{1-x}}{x^3}+(1+e^2)e^{-(x+1)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\u2248\\begin{cases}(-x)^{-3}e^{-x-1},&x\\le0\\\\ e^{1-x}x^{-3},&x\\ge0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}(-x)^{-3}e^{-x-1},&-1\\le x<0\\\\x^{-3}e^{1-x},&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{e^{-1 - x} (-x)^{-3} + e^{1 - x} x^{-3} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-e^{-x-1}/x^3 & x<0\\\\ e^{1-x}/x^3 & x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{-(x+1)/\\epsilon}+e^{-(1-x)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}(-x)^{-3}e^{-1-x}&x<0\\\\x^{-3}e^{1-x}&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases} \\dfrac{e^{-x - 1}}{-x^3} & \\text{if } -1 \\leq x < 0, \\\\ \\dfrac{e^{1 - x}}{x^3} & \\text{if } 0 < x \\leq 1. \\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ y(x) \\approx \\begin{cases} -\\dfrac{e^{-x - 1}}{x^3} & x<0, \\\\ \\dfrac{e^{1 - x}}{x^3} & x>0. \\end{cases} \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim\\begin{cases}e^{-(x+1)}/(-x)^3&x<0\\\\e^{1-x}/x^3&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\begin{cases} \\dfrac{e^{-(x + 1)}}{(-x)^3} & \\text{for } x < 0, \\\\ \\dfrac{e^{1 - x}}{x^3} & \\text{for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\begin{cases} \\displaystyle \\frac{e^{-x-1}}{(-x)^{3}} & \\text{if } x < 0, \\\\ \\displaystyle \\frac{e^{1-x}}{x^{3}} & \\text{if } x > 0 \\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{1 - x}}{x^{3}} \\text{ for } x > 0, \\quad \\frac{e^{-x - 1}}{(-x)^{3}} \\text{ for } x < 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{-(x+1)}/(-x)^3 for x<0, and y(x)=e^{1-x}/x^3 for x>0"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\approx e^{-(x+1)/\\epsilon}+e^{-(1-x)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\begin{cases} \\dfrac{e^{-1 - x}}{(-x)^3} & \\text{if } -1 \\leq x < 0, \\\\ \\dfrac{e^{1 - x}}{x^3} & \\text{if } 0 < x \\leq 1. \\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\( y(x)=\\begin{cases} e^{-(x+1)}(-x)^{-3},&-1\\le x<0\\\\ e^{1-x}x^{-3},&0<x\\le 1\\end{cases} \\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{-x-1}(-x)^{-3}\\text{ for }x<0,\\ \\ y(x)=e^{1-x}x^{-3}\\text{ for }x>0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{e^{-x - 1}}{(-x)^3}\\text{ for }x<0,\\ \\dfrac{e^{1 - x}}{x^3}\\text{ for }x>0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\frac{e^{1 - x}}{x^{3}} + \\frac{e^{-x - 1}}{(-x)^{3}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{cases} e^{-x - 1} (-x)^{-3} & -1 \\le x < 0, \\\\ e^{1 - x} x^{-3} & 0 < x \\le 1 \\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim-\\dfrac{e^{-x-1}}{x^3}+\\left(1+e^{-2}\\right)e^{-(1-x)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{1-x}x^{-3}+(1+e^{2})\\exp\\!\\left(-\\frac{x+1}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{1-x}x^{-3}+(1+e^2)e^{-(x+1)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{e^{1 - x}}{x^{3}} \\text{ for } x > 0, \\quad \\dfrac{e^{-1 - x}}{(-x)^{3}} \\text{ for } x < 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{1 - x}}{x^3}\\text{ for }x>0,\\ \\frac{e^{-x - 1}}{(-x)^3}\\text{ for }x<0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}e^{-x-1}(-x)^{-3},&-1\\le x<0\\\\ e^{1-x}x^{-3},&0<x\\le 1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}e^{-(x+1)}(-x)^{-3}&x<0\\\\ e^{-(x-1)}x^{-3}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}\\dfrac{e^{1-x}}{x^{3}},&x>0\\\\[2mm]-\\dfrac{e^{-x-1}}{x^{3}},&x<0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim\\begin{cases}e^{-1-x}(-x)^{-3}&x<0\\\\e^{1-x}x^{-3}&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{-x + \\frac{x}{|x|}}|x|^{-3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-e^{-1-x}x^{-3}&-1\\le x<0,\\\\ e^{1-x}x^{-3}&0<x\\le1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}e^{-x-1}(-x)^{-3}&-1\\le x<0,\\\\e^{1-x}x^{-3}&0<x\\le1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{cases}\\dfrac{e^{-1-x}}{(-x)^3}&-1\\le x<0,\\\\[4pt]\\dfrac{e^{1-x}}{x^3}&0<x\\le1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{e^{x / |x| - x}}{|x|^3} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{1 - x}}{x^{3}} + \\left(1 + e^{2}\\right) \\exp\\left(-\\frac{x + 1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-x^{-3}e^{-x-1},&x<0\\\\x^{-3}e^{1-x},&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}e^{-(x+1)}(-x)^{-3}&-1\\le x<0,\\\\ e^{1-x}x^{-3}&0<x\\le1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\begin{cases} -\\dfrac{e^{-(x+1)}}{x^3} & \\text{if } x < 0, \\\\ \\dfrac{e^{-(x-1)}}{x^3} & \\text{if } x > 0. \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}e^{-x-1}(-x)^{-3},&-1\\le x<0\\\\ e^{1-x}x^{-3},&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-\\dfrac{e^{-(x+1)}}{x^3}&x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^3}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{1-x}}{x^3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim\\begin{cases}-\\dfrac{e^{-x-1}}{x^{3}}&-1\\le x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^{3}}&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{e^{-x}}{x^{3}}\\left(\\begin{cases}-e^{-1}&x<0\\\\e^{1}&x>0\\end{cases}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\begin{cases} \\displaystyle -\\frac{e^{-x - 1}}{x^3} & \\text{if } x < 0, \\\\ \\displaystyle \\frac{e^{1 - x}}{x^3} & \\text{if } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{e^{1 - x} - e^{-x - 1}}{x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}\\dfrac{e^{-1-x}}{(-x)^3},&x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^3},&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}e^{-x-1}(-x)^{-3},&x<0\\\\ e^{1-x}x^{-3},&x>0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\frac{e^{1-x}}{x^3}+(1+e^2)e^{-(x+1)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}-x^{-3}e^{-x-1}&x<0\\\\ e^{1-x}x^{-3}&x>0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\dfrac{e^{-x}}{(x^2+\\epsilon)^{3/2}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{e^{-1 - x} (-x)^{-3} + e^{1 - x} x^{-3} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "For x in [-1,0), y(x)=-e^{-x-1}/x^3; for x in [0,1], y(x)=e^{1-x}/x^3"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-x^{-3}e^{-x-1}&-1\\le x<0\\\\x^{-3}e^{1-x}&0<x\\le1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ y(x)=\\begin{cases}\\dfrac{e^{-1-x}}{(-x)^3},&-1\\le x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^3},&0<x\\le1\\end{cases}\\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{cases}-\\dfrac{e^{-(x+1)}}{x^3}&x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^3}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}(-x)^{-3}e^{-x-1},&x<0\\\\ x^{-3}e^{1-x},&x>0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{-\\frac{1-x}{\\epsilon}}-x^{-3}e^{-x-1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u2248 e^{-(x+1)/\u03b5} + e^{-(1-x)/\u03b5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim\\begin{cases}\\dfrac{e^{-x-1}}{(-x)^3}&x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^3}&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "For \\(x\\in[-1,0)\\), \\(y(x)=e^{-(x+1)}(-x)^{-3}\\); for \\(x\\in(0,1]\\), \\(y(x)=e^{-(x-1)}x^{-3}\\)."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\begin{cases}-\\dfrac{e^{-x}}{e x^3},&-1\\le x<0\\\\[4pt]\\dfrac{e^{-x}}{e x^3}+\\left(1-\\dfrac{1}{e^2}\\right)e^{(x-1)/\\epsilon},&0\\le x\\le 1\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}\\dfrac{e^{-x-1}}{(-x)^3}&-1\\le x<0\\\\[2mm]\\dfrac{e^{1-x}}{x^3}&0<x\\le 1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}\\dfrac{e^{-x-1}}{(-x)^3}&-1\\le x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^3}&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim \\frac{e^{-x - 1}}{|x|^3} + (1 - e^{-2}) e^{-(1 - x)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-e^{-x-1}x^{-3},&x<0\\\\ e^{1-x}x^{-3},&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{e^{-x-1}}{(-x)^3}\\text{ for }x<0,\\quad \\dfrac{e^{1-x}}{x^3}\\text{ for }x>0}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=e^{-(x+1)/\\epsilon}+e^{(x-1)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}\\dfrac{e^{-x-1}}{(-x)^3}&-1\\le x<0,\\\\[4pt]\\dfrac{e^{1-x}}{x^3}&0<x\\le1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-\\dfrac{e^{-1-x}}{x^{3}},&-1<x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^{3}},&0<x<1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim\\begin{cases}e^{1-x}x^{-3}&x>0\\\\-e^{-x-1}x^{-3}&x<0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-1-x}(-x)^{-3}\\ \\text{for }-1\\le x<0,\\ \\ y(x)\\approx e^{1-x}x^{-3}\\ \\text{for }0<x\\le1\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}-\\dfrac{1}{e x^{3} e^{x}}&-1\\le x<0\\\\[4pt]\\dfrac{e}{x^{3} e^{x}}&0<x\\le 1\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}\\dfrac{e^{|x|-1}}{|x|^{3}},&x<0\\\\[4pt]\\dfrac{e^{1-|x|}}{|x|^{3}},&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -x^{-3} e^{-x - 1} + (1 + e^{-2}) e^{-(1 - x)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "piecewise: for x<0, y(x)=e^{-x-1}(-x)^{-3}; for x>0, y(x)=e^{1-x}x^{-3}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 { (-x)^(-3) e^(-x - 1) if x < 0,  x^(-3) e^(1 - x) if x > 0 }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}-x^{-3}e^{-x-1},&x<0\\\\x^{-3}e^{1-x},&x>0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx\\begin{cases}-e^{-1-x}x^{-3}&x<0\\\\ e^{1-x}x^{-3}&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}\\dfrac{e^{1-x}}{x^3}&x>0,\\\\[4pt]\\dfrac{e^{-x-1}}{(-x)^3}&x<0.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\begin{cases} \\dfrac{e^{-1 - x}}{(-x)^{3}} & \\text{if } -1 \\leq x < 0, \\\\[10pt] \\dfrac{e^{1 - x}}{x^{3}} & \\text{if } 0 < x \\leq 1 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases} -\\frac{e^{-x-1}}{x^3} & x<0, \\\\ \\frac{e^{1-x}}{x^3} & x>0 \\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}\\dfrac{e^{1-x}}{x^3}&x>0\\\\[4pt]-\\dfrac{e^{-x-1}}{x^3}&x<0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{|x|^{-3} e^{-x + \\frac{x}{|x|}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim \\begin{cases}e^{-1}(-x)^{-3}e^{-x},&-1\\le x<0\\\\ e\\,x^{-3}e^{-x},&0<x\\le 1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}\\dfrac{e^{-x-1}}{(-x)^3}&-1\\le x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^3}&0<x\\le 1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}\\dfrac{e^{-(x+1)}}{-x^3}&-1\\le x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^3}&0<x\\le1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{\\operatorname{sign}(x)-x}\\lvert x\\rvert^{-3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}e^{1-x}x^{-3}&x>0\\\\ e^{-1-x}(-x)^{-3}&x<0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}e^{-1}(-x)^{-3}e^{-x}&-1\\le x<0\\\\ e\\,x^{-3}e^{-x}&0<x\\le1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-x^{-3}e^{-x-1}&-1\\le x<0\\\\ e\\,x^{-3}e^{-x}&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}\\dfrac{e^{-x-1}}{(-x)^3}&-1\\le x<0,\\\\[4pt]\\dfrac{e^{1-x}}{x^3}&0<x\\le 1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-\\dfrac{e^{-(x+1)}}{x^3},&-1\\le x<0\\\\[4pt]\\dfrac{e^{-(x-1)}}{x^3},&0<x\\le 1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ y(x) \\approx \\begin{cases} -\\dfrac{e^{-x-1}}{x^3} & x<0, \\\\ \\dfrac{e^{1-x}}{x^3} & x>0. \\end{cases} \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-e^{-1-x}x^{-3}&x<0\\\\e^{1-x}x^{-3}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=-e^{-x-1}/x^3+(1+e^{-2})e^{-(1-x)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}e^{-1-x}(-x)^{-3},&-1\\le x<0\\\\ e^{1-x}x^{-3},&0<x\\le 1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\approx \\begin{cases}-e^{-(x+1)}/x^3,& x<0\\\\ e^{1-x}/x^3,& x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx -x^{-3}e^{-x-1}+(1+e^{-2})e^{-(1-x)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u2248 e^{-(x+1)/\u03b5} + e^{-(1-x)/\u03b5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}\\dfrac{e^{-x-1}}{(-x)^3},&x<0\\\\[2mm]\\dfrac{e^{1-x}}{x^3},&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-x^{-3}e^{-x-1},&x<0\\\\x^{-3}e^{\\,1-x},&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=e^{-(x+1)/\\epsilon}+e^{-(1-x)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}-e^{-1-x}x^{-3},&-1\\le x<0\\\\ e^{1-x}x^{-3},&0<x\\le 1\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\displaystyle y(x)\\approx\\begin{cases}e^{-(x+1)}(-x)^{-3},&x\\in[-1,0)\\\\ e^{1-x}x^{-3},&x\\in(0,1]\\end{cases}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\text{For }x\\in[-1,0):\\ y(x)=-\\frac{e^{-x-1}}{x^{3}},\\ \\text{for }x\\in(0,1]:\\ y(x)=\\frac{e^{1-x}}{x^{3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}\\dfrac{e^{-x-1}}{(-x)^3}&-1\\le x<0,\\\\[4pt]\\dfrac{e^{1-x}}{x^3}&0<x\\le1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) ~ e^{1 - x} x^{-3} + (1 + e^{2}) \\exp\\left( -\\frac{x + 1}{\\epsilon} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}\\dfrac{e^{1-x}}{x^3}&x>0,\\\\[4pt]\\dfrac{e^{x+1}}{(-x)^3}&x<0.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim \\frac{e^{1 - x}}{x^3} + (1 + e^2) e^{-(x + 1)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = e^{-1} (-x)^{-3} e^{-x} + \\left(1 - e^{-2}\\right) e^{-(1 - x)/\\epsilon} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-\\dfrac{x^{-3}e^{-x}}{e}&x<0\\\\ e\\,x^{-3}e^{-x}&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim-\\frac{e^{-x-1}}{x^3}\\text{ for }x\\in[-1,0),\\ \\ y(x)\\sim\\frac{e^{1-x}}{x^3}\\text{ for }x\\in(0,1]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -e^{-1-x}x^{-3} \\text{ for } x<0,\\; y(x)=e^{1-x}x^{-3} \\text{ for } x>0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim\\begin{cases}e^{-x-1}(-x)^{-3}&-1\\le x<0\\\\ e^{1-x}x^{-3}&0<x\\le 1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}\\dfrac{e^{-(x+1)}}{(-x)^3}&-1\\le x<0,\\\\[4pt]\\dfrac{e^{1-x}}{x^3}&0<x\\le 1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-x^{-3}e^{-1-x}&x<0\\\\x^{-3}e^{1-x}&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}e^{-1-x}(-x)^{-3}&-1\\le x<0\\\\e^{1-x}x^{-3}&0<x\\le1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} -\\dfrac{e^{-x}}{e x^{3}} & \\text{if } -1 \\leq x < 0, \\\\ \\dfrac{e^{1 - x}}{x^{3}} & \\text{if } 0 < x \\leq 1. \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\frac{e^{1-x}}{x^3}+(1+e^2)e^{-(x+1)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}\\dfrac{e^{1-x}}{x^3}&x>0\\\\-\\dfrac{e^{-1-x}}{x^3}&x<0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\frac{e^{1-x}}{x^{3}}+(1+e^{2})e^{-(x+1)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-\\dfrac{e^{-(x+1)}}{x^{3}},&x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^{3}},&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-\\dfrac{e^{-1-x}}{x^3},&x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^3},&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}\\dfrac{e^{-1-x}}{(-x)^3}&-1\\le x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^3}&0<x\\le1\\end{cases}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim e^{-(x + 1)/\\epsilon} + e^{-(1 - x)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{e^{1 - x} x^{-3} \\text{ for } x > 0,\\quad e^{-x - 1} (-x)^{-3} \\text{ for } x < 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{e^{1-x}}{x^{3}}+\\left(e^{2}+1\\right)e^{-(x+1)/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}e^{-x-1}(-x)^{-3},&x<0\\\\ e^{-x+1}x^{-3},&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}e^{-x-1}(-x)^{-3}&x<0,\\\\ e^{1-x}x^{-3}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\text{For }x\\in[-1,0):\\,y(x)\\sim -x^{-3}e^{-x-1},\\;\\text{for }x\\in(0,1]:\\,y(x)\\sim x^{-3}e^{1-x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}\\dfrac{e^{-1-x}}{(-x)^3}&-1\\le x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^3}&0<x\\le1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\frac{e^{1-x}}{x^3}+(1+e^2)e^{-(x+1)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}\\dfrac{e^{-1-x}}{(-x)^3}&-1\\le x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^3}&0<x\\le 1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{1-x}}{x^3}\\text{ for }x>0,\\quad \\frac{e^{-1-x}}{(-x)^3}\\text{ for }x<0}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}-x^{-3}e^{-(x+1)}&-1\\le x<0\\\\x^{-3}e^{-(x-1)}&0<x\\le1\\end{cases}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-x^{-3}e^{-x-1},&x\\le0\\\\x^{-3}e^{1-x},&x\\ge0\\end{cases}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}\\dfrac{e^{-x-1}}{(-x)^3}&x<0,\\\\[2mm]\\dfrac{e^{1-x}}{x^3}&x>0.\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}-e^{-(x+1)}x^{-3}&-1\\le x<0\\\\ e^{1-x}x^{-3}&0<x\\le1\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim\\begin{cases}-\\dfrac{e^{-(x+1)}}{x^3}&x<0\\\\[4pt]\\dfrac{e^{-(x-1)}}{x^3}&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}-e^{-x-1}x^{-3}&x<0\\\\ e^{1-x}x^{-3}&x>0\\end{cases}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{e^{1 - |x|}}{|x|^3} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}\\dfrac{e^{-x-1}}{(-x)^3}&-1\\le x<0\\\\[4pt]\\dfrac{e^{-x+1}}{x^3}&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{e^{1 - x} x^{-3} \\text{ for } x > 0 \\text{ and } e^{-x - 1} (-x)^{-3} \\text{ for } x < 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}\\dfrac{e^{1-x}}{x^3},&x>0\\\\[4pt]-\\dfrac{e^{-(x+1)}}{x^3},&x<0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\begin{cases} e^{-x-1}(-x)^{-3} & -1\\le x<0\\\\ e^{1-x}x^{-3} & 0<x\\le 1\\end{cases}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=e^{-(x+1)/\\epsilon}+e^{(x-1)/\\epsilon}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{e^{1-x}}{x^3}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim\\begin{cases}-\\dfrac{e^{-x-1}}{x^3}&x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^3}&x>0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{\\operatorname{sign}(x)}|x|^{-3}e^{-x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-\\dfrac{e^{-x-1}}{x^{3}}&-1\\le x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^{3}}&0<x\\le1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}\\dfrac{e^{-x-1}}{(-x)^3}&-1\\le x<0,\\\\[4pt]\\dfrac{e^{1-x}}{x^3}&0<x\\le1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-\\frac{e^{-(x + 1)}}{x^3}\\text{ for }x<0,\\quad \\frac{e^{1-x}}{x^3}\\text{ for }x>0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\begin{cases} -\\frac{e^{-(x + 1)}}{x^3} & x < 0, \\\\ \\frac{e^{-(x - 1)}}{x^3} & x > 0 \\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{cases}-x^{-3}e^{-x-1}&x<0\\\\x^{-3}e^{1-x}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}\\dfrac{e^{-x-1}}{(-x)^3},&-1\\le x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^3},&0<x\\le 1\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-x^{-3}e^{-x-1}&-1\\le x<0\\\\x^{-3}e^{1-x}&0<x\\le1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}(-x)^{-3}e^{-x-1},&-1\\le x<0\\\\x^{-3}e^{1-x},&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) ~ exp(-(x+1)/\u03b5) + exp((x-1)/\u03b5)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}e^{-1}(-x)^{-3}e^{-x},&-1<x<0\\\\ e^{1-x}x^{-3},&0<x<1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\begin{cases} -e^{-1 - x} x^{-3} & \\text{if } -1 \\leq x < 0, \\\\ e^{1 - x} x^{-3} & \\text{if } 0 < x \\leq 1 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-\\dfrac{e^{-(x+1)}}{x^3}&x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^3}&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y = e^{-(x + 1)/\\epsilon} + e^{-(1 - x)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-\\frac{1}{e}x^{-3}e^{-x},&x\\in[-1,0)\\\\ e\\,x^{-3}e^{-x},&x\\in(0,1]\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{1-|x|}\\,|x|^{-3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}\\dfrac{e^{-x-1}}{(-x)^3}&x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^3}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}-\\dfrac{e^{-x-1}}{x^3}&(-1\\le x<0)\\\\[4pt]\\dfrac{e^{1-x}}{x^3}&(0<x\\le 1)\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{cases}-\\dfrac{e^{-(x+1)}}{x^{3}}&\\text{if }x<0,\\\\[4pt]\\dfrac{e^{1-x}}{x^{3}}&\\text{if }x>0.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}\\dfrac{e^{-(x+1)}}{(-x)^3}&-1\\le x<0,\\\\[4pt]\\dfrac{e^{1-x}}{x^3}&0<x\\le 1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}-\\dfrac{e^{-x-1}}{x^3},&-1<x<0\\\\[4pt]\\dfrac{e^{-x+1}}{x^3},&0<x<1\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{1 - x}}{x^{3}} \\text{ for } x > 0, \\frac{e^{-1 - x}}{(-x)^{3}} \\text{ for } x < 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}\\dfrac{e^{-x-1}}{x^3}&x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^3}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}-e^{-x-1}/x^{3},&x\\in[-1,0)\\\\ e^{1-x}/x^{3},&x\\in(0,1]\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{cases}-\\dfrac{e^{-1-x}}{x^{3}}&-1\\le x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^{3}}&0<x\\le1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}e^{-1-x}(-x)^{-3},&-1\\le x<0\\\\ e^{1-x}x^{-3},&0<x\\le 1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}\\dfrac{e^{-(x+1)}}{(-x)^3}&-1\\le x<0,\\\\[4pt]\\dfrac{e^{-(x-1)}}{x^3}&0<x\\le1.\\end{cases}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=e^{-(x+1)/\\epsilon}+e^{-(1-x)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}\\dfrac{e^{-x-1}}{(-x)^3}&x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^3}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{e^{1 - x}}{x^{3}} + (1 + e^{2}) e^{-(x + 1)/\\epsilon} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim \\frac{e^{1-x}}{x^3} + (1+e^2)e^{-(x+1)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{e^{1 - x}}{x^3} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}\\dfrac{e^{1-x}}{x^{3}},&x>0\\\\[4pt]\\dfrac{e^{-1-x}}{(-x)^{3}},&x<0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = e^{1 - x} x^{-3} + (1 + e^2) e^{-(x + 1)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-\\dfrac{e^{-x-1}}{x^3}\\text{ for }x<0,\\ \\dfrac{e^{1-x}}{x^3}\\text{ for }x>0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\dfrac{e^{1-x}}{|x|^{3}}+(1-e^{2})e^{-(x+1)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{\\text{sgn}(x)-x}\\lvert x\\rvert^{-3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}(-x)^{-3}e^{-1-x}&-1\\le x<0\\\\x^{-3}e^{1-x}&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{\\operatorname{sign}(x)-x}\\lvert x\\rvert^{-3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}\\dfrac{e^{-x-1}}{(-x)^3},&-1\\le x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^3},&0<x\\le 1\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{-1-x}(-x)^{-3}\\ \\text{for }x<0,\\ \\ y(x)=e^{1-x}x^{-3}\\ \\text{for }x>0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=(-x)^{-3}e^{-x-1}\\text{ for }-1\\le x<0,\\;\\;y(x)=x^{-3}e^{1-x}\\text{ for }0<x\\le1"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}\\dfrac{e^{-x-1}}{(-x)^3}&-1\\le x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^3}&0<x\\le1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -x^{-3} e^{-x - 1} + (1 + e^{-2})\\exp\\left(-\\frac{1 - x}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y=e^{-x-1}(-x)^{-3}\\text{ for }x<0,\\; y=e^{1-x}x^{-3}\\text{ for }x>0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{1-x}/x^3\\ \\text{for}\\ x>0,\\ \\ y(x)=e^{-1-x}/(-x)^3\\ \\text{for}\\ x<0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\begin{cases} \\displaystyle \\frac{e^{-x - 1} - e^{-1}}{x^3} + \\frac{Y_0\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)}{\\epsilon^{3/2}} & \\text{if } x < 0, \\\\[2mm] \\displaystyle \\frac{e^{1 - x} - e}{x^3} + \\frac{Y_0\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)}{\\epsilon^{3/2}} & \\text{if } x > 0, \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{(e-e^{-1})\\frac{e^{-x}-1}{x^3}+\\epsilon^{-3/2}Y_0\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\begin{cases} \\dfrac{e^{-x - 1}}{(-x)^{3}} & \\text{for } -1 \\leq x < 0, \\\\ \\dfrac{e^{1 - x}}{x^{3}} & \\text{for } 0 < x \\leq 1 \\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\text{For }x<0,\\ y(x)\\approx -e^{-x-1}/x^3;\\ \\text{for }x>0,\\ y(x)\\approx e^{1-x}/x^3"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{e^{1 - x}}{x^{3}} \\text{ for } x > 0 \\text{ and } y(x) \\sim -\\frac{e^{-1 - x}}{x^{3}} \\text{ for } x < 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim\\begin{cases}-e^{-1-x}x^{-3}&-1\\le x<0\\\\ e^{1-x}x^{-3}&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{e^{-(x + 1)}}{(-x)^3}\\text{ for }x<0,\\quad \\dfrac{e^{1-x}}{x^3}\\text{ for }x>0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-\\dfrac{e^{1-x}}{x^3}+(1-e^2)e^{-(x+1)/\\varepsilon},&-1\\le x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^3},&0<x\\le 1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-\\dfrac{e^{-(1+x)}}{x^3},&x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^3},&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-\\dfrac{e^{-x-1}}{x^3}&-1\\le x<0,\\\\[4pt]\\dfrac{e^{1-x}}{x^3}&0<x\\le1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{cases} -x^{-3} e^{-1 - x} & \\text{if } -1 \\leq x < 0 \\\\ x^{-3} e^{1 - x} & \\text{if } 0 < x \\leq 1 \\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{e^{-x - 1} (-x)^{-3} \\text{ for } x < 0, \\quad e^{1 - x} x^{-3} \\text{ for } x > 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}-e^{-x-1}/x^3&-1\\le x<0\\\\ e^{1-x}/x^3&0<x\\le1\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(-e^{-1-x}/x^3+(1+e^{-2})e^{(x-1)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases} \\dfrac{e^{-x - 1}}{(-x)^3} & \\text{for } -1 \\leq x < 0, \\\\ \\dfrac{e^{1 - x}}{x^3} & \\text{for } 0 < x \\leq 1. \\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{e^{x + 1} (-x)^3 \\text{ for } x < 0 \\quad \\text{and} \\quad e^{1 - x} x^{-3} \\text{ for } x > 0}"
+  }
+]

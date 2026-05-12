@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\displaystyle I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^{2}} + O\\!\\Big(\\frac{1}{x^{3}}\\Big)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} + \\frac{\\sin x}{x^2} + O\\!\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O\\!\\Big(\\frac{1}{x^3}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+O\\!\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^{2}} + O\\!\\big(\\frac{1}{x^{3}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\pi}{2} - \\dfrac{\\cos x}{x} - \\dfrac{\\sin x}{x^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O(x^{-4})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O\\!\\big(\\frac{1}{x^3}\\big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O\\!\\Big(\\frac{1}{x^3}\\Big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O(x^{-4})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\pi}{2} - \\dfrac{\\cos x}{x} - \\dfrac{\\sin x}{x^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O(x^{-3})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}\\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+O\\!\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\frac{2\\cos x}{x^3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\frac{2\\cos x}{x^3} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2 \\cos x}{x^3} + O\\!\\bigl(x^{-4}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O(x^{-3})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O\\!\\big(\\frac{1}{x^3}\\big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+O\\!\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O\\!\\left(x^{-3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\pi}{2} - \\dfrac{\\cos x}{x} - \\dfrac{\\sin x}{x^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3} (+ O(1/x^4))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O\\!\\left(\\frac{1}{x^3}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\frac{2\\cos x}{x^3}+O\\left(\\frac{1}{x^4}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+O\\!\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\mathcal{O}\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} + \\frac{\\cos x}{x} + \\frac{\\sin x}{x^2} + O\\!\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\frac{2\\cos x}{x^3}+\\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^{2}} + O\\!\\Big(\\frac{1}{x^{3}}\\Big),\\qquad x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\mathcal{O}\\left(\\frac{1}{x^3}\\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\operatorname{Si}(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^{2}} + \\frac{2\\cos x}{x^{3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+O(1/x^3)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\frac{2\\cos x}{x^3}+O\\!\\left(\\frac{1}{x^4}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\pi}{2} - \\dfrac{\\cos x}{x} - \\dfrac{\\sin x}{x^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\pi}{2} - \\dfrac{\\cos x}{x} - \\dfrac{\\sin x}{x^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O\\left(x^{-3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+O\\!\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\frac{2\\cos x}{x^3}+O(x^{-4})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O\\!\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\frac{2\\cos x}{x^3}+O\\left(\\frac{1}{x^4}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\frac{2\\cos x}{x^3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\mathcal{O}\\!\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O\\!\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3} + \\mathcal{O}\\!\\left(\\frac{1}{x^4}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O\\!\\Big(\\frac{1}{x^3}\\Big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O\\!\\Big(\\frac{1}{x^3}\\Big)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O\\!\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\frac{2\\cos x}{x^3}+O(x^{-4})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\frac{2\\cos x}{x^3}\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+O(1/x^3)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+O\\!\\left(\\frac{1}{x^3}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3} + O\\!\\left(\\frac{1}{x^4}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\frac{2\\cos x}{x^3}+O\\!\\left(\\frac{1}{x^4}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^{2}} + O\\!\\left(\\frac{1}{x^{3}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\frac{2\\cos x}{x^3}+O(x^{-4})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\pi}{2} - \\dfrac{\\cos x}{x} - \\dfrac{\\sin x}{x^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\frac{2\\cos x}{x^3}+O\\!\\left(\\frac{1}{x^4}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+O\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\frac{2\\cos x}{x^3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3} + O\\left(\\frac{1}{x^4}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\dfrac{\\pi}{2} - \\dfrac{\\cos x}{x} - \\dfrac{\\sin x}{x^{2}} + \\dfrac{2\\cos x}{x^{3}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\mathcal{O}\\!\\big(\\frac{1}{x^3}\\big)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3} + \\mathcal{O}\\!\\bigl(x^{-4}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O\\!\\Big(\\frac{1}{x^3}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O\\!\\bigl(\\frac{1}{x^3}\\bigr) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+O\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+O\\!\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3} + O\\left(\\frac{1}{x^4}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O(x^{-4})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+O\\!\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{\\pi}{2}-\\frac{\\cos x}{x}+\\frac{\\sin x}{x^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O\\!\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O\\left(\\frac{1}{x^{3}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\frac{2\\cos x}{x^3}+\\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\frac{2\\cos x}{x^3}+O\\!\\left(\\frac{1}{x^4}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O\\!\\Big(\\frac{1}{x^3}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O\\!\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+O\\!\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O(x^{-4})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O\\!\\Big(\\frac{1}{x^{3}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+O\\!\\left(\\frac{1}{x^3}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^{2}} + O(x^{-3})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\mathcal{O}\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\frac{2\\cos x}{x^3}+O(x^{-4})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\u03c0/2 - (cos x)/x - (sin x)/x^2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3} + \\mathcal{O}(x^{-4})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+O(x^{-3})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O\\!\\left(\\frac{1}{x^3}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\pi}{2} + \\dfrac{\\cos x}{x} + \\dfrac{\\sin x}{x^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3} + O\\left(\\frac{1}{x^4}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\pi}{2} - \\dfrac{\\cos x}{x} - \\dfrac{\\sin x}{x^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\frac{2\\cos x}{x^3}+O\\!\\left(\\frac{1}{x^4}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^{2}} + O\\!\\big(\\frac{1}{x^{3}}\\big), \\quad x\\to\\infty }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O\\!\\Big(\\frac{1}{x^3}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3} + O\\left(\\frac{1}{x^4}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3} + O\\left(\\frac{1}{x^4}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{\\pi}{2} - \\dfrac{\\cos x}{x} - \\dfrac{\\sin x}{x^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\displaystyle I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O\\!\\big(\\frac{1}{x^3}\\big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\frac{2\\cos x}{x^3}+O(x^{-4})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\mathcal{O}(x^{-3})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\pi}{2} - \\dfrac{\\cos x}{x} - \\dfrac{\\sin x}{x^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\frac{2\\cos x}{x^3}+O(x^{-4})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\frac{2\\cos x}{x^3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x) = \u03c0/2 - cos x / x - sin x / x^2 + 2 cos x / x^3 + O(1/x^4)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^{2}} + \\frac{2\\cos x}{x^{3}} + \\mathcal{O}(x^{-4})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{\\pi}{2} - \\dfrac{\\cos x}{x} - \\dfrac{\\sin x}{x^{2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^{2}} + O\\!\\left(\\frac{1}{x^{3}}\\right), \\quad x \\to \\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\frac{2\\cos x}{x^3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\frac{2\\cos x}{x^3}+\\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+O\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\pi/2-\\cos x/x-\\sin x/x^2\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3} + O(x^{-4})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\mathcal{O}\\!\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3} + \\mathcal{O}\\!\\bigl(\\frac{1}{x^4}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O\\!\\big(\\frac{1}{x^3}\\big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\dfrac{\\pi}{2} - \\dfrac{\\cos x}{x} - \\dfrac{\\sin x}{x^2} + \\dfrac{2\\cos x}{x^3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\mathcal{O}\\!\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O\\!\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3} + O\\left(\\frac{1}{x^4}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O\\!\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\frac{2\\cos x}{x^3}+O\\!\\left(\\frac{1}{x^4}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O\\!\\Big(\\frac{1}{x^3}\\Big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+O(1/x^3)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\pi}{2} - \\dfrac{\\cos x}{x} - \\dfrac{\\sin x}{x^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O\\!\\big(\\frac{1}{x^3}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+O\\!\\left(\\frac{1}{x^3}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3} + O\\left(\\frac{1}{x^4}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\frac{2\\cos x}{x^3}+O(x^{-4})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+O\\!\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\mathcal{O}\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O\\!\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3} + \\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2 \\cos x}{x^3} + O\\left(\\frac{1}{x^4}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+O(\\frac{1}{x^{3}})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3} + \\mathcal{O}\\!\\left(\\frac{1}{x^4}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\frac{2\\cos x}{x^3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O\\!\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\pi}{2} - \\dfrac{\\cos x}{x} - \\dfrac{\\sin x}{x^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(x) \\;=\\; \\frac{\\pi}{2} \\;-\\; \\frac{\\cos x}{x} \\;-\\; \\frac{\\sin x}{x^{2}} \\;+\\; \\mathcal{O}\\!\\bigl(x^{-3}\\bigr) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x)=\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3} + \\mathcal{O}(x^{-4})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3} + O\\!\\left(\\frac{1}{x^4}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^{2}} + \\mathcal{O}\\!\\big(x^{-3}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + O\\!\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+O(1/x^3)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3}}"
+  }
+]

@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=1/(1+e^{x-(1/2)t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=1/(1+exp(x-0.5t))"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=1/(1+e^{x-0.5t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{1}{1 + e^{x - 0.5 t}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+\\exp(x-0.5t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=1/(1+e^{x-0.5t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{1}{e^{x - 0.5 t} + 1}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1-\\tanh\\!\\left(\\frac{x-0.5t}{2}\\right)}{2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-\\tfrac{t}{2}}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=1/(1+e^{x-0.5t})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac12\\left(1-\\tanh\\left(\\frac{x-0.5t}{2}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{1}{1 + e^{x - 0.5 t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{1}{e^{x - 0.5 t} + 1}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=1/(1+e^{x-0.5t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1-\\tanh\\left(\\frac{x-0.5t}{2}\\right)}{2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=1/(1+e^{x-0.5t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1-\\tanh\\left(\\frac{x-0.5t}{2}\\right)}{2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1-\\tanh\\!\\left(\\frac{x-0.5t}{2}\\right)}{2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t+C}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=1/(1+e^{x-0.5t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+Ce^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1-\\tanh\\!\\left(\\frac{x-0.5t}{2}\\right)}{2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac12\\left(1-\\tanh\\left(\\frac{x-0.5t}{2}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{1}{1+e^{x-0.5t}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1 + e^{x - 0.5 t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+\\exp(x-0.5t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+Ce^{x-\\frac12 t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-vt}},\\ v=\\tfrac12\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1 + e^{x - 0.5 t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=1/(1+e^{x-0.5t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=1/(1+e^{x-0.5t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{1 - \\tanh\\left(\\dfrac{x - 0.5t}{2}\\right)}{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$$ u(x,t) = \\frac{1}{1 + e^{x - 0.5t}} $$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\dfrac{1}{1+e^{x-0.5t}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=1/(1+e^{x-0.5t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{1}{1 + e^{x - 0.5 t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1-\\tanh\\!\\left(\\frac{x-0.5t}{2}\\right)}{2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{1}{1 + e^{x - 0.5 t}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1-\\tanh\\!\\left(\\frac{x-0.5t}{2}\\right)}{2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\dfrac{1}{1+e^{x-0.5t}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=1/(1+exp(x-0.5t))"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{1}{e^{x - 0.5 t} + 1}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+\\exp(x-0.5t)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1 + e^{x - 0.5 t}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+C e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+C e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=1/(1+e^{x-0.5t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=1/(1+e^{x-0.5t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t) = [1 - tanh((x - 0.5t)/2)]/2"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=1/(1+e^{x-0.5t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{e^{x-vt}+1}\\) with \\(v=\\tfrac12\\), i.e. \\(u(x,t)=\\frac{1}{e^{x-0.5t}+1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=1/(1+e^{x-0.5t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=1/(1+e^{x-0.5t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+\\exp(x-0.5t)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-\\frac12 t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\dfrac{1}{1+e^{x-0.5t}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1 + e^{x - 0.5 t}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=1/(1+e^{x-0.5t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{1}{1 + e^{x - 0.5 t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{1}{1 + e^{x - \\frac{1}{2} t}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=1/(1+e^{x-0.5t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-\\frac12 t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-\\frac12 t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=1/(1+e^{x-0.5t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{1}{1 + e^{x - 0.5 t}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1 + e^{x - 0.5 t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1-\\tanh\\!\\big((x-0.5t)/2\\big)}{2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{x-0.5t}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(U(x,t)=\\frac{1}{1+\\exp(x-0.5t)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-\\frac12 t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{e^{x-0.5t}+1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+c e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=1/(1+e^{x-0.5t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1-\\tanh\\!\\left(\\frac{x-0.5t}{2}\\right)}{2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{1}{1 + e^{x - 0.5 t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\dfrac{1}{e^{x-0.5t}+1}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=1/(1+e^{x-0.5t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{e^{x-0.5t}+1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=1/(1+e^{x-0.5t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+\\exp(x-\\tfrac12 t)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{e^{x-\\tfrac12 t}+1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{x-0.5t}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1-\\tanh\\!\\left(\\frac{x-0.5t}{2}\\right)}{2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+A e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{e^{x-0.5t}+1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+\\exp(x-0.5t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=1/(1+exp(x-0.5t))"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{e^{x-t/2}+1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1-\\tanh\\!\\left(\\frac{x-0.5t}{2}\\right)}{2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\dfrac{1}{1+e^{x-\\dfrac{t}{2}}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+v e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=1/(1+exp(x-0.5t))"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1-\\tanh\\!\\left(\\frac{x-0.5t}{2}\\right)}{2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(x-\\frac{t}{2}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+\\exp(x-0.5t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1 + e^{x - 0.5 t}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=1/(1+e^{x-(1/2)t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1 - \\tanh\\left(\\frac{x - 0.5t}{2}\\right)}{2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{e^{x-0.5t}+1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{e^{x - 0.5 t} + 1}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{1}{1+e^{x-0.5t+C}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=1/(1+exp(x-0.5t))"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1 + e^{x - 0.5 t}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1-\\tanh\\!\\left(\\frac{x-0.5t}{2}\\right)}{2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+\\exp(x-0.5t)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{x-0.5t+C}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1 + C e^{x - 0.5 t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1-\\tanh\\!\\left(\\frac{x-\\frac12 t}{2}\\right)}{2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+k e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{e^{x - 0.5 t} + 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{e^{x-0.5t}+1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{x-0.5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{1}{1+e^{x-0.5t}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle u(x,t)=\\frac{1}{e^{x-0.5t}+1}=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-0.5t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=1/(1+e^{x-0.5t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=1/(1+e^{x-0.5t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{x-\\frac12 t}}\\)"
+  }
+]

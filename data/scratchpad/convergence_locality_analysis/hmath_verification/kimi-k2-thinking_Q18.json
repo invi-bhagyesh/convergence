@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x - 0.5t)e^{-t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$u(x,t)=\\cos(x)e^{-t^2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x-0.5t)e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cos(x-0.5t)e^{-t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t) = \\cos(x) e^{-t^2},\\ v=0.5}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^2}\\cos(x-0.5t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\cos(x-vt)e^{-t^2}\\) (in particular \\(u(x,t)=\\cos(x-0.5t)e^{-t^2}\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x - 0.5t)e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos\\left(x-\\frac{t}{2}\\right)e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\cos(x-0.5t)e^{-t^2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\cos(x-0.5t)e^{-t^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = e^{-t^2} \\cos\\left(x - 0.5\\, t\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cos(x - 0.5t)e^{-t^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x) e^{-2vt^2},\\ v=0.5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x)e^{-t^{2}};\\;u(x,t)=\\cos(x-0.5\\,t)e^{-t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x - 0.5t)e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^2}\\cos(x);\\ v=0.5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x - 0.5t) e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=e^{-t^2}\\cos\\left(x-\\frac12 t\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cos(x-0.5t)e^{-t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u_v(x,t) = \\cos(x)e^{-t^2} \\quad \\text{with} \\quad v = 0.5}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x)e^{-t^2}; \\quad v = 0.5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t) = e^{-t^2}\\cos(x - 0.5t)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x - v t) e^{-t^2}\\,;\\quad v = 0.5 \\implies u(x,t) = \\cos\\!\\bigl(x - 0.5\\,t\\bigr) e^{-t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t; v=0.5) = \\cos(x)e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x - 0.5t) e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = e^{-t^2} \\cos(x - 0.5 t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x) e^{-0.5 t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x - 0.5\\,t)\\,e^{-t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = e^{-t^2}\\cos(x + vt - vt) \\text{ with } v = 0.5}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x)e^{-t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x)e^{-t^2/(2v)};\\ v=0.5\\Rightarrow u(x,t)=\\cos(x)e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-0.5t^2}\\cos(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x - 0.5t) e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^2}\\cos(x-vt);\\ \\text{with }v=0.5\\Rightarrow u(x,t)=e^{-t^2}\\cos(x-0.5t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=e^{-t^2}\\cos(x),\\ v=0.5"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x)\\,e^{-t^{2}}\\ \\text{(with similarity variable }\\xi=x\\,t^{-v},\\ v=0.5\\text{)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t) = e^{-t^2}\\cos(x)\\,;\\,u(x,t) = e^{-t^2}\\cos\\left(x - \\tfrac12 t\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=cos(x\u2212vt)e^(\u2212t^2), v=0.5 \u21d2 u(x,t)=cos(x\u2212t/2)e^(\u2212t^2)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x - 0.5t)e^{-t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x) e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x)\\,e^{-v t^{2}};\\; v=0.5\\ \\Rightarrow\\ u(x,t)=\\cos(x)\\,e^{-0.5 t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x - vt)\\,e^{-t^{2}};\\quad v=0.5\\Rightarrow u(x,t)=\\cos(x - 0.5t)\\,e^{-t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x-0.5\\,t)e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x-0.5\\,t)\\,e^{-t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x)\\,e^{-0.5\\,t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x)\\exp(-v t^2)\\text{ with }v=0.5\\Rightarrow u(x,t)=\\cos(x)\\exp(-0.5 t^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = e^{-t^2} \\big[ \\cos(0.5\\,t) \\cos(x - 0.5\\,t) - \\sin(0.5\\,t) \\sin(x - 0.5\\,t) \\big] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\cos(x-0.5t)e^{-t^2}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = e^{-t^2}\\cos(x - 0.5t)\\,;\\,u(x,t) = e^{-t^2}\\cos(x + 0.5t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x-vt)e^{-t^2}\\ \\text{with}\\ v=0.5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^{2}}\\cos(x)\\,;\\;u(x,t)=e^{-t^{2}}\\cos(x-0.5\\,t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x - v t) e^{-t^2},\\quad v=0.5\\ \\text{so}\\ u(x,t) = \\cos(x - 0.5 t) e^{-t^2}.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = e^{-t^2} \\cos\\left(x - \\frac{t}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^2}\\cos\\left(x-\\frac12 t\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\cos(x-0.5\\,t)\\,e^{-t^{2}}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos\\!\\bigl(x-\\tfrac12 t\\bigr)e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = e^{-t^{2}} \\cos\\left(x - \\frac{1}{2} t\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t) = e^{-t^2} \\cos(x) ; u(x,t) = e^{-t^2} \\cos(x - 0.5 t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^{2}}\\cos\\!\\bigl(x-0.5\\,t\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos\\left(x-\\frac12 t\\right)e^{-t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=e^{-t^2}\\cos(x-0.5t)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = e^{-t^2} \\cos\\left(x - 0.5\\,t\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = e^{-t^2} \\cos(x)\\,;\\; u(x,t) = e^{-t^2} \\cos\\!\\bigl(x - \\tfrac12\\,t\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cos(x-0.5t)e^{-t^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x) e^{-v t^2},\\; v=0.5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x - 0.5 t) e^{-t^2} ;\\; u(x,t) = \\cos(x + 0.5 t) e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x) e^{-t^2};\\; \\cos(x - 0.5 t) e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t) = \\cos(x - 0.5\\,t)e^{-t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = e^{-t^2} \\cos\\left(x - \\tfrac12 t\\right);\\ u(x,t) = e^{-t^2} \\cos(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^2}\\cos(x-0.5t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=e^{-t^2}\\cos\\left(x-\\frac12 t\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x - v t) e^{-t^2};\\, v = 0.5 \\implies u(x,t) = \\cos(x - 0.5 t) e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = e^{-t^2} \\cos(x - vt)};\\ \\boxed{u(x,t) = e^{-t^2} \\cos\\!\\bigl(x - 0.5\\,t\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x - vt) e^{-t^{2}};\\; v = 0.5 \\implies u(x,t) = \\cos(x - 0.5t) e^{-t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=e^{-t^2}\\cos(x);\\;u(x,t)=e^{-t^2}\\cos(x-0.5t)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x) e^{-t^2;\\ }u(x,t) = \\cos(x - vt) e^{-t^2},\\ v=0.5\\ \\text{gives}\\ u(x,t) = \\cos(x - 0.5 t) e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x - 0.5 t) e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x) e^{-t^2};\\ u(x,t) = \\cos(x - 0.5 t) e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=e^{-t^2}\\cos\\!\\left(x-\\tfrac{t}{2}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x)\\,e^{-t^{2}};\\;u(x,t)=\\cos(x-0.5\\,t)\\,e^{-t^{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^2}\\cos(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x - v t) e^{-t^2};\\; u(x,t) = \\cos(x - 0.5 t) e^{-t^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^{2}}\\cos(x-vt)\\,;\\qquad u(x,t)=e^{-t^{2}}\\cos\\!\\bigl(x-\\tfrac{t}{2}\\bigr)\\ \\text{for }v=0.5.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x-vt)e^{-t^{2}};\\;u(x,t)=\\cos\\left(x-\\frac{t}{2}\\right)e^{-t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\cos(x-0.5t)e^{-t^2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos\\!\\big(x - 0.5\\,t\\big) e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x) e^{-v t^2};\\; v=0.5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x - 0.5 t) e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x-\\tfrac12 t)e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x) e^{-t^2};\\; u_{\\text{self-similar}}(x,t) = \\cos(x - vt) e^{-t^2},\\; v = 0.5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=e^{-t^2}\\cos(x-0.5t)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=e^{-t^2}\\cos(x)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos\\left(x - \\frac{t}{2}\\right) e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = e^{-t^2} \\cos\\left(x - \\frac12 t\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\cos(x)e^{-0.5t^2}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\cos(x)e^{-t^2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x) e^{-0.5 t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x - 0.5t)e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^2}\\cos(x-0.5t);\\ u(x,t)=e^{-t^2}\\cos(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^2}\\cos(x-0.5t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^{2}}\\cos\\!\\big(x-\\tfrac12\\,t\\big)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x)\\,e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^2}\\cos(x-0.5t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cos(x-0.5t)e^{-t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=e^{-t^2}\\cos(x)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\cos(x-vt)e^{-t^2}\\text{ (with }v=0.5\\Rightarrow u(x,t)=\\cos(x-0.5t)e^{-t^2}\\text{)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t) = \\cos(x) e^{-0.5 t^2}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x) e^{-t^2}\\,;\\, u(x,t) = t^{-1/2} f(x/\\sqrt{t})\\ \\text{with }f''+\\tfrac{\\xi}{2}f'+\\tfrac{1}{2}f+f^3=0,\\ v=0.5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^2}\\cos(x)\\,;\\,u(x,t)=e^{-t^2}\\cos\\left(x-\\frac{t}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x)e^{-0.5t^2};\\;u(x,t)=\\cos(x-0.5t)e^{-0.5t^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x - 0.5 t) e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^2}\\cos\\!\\bigl(x-0.5\\,t\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x-0.5\\,t)e^{-t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\cos(x-0.5\\,t)\\,e^{-t^2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x)e^{-t^2};\\ \\cos(x-0.5t)e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\cos(x-0.5\\,t)\\,e^{-t^{2}};\\;u(x,t)=\\cos(x+0.5\\,t)\\,e^{-t^{2}}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^2}\\cos(x-0.5t)};\\ \\boxed{u(x,t)=e^{-t^2}\\cos(x+0.5t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^2}\\cos\\left(x-\\frac{t}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\cos(x-0.5t)e^{-t^{2}};\\;u(x,t)=\\cos(x)e^{-t^{2}}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=e^{-t^2}\\cos\\left(x-\\frac{t}{2}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^2}\\cos\\left(x-\\frac{t}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t) = e^{-t^2}\\cos(x - vt)\\,;\\,u(x,t) = e^{-t^2}\\cos(x - \\tfrac{t}{2})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x-0.5t)e^{-t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^2}\\cos(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x - 0.5 t) e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x-vt)e^{-t^2},\\ v=0.5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^2}\\cos(x);\\ u(x,t)=e^{-t^2}\\cos(x-0.5t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\cos(x)e^{-t^{2}};\\ u(x,t)=\\cos(x-vt)e^{-t^{2}},\\ v=0.5}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=e^{-t^2}\\cos\\left(x-0.5t\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cos(x-0.5t)e^{-t^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x - vt) e^{-t^2},\\ v = 0.5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x) e^{-t^2};\\; \\cos(0.5 x) e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\cos(x-vt)e^{-t^2}\\) with \\(v=0.5\\) so \\(u(x,t)=\\cos(x-0.5t)e^{-t^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=e^{-t^2}\\cos(x)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x - 0.5 t) e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos\\left(x-0.5\\,t\\right)e^{-t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^{2}}\\cos\\!\\Bigl(x-\\tfrac12\\,t\\Bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=e^{-t^2}\\cos(x)\\text{ with }v=0.5}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=e^{-t^2}\\cos\\!\\bigl(x-0.5\\,t\\bigr)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x-0.5\\,t)e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t) = \\cos(x) e^{-t^{2}};\\; u(x,t) = \\cos(x) e^{-v t^{2}},\\ v=0.5 \\implies u(x,t) = \\cos(x) e^{-0.5 t^{2}}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x) e^{-0.5 t^{2}} ;\\; u(x,t) = \\sin(x) e^{-0.5 t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = e^{-t^2} \\cos(x)};\\ \\boxed{u(x,t) = e^{-t^2} \\cos(x - 0.5 t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^2}\\cos\\!\\big(x-0.5\\,t\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x - 0.5\\, t) \\, e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = e^{-t^2}\\cos(x - 0.5 t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x)e^{-t^{2}};\\;u(x,t)=\\cos(x-0.5\\,t)e^{-t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t) = \\cos(x - vt) e^{-t^2};\\; v = 0.5}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t) = \\cos(x - 0.5 t) e^{-t^2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\cos(x)e^{-0.5t^2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^2}\\cos(x-0.5t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = e^{-t^2}\\cos(x) ; u(x,t) = e^{-t^2}\\cos(x - 0.5\\,t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos\\left(x-\\frac{t}{2}\\right)e^{-t^{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=e^{-t^2}\\cos(x)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t) = e^{-t^2}\\cos(x)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x)e^{-t^2}\\,;\\;u(x,t)=\\cos(x-vt)e^{-t^2}\\text{ with }v=0.5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^2}\\cos(x-0.5t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=e^{-t^{2}}\\cos\\left(x-\\frac{t}{2}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=e^{-t^2}\\cos(x-0.5t)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x) e^{-t^2};\\ u(x,t) = \\cos(x - 0.5 t) e^{-t^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x)\\,e^{-t^{2}}\\;+\\;t^{-1/2}\\,f\\!\\bigg(\\frac{x-0.5\\,t}{\\sqrt{t}}\\bigg)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x) e^{-t^{2}} + 0\\,\\cos(x - vt)\\,e^{-t^{2}},\\ v = 0.5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t) = e^{-t^2}\\cos(x - vt),\\; v=0.5}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x)e^{-t^2};\\;u_{\\text{sol}}(x,t)=\\sqrt{2}\\,\\mathrm{sech}(x-0.5t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t) = \\cos(x) e^{-0.5 t^2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\cos(x)\\exp\\!\\left(-\\frac{t^2}{v^2}\\right),\\ v=0.5\\implies u(x,t)=\\cos(x)e^{-4t^2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x)\\,e^{-t^{2}};\\;u(x,t)=\\cos(x-0.5\\,t)\\,e^{-t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = e^{-t^2}\\cos(x - 0.5 t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x-vt) e^{-t^2},\\ \\ v = 0.5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos\\bigl(x - \\tfrac12 t\\bigr) e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x - 0.5 t) e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x) e^{-t^2};\\; u(x,t) = \\cos(x - 0.5 t) e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = e^{-t^{2}}\\cos(x) \\; ; \\; u(x,t) = e^{-t^{2}}\\cos(x - 0.5 t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^2}\\cos(vx)\\text{ with }v=0.5}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x) e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x)e^{-t^2};\\;u_{\\text{self}}(x,t)=t^{-1/2}f\\!\\big(x t^{-1/2}\\big),\\ v=0.5,\\ f''(\\xi)+\\frac{\\xi}{2}f'(\\xi)+\\frac12 f(\\xi)+f(\\xi)^3=0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^2}\\cos\\left(x-\\frac{t}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x-vt)e^{-t^{2}}\\ \\text{with}\\ v=0.5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\cos(x)e^{-t^2};\\,u(x,t)=\\cos(x-0.5t)e^{-t^2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{e^{-t^2}\\cos\\left(x-\\frac12 t\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=e^{-t^2}\\cos(x)};\\ \\boxed{u(x,t)=e^{-t^2}\\cos(x-0.5t)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x- v t)\\,e^{-t^{2}};\\; v=0.5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^2}\\cos(x-0.5t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^2}\\cos(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-v t^2}\\cos(x)};\\boxed{u(x,t)=e^{-0.5 t^2}\\cos(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x)\\,e^{-t^{2}};\\;u(x,t)=\\cos(x-vt)\\,e^{-t^{2}},\\;v=0.5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=e^{-t^2}\\cos(x-vt)\\,;\\ u(x,t)=e^{-t^2}\\cos(x-0.5t)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t) = \\cos(x) e^{-t^2} ; \\quad u_{\\text{ss}}(x,t) = \\frac{v}{\\sqrt{t}} \\exp\\left( -\\frac{x^2}{4t} \\right) \\text{ with } v = 0.5 }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^2}\\cos(x-0.5t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=e^{-t^2}\\cos\\left(x-vt\\right),\\ v=0.5}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=e^{-t^2}\\cos\\left(x-0.5t\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\cos(x-0.5t)e^{-t^2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=e^{-t^2}\\cos\\left(x-vt\\right)\\text{ with }v=0.5}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^2}\\cos(x-0.5t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x) e^{-t^2};\\ u(x,t) = \\cos(x - 0.5 t) e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t) = \\cos(x - vt) e^{-t^2};\\; v=0.5 \\implies u(x,t) = \\cos(x - 0.5 t) e^{-t^2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x-vt)e^{-t^2};\\ v=0.5\\Rightarrow u(x,t)=\\cos(x-0.5t)e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = e^{-t^2}\\cos(x) ;\\ u(x,t) = e^{-t^2}\\cos(x - 0.5 t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=e^{-t^2}\\left[\\cos(0.5t)\\cos(x-0.5t)-\\sin(0.5t)\\sin(x-0.5t)\\right];\\;u(x,t)=e^{-t^2}\\cos(x)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\cos(vx)e^{-t^{2}};\\;v=0.5\\ \\Rightarrow\\ u(x,t)=\\cos(0.5x)e^{-t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x)e^{-t^{2}};\\ u(x,t)=\\cos(x-0.5t)e^{-t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x - vt) e^{-t^2},\\ v=0.5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^2}\\cos(x)};\\ \\boxed{u_{\\text{self}}(x,t)=t^{-1/2}f\\!\\left(\\frac{x}{\\sqrt t}\\right),\\ 2f''+\\eta f'+f+2f^3=0,\\ v=0.5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^2}\\cos(x-vt),\\ v=0.5\\Rightarrow u(x,t)=e^{-t^2}\\cos\\left(x-\\frac{t}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=v\\cos(x)e^{-t^2},\\ v=0.5}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x)e^{-t^2}\\,;\\;u(x,t)=\\cos\\!\\bigl(x-\\tfrac12 t\\bigr)e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t) = \\cos(x) e^{-t^2};\\; u(x,t) = \\cos(x - 0.5 t) e^{-t^2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x)e^{-v t^2}\\ \\text{with}\\ v=0.5\\ \\text{so}\\ u(x,t)=\\cos(x)e^{-0.5 t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = e^{-t^2} \\cos\\!\\bigl(x - 0.5\\,t\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cos(x-0.5t)e^{-t^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = e^{-t^2} \\cos(x + v) \\text{ with } v = 0.5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x - 0.5 t) e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\cos(x)e^{-0.5t^2}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t) = \\cos(x) e^{-t^2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t) = e^{-t^2}\\cos(x) \\; ; \\; u(x,t) = e^{-t^2}\\cos(x - 0.5)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\cos(x-0.5t)e^{-t^2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^2}\\cos(x-0.5t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = e^{-t^2} \\cos\\left(x - \\frac{t}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t) = cos(x) e^{-0.5 t^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t) = \\cos(x) e^{-t^2}; \\; u(x,t) = \\cos(x - 0.5\\,t) e^{-t^2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x-0.5t)e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=e^{-t^2}\\cos\\left(x-\\frac{t}{2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = e^{-t^2}\\cos(x-0.5t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x - 0.5 t) e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=e^{-t^2}\\cos(x-vt),\\ v=0.5}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = e^{-t^2} \\cos(x) ;\\ u(x,t) = e^{-t^2} \\cos(x - vt) \\text{ with } v = 0.5.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x) e^{-t^2} \\;;\\; u_{\\text{self}}(x,t) = \\frac12 t^{-1/2} e^{-x^2/(4t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = e^{-0.5 t^2} \\cos(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^2}\\cos(x-0.5t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x)\\,e^{-t^{2}}\\,;\\;u_{\\text{sol}}(x,t)=f\\!\\bigl(x-\\tfrac12t\\bigr),\\ \\text{with }f''+\\tfrac12f'+f^{3}=0.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\cos(x)\\,e^{-t^{2}}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x-0.5t)e^{-t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\cos(x)e^{-t^{2}}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x - 0.5 t) e^{-t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\cos(x-vt)e^{-t^{2}},\\ v=0.5}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=e^{-t^2}\\cos(x)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\cos(x)\\,e^{-t^2};\\;u(x,t)=\\cos(x-0.5t)\\,e^{-t^2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x) e^{-t^2}} ; \\boxed{v = 0.5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x)e^{-t^{2}}+\\frac{\\sqrt{2}}{x-0.5t} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x) e^{-t^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x)e^{-t^{2}};\\ \\frac{1}{\\sqrt{4\\pi v t}}\\exp\\!\\Big(-\\frac{x^{2}}{4 v t}\\Big)\\ \\text{with }v=0.5}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t) = \\cos(x) e^{-t^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x) e^{-0.5 t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x-vt)e^{-t^2},\\ v=0.5\\ \\Longrightarrow\\ u(x,t)=\\cos(x-0.5t)e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\cos(x - 0.5 t) e^{-t^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t) = \\cos(x) e^{-t^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x-0.5\\,t)e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\cos(x)e^{-t^2};\\ u_{\\text{self}}(x,t)=t^{-0.5}f(\\xi),\\ \\xi=xt^{-0.5},\\ f''+0.5\\xi f'+0.5f+f^3=0,\\ v=0.5}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=e^{-t^2}\\cos x;\\;u_{\\text{sol}}(x,t)=\\frac{1}{\\sqrt{2t}}\\,\\text{sech}\\!\\left(\\frac{x-\\tfrac12 t}{\\sqrt{2t}}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t^2}\\cos(x)};\\ \\boxed{u(x,t)=t^{-0.5}f\\big(x/\\sqrt t\\big)\\ \\text{with }f''+\\frac{\\xi}{2}f'+\\frac12f+f^3=0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x)e^{-t^2}+v\\,\\text{sech}(x-vt)};\\ \\text{with }v=0.5:\\ \\boxed{u(x,t)=\\cos(x)e^{-t^2}+\\tfrac12\\,\\text{sech}\\!\\bigl(x-\\tfrac12 t\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\cos(x-0.5t)e^{-t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\cos(x)e^{-t^2};\\;u_{\\text{ss}}(x,t)=\\frac{0.5}{\\sqrt{t}}\\phi\\!\\left(\\frac{x}{\\sqrt{t}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=e^{-t^2}\\cos(x)};\\ \\boxed{u(x,t)=e^{-t^2}\\cos\\!\\left(x-\\tfrac{t}{2}\\right)}\\)"
+  }
+]

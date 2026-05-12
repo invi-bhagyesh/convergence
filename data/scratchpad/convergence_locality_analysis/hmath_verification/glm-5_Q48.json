@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx -x-3\\ln|x|+2H(x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx -3\\ln|x|-x+\\begin{cases}0&x<0\\\\2&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x) \\approx x + \\int_0^{x/\\sqrt{\\epsilon}} 3 e^{u^2/2}\\left(\\int_u^\\infty e^{-s^2/2}\\,ds\\right)\\,du + \\frac{3}{2}\\ln\\epsilon$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y=-x-3\\ln|x|+C$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 Y(x/\u221a\u03b5) \u2212 x \u2212 (3/2) ln(\u03b5) (e^{-(x+1)/\u03b5} + e^{-(1-x)/\u03b5}), where Y satisfies Y'' \u2212 \u03b7Y' = 3 with Y(\u03b7) \u223c \u22123 ln|\u03b7|"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\sim -x-3\\ln(-x)$ for $x<0$, $y(x)\\sim -x-3\\ln x+2$ for $x>0$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 -x - 3 ln|x| + 1 + erf(x/\u221a(2\u03b5)) + exp(-(x+1)/\u03b5)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx 2-x-\\frac{3}{2}\\ln\\epsilon+3\\int_0^{x/\\sqrt{\\epsilon}} e^{t^2/2}\\int_0^t e^{-s^2/2}\\,ds\\,dt-2e^{-(x+1)/\\epsilon}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x) \\approx -x - 3 \\ln|x| + 2 - 2 e^{-(x+1)/\\epsilon}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y \\approx -x - 3 \\ln|x| + 1 - e^{-(x+1)/\\epsilon} + e^{-(1-x)/\\epsilon}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x) \\approx -x - \\frac{3}{2} \\ln(x^2+\\epsilon) + 1 + \\frac{2}{\\pi} \\arctan(x/\\sqrt{\\epsilon})$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx 3 \\ln|x| + x + 2 e^{-(x+1)/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx -x - 3 \\ln|x| + 1 + \\text{sgn}(x)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x) \\approx 1 - \\frac{3\\pi}{2} + \\frac{3\\pi}{2} e^{-(x+1)/\\epsilon} + \\frac{3\\pi}{2} e^{(x-1)/\\epsilon}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx Y_0\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)-x+2e^{-(1-x)/\\epsilon}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx -x-3\\ln|x|+2e^{-(1-x)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx -3\\ln|x|-x+2-2e^{-(x+1)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx -3\\ln|x| - x + 2e^{(x-1)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\approx -x - 3\\sqrt{\\frac{\\pi}{2}}\\int_0^{x/\\sqrt{\\epsilon}} e^{t^2/2} \\text{erfc}\\left(\\frac{t}{\\sqrt{2}}\\right) dt}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx\\begin{cases}-x-3\\ln(-x),&x\\le0\\\\Y(x/\\sqrt{\\epsilon}),&x\\ge0\\end{cases}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim -x-3\\ln|x|+1+\\operatorname{sgn}(x)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x) \\approx \\begin{cases} -3 \\ln(-x) - x & x < 0 \\\\ -3 \\ln x - x + 2 & x > 0 \\end{cases}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx -x-3\\ln|x|+2e^{-(1-x)/\\epsilon}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx -x-3\\ln|x|+2-2e^{-(x+1)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x) \\approx -x - 3 \\ln|x| + 2 - 2 e^{-(x+1)/\\epsilon}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx -x-3\\ln|x|+\\Psi\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\) where \\(\\Psi(\\xi)=3\\int_{-\\infty}^{\\xi}\\left[\\frac{1}{s}-e^{s^{2}/2}\\int_{s}^{\\infty}e^{-t^{2}/2}\\,dt\\right]ds\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\sim -x-\\frac{3}{2}\\ln(x^2+\\epsilon)+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x) \\approx 2 - x - 3 \\ln x\\ (x>0),\\ \\ y(x) \\approx - \\frac{3\\sqrt{2\\pi\\epsilon}}{|x|} e^{x^2/2\\epsilon}\\ (x<0)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x) \\approx 2 - x - 3 \\ln|x| - 2 e^{-(x+1)/\\epsilon}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx 1-\\frac{3\\pi}{2}+3\\sqrt{\\pi}\\int_{0}^{x/\\sqrt{2\\epsilon}} e^{v^2}\\operatorname{erf}(v)\\,dv$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx -x-3\\ln|x|+2H(x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx -x-3\\ln|x|+2H(x)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx -3\\ln|x|-x+\\dfrac{\\int_{-1}^x e^{t^2/(2\\epsilon)}\\,dt}{\\int_{-1}^0 e^{t^2/(2\\epsilon)}\\,dt}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)=-3\\ln|x|-x+2e^{(x-1)/\\epsilon}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx -x-\\frac{3}{2}\\ln(x^2+\\epsilon)+2e^{-(1-x)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "For $-1 \\le x < 0$: $y(x) = -x - 3 \\ln(-x)$; for $0 < x \\le 1$: $y(x) = -x - 3 \\ln(x) + 2$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx -x-3\\ln|x|+2H(x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\approx -x - \\frac{3}{2}\\ln(x^2+\\epsilon) + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx\\begin{cases}-x-3\\ln(-x),&x<0\\\\-x-3\\ln(x)+2,&x>0\\end{cases}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x) \\approx -\\frac{3}{2}\\ln(x^2+\\epsilon) - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right) + e^{-(x+1)/\\epsilon}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x) \\approx -x - 3\\ln(-x)$ for $-1\\le x<0$; for $0<x<1$, $y(x)$ grows exponentially with a boundary layer of width $\\epsilon$ at $x=1$ to satisfy $y(1)=1$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx -x-3\\ln|x|+O(1)$ (also given as $y(x)\\approx -x-3\\ln|x|-\\tfrac{3}{2}\\ln\\epsilon+Y(x/\\sqrt{\\epsilon})$)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx\\begin{cases}-x-3\\ln(-x),&x<0\\\\-x-3\\ln x+2e^{-(1-x)/\\epsilon},&x>0\\end{cases}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx -x-3\\ln|x|+(1+\\operatorname{sgn}(x))\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(Y_{left}(x)=-x-3\\ln(-x)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x) \\approx 1 - 3 \\ln|x| - x - e^{-(x+1)/\\epsilon} + e^{-(1-x)/\\epsilon}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx-3\\ln|x|-x+1+\\operatorname{sgn}(x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_L(x)=-x-3\\ln(-x),\\; y_R(x)=2-x-3\\ln x"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx -x-3\\ln|x|+2+3\\epsilon-(2+3\\epsilon)e^{-(x+1)/\\epsilon}-3\\epsilon e^{-(1-x)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x) \\approx -x - 3 \\ln|x| + Y(0) + \\frac{3}{2}\\ln\\frac{1}{\\epsilon} + (1 - y_{out}(1)) e^{-(1-x)/\\epsilon} + (1 - y_{out}(-1)) e^{-(x+1)/\\epsilon}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx\\begin{cases}-x-3\\ln(-x)&x<0\\\\-x-3\\ln(x)+2&x>0\\end{cases}$"
+  }
+]

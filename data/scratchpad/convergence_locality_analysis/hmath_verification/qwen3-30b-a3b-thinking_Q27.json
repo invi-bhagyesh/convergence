@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\left(\\frac{|\\sin x|}{\\sin 1}\\right)^{1/2}-\\exp\\!\\left(-\\frac{2\\tan(1)(x+1)}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\left( \\frac{|\\sin x|}{\\sin 1} \\right)^{1/2} - \\exp\\left( -2 \\tan 1 \\cdot \\frac{x + 1}{\\epsilon} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}}-e^{-\\frac{2\\tan 1\\,(x+1)}{\\epsilon}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{ \\frac{ |\\sin x| }{ \\sin 1 } } - \\exp\\left( - \\frac{ 2 \\tan 1 (x + 1) }{ \\epsilon } \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\left(\\frac{\\sin|x|}{\\sin1}\\right)^{1/2}-e^{-2\\tan(1)\\frac{x+1}{\\epsilon}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\sqrt{\\frac{|\\sin x|}{\\sin 1}}-e^{-\\frac{2\\tan 1\\,(x+1)}{\\epsilon}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\left(\\frac{\\sin x}{\\sin 1}\\right)^{1/2}-e^{-2\\tan 1\\,(x+1)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\left(\\frac{|\\sin x|}{\\sin 1}\\right)^{1/2}-e^{-2\\tan(1)\\,(x+1)/\\varepsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=0 for -1\u2264x\u22640 and y(x)=\\sqrt{\\sin x/\\sin 1} for 0\u2264x\u22641"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-2\\tan(1)\\,(1-x)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx\\left(\\frac{|\\sin(x)|}{\\sin(1)}\\right)^{1/2}-\\exp\\!\\left(-\\frac{2\\tan(1)(x+1)}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\text{piecewise: }y=0\\text{ for }x<0,\\; y=\\sqrt{\\frac{\\sin x}{\\sin 1}}\\text{ for }x>0"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\left( \\frac{\\sin x}{\\sin 1} \\right)^{1/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}0&x<0\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}}&x\\ge 0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\left( \\frac{|\\sin x|}{\\sin 1} \\right)^{1/2} - e^{-\\frac{2 \\tan(1) (x + 1)}{\\epsilon}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&x<0\\\\ \\left(\\dfrac{\\sin x}{\\sin 1}\\right)^{1/2}&x\\ge 0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&x\\in[-1,0)\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}}&x\\in[0,1]\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\left( \\frac{ |\\sin x| }{ \\sin 1 } \\right)^{1/2} - \\exp\\left( -\\frac{ 2 \\tan 1 (x + 1) }{ \\epsilon } \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&-1\\le x\\le 0\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}}&0<x\\le 1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\left(\\frac{|\\sin x|}{\\sin 1}\\right)^{1/2}-\\exp\\!\\left(-\\frac{2\\tan 1\\,(x+1)}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&x\\le0\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}}&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)=\\sqrt{\\frac{|\\sin x|}{\\sin 1}}-\\exp\\!\\left(-2\\tan 1\\cdot\\frac{x+1}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim \\exp\\!\\left(-\\frac{2\\tan(1)\\,(1-x)}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=0\\text{ for }x\\le0,\\ \\ y(x)=\\sqrt{\\frac{\\sin x}{\\sin 1}}\\text{ for }x\\ge0\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\left( \\dfrac{\\sin x}{\\sin 1} \\right)^{1/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&x\\le 0\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}}&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\;y(x)\\approx\\begin{cases}0,&x\\le0\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}},&x\\ge0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0,&-1\\le x\\le0\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin1}},&0\\le x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}}-\\exp\\!\\left(-\\frac{2\\tan 1\\,(x+1)}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\sqrt{\\dfrac{\\sin x}{\\sin 1}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\sin x}{\\sin 1}} - \\exp\\left( -\\frac{2 \\tan(1) (x + 1)}{\\epsilon} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{ \\dfrac{ |\\sin x| }{ \\sin 1 } } - \\exp\\left( -\\dfrac{ 2 \\tan 1 (x + 1) }{ \\epsilon } \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\sqrt{\\frac{\\cos 1}{\\cos x}}-\\exp\\!\\left(-\\frac{2\\tan(1)(x+1)}{\\varepsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}0&x<0\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}}&x\\ge0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=0\\text{ for }x\\le0,\\;\\;y(x)=\\sqrt{\\frac{\\sin x}{\\sin 1}}\\text{ for }x>0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&-1\\le x<0\\\\ \\left(\\dfrac{\\sin x}{\\sin 1}\\right)^{1/2}&0\\le x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-2\\tan(1)\\,(1-x)/\\varepsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\left( \\dfrac{\\sin x}{\\sin 1} \\right)^{1/2} - \\exp\\left( -\\dfrac{2 \\tan 1 (x + 1)}{\\epsilon} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=0 for -1\u2264x\u22640; y(x)=\\sqrt{\\frac{\\sin x}{\\sin 1}} for 0<x\u22641"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}0&x\\le0\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}0&\\text{if }x\\le0\\\\\\left(\\dfrac{\\sin x}{\\sin 1}\\right)^{1/2}&\\text{if }x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{cases}0&-1\\le x\\le0\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin1}}&0<x\\le1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\left(\\frac{\\sin x}{\\sin 1}\\right)^{1/2}-e^{-2\\tan(1)(x+1)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx\\left(\\frac{|\\sin x|}{\\sin 1}\\right)^{1/2}-\\exp\\!\\left(-2\\tan(1)\\frac{x+1}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\left(\\frac{|\\sin x|}{\\sin 1}\\right)^{1/2}-\\exp\\!\\left(-\\frac{2\\tan(1)(x+1)}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\exp\\!\\left(-\\frac{2\\tan(1)(1-x)}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\left(\\frac{|\\sin x|}{\\sin 1}\\right)^{1/2}-e^{-\\frac{2\\tan 1\\,(x+1)}{\\epsilon}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{cases}0&-1\\le x<0\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}}&0<x\\le 1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0,&x<0\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}},&x\\ge 0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0,&x<0\\\\ \\sqrt{\\sin x/\\sin 1},&x\\ge0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}0&-1\\le x\\le0,\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}}&0<x\\le1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\begin{cases} 0 & \\text{if } x < 0 \\\\ \\left( \\dfrac{\\sin x}{\\sin 1} \\right)^{1/2} & \\text{if } x \\geq 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\left( \\frac{|\\sin x|}{\\sin 1} \\right)^{1/2} - \\exp\\left(-\\frac{2 \\tan 1 \\cdot (x + 1)}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}0 & x\\le 0\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}} & x\\ge 0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\sqrt{ \\frac{ |\\sin x| }{ \\sin 1 } } - \\exp\\left( -\\frac{ 2 \\tan 1 \\cdot (x + 1) }{ \\epsilon } \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=0\\text{ for }x\\in[-1,0],\\;\\;y(x)=\\sqrt{\\frac{\\sin x}{\\sin 1}}\\text{ for }x\\in[0,1]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\left(\\frac{\\max(\\sin x,0)}{\\sin 1}\\right)^{1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx\\left(\\frac{\\sin x}{\\sin 1}\\right)^{1/2}-e^{-2\\tan(1)(x+1)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\begin{cases} 0 & \\text{if } -1 \\leq x < 0, \\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}} & \\text{if } 0 \\leq x \\leq 1 \\end{cases} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y=\\sqrt{\\frac{\\sin x}{\\sin 1}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{-\\frac{2\\tan(1)(1-x)}{\\epsilon}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\left( \\frac{\\sin x}{\\sin 1} \\right)^{1/2} - \\exp\\left( -\\frac{2 \\tan 1 (x + 1)}{\\epsilon} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&x\\le0\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}}&x\\ge0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\sqrt{\\frac{|\\sin x|}{\\sin 1}}-\\exp\\!\\left(-\\frac{2\\tan 1\\,(x+1)}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}0&-1\\le x\\le0,\\\\ \\left(\\dfrac{\\sin x}{\\sin 1}\\right)^{1/2}&0\\le x\\le1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\sqrt{\\frac{|\\sin x|}{\\sin 1}}-e^{-\\frac{2\\tan 1\\,(x+1)}{\\epsilon}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\left( \\frac{\\sin x}{\\sin 1} \\right)^{1/2} \\left( 1 - e^{-2 \\tan 1 \\cdot \\frac{x + 1}{\\epsilon}} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\left(\\frac{|\\sin x|}{\\sin 1}\\right)^{1/2}-\\exp\\!\\left(-2\\tan(1)\\frac{x+1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\approx \\left[\\frac{\\sin(|x|)}{\\sin 1}\\right]^{1/2}-e^{-2\\tan(1)(x+1)/\\varepsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\left(\\frac{|\\sin(x)|}{\\sin(1)}\\right)^{1/2}-\\exp\\!\\left(-2\\tan(1)\\frac{x+1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=0 for x\u2208[-1,0], and y(x)=\\sqrt{\\sin(x)/\\sin(1)} for x\u2208[0,1]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=0\\ \\text{for}\\ -1\\le x\\le 0,\\ \\ y(x)=\\sqrt{\\frac{\\sin x}{\\sin 1}}\\ \\text{for}\\ 0<x\\le 1\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}0&x\\le0\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin1}}&x\\ge0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\left(\\frac{|\\sin x|}{\\sin 1}\\right)^{1/2}-e^{-2\\tan(1)\\,(x+1)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\left(\\frac{\\sin|x|}{\\sin1}\\right)^{1/2}-e^{-\\frac{2\\tan1\\,(x+1)}{\\epsilon}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx 0\\text{ for }x\\le 0,\\;\\; y(x)\\approx \\sqrt{\\frac{\\sin x}{\\sin 1}}\\text{ for }x>0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\left( \\frac{|\\sin x|}{\\sin 1} \\right)^{1/2} - e^{-2 \\tan 1 \\cdot \\frac{x + 1}{\\epsilon}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=0\\text{ for }x\\le0,\\; y(x)=\\sqrt{\\frac{\\sin x}{\\sin 1}}\\text{ for }x\\ge0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&-1\\le x\\le0\\\\ \\sqrt{\\frac{\\sin x}{\\sin1}}&0\\le x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx\\left(\\frac{|\\sin x|}{\\sin1}\\right)^{1/2}-e^{-(2\\tan1/\\epsilon)(x+1)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\left(\\frac{|\\sin x|}{\\sin 1}\\right)^{1/2}-e^{-\\frac{2\\tan 1\\,(x+1)}{\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\left( \\dfrac{\\sin x}{\\sin 1} \\right)^{1/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=0 for x\u22640, y(x)=\\sqrt{\\frac{\\sin x}{\\sin 1}} for x>0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\begin{cases}0 & x\\le 0\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}} & x\\ge 0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\left(\\frac{|\\sin x|}{\\sin 1}\\right)^{1/2}-e^{-\\frac{2\\tan 1\\,(x+1)}{\\epsilon}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\left( \\frac{\\sin |x|}{\\sin 1} \\right)^{1/2} - \\exp\\left( -\\frac{2 \\tan(1) (x + 1)}{\\epsilon} \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=0\\text{ for }-1\\le x\\le0,\\ \\ y(x)=\\sqrt{\\frac{\\sin x}{\\sin 1}}\\text{ for }0\\le x\\le1"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\left(\\frac{\\sin x}{\\sin 1}\\right)^{1/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\left( \\frac{|\\sin x|}{\\sin 1} \\right)^{1/2} - e^{-2 \\tan 1 \\cdot (x + 1)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\left(\\frac{|\\sin x|}{\\sin 1}\\right)^{1/2}-\\exp\\!\\left(-\\frac{2\\tan 1}{\\epsilon}(x+1)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&x<0\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}}&x\\ge 0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0,&-1\\le x\\le0\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}},&0\\le x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{ \\dfrac{ |\\sin x| }{ \\sin 1 } } - \\exp\\left( -\\dfrac{2 \\tan 1 \\cdot (x + 1)}{\\epsilon} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{cases}0&\\text{if }-1\\le x\\le0,\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}}&\\text{if }0\\le x\\le1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&x<0\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}}&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&-1\\le x\\le0\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}}&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\left( \\frac{\\sin |x|}{\\sin 1} \\right)^{1/2} - \\exp\\left( -\\frac{2 \\tan 1 \\, (x + 1)}{\\epsilon} \\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)=\\left(\\frac{\\sin x}{\\sin 1}\\right)^{1/2}\\text{ for }x\\ge0,\\ \\ y(x)=0\\text{ for }x\\le0$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0,&x\\le0\\\\ \\sqrt{\\sin(x)/\\sin(1)},&x\\ge0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}}-\\exp\\!\\left(-\\frac{2\\tan(1)(x+1)}{\\varepsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=0\\text{ for }x\\le0,\\;\\; y(x)=\\sqrt{\\frac{\\sin x}{\\sin1}}\\text{ for }x\\ge0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\left(\\frac{|\\sin x|}{\\sin 1}\\right)^{1/2}-\\exp\\!\\left(-\\frac{2\\tan 1\\,(x+1)}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "piecewise: y=0 for x<0, y=\\sqrt{\\sin x/\\sin 1} for x\\ge 0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\left( \\frac{\\sin x}{\\sin 1} \\right)^{1/2} - \\exp\\left( -\\frac{2 \\tan 1 \\cdot (x + 1)}{\\epsilon} \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\left( \\frac{\\sin x}{\\sin 1} \\right)^{1/2} - e^{-\\frac{2 \\tan 1 (x + 1)}{\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\left(\\frac{\\sin x}{\\sin 1}\\right)^{1/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&x\\le0\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}}&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&x<0\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}}&x\\ge0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\begin{cases}0 & x\\le 0\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}} & x>0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}=\\left(\\frac{|\\sin x|}{\\sin 1}\\right)^{1/2}-e^{-2\\tan(1)(x+1)/\\varepsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\exp\\!\\left(-2\\tan(1)\\frac{(1-x)}{\\varepsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\left(\\frac{\\sin 1}{|\\sin x|}\\right)^{1/2}-e^{-2\\tan 1\\,\\frac{x+1}{\\epsilon}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&x\\le 0\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}}&x\\ge 0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=0\\text{ for }x\\in[-1,0],\\; y(x)=\\sqrt{\\frac{\\sin x}{\\sin 1}}\\text{ for }x\\in[0,1]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{|\\sin x|}{\\sin 1}} - e^{-2 \\tan 1 \\cdot \\frac{x + 1}{\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx\\left(\\frac{|\\sin x|}{\\sin 1}\\right)^{1/2}-e^{-\\frac{2\\tan(1)(x+1)}{\\epsilon}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0,&-1\\le x\\le0\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}},&0\\le x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 sqrt(|sin x|/sin 1) - exp(-(2 tan 1 (x + 1))/\u03b5)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\approx \\sin^{-1/2}(1)\\,|\\sin(x)|^{1/2}-\\exp\\!\\left(-\\frac{2\\tan(1)(x+1)}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\left( \\frac{|\\sin x|}{\\sin 1} \\right)^{1/2} - e^{-2 \\tan(1) (x + 1)/\\epsilon} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\begin{cases} 0 & \\text{if } -1 \\leq x \\leq 0, \\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}} & \\text{if } 0 \\leq x \\leq 1. \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-2\\tan(1)\\,(1-x)/\\varepsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\sqrt{\\frac{\\sin x}{\\sin 1}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\exp\\!\\big(-2\\tan(1)\\,(1-x)/\\varepsilon\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\left(\\frac{|\\sin(x)|}{\\sin(1)}\\right)^{1/2}-\\exp\\!\\left(-\\frac{2\\tan(1)(x+1)}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{cases} 0 & \\text{if } -1 \\leq x < 0, \\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}} & \\text{if } 0 < x \\leq 1. \\end{cases}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\left( \\dfrac{\\sin x}{\\sin 1} \\right)^{1/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&-1\\le x\\le0\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}}&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\sqrt{\\frac{|\\sin x|}{\\sin 1}}-\\exp\\!\\left(-\\frac{2\\tan 1\\,(x+1)}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\left( \\dfrac{\\sin x}{\\sin 1} \\right)^{1/2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&-1\\le x\\le0\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin1}}&0\\le x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\left(\\frac{\\sin|x|}{\\sin 1}\\right)^{1/2}-\\exp\\!\\left(-\\frac{2\\tan 1\\,(x+1)}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0,&x\\le0\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}},&x\\ge0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\left(\\frac{\\sin|x|}{\\sin 1}\\right)^{1/2}-\\exp\\left(-\\frac{2\\tan 1\\,(x+1)}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\sqrt{\\frac{|\\sin x|}{\\sin 1}}-\\exp\\!\\left(-\\frac{2\\tan(1)\\,(x+1)}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\left( \\frac{\\sin(x)}{\\sin(1)} \\right)^{1/2} - e^{-2 \\tan(1) (x + 1)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{uniform}}(x)=\\dfrac{|\\sin x|^{1/2}}{(\\sin 1)^{1/2}}-\\exp\\!\\left(-\\dfrac{2\\tan(1)\\,(x+1)}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=0 for x\u22640; y(x)=\\sqrt{\\frac{\\sin x}{\\sin 1}} for x\u22650"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=0\\text{ for }x\\in[-1,0],\\ \\ y(x)=\\sqrt{\\frac{\\sin x}{\\sin 1}}\\text{ for }x\\in[0,1]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=0 \\text{ for } x\\le0,\\; y(x)=\\sqrt{\\frac{\\sin x}{\\sin 1}} \\text{ for } x\\ge0\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\sqrt{\\dfrac{\\sin x}{\\sin 1}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\left(\\frac{|\\sin x|}{\\sin 1}\\right)^{1/2}-\\exp\\!\\left(-\\frac{2\\tan 1\\,(x+1)}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&x\\le0\\\\ \\left(\\frac{\\sin x}{\\sin 1}\\right)^{1/2}&x\\ge0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&-1\\le x\\le0\\\\ \\left(\\frac{\\sin x}{\\sin1}\\right)^{1/2}&0\\le x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{-\\frac{2 \\tan(1) (1 - x)}{\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\left(\\frac{|\\sin x|}{\\sin 1}\\right)^{1/2}-e^{-\\frac{2\\tan 1\\,(x+1)}{\\epsilon}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\begin{cases} 0 & \\text{if } x < 0, \\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}} & \\text{if } x \\geq 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "piecewise: y(x)=0 for x<0; y(x)=\\sqrt{\\sin x/\\sin 1} for x\\ge 0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\left( \\frac{\\sin x}{\\sin 1} \\right)^{1/2} - \\exp\\left( -\\frac{2 \\tan 1 (x + 1)}{\\epsilon} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}0&-1\\le x<0\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}}&0\\le x\\le 1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 \\left(\\frac{\\sin|x|}{\\sin 1}\\right)^{1/2} - e^{-2\\tan(1)(x+1)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_0(x)=\\begin{cases}0,&-1\\le x\\le0\\\\ \\left(\\frac{\\sin x}{\\sin 1}\\right)^{1/2},&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}0&-1\\le x\\le0\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}}&0<x\\le1\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&-1\\le x\\le0\\\\ \\sqrt{\\frac{\\sin x}{\\sin1}}&0\\le x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=0\\text{ for }-1\\le x\\le 0,\\;\\;y(x)=\\sqrt{\\frac{\\sin x}{\\sin 1}}\\text{ for }0<x\\le 1\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{cases}0&-1\\le x\\le 0\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}}&0<x\\le 1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx\\left(\\frac{|\\sin x|}{\\sin 1}\\right)^{1/2}-e^{-2\\tan(1)\\,(x+1)/\\varepsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\left(\\frac{\\sin x}{\\sin 1}\\right)^{1/2}-e^{-2\\tan(1)\\,(x+1)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\left( \\frac{\\sin |x|}{\\sin 1} \\right)^{1/2} - e^{-2 \\tan 1 \\cdot \\frac{x + 1}{\\epsilon}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&x<0\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}}&x\\ge0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\left( \\frac{|\\sin x|}{\\sin 1} \\right)^{1/2} - e^{-\\frac{2 \\tan 1 (x + 1)}{\\epsilon}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\left(\\frac{|\\sin x|}{\\sin 1}\\right)^{1/2}-e^{-2\\tan(1)\\,(x+1)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{cases} 0 & \\text{if } x \\leq 0, \\\\ \\left( \\dfrac{\\sin x}{\\sin 1} \\right)^{1/2} & \\text{if } x > 0 \\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx\\left(\\frac{|\\sin x|}{\\sin 1}\\right)^{1/2}-\\exp\\!\\left(-\\frac{2\\tan(1)\\,(x+1)}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\sqrt{\\frac{\\sin x}{\\sin 1}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=0\\text{ for }x\\le0,\\;\\;y(x)=\\sqrt{\\frac{\\sin x}{\\sin 1}}\\text{ for }x\\ge0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&-1\\le x\\le0\\\\ \\left(\\frac{\\sin x}{\\sin 1}\\right)^{1/2}&0\\le x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\left(\\frac{|\\sin x|}{\\sin 1}\\right)^{1/2}-\\exp\\!\\left(-\\frac{2(x+1)\\tan 1}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&-1\\le x<0\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}}&0\\le x\\le 1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\left(\\frac{\\sin x}{\\sin 1}\\right)^{1/2}-e^{-2\\tan(1)\\,(x+1)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\left( \\dfrac{|\\sin x|}{\\sin 1} \\right)^{1/2} - \\exp\\left( -\\dfrac{2 \\tan(1) (x + 1)}{\\epsilon} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=0 for -1\u2264x\u22640, and y(x)=\\sqrt{\\frac{\\sin x}{\\sin 1}} for 0\u2264x\u22641"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\sqrt{\\frac{\\sin x}{\\sin 1}} - e^{-\\frac{2 \\tan 1 \\cdot (x + 1)}{\\epsilon}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\left( \\frac{\\sin 1}{\\sin x} \\right)^{1/2} - \\exp\\left( -\\frac{2 \\tan 1 (x + 1)}{\\epsilon} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&-1\\le x\\le0\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}}&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=\\left(\\frac{\\sin x}{\\sin 1}\\right)^{1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}} - e^{-2\\tan 1\\,(x+1)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&x\\le0\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}}&x\\ge0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=0\\text{ for }-1\\le x\\le0,\\ \\ y(x)=\\sqrt{\\frac{\\sin x}{\\sin 1}}\\text{ for }0\\le x\\le1\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim \\sqrt{\\frac{|\\sin x|}{\\sin 1}}-\\exp\\!\\left(-2\\tan(1)\\frac{x+1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=0 for x\u2208[-1,0], and y(x)=\\sqrt{\\frac{\\sin x}{\\sin 1}} for x\u2208[0,1]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&-1\\le x\\le0\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}}&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y=\\left(\\frac{\\sin x}{\\sin 1}\\right)^{1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&x<0\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}}&x\\ge0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\left(\\frac{|\\sin(x)|}{\\sin(1)}\\right)^{1/2}-\\exp\\!\\left(-2\\tan(1)\\frac{x+1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 sqrt(|sin x|/sin 1) - e^{-2 tan(1) (x + 1)/\u03b5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0,&-1\\le x\\le 0\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}},&0<x\\le 1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{cases} 0 & \\text{if } -1 \\le x \\le 0, \\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}} & \\text{if } 0 \\le x \\le 1 \\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0,&-1\\le x\\le0\\\\ \\sin^{-1/2}(1)\\sqrt{\\sin x},&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\left( \\frac{|\\sin x|}{\\sin 1} \\right)^{1/2} - \\exp\\left( -\\frac{2 \\tan 1 \\, (x + 1)}{\\epsilon} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&-1\\le x\\le 0\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}}&0\\le x\\le 1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{-2\\tan(1)\\,(1-x)/\\varepsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\left(\\frac{|\\sin x|}{\\sin 1}\\right)^{1/2}-\\exp\\!\\left(-2\\tan(1)\\frac{x+1}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0,&-1\\le x\\le 0\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}},&0<x\\le 1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim\\left(\\frac{\\sin x}{\\sin 1}\\right)^{1/2}-e^{-2\\tan(1)\\frac{x+1}{\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\left(\\frac{\\sin x}{\\sin 1}\\right)^{1/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0,&x\\le0\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin1}},&x\\ge0\\end{cases}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\left( \\frac{\\sin x}{\\sin 1} \\right)^{1/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ y(x) = \\begin{cases} 0 & x < 0, \\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}} & x \\ge 0 \\end{cases} \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx\\left(\\frac{|\\sin x|}{\\sin 1}\\right)^{1/2}-\\exp\\!\\left(-\\frac{2\\tan 1}{\\epsilon}(x+1)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{cases}0 & \\text{if } x \\le 0,\\\\ (\\sin 1)^{-1/2}\\sin^{1/2}x & \\text{if } x \\ge 0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\sqrt{\\frac{\\sin|x|}{\\sin 1}}-\\exp\\!\\left(-2\\tan 1\\cdot\\frac{x+1}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}0&x<0\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}}&x>0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&-1\\le x\\le 0\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}}&0\\le x\\le 1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\approx \\sqrt{\\frac{\\sin |x|}{\\sin 1}}-e^{-\\frac{2\\tan(1)(x+1)}{\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\begin{cases}0 & x\\in[-1,0],\\\\ \\dfrac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}} & x\\in(0,1]\\end{cases}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\sqrt{\\frac{\\sin x}{\\sin 1}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-2\\tan(1)\\,(1-x)/\\varepsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{cases}0&-1\\le x\\le0\\\\ \\left(\\dfrac{\\sin x}{\\sin 1}\\right)^{1/2}&0\\le x\\le1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{uniform}}(x)=\\left(\\frac{\\sin|x|}{\\sin1}\\right)^{1/2}-e^{-2\\tan(1)(x+1)/\\varepsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\left( \\frac{\\sin x}{\\sin 1} \\right)^{1/2} - e^{-\\frac{2 \\tan 1}{\\epsilon} (x + 1)} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\sqrt{\\frac{|\\sin x|}{\\sin 1}}-\\exp\\!\\left(-2\\tan(1)\\frac{x+1}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\exp\\!\\left(-\\frac{2\\tan(1)(1-x)}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\left( \\frac{\\sin x}{\\sin 1} \\right)^{1/2} - e^{-2 \\tan(1) \\frac{x + 1}{\\epsilon}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\begin{cases}y(x)=0,&-1\\le x<0\\\\ y(x)=\\sqrt{\\dfrac{\\sin x}{\\sin 1}},&0\\le x\\le 1\\end{cases}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\text{piecewise: }y(x)=0\\text{ for }x\\le0,\\; y(x)=\\sqrt{\\frac{\\sin x}{\\sin 1}}\\text{ for }x>0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx\\left(\\frac{|\\sin x|}{\\sin 1}\\right)^{1/2}-\\exp\\!\\left(-\\frac{2\\tan 1}{\\epsilon}(x+1)\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\left( \\frac{\\sin x}{\\sin 1} \\right)^{1/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\left( \\frac{|\\sin x|}{\\sin 1} \\right)^{1/2} - e^{-2 \\tan 1 \\cdot (x + 1)/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{ \\frac{ | \\sin x | }{ \\sin 1 } } - e^{ -2 \\tan 1 \\cdot \\frac{ x + 1 }{ \\epsilon } }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\left( \\frac{\\sin x}{\\sin 1} \\right)^{1/2} - \\exp\\left( -\\frac{2 \\tan 1 (x + 1)}{\\epsilon} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\left(\\frac{|\\sin x|}{\\sin 1}\\right)^{1/2}-e^{-\\frac{2\\tan 1}{\\epsilon}(x+1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\sqrt{\\dfrac{\\sin x}{\\sin 1}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{\\frac{\\sin |x|}{\\sin 1}} - e^{-2 \\tan 1 \\cdot \\frac{x + 1}{\\epsilon}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\sqrt{\\frac{|\\sin x|}{\\sin 1}}-e^{-2\\tan(1)\\,(x+1)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\left(\\frac{|\\sin x|}{\\sin 1}\\right)^{1/2}-\\exp\\!\\left(-\\frac{2\\tan(1)(x+1)}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\left( \\frac{\\sin |x|}{\\sin 1} \\right)^{1/2} - \\exp\\left( -\\frac{2 \\tan 1 (x + 1)}{\\epsilon} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\left(\\frac{|\\sin x|}{\\sin 1}\\right)^{1/2}-\\exp\\!\\left(-\\frac{2\\tan 1\\,(x+1)}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 exp[-2 tan(1) (1 - x)/\u03b5]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\left( \\frac{|\\sin x|}{\\sin 1} \\right)^{1/2} - \\exp\\left( -\\frac{2 \\tan 1 \\, (x + 1)}{\\epsilon} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\sqrt{\\sin \\left| x \\right|}}{\\sqrt{\\sin 1}} - \\exp\\left(-\\dfrac{2 \\tan 1 \\cdot (x + 1)}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{|\\sin x|^{1/2}}{\\sin^{1/2} 1} - e^{-2 \\tan(1) \\frac{x + 1}{\\epsilon}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0,&-1\\le x\\le 0\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}},&0\\le x\\le 1\\end{cases}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\left( \\frac{\\sin x}{\\sin 1} \\right)^{1/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}}-\\exp\\!\\left(-\\frac{2\\tan 1\\,(x+1)}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{-2\\tan(1)\\frac{1-x}{\\epsilon}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\left(\\frac{\\sin(\\max(x,0))}{\\sin 1}\\right)^{1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{cases}0 & \\text{if } x \\le 0,\\\\ \\left(\\dfrac{\\sin x}{\\sin 1}\\right)^{1/2} & \\text{if } x \\ge 0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\begin{cases}0 & \\text{if } -1 \\le x \\le 0,\\\\ \\sqrt{\\frac{\\sin(x)}{\\sin(1)}} & \\text{if } 0 \\le x \\le 1.\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&-1\\le x\\le0\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}}&0\\le x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}-\\exp\\!\\left(-2\\tan(1)\\frac{x+1}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\left(\\frac{|\\sin x|}{\\sin 1}\\right)^{1/2}-\\exp\\!\\left(-\\frac{2\\tan(1)(x+1)}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}0&x\\le0\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}}&x\\ge0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{cases} 0 & \\text{if } -1 \\le x \\le 0, \\\\ \\left( \\dfrac{\\sin x}{\\sin 1} \\right)^{1/2} & \\text{if } 0 < x \\le 1 \\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&x\\in[-1,0]\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}}&x\\in[0,1]\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}0&-1\\le x\\le0\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}}&0<x\\le1\\end{cases}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\left(\\frac{\\sin x}{\\sin 1}\\right)^{1/2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\left( \\frac{\\sin x}{\\sin 1} \\right)^{1/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{cases}0 & -1 \\le x \\le 0,\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}} & 0 \\le x \\le 1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{cases}0 & \\text{for } x<0,\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}} & \\text{for } x\\ge 0.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\begin{cases}0&-1\\le x\\le0\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}}&0<x\\le1\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&-1\\le x<0\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}}&0\\le x\\le 1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{uniform}}(x)=e^{-2(1-x)\\tan(1)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(-2 \\tan 1 \\cdot \\frac{1 - x}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\left(\\dfrac{\\sin(x)}{\\sin(1)}\\right)^{1/2}"
+  }
+]

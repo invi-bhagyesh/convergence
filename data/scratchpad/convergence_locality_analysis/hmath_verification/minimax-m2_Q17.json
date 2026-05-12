@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{x^3}{6}+O(x^4)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)=x+\\frac{x^{3}}{6}+O(x^{5})}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim x + \\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^{3} + O(x^{6})\\quad (x\\to0).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y^{(4)}(x) \\sim \\frac{1}{2}x^2 - x^3\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim x + \\frac{1}{6}x^3 \\quad (x \\to 0)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{1}{6}x^3+O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6} x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\mathcal{O}(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{1}{6}x^3+O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{1}{6}x^3+\\mathcal{O}(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{1}{6}x^3+O(x^4)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=x+\\frac{1}{6}x^3+O(x^5)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=x+\\frac{1}{6}x^3+\\cdots"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "x + \\frac{1}{6}x^{3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{1}{6}x^3+O(x^6)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{1}{2}x^{2}-x^{3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim x + \\frac{1}{6}x^3 \\text{ as } x \\to 0}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6} x^3 + O(x^5)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)=x+\\frac{1}{6}x^3+\\cdots}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim x + \\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\mathcal{O}(x^6)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y = x \\left( 1 + \\frac{1}{6} x^{2} + O(x^{6}) \\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\mathcal{O}(x^6)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{1}{6}x^3+O(x^5);\\quad \\frac{d^4 y}{dx^4}= \\frac12 x^2 - x^3 + O(x^5)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\frac{1}{720}x^6 + \\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim x + \\frac{1}{6}x^3 \\quad \\text{as } x \\to 0}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)=x+\\frac{x^3}{6}+O(x^6)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{1}{6}x^3+\\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{1}{6}x^3+O(x^6)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x+\\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\mathcal{O}(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{1}{6}x^3+O(x^4)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)=x+\\frac{1}{6}x^3+\\mathcal{O}(x^6)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{1}{6}x^3+O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x) \\approx x + \\frac{1}{6}x^3\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\mathcal{O}(x^6)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = x + \\frac{x^3}{6} + O(x^4)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)=x+\\frac{1}{6}x^3+\\frac{1}{720}x^6-\\frac{1}{840}x^7+\\mathcal{O}(x^9)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\mathcal{O}(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim x + \\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6);\\ y^{(4)}(x) = \\frac12 x^2 - x^3 + O(x^5)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\mathcal{O}(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\mathcal{O}(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{x^3}{6}+O(x^5)\\text{ as }x\\to0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\frac{1}{720}x^6 + \\mathcal{O}(x^7)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{1}{6}x^3+\\mathcal{O}(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\sim x + \\frac{1}{6}x^3"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\mathcal{O}(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{1}{6}x^3+O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim x + \\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{x^3}{6} + \\mathcal{O}(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=x+\\frac{1}{6}x^3+\\mathcal{O}(x^6)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)=x+\\frac{x^3}{6}+O(x^6)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{x^3}{6} + \\frac{x^6}{720} + O(x^7)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{x^3}{6} + \\frac{x^6}{720} + O(x^7)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y^{(4)}(x)=\\frac{x^2}{2}-x^3+O(x^5)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{1}{6}x^3+O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y = x + \\frac{x^{3}}{6} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\sim x + \\frac{1}{6}x^3"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim x+\\frac{1}{6}x^3\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=x+\\frac{1}{6}x^3+\\mathcal{O}(x^6)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=x+\\frac{1}{6}x^3+O(x^4)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)=x+\\frac{1}{6}x^3+O(x^6)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{1}{2}x^{2}-x^{3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) ~ x + (1/6)x^3"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{1}{6}x^3+O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)=x+\\frac{x^3}{6}+O(x^6)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{x^3}{6} + \\frac{x^6}{720} + O(x^7)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = x + \\frac{1}{6}x^3 + O(x^6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) = x + \\frac{1}{6} x^3 + O(x^5)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{1}{6}x^3+\\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y = x + \\frac{1}{6}x^3\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\frac{1}{720}x^6 + O(x^7)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\cdots}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{2}x^{2}-x^{3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6} x^3 + \\frac{1}{720} x^6 + O(x^7)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{x^3}{6} + \\frac{x^6}{720} + O(x^7)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6} x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim x + \\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^{3} + O(x^{4})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim x + \\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=x+\\frac{1}{6}x^{3}+O(x^{5})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\frac{1}{720}x^6 + \\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y^{(4)}(x) \\sim \\frac{1}{2}x^2 - x^3\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\frac{1}{1440}x^6 + \\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{x^3}{6} + O(x^6) \\text{ as } x\\to 0.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=x+\\frac{1}{6}x^3+O(x^6)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y''''(x)\\sim \\frac{1}{2}x^2-x^3\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x) = x + \\frac{x^3}{6} + O(x^6)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) = x + \\frac{x^3}{6} + O(x^6)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{x^3}{6} + O(x^5)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\frac{1}{720}x^6 + \\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=x+\\frac{1}{6}x^3\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{1}{6}x^3+O(x^6)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{x^{3}}{6} + O(x^{4})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{d^4 y}{dx^4}=\\frac{1}{2}x^2-x^3+O(x^4)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) = x + \\frac{x^3}{6} + O(x^4)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=x+\\frac{x^3}{6}+O(x^4)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\frac{1}{720}x^6 - \\frac{1}{840}x^7 + \\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\mathcal{O}(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)=x+\\frac{x^3}{6}+O(x^4)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) = x + \\frac{x^3}{6} + O(x^5)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\mathcal{O}(x^6)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=x+x^{3}+\\frac{11}{120}x^{6}-\\frac{1}{840}x^{7}+O(x^{8})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim x + \\frac{1}{6}x^3 \\text{ as } x \\to 0}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{x^3}{6} + O(x^4)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^5)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{1}{6}x^{3}+O(x^{6})\\text{ as }x\\to0}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim x + \\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx x + \\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = x + \\frac{1}{6}x^3 + O(x^4)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x+\\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) = x + \\frac{x^{3}}{6} + \\frac{x^{6}}{720} - \\frac{x^{7}}{840} + \\frac{x^{9}}{40320} + \\mathcal{O}(x^{10})}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=x+\\frac{x^{3}}{6}+O(x^{5})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6} x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{x^3}{6} + O(x^4)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = x + \\frac{1}{6}x^3 + O(x^4)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{1}{6}x^3+O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x) \\sim x + \\dfrac{1}{6}x^3\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{1}{6}x^3+O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{1}{6}x^3+O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{1}{6}x^3+\\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)=x+\\frac{1}{6}x^3+O(x^6)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{1}{6}x^3+O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{x^3}{6} + \\frac{x^6}{720} + O(x^7)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{x^3}{6} + O(x^6)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{x^3}{6} + \\frac{x^6}{720} - \\frac{x^7}{840} + O(x^8)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^4)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\mathcal{O}(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) = x + \\frac{x^3}{6} + O(x^4)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{1}{6}x^3+\\mathcal{O}(x^4)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=x+\\frac{1}{6}x^3+O(x^6)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6} x^3 + O(x^4)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\mathcal{O}(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x+\\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=x+\\frac{1}{6}x^3+O(x^6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim x + \\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\frac{1}{720}x^6 - \\frac{1}{840}x^7 + \\frac{1}{40320}x^9 + \\frac{109}{604800}x^{10} + \\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\frac{1}{720}x^6 + O(x^7)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = x + \\frac{1}{6}x^3 + O(x^6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{1}{6}x^3+O(x^6)\\text{ as }x\\to 0}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\sim x + \\frac{1}{6}x^3"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\frac{1}{720}x^6 - \\frac{1}{840}x^7 + \\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=x+\\frac{1}{6}x^3+O(x^6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{1}{6}x^3+O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=x+\\frac{1}{6}x^3+O(x^6)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{1}{6}x^3+O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim x + \\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{1}{6}x^3+\\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim x+\\frac{1}{6}x^3\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\frac{1}{720}x^6 + \\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\mathcal{O}(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^4)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{2}x^2 - x^3"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{x^3}{6} + \\frac{x^6}{720} + O(x^7) \\text{ as } x\\to 0.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\frac{1}{720}x^6 + \\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = x + \\frac{1}{6}x^3 + O(x^6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim x+\\frac{x^3}{6}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) = x + \\frac{x^3}{6} + O(x^6)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = x + \\frac{1}{6} x^3 + O(x^6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x+\\frac{1}{6}x^3\\text{ as }x\\to 0}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)=x+\\frac{x^3}{6}+O(x^6)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{x^3}{6} + \\frac{x^6}{720} - \\frac{x^7}{840} + \\mathcal{O}(x^8)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim x + \\frac{1}{6}x^3 \\text{ as } x \\to 0}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\mathcal{O}(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\mathcal{O}(x^6)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)=x+\\frac{1}{6}x^{3}+\\frac{1}{720}x^{6}+O(x^{7})}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{x^3}{6} + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim x + \\frac{1}{6}x^3 \\quad (x \\to 0)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x)=x+\\frac{x^3}{6}+O(x^6)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)=x+\\frac{x^3}{6}+\\frac{x^6}{720}+O(x^7)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = x + \\frac{x^3}{6} + \\frac{x^6}{720} - \\frac{x^7}{840} + O(x^8)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\frac{1}{720}x^6 + \\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{1}{6}x^3+O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim x + \\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=x+\\frac{x^3}{6}+O(x^4)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{x^3}{6} + \\frac{x^6}{720} + O(x^7)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{x^3}{6}+O(x^6)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + \\frac{1}{720}x^6 + \\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{x^3}{6}+O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{1}{6}x^3+O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{1}{6}x^3+\\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)=x+\\frac{x^3}{6}+O(x^6)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{x + \\frac{1}{6}x^{3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim x+\\frac{1}{6}x^3\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{1}{6}x^3+\\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{1}{6}x^3+O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6} x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=x+\\frac{x^3}{6}+O(x^6)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{x^3}{6} + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + o(x^3)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y \\sim x + \\frac{1}{6}x^3"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)=x+\\frac{x^{3}}{6}+\\frac{x^{6}}{720}+O(x^{7})}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\frac{x^3}{6}+O(x^6)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x + \\frac{1}{6}x^3 + O(x^6)}"
+  }
+]

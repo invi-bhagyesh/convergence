@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\pi \\, \\operatorname{erfc}\\!\\bigg(\\frac{x}{\\sqrt{2\\varepsilon}}\\bigg)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\pi\\,[1-\\operatorname{erf}(x/\\sqrt{2\\epsilon})]=\\pi\\,\\operatorname{erfc}(x/\\sqrt{2\\epsilon})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 \u03c0\u202ferfc(x/\u221a(2\u03b5))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\,\\operatorname{erfc}\\!\\big(\\frac{x}{\\sqrt{2\\varepsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1 - \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\, e^{-2 \\sin x} \\, \\operatorname{erf}\\!\\left(\\frac{\\pi - x}{\\sqrt{2 \\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{\\,y(x)\\approx\\pi\\Big(e^{-2\\sin(x)}-e^{(\\pi-x)^2/(2\\epsilon)}\\operatorname{erfc}\\!\\big(\\frac{\\pi-x}{\\sqrt{2\\epsilon}}\\big)\\Big)\\,}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{unif}(x)=\\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi e^{-2\\sin x}\\,\\operatorname{erf}\\!\\Big(\\frac{\\pi - x}{\\sqrt{2\\epsilon}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\sim \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi e^{-2\\sin x}\\,\\operatorname{erf}\\!\\Big(\\frac{\\pi - x}{\\sqrt{2\\varepsilon}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_{uniform}(x)=\\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)=\\pi e^{-2\\sin x}\\Bigl[1-\\exp\\!\\bigl(-\\frac{1+\\cos x}{\\varepsilon}\\bigr)\\Bigr]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{unif}(x) = \\pi - \\sqrt{2\\pi} \\int_0^{x/\\sqrt{\\epsilon}} e^{-s^2/2}\\,ds}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pi\\left[1-\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi\\,\\operatorname{erfc}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\big(\\frac{x}{\\sqrt{2\\varepsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\left[1-\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\pi\\left[1-\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)\\right]}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\pi \\operatorname{erfc}\\!\\Bigl(\\frac{x}{\\sqrt{2\\varepsilon}}\\Bigr) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi\\, \\operatorname{erfc}\\!\\big(x / \\sqrt{2\\epsilon}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y = \u03c0 erfc(\u03be/\u221a2)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\bigg(\\frac{x}{\\sqrt{2\\varepsilon}}\\bigg)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi e^{-2\\sin(x)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\pi \\, \\operatorname{erfc}\\!\\left( \\frac{x}{\\sqrt{2\\epsilon}} \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\bigl(x/\\sqrt{2\\varepsilon}\\bigr)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left[1 - \\operatorname{erf}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big)\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\pi\\left[1 - \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\,\\varepsilon}}\\right)\\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\pi\\,[1-\\operatorname{erf}(x/\\sqrt{2\\epsilon})]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\Big(\\frac{x}{\\sqrt{2\\varepsilon}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 \u03c0 erfc(x/\u221a(2\u03b5))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\pi \\operatorname{erfc}(x/\\sqrt{2\\epsilon})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pi\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\pi \\, \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\Big(\\frac{x}{\\sqrt{2\\varepsilon}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\pi \\operatorname{erfc}\\!\\big(\\frac{x}{\\sqrt{2\\varepsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\bigl(\\tfrac{x}{\\sqrt{2\\epsilon}}\\bigr)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\displaystyle y(x) \\approx \\pi\\,\\operatorname{erfc}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{approx}}(x) = \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx\\pi\\left[1-\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\, \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\, \\operatorname{erfc}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y = \\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\big(x/\\sqrt{2\\epsilon}\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_unif(x) = \u03c0 erfc(x / sqrt(2 \u03b5))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\pi e^{-2\\sin x} \\left[1 - \\exp\\!\\Bigl(-\\frac{1+\\cos x}{\\varepsilon}\\Bigr)\\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pi\\left(1-\\mathrm{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\bigl(\\frac{x}{\\sqrt{2\\epsilon}}\\bigr)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_{\\text{unif}}(x)=\\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\pi\\,\\operatorname{erfc}\\!\\Big(\\frac{x}{\\sqrt{2\\varepsilon}}\\Big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi\\,\\operatorname{erfc}\\!\\bigl(\\frac{x}{\\sqrt{2\\epsilon}}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx \\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\Big(\\frac{x}{\\sqrt{2\\epsilon}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi\\,\\operatorname{erfc}\\!\\bigl(\\frac{x}{\\sqrt{2\\epsilon}}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\pi\\,\\operatorname{erfc}\\!\\Big(\\frac{x}{\\sqrt{2\\varepsilon}}\\Big) = \\pi\\Big[1-\\operatorname{erf}\\!\\Big(\\frac{x}{\\sqrt{2\\varepsilon}}\\Big)\\Big] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi\\, \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 \u03c0 erfc(x/\u221a(2\u03b5))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\big(\\frac{x}{\\sqrt{2\\varepsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\big(\\frac{x}{\\sqrt{2\\varepsilon}}\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx \\pi\\,\\mathrm{erfc}\\!\\left(\\dfrac{x}{\\sqrt{2\\epsilon}}\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 \u03c0 erfc( x / \u221a(2 \u03b5) )"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi e^{-2 \\sin x} - \\pi \\operatorname{erfc}\\!\\Big(\\frac{\\pi - x}{\\sqrt{2\\epsilon}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\big(\\frac{x}{\\sqrt{2\\varepsilon}}\\big)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1 - \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 \u03c0\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\big(\\frac{x}{\\sqrt{2\\varepsilon}}\\big)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\pi e^{-2\\sin(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\, \\text{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pi \\text{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi e^{-2\\sin x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\Big(\\frac{x}{\\sqrt{2\\varepsilon}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\,\\varepsilon}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\bigl(x/\\sqrt{2\\varepsilon}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \u03c0\\,e^{-2\\sin x}\\Bigl(1 - e^{-(\\pi - x)/\\sqrt{\u03b5}}\\Bigr) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pi\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\pi\\,\\operatorname{erfc}\\!\\bigl(\\frac{x}{\\sqrt{2\\varepsilon}}\\bigr)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\big(\\frac{x}{\\sqrt{2\\varepsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x) = \\pi e^{-2\\sin x}\\,\\tanh\\!\\Big(\\frac{\\pi - x}{\\sqrt{\\epsilon}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\bigg(\\frac{x}{\\sqrt{2\\varepsilon}}\\bigg)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi\\left(e^{-2\\sin x} - \\operatorname{erfc}\\!\\Big(\\frac{\\pi - x}{\\sqrt{2\\epsilon}}\\Big)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx \\pi\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\pi\\,\\operatorname{erfc}\\!\\Big(\\frac{x}{\\sqrt{2\\varepsilon}}\\Big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim \\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi\\left[1-\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)\\right] = \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\big(\\frac{x}{\\sqrt{2\\varepsilon}}\\big)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)\\sim \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi\\,e^{-2\\sin x}\\qquad (0\\le x\\le\\pi)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\bigl(\\frac{x}{\\sqrt{2\\varepsilon}}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\pi\\left[1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)\\right]}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\pi\\left(e^{-2\\sin x}-\\operatorname{erfc}\\left(\\frac{\\pi-x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 \u03c0(e^{-2\\sin x} \u2212 erfc((\u03c0 \u2212 x)/\u221a(2\u03b5)))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\big(\\frac{x}{\\sqrt{2\\varepsilon}}\\big)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi\\,\\operatorname{erfc}\\!\\Big(\\frac{x}{\\sqrt{2\\epsilon}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\big(\\frac{x}{\\sqrt{2\\varepsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\bigl(\\frac{x}{\\sqrt{2\\varepsilon}}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{ y(x) \\approx \\pi \\operatorname{erfc}\\!\\Big(\\frac{x}{\\sqrt{2\\varepsilon}}\\Big) }$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\pi \\big(e^{-2\\sin x} - 1\\big) + \\pi \\operatorname{erf}\\!\\Big(\\frac{\\pi-x}{\\sqrt{2\\epsilon}}\\Big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\bigl(\\frac{x}{\\sqrt{2\\varepsilon}}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\,\\operatorname{erfc}\\!\\Big(\\frac{x}{\\sqrt{2\\epsilon}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\bigl(x/\\sqrt{2\\varepsilon}\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y=\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\pi\\big(e^{-2\\sin x} - 1 + \\operatorname{erf}(\\frac{\\pi - x}{\\sqrt{2\\varepsilon}})\\big)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\pi \\exp\\!\\big((\\cos x-1)/\\epsilon\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\big(\\frac{x}{\\sqrt{2\\varepsilon}}\\big)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\pi\\left[1 - \\operatorname{erf}\\!\\Bigl(\\frac{x}{\\sqrt{2\\varepsilon}}\\Bigr)\\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\sim \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\sim \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi e^{-2\\sin x}\\,\\operatorname{erf}\\!\\big(\\frac{\\pi-x}{\\sqrt{2\\epsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi e^{-2 \\sin x}\\left[1-\\exp\\left(-\\frac{\\pi-x}{\\sqrt{\\epsilon}}\\right)\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\big(\\frac{x}{\\sqrt{2\\varepsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{\\,y(x)\\approx \\pi\\,\\operatorname{erfc}\\!\\big(\\frac{x}{\\sqrt{2\\varepsilon}}\\big)\\,}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{\\,y(x)\\approx \\pi e^{-2\\sin x}\\,\\operatorname{erf}\\!\\big(\\frac{\\pi-x}{\\sqrt{2\\varepsilon}}\\big)\\,}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\pi \\operatorname{erfc}\\!\\left( \\frac{x}{\\sqrt{2\\varepsilon}} \\right) }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\, \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\!\\bigg(\\frac{x}{\\sqrt{2\\epsilon}}\\bigg)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\pi \\Bigl( e^{-2\\sin x} - e^{-(\\cos x + 1)/\\epsilon} \\Bigr) }"
+  }
+]

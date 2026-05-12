@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\,\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]+O\\!\\left(\\epsilon^{-3/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2} + \\frac{e^{-\\pi}}{1+\\pi^2}\\sqrt{1+\\pi^4}\\right] + O\\!\\left(\\epsilon^{-3/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[ \\frac{1}{2} + \\frac{e^{-\\pi}}{1+\\pi^2}\\sqrt{1+\\pi^4} \\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^2}\\sqrt{1+\\pi^4}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2} + e^{-\\pi}\\,\\frac{\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2} + \\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]+o(\\epsilon^{-1/2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[ \\frac{1}{2} \\;+\\; \\frac{e^{-\\pi}\\,\\sqrt{1+\\pi^4}}{1+\\pi^2} \\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle \\int_{0}^{5}\\frac{e^{-x}}{1+x^{2}}\\exp\\!\\Big(-\\epsilon\\,\\frac{\\sin^{2}x}{1+x^{4}}\\Big)\\,dx \\sim \\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^{2}}\\sqrt{1+\\pi^{4}}\\right] \\text{ as }\\epsilon\\to\\infty,\\ \\text{with error }O(\\epsilon^{-3/2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^{2}}\\sqrt{1+\\pi^{4}}\\right]+O(\\epsilon^{-3/2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2} + \\frac{e^{-\\pi}\\,\\sqrt{1 + \\pi^4}}{1 + \\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\,\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]+O\\!\\left(\\epsilon^{-3/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[ \\frac{1}{2} + \\frac{e^{-\\pi}}{1 + \\pi^2}\\, \\sqrt{1 + \\pi^4} \\right] + O(\\epsilon^{-3/2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2} + \\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]+O(\\epsilon^{-3/2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{\\sqrt{\\epsilon}}\\left[\\frac{\\sqrt{\\pi}}{2}+\\sqrt{\\pi}\\,\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]+O\\!\\left(\\epsilon^{-3/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\tfrac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^{2}}\\sqrt{1+\\pi^{4}}\\right]+O(\\epsilon^{-3/2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^2}\\sqrt{1+\\pi^4}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^2}\\sqrt{1+\\pi^4}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\sim\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2} + \\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]+O(\\epsilon^{-3/2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]+O\\!\\left(\\frac{1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^{2}}\\sqrt{1+\\pi^{4}}\\right]+O\\!\\left(\\frac{1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[ \\frac{1}{2} \\;+\\; \\frac{e^{-\\pi}\\,\\sqrt{1+\\pi^4}}{1+\\pi^2} \\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2} + \\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right] + O(\\epsilon^{-3/2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2} + \\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right] + O\\!\\left(\\epsilon^{-3/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,\\displaystyle I(\\epsilon)\\sim \\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\,\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]\\qquad(\\epsilon\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[ \\frac{1}{2} + \\sqrt{1+\\pi^{4}}\\,\\frac{e^{-\\pi}}{1+\\pi^{2}} \\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^{2}}\\sqrt{1+\\pi^{4}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\sqrt{1+\\pi^{4}}\\;\\frac{e^{-\\pi}}{1+\\pi^{2}}\\right]+O\\!\\left(\\frac{1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\,\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{\\sqrt{\\epsilon}}\\left[\\frac{\\sqrt{\\pi}}{2}+\\frac{e^{-\\pi}}{1+\\pi^2}\\sqrt{\\pi(1+\\pi^4)}\\right]+O(\\epsilon^{-3/2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^2}\\sqrt{1+\\pi^4}\\right]+O(\\epsilon^{-3/2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\int_{0}^{5}\\frac{e^{-x}}{1+x^{2}}\\exp\\!\\left(-\\epsilon\\,\\frac{\\sin^{2}x}{1+x^{4}}\\right)\\,dx\\;\\sim\\;\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}\\;+\\;\\frac{e^{-\\pi}}{1+\\pi^{2}}\\sqrt{1+\\pi^{4}}\\right]\\;+\\;O\\!\\left(\\epsilon^{-1}\\right)\\quad(\\epsilon\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle \\int_0^{5} \\frac{e^{-x}}{1+x^2}\\, \\exp\\!\\left[-\\epsilon\\,\\frac{\\sin^2 x}{1+x^4}\\right] dx \\;\\sim\\; \\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2} \\;+\\; \\frac{e^{-\\pi}}{1+\\pi^2}\\,\\sqrt{\\,1+\\pi^4\\,}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[ \\tfrac{1}{2} + \\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}} \\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^2}\\sqrt{1+\\pi^4}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]+O(\\epsilon^{-3/2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^{2}}\\sqrt{1+\\pi^{4}}\\right]+O\\!\\left(\\epsilon^{-3/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\int_{0}^{5} \\frac{e^{-x}}{1+x^{2}} \\exp\\!\\left(-\\epsilon \\frac{\\sin^{2}x}{1+x^{4}}\\right)\\,dx \\sim \\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]\\ (\\epsilon\\to\\infty)."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\sqrt{1+\\pi^4}\\,\\frac{e^{-\\pi}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\Big(\\tfrac{1}{2} + \\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\Big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(\\epsilon) \\sim \\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2} + \\frac{e^{-\\pi}\\,\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]+O\\!\\left(\\frac{1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^2}\\sqrt{1+\\pi^4}\\right]+o(\\epsilon^{-1/2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]+O\\!\\left(\\epsilon^{-3/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2} + \\frac{e^{-\\pi}}{1+\\pi^2}\\sqrt{1+\\pi^4}\\right] + O\\!\\left(\\frac{1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^{2}}\\sqrt{1+\\pi^{4}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]+O\\!\\left(\\frac{1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]+o(\\epsilon^{-1/2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2} + \\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{\\sqrt{\\epsilon}}\\Big[ \\frac{\\sqrt{\\pi}}{2} + \\sqrt{\\pi(1+\\pi^4)}\\,\\frac{e^{-\\pi}}{1+\\pi^2} \\Big]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]+o(\\epsilon^{-1/2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\,\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]+O\\!\\left(\\epsilon^{-3/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]+o(\\epsilon^{-1/2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]+O\\!\\left(\\frac{1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^2}\\sqrt{1+\\pi^4}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]+o(\\epsilon^{-1/2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{\\sqrt{\\epsilon}}\\left[\\frac{\\sqrt{\\pi}}{2}+\\frac{\\sqrt{\\pi(1+\\pi^4)}\\,e^{-\\pi}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\,\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}} \\left[ \\frac{1}{2} \\;+\\; \\frac{e^{-\\pi}}{1+\\pi^2}\\,\\sqrt{1+\\pi^4} \\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^{2}}\\sqrt{1+\\pi^{4}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left( \\frac{1}{2} + \\frac{e^{-\\pi}}{1+\\pi^2}\\,\\sqrt{1+\\pi^4} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{\\sqrt{\\epsilon}}\\left[\\frac{\\sqrt{\\pi}}{2}+\\frac{e^{-\\pi}}{1+\\pi^{2}}\\sqrt{\\pi(1+\\pi^{4})}\\right]+O\\!\\left(\\epsilon^{-3/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]+O\\!\\left(\\frac{1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[ \\frac{1}{2} \\;+\\; \\frac{e^{-\\pi}\\,\\sqrt{1+\\pi^4}}{1+\\pi^2} \\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^{2}}\\sqrt{1+\\pi^{4}}\\right]+o(\\epsilon^{-1/2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[ \\frac{1}{2} \\;+\\; \\frac{e^{-\\pi}\\sqrt{\\,1+\\pi^{4}\\,}}{1+\\pi^{2}} \\right] \\;+\\; O\\!\\left(\\epsilon^{-3/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\int_{0}^{5}\\frac{e^{-x}}{1+x^{2}}\\exp\\!\\left(-\\epsilon\\,\\frac{\\sin^{2}x}{1+x^{4}}\\right)\\,dx\\;\\sim\\;\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}\\;+\\;\\frac{e^{-\\pi}\\,\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]\\quad(\\epsilon\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{\\sqrt{\\epsilon}}\\Bigg[\\frac{\\sqrt{\\pi}}{2}+\\frac{e^{-\\pi}}{1+\\pi^{2}}\\sqrt{\\pi(1+\\pi^{4})}\\Bigg]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]+o(\\epsilon^{-1/2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^{2}}\\sqrt{1+\\pi^{4}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^{2}}\\sqrt{1+\\pi^{4}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^{2}}\\sqrt{1+\\pi^{4}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,\\displaystyle I(\\epsilon)\\sim \\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]\\quad\\text{as }\\epsilon\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2} \\;+\\; \\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2} + \\frac{e^{-\\pi}\\,\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right] + O\\!\\left(\\frac{1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2} + \\frac{e^{-\\pi}\\sqrt{1 + \\pi^4}}{1 + \\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]+O\\!\\left(\\epsilon^{-3/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}} \\left[ \\frac{1}{2} + \\frac{e^{-\\pi}\\, \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[ \\frac{1}{2} + \\frac{e^{-\\pi}}{1 + \\pi^2}\\, \\sqrt{1 + \\pi^4} \\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2} + \\frac{e^{-\\pi}\\,\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{2\\sqrt{\\epsilon}}+\\frac{e^{-\\pi}}{1+\\pi^2}\\sqrt{\\frac{\\pi(1+\\pi^4)}{\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\,\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[ \\frac{1}{2} + \\frac{e^{-\\pi}}{1+\\pi^{2}}\\,\\sqrt{1+\\pi^{4}} \\right] + O\\!\\left(\\frac{1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(\\epsilon) \\;=\\; \\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2} \\;+\\; \\frac{e^{-\\pi}\\,\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right] \\;+\\; o\\!\\left(\\epsilon^{-1/2}\\right)\\,, \\quad \\epsilon\\to\\infty. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2} + \\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^{2}}\\sqrt{1+\\pi^{4}}\\right]+O\\!\\left(\\epsilon^{-1}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\sim \\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\,\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]\\quad\\text{as }\\epsilon\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\int_{0}^{5}\\frac{e^{-x}}{1+x^{2}}\\exp\\!\\left[-\\epsilon\\,\\frac{\\sin^{2}x}{1+x^{4}}\\right]dx=\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\Bigg[\\frac{1}{2}+\\frac{e^{-\\pi}\\,\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\Bigg]+o\\!\\left(\\epsilon^{-1/2}\\right)\\quad(\\epsilon\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}} \\left[ \\frac{1}{2} + \\frac{e^{-\\pi}\\, \\sqrt{1+\\pi^4}}{1+\\pi^2} \\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}} \\left[ \\frac{1}{2} + \\frac{e^{-\\pi}\\,\\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]+O(\\epsilon^{-3/2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2} + \\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\,\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]+O\\!\\left(\\frac{1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\,\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]+O(\\epsilon^{-1})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^{2}}\\sqrt{1+\\pi^{4}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)+O\\!\\left(\\frac{1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2} + \\frac{e^{-\\pi}}{1+\\pi^2}\\sqrt{1+\\pi^4}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2} + \\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right] + o\\!\\left(\\epsilon^{-1/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\displaystyle \\int_{0}^{5} \\frac{e^{-x}}{1 + x^{2}} \\exp\\!\\left[ -\\,\\epsilon\\,\\frac{\\sin^{2} x}{1 + x^{4}} \\right] dx \\;=\\; \\sqrt{\\frac{\\pi}{\\epsilon}} \\left[ \\frac{1}{2} \\;+\\; \\frac{e^{-\\pi}}{1+\\pi^{2}} \\sqrt{\\,1+\\pi^{4}\\,} \\right] \\;+\\; O\\!\\left(\\frac{1}{\\epsilon}\\right), \\quad \\epsilon \\to \\infty. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "sqrt(\u03c0/\u03b5) [ 1/2 + e^{-\u03c0} sqrt(1 + \u03c0^4)/(1 + \u03c0^2) ] + O(\u03b5^{\u22121})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2} + \\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right] + O\\!\\left(\\epsilon^{-3/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^{2}}\\sqrt{1+\\pi^{4}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2} + \\frac{e^{-\\pi}\\,\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right) + o(\\epsilon^{-1/2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)+O(\\epsilon^{-1})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]+O\\!\\left(\\frac{1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2} + \\frac{e^{-\\pi}}{1+\\pi^{2}}\\,\\sqrt{1+\\pi^{4}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]+O(\\epsilon^{-1})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{\\sqrt{\\epsilon}}\\left[\\frac{\\sqrt{\\pi}}{2}+\\frac{e^{-\\pi}}{1+\\pi^2}\\sqrt{\\pi(1+\\pi^4)}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]+o(\\epsilon^{-1/2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\frac{\\sqrt{1+\\pi^4}\\,e^{-\\pi}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[ \\tfrac{1}{2} + \\frac{e^{-\\pi}\\,\\sqrt{1+\\pi^4}}{1+\\pi^2} \\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\,\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]+O\\!\\left(\\frac{1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]+O(\\epsilon^{-1})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)=\\int_0^{5}\\frac{e^{-x}}{1+x^2}\\exp\\!\\left[-\\epsilon\\frac{\\sin^2 x}{1+x^4}\\right]dx=\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]+O(\\epsilon^{-1})\\quad(\\epsilon\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2} \\;+\\; e^{-\\pi}\\,\\frac{\\sqrt{1 + \\pi^4}}{1 + \\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]+O\\!\\left(\\epsilon^{-3/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^{2}}\\sqrt{1+\\pi^{4}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^2}\\sqrt{1+\\pi^4}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(\\epsilon)=\\int_{0}^{5}\\frac{e^{-x}}{1+x^{2}}\\exp\\!\\Big(-\\epsilon\\,\\frac{\\sin^{2}x}{1+x^{4}}\\Big)\\,dx\\sim\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\,\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]+O\\!\\left(\\epsilon^{-3/2}\\right),\\ \\epsilon\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{\\sqrt{1+\\pi^{4}}\\,e^{-\\pi}}{1+\\pi^{2}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2} + \\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right] + O(\\epsilon^{-1})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\sim \\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{\\,1+\\pi^{2}\\,}\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2} + \\frac{e^{-\\pi}}{1 + \\pi^2}\\sqrt{1 + \\pi^4}\\right] + o\\!\\left(\\epsilon^{-1/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^2}\\sqrt{1+\\pi^4}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]+O(\\epsilon^{-1})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2} + \\frac{e^{-\\pi}}{1 + \\pi^{2}} \\sqrt{1 + \\pi^{4}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^2}\\sqrt{1+\\pi^4}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]+O\\!\\left(\\frac{1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}} \\left[ \\frac{1}{2} + \\frac{e^{-\\pi}}{1 + \\pi^2}\\, \\sqrt{1 + \\pi^4} \\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]+O\\!\\left(\\frac{1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^2}\\sqrt{1+\\pi^4}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2} + \\frac{\\sqrt{1+\\pi^4}}{1+\\pi^2}\\, e^{-\\pi}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^{2}}\\sqrt{1+\\pi^{4}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]+O\\!\\left(\\frac{1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^{2}}\\,\\sqrt{1+\\pi^{4}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^{2}}\\sqrt{1+\\pi^{4}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(\\epsilon) \\sim \\sqrt{\\frac{\\pi}{\\epsilon}}\\left[ \\frac{1}{2} + \\frac{e^{-\\pi}\\,\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}} \\right] \\quad (\\epsilon \\to \\infty) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\displaystyle \\int_0^{5} \\frac{e^{-x}}{1 + x^2}\\, \\exp\\!\\left[-\\epsilon\\, \\frac{\\sin^2 x}{1 + x^4}\\right] dx \\;\\sim\\; \\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}} \\left[ \\frac{1}{2} \\;+\\; \\frac{e^{-\\pi}\\, \\sqrt{\\,1+\\pi^{4}\\,}}{1+\\pi^{2}} \\right]\\quad \\text{as } \\epsilon\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]+O\\!\\left(\\frac{1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]+O(\\epsilon^{-1})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]+o(\\epsilon^{-1/2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]+O\\!\\left(\\epsilon^{-1}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(\\epsilon)=\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^{2}}\\,\\sqrt{1+\\pi^{4}}\\right]+o\\!\\left(\\epsilon^{-1/2}\\right)\\quad(\\epsilon\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(\\epsilon)\\sim \\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right)\\quad\\text{as }\\epsilon\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^2}\\sqrt{1+\\pi^4}\\right]+O(\\epsilon^{-3/2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[ \\frac{1}{2} + \\frac{e^{-\\pi}\\, \\sqrt{1+\\pi^4}}{1+\\pi^2} \\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]+O(\\epsilon^{-1})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\Big[\\frac{1}{2}+\\sqrt{1+\\pi^{4}}\\;\\frac{e^{-\\pi}}{1+\\pi^{2}}\\Big]+O\\!\\Big(\\frac{1}{\\epsilon}\\Big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2} + \\frac{e^{-\\pi}}{1 + \\pi^2}\\,\\sqrt{1 + \\pi^4}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[ \\frac{1}{2} + \\frac{e^{-\\pi}\\,\\sqrt{1+\\pi^4}}{1+\\pi^2} \\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(\\epsilon)\\;\\sim\\;\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}\\;+\\;\\frac{e^{-\\pi}\\,\\sqrt{\\,1+\\pi^{4}\\,}}{\\,1+\\pi^{2}\\,}\\right]\\quad(\\epsilon\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^2}\\sqrt{1+\\pi^4}\\right]+O\\!\\left(\\epsilon^{-3/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^2}\\sqrt{1+\\pi^4}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\Big(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\Big)+o(\\epsilon^{-1/2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^{2}}\\sqrt{1+\\pi^{4}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2} + \\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right] + O(\\epsilon^{-1})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]+O\\!\\left(\\frac{1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle \\int_0^{5} \\frac{e^{-x}}{1+x^2}\\,\\exp\\!\\Big(-\\epsilon\\,\\frac{\\sin^2 x}{1+x^4}\\Big)\\,dx \\;\\sim\\; \\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}\\;+\\;\\frac{e^{-\\pi}}{1+\\pi^2}\\,\\sqrt{1+\\pi^4}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{\\sqrt{\\epsilon}}\\left[\\frac{\\sqrt{\\pi}}{2}+\\frac{e^{-\\pi}}{1+\\pi^2}\\sqrt{\\pi(1+\\pi^4)}\\right]+o(\\epsilon^{-1/2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^{2}}\\sqrt{1+\\pi^{4}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(\\epsilon)\\sim \\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^{2}}\\sqrt{1+\\pi^{4}}\\right]\\qquad(\\epsilon\\to\\infty) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(\\epsilon)\\;\\sim\\;\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}\\;+\\;\\frac{e^{-\\pi}\\,\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]\\quad\\text{as }\\epsilon\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2} + \\frac{e^{-\\pi}}{1+\\pi^2}\\sqrt{1+\\pi^4}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^2}\\sqrt{1+\\pi^4}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\epsilon^{-1/2}\\left[\\frac{\\sqrt{\\pi}}{2}+\\frac{e^{-\\pi}}{1+\\pi^2}\\sqrt{\\pi(1+\\pi^4)}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{\\sqrt{\\epsilon}}\\left[\\frac{\\sqrt{\\pi}}{2}+\\frac{e^{-\\pi}}{1+\\pi^2}\\sqrt{\\pi(1+\\pi^4)}\\right]+O(\\epsilon^{-1})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}} \\left[ \\frac{1}{2} + \\frac{e^{-\\pi}\\,\\sqrt{1+\\pi^4}}{1+\\pi^2} \\right] + O\\!\\left(\\epsilon^{-3/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2} + \\frac{e^{-\\pi}\\,\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\varepsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^2}\\sqrt{1+\\pi^4}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\displaystyle \\int_0^{5} \\frac{e^{-x}}{1 + x^2}\\, \\exp\\!\\left(-\\epsilon \\frac{\\sin^2 x}{1 + x^4}\\right)\\, dx \\sim \\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2} + \\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]\\quad (\\epsilon\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\tfrac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^{2}}\\sqrt{1+\\pi^{4}}\\right]+O\\!\\left(\\epsilon^{-3/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^{2}}\\sqrt{1+\\pi^{4}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\int_{0}^{5}\\frac{e^{-x}}{1+x^{2}}\\exp\\!\\left[-\\epsilon\\,\\frac{\\sin^{2}x}{1+x^{4}}\\right]dx\\;\\sim\\;\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^{2}}\\sqrt{1+\\pi^{4}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2} + \\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right] + O\\!\\left(\\frac{1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^{2}}\\sqrt{1+\\pi^{4}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]+O\\!\\left(\\frac{1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2} + \\frac{e^{-\\pi}\\,\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]+O(\\epsilon^{-1})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[ \\frac{1}{2} + \\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}} \\right] + O\\!\\left(\\frac{1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\,\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]+O\\!\\left(\\frac{1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\Big(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\Big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\tfrac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]+O(\\epsilon^{-1})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2} + \\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right] + O(\\epsilon^{-1})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]+O(\\epsilon^{-1})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle \\int_{0}^{5}\\frac{e^{-x}}{1+x^{2}}\\exp\\!\\Big(-\\epsilon\\,\\frac{\\sin^{2}x}{1+x^{4}}\\Big)\\,dx \\;=\\; \\frac{1}{\\sqrt{\\epsilon}}\\left[\\frac{\\sqrt{\\pi}}{2}\\;+\\;\\frac{e^{-\\pi}}{1+\\pi^{2}}\\sqrt{\\pi\\,(1+\\pi^{4})}\\right]\\;+\\;O\\!\\left(\\frac{1}{\\epsilon}\\right)\\,,\\quad \\epsilon\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^{2}}\\sqrt{1+\\pi^{4}}\\right]"
+  }
+]

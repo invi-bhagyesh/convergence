@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t)\\;\\sim\\;\\alpha^{-1/4}\\,t^{-1/2}\\,\\psi\\!\\Big(\\frac{x}{\\sqrt{D\\,t}}\\Big)\\qquad(t\\to\\infty), }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x,t)\\sim t^{-1/2}F(x/\\sqrt{t}) (self-similar decay exponent \\(-1/2\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim t^{-1/4}\\,\\Phi\\!\\left(\\frac{x}{\\sqrt{t}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x,t)\\sim (t-T)^{-1/2}\\,\\Phi\\!\\left(\\frac{x-x_0}{\\sqrt{t-T}}\\right),\\; D\\Phi''(\\xi)+\\frac12\\xi\\,\\Phi'(\\xi)+\\frac12\\Phi(\\xi)-\\alpha\\,\\Phi^5(\\xi)=0}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim \\left(\\frac{D}{\\alpha}\\right)^{1/4}\\,t^{-1/2}\\,\\Phi\\!\\Bigl(\\frac{x}{\\sqrt{Dt}}\\Bigr)\\quad\\text{as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{ y(x,t) \\sim t^{-1/2}\\,\\Phi\\!\\bigl(\\frac{x}{\\sqrt{D\\,t}}\\bigr),\\;-\\frac12\\Phi(\\xi)-\\frac12\\xi\\,\\Phi'(\\xi)=\\Phi''(\\xi)-\\alpha\\,\\Phi(\\xi)^5,\\;\\xi=\\frac{x}{\\sqrt{D\\,t}} }$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim t^{-1/4}\\,F\\!\\Big(\\frac{x}{\\sqrt{D t}}\\Big),\\qquad D\\,F''(\\xi) + \\frac12\\xi\\,F'(\\xi) + \\frac14\\,F(\\xi) - \\alpha\\,F^5(\\xi)=0 }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim (4\\alpha t)^{-1/4}\\,F\\!\\big(\\frac{x}{\\sqrt{Dt}}\\big)\\ \\text{(equivalently }y(x,t)=t^{-1/4}F(\\frac{x}{\\sqrt{Dt}})\\text{)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim (\u03b1 t)^{-1/4}\\,\\Phi\\!\\Bigl(\\frac{x}{\\sqrt{D t}}\\Bigr)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim (\\alpha t)^{-1/4}\\,\\Phi\\!\\bigl(x/\\sqrt{D t}\\bigr),\\qquad D\\Phi''+\\frac12\\xi\\Phi'+\\frac14\\Phi-\\alpha\\Phi^{5}=0,\\ \\Phi(\\xi)\\to0\\ \\text{as }|\\xi|\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim(4\\alpha t)^{-1/4}\\,\\psi\\!\\big(x/\\sqrt{D t}\\big)\\text{ with }\\psi''+\\frac{\\xi}{2}\\psi'+\\frac{1}{4}\\psi-\\psi^5=0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x,t)\\sim(4\\alpha t)^{-1/4}\\text{ as }t\\to\\infty}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim [\\alpha\\,|t - T|]^{-1/4}\\,\\Phi\\!\\left(\\frac{x}{\\sqrt{D\\,|t - T|}}\\right)\\text{ as }t\\to T }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim t^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim t^{-\\frac{1}{4}}\\,\\Psi\\!\\Bigl(\\frac{x}{\\sqrt{t}}\\Bigr)\\ \\text{with}\\ D\\Psi''+\\alpha\\Psi^5-\\frac12\\,\\xi\\Psi'-\\frac14\\,\\Psi=0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim (t-t_c)^{-1/4}\\,\\Phi\\!\\Big(\\frac{x-x_c}{\\sqrt{D\\,(t-t_c)}}\\Big),\\qquad t\\to t_c^{\\pm},}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x,t)\\approx (T-t)^{-1/4}\\,f\\!\\big((x-x_0)/\\sqrt{D(T-t)}\\big)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim[\\alpha(t-T)]^{-1/4}\\,\\Phi\\!\\big(x/\\sqrt{D(t-T)}\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x,t)\\sim t^{-1/4}\\Phi(x\\,t^{-1/2}),\\ D\\Phi''+\\tfrac12\\xi\\Phi'+\\tfrac14\\Phi-\\alpha\\Phi^5=0,\\ \\text{uniform }y(t)\\sim(4\\alpha t)^{-1/4}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x,t)\\sim(\\alpha (T-t))^{-1/4}\\,\\Phi\\!\\bigl(x/\\sqrt{D (T-t)}\\bigr)\\text{ as }t\\to T^{-}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim \\frac{C}{\\sqrt{t}}\\exp\\!\\left(-\\frac{x^2}{4Dt}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t)\\sim t^{-1/4}\\,F\\!\\bigl(x\\,t^{-1/2}\\bigr),\\qquad D\\,F''+\\tfrac12\\xi F'+\\tfrac14F-\\alpha F^{5}=0,\\ \\text{and}\\ y(x,t)\\sim (4\\alpha\\,t)^{-1/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim t^{-1/2}\\,\\Phi\\!\\Big(\\frac{x}{\\sqrt{D t}}\\Big),\\qquad D\\Phi''+\\frac{\\xi}{2}\\Phi'+\\frac12\\Phi-\\alpha\\Phi^{5}=0. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim t^{-1/4}F(x/\\sqrt{t}),\\ \\text{with }DF''+\\frac12\\xi F'+\\frac14F-\\alpha F^5=0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim \\alpha^{-1/4}\\,t^{-1/2}\\,\\Phi\\!\\left(\\frac{x}{\\sqrt{D\\,t}}\\right)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x,t)\\sim\\left(\\frac{D}{\\alpha}\\right)^{1/4}t^{-1/2}\\,\\Phi\\!\\left(\\frac{x}{\\sqrt{D\\,t}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim (t-T)^{-1/4}\\,\\Phi\\!\\Big(\\frac{x}{(t-T)^{1/2}}\\Big),\\qquad D\\,\\Phi''(\\xi)+\\frac{\\xi}{2}\\,\\Phi'(\\xi)+\\alpha\\,\\Phi(\\xi)^{5}+\\frac{1}{4}\\,\\Phi(\\xi)=0,\\ \\ \\xi=\\frac{x}{(t-T)^{1/2}}.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim (t-t_{\\rm b})^{-1/4}\\,\\Phi\\!\\left(\\frac{x-x_{\\rm b}}{\\sqrt{t-t_{\\rm b}}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim t^{-1/2}\\,\\Phi\\!\\left(\\frac{x}{\\sqrt{D\\,t}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim t^{-1/2}\\Phi\\!\\bigl(x/\\sqrt{t}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim(t-T)^{-1/4}\\,\\Phi\\!\\big(x/\\sqrt{D(t-T)}\\big)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}F\\!\\left(\\frac{x}{\\sqrt{T-t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(t) \\sim (4\\alpha (T-t))^{-1/4} \\text{ as } t\\nearrow T.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (t-T)^{-1/4}\\,\\Phi\\!\\bigl(x/(t-T)^{1/2}\\bigr)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim t^{-1/2}\\,F\\!\\left(\\frac{x}{\\sqrt{t}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim \\alpha^{-1/4}(T-t)^{-1/4}\\,\\Phi\\!\\bigl(x/\\sqrt{D(T-t)}\\bigr)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim t^{-1/4}\\,\\Phi\\!\\Bigl(\\frac{x}{\\sqrt{D\\,t}}\\Bigr)\\ \\text{where}\\ D\\Phi''(\\xi)+\\frac12\\xi\\,\\Phi'(\\xi)+\\frac14\\Phi(\\xi)-\\alpha\\Phi^{5}(\\xi)=0.}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim t^{-1/4}\\,\\Phi\\!\\big(x/\\sqrt{t}\\big)\\ \\text{(or }(t-T)^{-1/4}\\Phi((x-x_0)/\\sqrt{t-T})\\text{)} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim (t-T)^{-1/4}\\,\\Phi\\!\\Big(\\frac{x-x_0}{\\sqrt{t-T}}\\Big),\\qquad D\\Phi''+\\frac{\\xi}{2}\\Phi'+\\frac14\\Phi-\\alpha\\Phi^{5}=0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim t^{-1/4}\\,\\phi\\!\\left(x/\\sqrt{Dt}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim (|t-T|)^{-1/4}\\,\\phi\\!\\big(\\frac{x}{\\sqrt{D\\,|t-T|}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim \\Bigl(\\frac{3D}{4\\alpha}\\Bigr)^{\\!1/4} t^{-1/4} \\Bigl(\\frac{|x|}{\\sqrt{Dt}}\\Bigr)^{-1/2} \\qquad (t\\to\\infty,\\;|x|\\gg\\sqrt{Dt}). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim \\bigl(\\alpha (t - T)\\bigr)^{-1/4} \\, \\Phi\\!\\Bigl(\\frac{x}{\\sqrt{D(t - T)}}\\Bigr), \\qquad t\\to T^{+}, }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim (4\\alpha t)^{-1/4}\\quad\\text{as }t\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim \\big[\\alpha\\,(t-T)\\big]^{-1/2}\\,\\Phi\\!\\Big(\\frac{x}{\\sqrt{D\\,(t-T)}}\\Big)\\qquad (t\\to T^{+}) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim (D\\,t)^{-1/4}\\,F\\!\\Big(\\frac{x}{\\sqrt{D\\,t}}\\Big),\\qquad F''(\\xi)-F(\\xi)^5+\\frac14\\,F(\\xi)+\\frac12\\,\\xi\\,F'(\\xi)=0,\\ \\ \\xi=\\frac{x}{\\sqrt{D\\,t}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim \\left(\\frac{D}{\\alpha}\\right)^{1/4} (T - t)^{-1/4}\\,\\psi\\!\\left(\\frac{x}{\\sqrt{D\\,(T - t)}}\\right) \\text{ as }t\\to T^{-}, \\ \\text{and } y(x,t)\\equiv\\infty\\ \\text{for }t>T.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y\\sim \\big(4\\alpha (T-t)\\big)^{-1/4}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\,\\Phi\\!\\big(x/\\sqrt{D(T-t)}\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim t^{-1/2}\\,\\Phi\\!\\bigl(x/\\sqrt{D\\,t}\\bigr)\\text{ as }t\\to\\infty,\\ \\Phi'' + (\\xi/2)\\Phi' + (1/2)\\Phi - (\\alpha/D)\\Phi^5 = 0,\\ \\Phi(\\xi)\\to0\\text{ as }|\\xi|\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim\\Big(\\frac{3D}{4\\alpha}\\Big)^{1/4}|x|^{-1/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x,t) \\sim [\\alpha (t - T)]^{-1/4}\\,\\Phi\\!\\Big(\\frac{x - x_0}{\\sqrt{D (t - T)}}\\Big)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim(\\alpha t)^{-1/4}\\,\\Psi\\!\\Big(\\frac{x}{\\sqrt{D\\,t}}\\Big)\\quad(t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim(\\alpha t)^{-1/4}\\,\\Phi\\!\\bigl(x/\\sqrt{D t}\\bigr),\\ \\ D\\Phi''(\\xi)+\\tfrac12\\,\\xi\\,\\Phi'(\\xi)+\\tfrac14\\,\\Phi(\\xi)-\\alpha\\,\\Phi(\\xi)^5=0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(a=-\\tfrac{1}{2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim(\\alpha t)^{-1/4}\\,\\Phi\\!\\left(\\frac{x}{\\sqrt{D t}}\\right)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim \\alpha^{-1/4}\\,t^{-1/2}\\,\\Phi\\!\\left(\\frac{x}{\\sqrt{D\\,t}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x,t)\\sim t^{-1/2}\\,\\Psi\\!\\bigl(x/\\sqrt{Dt}\\bigr)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim (T-t)^{-1/4}f\\!\\Bigl(\\frac{x}{\\sqrt{T-t}}\\Bigr),\\quad D f''-\\frac12 \\xi f'+\\alpha f^5+\\frac14 f=0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim |t-T|^{-1/4}\\,\\Phi\\!\\left(\\frac{x}{\\sqrt{D\\,|t-T|}}\\right),\\ \\Phi''+\\frac12\\,\\xi\\,\\Phi'+\\frac14\\,\\Phi+\\frac{\\alpha}{D}\\,\\Phi^5=0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim (t - T)^{-1/4}\\,\\Phi\\!\\Big(\\frac{x-x_0}{\\sqrt{D\\,(t - T)}}\\Big),\\qquad t\\downarrow T,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim(2\\alpha)^{-1/4}\\,t^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim[\\alpha (t-T)]^{-1/4}\\,\\Phi\\!\\Big(\\frac{x-x_{0}}{\\sqrt{D (t-T)}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim t^{-1/2}\\,\\Phi\\!\\big(\\frac{x}{\\sqrt{D\\,t}}\\big),\\ \\ D\\,\\Phi''(\\xi)+\\alpha\\,\\Phi(\\xi)^5+\\frac12\\big(\\xi\\,\\Phi'(\\xi)+\\Phi(\\xi)\\big)=0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim t^{-1/2}\\,\\Phi\\!\\bigl(x/\\sqrt{D\\,t}\\bigr),\\ \\ D\\,\\Phi''(\\xi)+\\tfrac12\\,\\xi\\,\\Phi'(\\xi)+\\tfrac12\\,\\Phi(\\xi)-\\alpha\\,\\Phi^{5}(\\xi)=0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim(\\alpha\\,t)^{-1/4}\\,\\Phi\\!\\bigl(x/\\sqrt{D\\,t}\\bigr)\\) with \\(D\\,\\Phi''+\\tfrac12\\xi\\Phi'+\\tfrac14\\Phi-\\alpha\\Phi^5=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim (t - T)^{-1/4}\\,\\Phi\\!\\Bigl(\\frac{x}{\\sqrt{t - T}}\\Bigr)\\quad\\text{as }t\\to T^{+}, }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{\\,y(x,t)\\sim (t-t_0)^{-1/2}\\,\\Phi\\!\\left(\\frac{x}{\\sqrt{t-t_0}}\\right)\\,}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x,t)\\sim t^{-1/4}\\,\\Phi\\!\\bigl(x/\\sqrt{D t}\\bigr),\\ \\Phi''+\\frac{\\xi}{2}\\Phi'+\\frac14\\Phi-\\alpha\\Phi^5=0,\\ \\Phi(\\xi)\\sim\\bigl(\\frac{3D}{4\\alpha}\\bigr)^{1/4}\\xi^{-1/2}\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim t^{-1/2}\\,\\Phi(x/\\sqrt{t}) \\text{ (or } t^{-1/4}\\,\\Phi(x/\\sqrt{t})\\text{) } }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim (T - t)^{-1/4}\\,\\Phi\\!\\Big(\\frac{x}{\\sqrt{D\\,(T - t)}}\\Big),\\qquad D\\Phi''(\\xi) + \\alpha\\Phi^5(\\xi) - \\frac12\\,\\xi\\,\\Phi'(\\xi) - \\frac14\\,\\Phi(\\xi)=0, \\quad \\Phi(\\xi)\\to0\\ \\text{as}\\ |\\xi|\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim (\\alpha t)^{-1/4}\\,\\Phi\\!\\Big(\\frac{x}{\\sqrt{D t}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim (\\alpha t)^{-1/4}F\\!\\Bigl(\\frac{x}{\\sqrt{D t}}\\Bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x,t)\\sim t^{-1/2}F\\!\\left(\\frac{x}{\\sqrt{Dt}}\\right)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim \\left(\\frac{D}{\\alpha}\\right)^{1/4} (t-T)^{-1/4}\\,\\Phi\\!\\Big(\\frac{x-x_0}{\\sqrt{D(t-T)}}\\Big),\\quad\\Phi''+\\frac{\\eta}{2}\\Phi'+\\frac{1}{4}\\Phi-\\alpha\\Phi^5=0,\\ \\Phi>0. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim \\left(\\frac{D}{\\alpha}\\right)^{1/4}(T-t)^{-1/4}\\,\\Phi\\!\\left(\\left(\\frac{\\alpha}{D}\\right)^{1/4}\\frac{x}{(T-t)^{1/2}}\\right),\\ t\\to T^{-}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim t^{-1/2}\\phi(x/\\sqrt t)\\), in particular \\(y\\sim (C/\\sqrt t)\\exp(-x^{2}/(4Dt))\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim |t-t_c|^{-1/4} f\\!\\big(x/|t-t_c|^{1/2}\\big)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim[\\alpha(t_c-t)]^{-1/4}\\,\\Phi\\!\\left(\\dfrac{x}{\\sqrt{D(t_c-t)}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\approx (t-T)^{-1/2}\\,F\\!\\Big(\\frac{x}{\\sqrt{D(t-T)}}\\Big),\\qquad D F''(\\xi)+\\frac{\\xi}{2}F'(\\xi)+\\frac12\\,F(\\xi)-\\alpha\\,F(\\xi)^5=0,\\ \\ \\xi=\\frac{x}{\\sqrt{D(t-T)}}.}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim t^{-\\frac12}\\,\\phi\\!\\Bigl(\\frac{x}{\\sqrt{t}}\\Bigr)\\ (t\\to\\infty),\\ \\text{with } D\\phi'' + \\tfrac12\\xi\\phi' + \\tfrac12\\phi + \\alpha\\phi^{5}=0. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim t^{-1/2}\\Phi(x\\,t^{-1/2})\\) (with profile ODE \\(D\\Phi''+\\alpha\\Phi^5-\\tfrac12\\xi\\Phi'-\\tfrac12\\Phi=0\\), and tail \\(y\\sim C\\,t^{-1/4}|x|^{-1/2}e^{-x^2/(4Dt)}\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x,t)\\sim\\left(2\\alpha\\right)^{-1/4}\\,t^{-1/2}\\,\\Phi\\!\\left(\\frac{x}{\\sqrt{D\\,t}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim (t_* - t)^{-1/4}\\,\\Phi\\!\\left(\\frac{x}{\\sqrt{D(t_* - t)}}\\right)\\ \\text{(and for }t>t_* \\text{ with } t-t_*)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim \\Bigl(\\frac{3D}{4\\alpha t}\\Bigr)^{1/4} |x-x_0(t)|^{-1/2}\\qquad (t\\gg T).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim \\frac{(2\\alpha)^{-1/4}}{\\sqrt{t}}\\;\\Phi\\!\\Big(\\frac{x}{\\sqrt{4Dt}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x,t) \\sim t^{-1/2}\\,\\Phi\\!\\bigl(x\\,t^{-1/2}\\bigr)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (t-T)^{-1/4}\\,\\Phi\\!\\left(\\frac{x-x_0}{\\sqrt{t-T}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim t^{-1/2}\\,\\Phi\\!\\Big(\\frac{x}{\\sqrt{D t}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{\\,y(x,t)\\sim \\alpha^{-1/4}(T-t)^{-1/4}\\,\\Phi\\!\\Big(\\frac{x}{\\sqrt{D(T-t)}}\\Big)\\ (t\\to T^-)\\,}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim t^{-1/4}\\,\\Phi\\!\\left(x/\\sqrt{Dt}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}f\\!\\left(\\frac{x}{(T-t)^{1/2}}\\right)\\), in particular \\(y(0,t)\\sim C(T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim (t-T)^{-1/4}\\,\\Phi\\!\\big(\\frac{x}{\\sqrt{D(t-T)}}\\big),\\quad D\\Phi''(\\xi)+\\frac12\\xi\\Phi'(\\xi)+\\frac14\\Phi(\\xi)\\mp\\alpha\\Phi^5(\\xi)=0}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim (t - T)^{-1/2}\\,\\Phi\\!\\Big(\\frac{x}{\\sqrt{t - T}}\\Big) \\text{ (equivalently } y(x,t)\\sim t^{-1/2}\\Phi(x/\\sqrt t)\\text{)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim(\\alpha (T-t))^{-1/4}\\Phi\\!\\left(\\frac{x}{\\sqrt{D(T-t)}}\\right),\\ \\text{and}\\ \\lim_{t\\to T^-}y(x,t)=\\left(\\frac{3D}{4\\alpha}\\right)^{1/4}|x|^{-1/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (t-T_*)^{-1/4}\\,\\phi\\!\\big(x\\,(t-T_*)^{-1/2}\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim[\\alpha(t-T)]^{-1/4}\\,\\Phi\\!\\big(x/\\sqrt{D(t-T)}\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\,\\phi\\!\\bigl(x/\\sqrt{D(T-t)}\\bigr)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim t^{-1/4}\\,F\\!\\bigl(x/\\sqrt{t}\\bigr),\\ \\text{where }F\\text{ satisfies }F''+\\tfrac12\\xi F'+\\tfrac14F-F^5=0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x,t) \\sim (t - t_0)^{-1/4}\\,F\\!\\Bigl(\\frac{x}{\\sqrt{t - t_0}}\\Bigr)\\quad\\text{with}\\quad D\\,F''(\\xi) + \\frac12\\,\\xi\\,F'(\\xi) + \\frac14\\,F(\\xi) \\pm \\alpha\\,F^5(\\xi) = 0.}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\max_{x} y(x,t) \\sim C_{\\alpha,D}\\,t^{-1/2},\\quad C_{\\alpha,D} = \\bigl(\\tfrac{3D}{2\\alpha}\\bigr)^{1/4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x,t)\\sim (T-t)^{-1/4}\\,\\Phi\\!\\Bigl(\\frac{x-x_0}{\\sqrt{D\\,(T-t)}}\\Bigr),\\ \\Phi(\\xi)\\sim C|\\xi|^{-1/2}\\ \\text{so }y(x,t)\\sim (D/\\alpha)^{1/4}C|x-x_0|^{-1/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\,\\Phi\\!\\bigl(x/\\sqrt{D(T-t)}\\bigr)\\) (and/or \\(y(x,t)\\sim (t-T)^{-1/2}\\,\\Psi\\!\\bigl(x/\\sqrt{D(t-T)}\\bigr)\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim \\alpha^{-1/4}t^{-1/4}\\Phi\\!\\bigl(x/\\sqrt{Dt}\\bigr)\\) (in particular \\(y\\sim \\text{const}\\cdot x^{-1/2}\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim (t_c-t)^{-1/4}\\Phi\\!\\bigl(x/\\sqrt{t_c-t}\\bigr)\\text{ (and similarly for }t>t_c\\text{)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim (t-T)^{-1/2}\\,\\Phi\\!\\Bigl(\\frac{x}{(t-T)^{1/2}}\\Bigr)\\qquad (t\\to T^{+}) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim (T-t)^{-1/4}\\,\\Phi\\!\\big(\\frac{x-x_0}{\\sqrt{T-t}}\\big),\\ t\\to T^{-},\\ \\Phi\\ \\text{solves }D\\Phi''+\\alpha T\\Phi^5+\\frac14\\Phi+\\frac12\\xi\\Phi'=0,\\ \\Phi\\to0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim \\alpha^{-1/4}\\,t^{-1/2}\\,\\Phi\\!\\Bigl(\\frac{x}{\\sqrt{D\\,t}}\\Bigr)\\text{ as }t\\to\\infty }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned} y(x,t) \\sim [\\alpha(T-t)]^{-1/4}\\Phi\\!\\left(\\frac{x}{\\sqrt{D(T-t)}}\\right)\\ \\text{(and similarly for }t>T\\text{)} \\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim t^{-1/4}\\,\\Phi\\!\\left(\\frac{x}{\\sqrt{t}}\\right),\\quad D\\,\\Phi''(\\xi) + \\frac{1}{2}\\,\\xi\\,\\Phi'(\\xi) + \\frac{1}{4}\\,\\Phi(\\xi) - \\alpha\\,\\Phi^{5}(\\xi) = 0 }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim (t-T)^{-1/4}\\,\\Phi\\!\\bigl((x-x_0)/\\sqrt{t-T}\\bigr)\\text{ as }t\\to T^{+}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim \\alpha^{-1/4} t^{-1/2}\\Phi\\!\\bigl(x/\\sqrt{Dt}\\bigr)\\) with \\(\\Phi''(\\xi)+(\\xi/2)\\Phi'(\\xi)+(1/2)\\Phi(\\xi)-\\Phi(\\xi)^5=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim t^{-1/2}\\,F\\!\\big(x/\\sqrt{D t}\\big)\\ \\text{as } t\\to\\infty }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (t_c-t)^{-1/2}\\,\\Phi\\!\\left(\\frac{x}{\\sqrt{D\\,(t_c-t)}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim t^{-1/2}\\,F\\!\\Big(\\frac{x}{\\sqrt{t}}\\Big)\\ (t\\to\\infty),\\ \\ D\\,F''(\\eta)+\\frac{\\eta}{2}\\,F'(\\eta)+\\frac12\\,F(\\eta)-\\alpha\\,F(\\eta)^5=0,\\ \\ \\eta=\\frac{x}{\\sqrt{t}}.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim \\alpha^{-1/4}\\,t^{-1/2}\\,\\Phi\\!\\Big(\\frac{x}{\\sqrt{D\\,t}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x,t)\\sim (t-T)^{-1/4}\\Phi\\!\\left(\\frac{x}{\\sqrt{D(t-T)}}\\right),\\ \\ D\\Phi''+\\frac{\\xi}{2}\\Phi'+\\frac14\\Phi-\\alpha\\Phi^5=0\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim t^{-1/2}F\\!\\left(\\frac{x}{\\sqrt{D\\,t}}\\right),\\ \\ D\\,F''(\\xi)+\\frac{\\xi}{2}F'(\\xi)+\\frac12F(\\xi)-\\alpha F^{5}(\\xi)=0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim \\bigl(\\tfrac{D}{\\alpha}\\bigr)^{1/4}(t-t_{0})^{-1/4}\\,\\Phi\\!\\bigl(x/\\sqrt{D(t-t_{0})}\\bigr)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim(4\\alpha)^{-1/4}\\,t^{-1/4}\\,\\Psi\\!\\big(x/\\sqrt{Dt}\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned} &y(x,t)\\sim (t_{\\rm b}-t)^{-1/4}\\,\\Phi\\!\\Bigl(\\frac{x}{(t_{\\rm b}-t)^{1/2}}\\Bigr),\\qquad t\\to t_{\\rm b}^{-},\\\\ &\\text{where }\\Phi(\\xi)\\text{ satisfies } D\\,\\Phi''(\\xi)-\\xi\\,\\Phi'(\\xi)-\\frac14\\,\\Phi(\\xi)-\\alpha\\,\\Phi^{5}(\\xi)=0. \\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim [\\alpha (t-T)]^{-1/4}\\,\\Phi\\!\\left(\\frac{x-x_0}{\\sqrt{D\\,(t-T)}}\\right),\\qquad t\\to T^{+}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim (T - t)^{-1/4}\\,\\Phi\\!\\Bigl(\\frac{x}{\\sqrt{T - t}}\\Bigr) \\ (t \\nearrow T)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim \\left(\\frac{D}{\\alpha}\\right)^{1/4} t^{-1/2}\\,\\Phi\\!\\Big(\\frac{x}{\\sqrt{D t}}\\Big)\\ \\text{with}\\ D\\Phi''+\\frac12\\xi\\Phi'+\\frac12\\Phi+\\alpha\\Phi^5=0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim t^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (t-T)^{-1/4}\\,\\Phi\\!\\bigl(x/\\sqrt{t-T}\\bigr)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t)\\sim(t-T)^{-1/2}\\,\\Phi\\!\\big(\\frac{x}{(t-T)^{1/2}}\\big)\\ (t\\to T^{+})\\ \\text{(or }y(x,t)\\sim t^{-1/2}\\Phi(x/\\sqrt{t})\\text{)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim (\\alpha\\,t)^{-1/4}\\,\\Phi\\!\\Big(\\frac{x}{\\sqrt{D\\,t}}\\Big)\\qquad (t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{\\,y(x,t)\\sim(\\alpha t)^{-1/4}\\,\\Phi\\!\\bigl(x/\\sqrt{Dt}\\bigr)\\,}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim \\frac{C}{\\sqrt{t}}\\exp\\!\\Big(-\\frac{x^2}{4Dt}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim(\\alpha t)^{-1/4}\\,\\Phi\\!\\big(x/\\sqrt{Dt}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim\\Bigl(\\frac{D}{\\alpha}\\Bigr)^{1/4}(t-T)^{-1/2}\\,\\Phi\\!\\Bigl(\\frac{x}{\\sqrt{D\\,(t-T)}}\\Bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{\\,y(x,t)\\sim\\left(\\frac{3D}{4\\alpha t}\\right)^{1/4}x^{-1/2}\\,}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim \\alpha^{-1/4}(t-T)^{-1/4}\\,\\Phi\\!\\Bigl(\\frac{x}{\\sqrt{D(t-T)}}\\Bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim (T - t)^{-1/4}\\,\\Phi\\!\\left(\\frac{x-x_0}{\\sqrt{T - t}}\\right)\\ \\text{as }t\\to T^{-},\\ \\Phi\\text{ solves }D\\Phi''-\\frac12\\xi\\Phi'-\\frac14\\Phi+\\alpha\\Phi^5=0,\\ \\text{so }y_{\\max}(t)\\sim C(T-t)^{-1/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim (T - t)^{-1/4}\\, \\Phi\\!\\Bigl(\\frac{x - x_0}{\\sqrt{D\\,(T - t)}}\\Bigr), \\qquad \\text{as } t \\nearrow T, }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim t^{-1/2}F\\!\\big(x/\\sqrt{t}\\big)\\text{ with }DF''+\\frac{\\xi}{2}F'+\\frac12F-\\alpha F^5=0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim \\frac{1}{\\sqrt{t}}\\,\\Psi\\!\\left(\\frac{x}{\\sqrt{D\\,t}}\\right),\\ t\\to\\infty,\\ \\Psi''+\\frac{\\xi}{2}\\Psi'+\\frac{1}{2}\\Psi-\\alpha\\Psi^5=0,\\ \\Psi\\to0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim t^{-1/2}\\,\\Phi\\!\\Big(\\frac{x}{\\sqrt{D\\,t}}\\Big)\\quad\\text{as }t\\to\\infty,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim \\frac{C}{\\sqrt{t}}\\exp\\!\\Big(-\\frac{x^{2}}{4Dt}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\;y(x,t)\\sim\\tau^{-1/4}\\Psi\\!\\big(x/\\sqrt{D\\tau}\\big),\\ \\Psi''+\\frac{\\xi}{2}\\Psi'+\\alpha\\Psi^{5}+\\frac14\\Psi=0,\\ \\Psi\\to0\\text{ as }|\\xi|\\to\\infty\\;}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim t^{-1/2}\\,\\Phi\\!\\Bigl(\\frac{x}{\\sqrt{D\\,t}}\\Bigr),\\qquad D\\Phi''(\\xi)+\\frac12\\xi\\Phi'(\\xi)+\\frac12\\Phi(\\xi)-\\alpha\\Phi^{5}(\\xi)=0,\\ \\ \\xi=\\frac{x}{\\sqrt{D\\,t}}. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim t^{-1/2}\\,\\Phi\\!\\bigl(x/t^{1/2}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim (T-t)^{-1/4}\\,\\Phi\\!\\left(\\frac{x-x_0}{\\sqrt{T-t}}\\right)\\ \\text{as }t\\to T^{-}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x,t) \\sim (t-t_{\\rm b})^{-1/4}\\,F\\!\\Bigl(\\frac{x}{\\sqrt{D\\,(t-t_{\\rm b})}}\\Bigr)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim\\left(\\frac{3D}{4\\alpha}\\right)^{1/4}|x|^{-1/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim \\alpha^{-1/4} (t - T)^{-1/4}\\,\\Phi\\!\\Big(\\frac{x}{\\sqrt{D\\,(t - T)}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim t^{-1/4}\\,\\Phi\\!\\left(\\frac{x}{\\sqrt{D\\,t}}\\right)\\text{ (and/or }y(x,t)\\sim(\\alpha t)^{-1/4}\\text{)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x,t) \\sim (\\alpha t)^{-1/4} \\Phi\\!\\big(\\frac{x}{\\sqrt{D t}}\\big)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim (t_b - t)^{-1/4}\\,\\Phi\\!\\bigl(x\\,(t_b-t)^{-1/2}\\bigr)\\quad (t\\nearrow t_b) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim \\frac{M}{\\sqrt{4\\pi D t}}\\exp\\!\\Big(-\\frac{x^{2}}{4Dt}\\Big),\\qquad t\\to\\infty }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim \\left(\\frac{D}{\\alpha}\\right)^{1/4} (T - t)^{-1/4} \\, \\Phi\\!\\left( \\left(\\frac{\\alpha}{D}\\right)^{1/2} \\frac{x}{(T - t)^{1/2}} \\right), \\qquad t \\to T^{-},}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim\\bigl(4\\alpha(t-T)\\bigr)^{-1/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim [\\alpha\\,(t-T)]^{-1/4}\\,\\Phi\\!\\bigl(x/\\sqrt{D\\,(t-T)}\\bigr),\\ \\ D\\,\\Phi''(\\xi)+\\frac{\\xi}{2}\\,\\Phi'(\\xi)+\\frac{1}{4}\\,\\Phi(\\xi)-\\alpha\\,\\Phi^5(\\xi)=0. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x,t)\\sim t^{-1/4}\\,\\Phi(x\\,t^{-1/2})\\text{ as }t\\to\\infty,\\ \\ D\\Phi''+\\tfrac12\\xi\\Phi'+\\tfrac14\\Phi-\\alpha\\Phi^{5}=0\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim t^{-1/4}F\\!\\left(\\frac{x}{\\sqrt{Dt}}\\right)\\text{ (in particular }y(t)\\sim(4\\alpha t)^{-1/4}\\text{)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim \\big(\\alpha\\,(t - T)\\big)^{-1/4}\\,\\Phi\\!\\Big(\\frac{x}{\\sqrt{D\\,(t - T)}}\\Big),\\qquad t\\to T^{+}, }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim \\frac{M}{\\sqrt{4\\pi D\\,t}}\\exp\\!\\left(-\\frac{x^{2}}{4Dt}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim \\frac{M}{\\sqrt{4\\pi D t}}\\exp\\!\\left(-\\frac{x^{2}}{4Dt}\\right)\\ \\text{as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x,t) \\sim \\big(\\frac{D}{\\alpha t}\\big)^{1/4}\\,\\Phi\\!\\big(\\frac{x}{\\sqrt{D t}}\\big)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim t^{-1/2}\\,\\Phi\\!\\big(x/\\sqrt{t}\\big)\\ \\text{as}\\ t\\to\\infty,\\quad D\\Phi'' + \\tfrac12\\xi\\Phi' + \\tfrac12\\Phi + \\alpha\\Phi^5 = 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x,t)\\sim\\left(\\frac{3D}{4\\alpha}\\right)^{1/4}t^{-1/4}|x|^{-1/2}\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim t^{-1/2}\\,\\Phi\\!\\big(\\frac{x}{\\sqrt{D\\,t}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim (t-T)^{-1/2}\\,F\\!\\left(\\frac{x}{\\sqrt{t-T}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim (\\alpha\\,t)^{-1/4}\\; \\Phi\\!\\Bigl(\\frac{x}{\\sqrt{D\\,t}}\\Bigr) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y \\sim t^{-1/4}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim t^{-1/2}\\,\\Phi\\!\\bigl(x\\,t^{-1/2}\\bigr)\\quad\\text{as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim(\\alpha t)^{-1/4}\\,\\Phi\\!\\Big(\\frac{x}{\\sqrt{D t}}\\Big)\\quad\\text{with}\\quad\\Phi''(\\xi)+\\frac{\\xi}{2}\\Phi'(\\xi)+\\frac14\\Phi(\\xi)-\\alpha\\Phi(\\xi)^5=0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim (t-T)^{-1/4}\\,\\Phi\\!\\Big(\\frac{x}{\\sqrt{D(t-T)}}\\Big)\\ \\text{(or for }t\\to\\infty,\\ y\\sim t^{-1/4}\\Psi(\\frac{x}{\\sqrt{Dt}})\\text{)} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim t^{-1/2}\\,F\\!\\Big(\\frac{x}{\\sqrt{t}}\\Big),\\qquad D\\,F''(\\xi) + \\frac{1}{2}\\,\\xi\\,F'(\\xi) + \\frac{1}{2}\\,F(\\xi) + \\alpha\\,F^5(\\xi)=0. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim t^{-1/2}\\,\\Psi(x/t^{1/2}),\\ t\\to\\infty,\\ \\Psi \\text{ solves } 2D\\Psi''+\\eta\\Psi'+\\Psi+2\\alpha\\Psi^5=0 }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim (\\alpha t)^{-1/4}\\,F\\!\\left(\\frac{x}{\\sqrt{D t}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim \\frac{1}{(\\alpha (t-T))^{1/4}}\\,\\Phi\\!\\Bigl(\\frac{x}{\\sqrt{D\\,(t-T)}}\\Bigr) \\qquad (t\\downarrow T^+)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim t^{-1/2}\\,\\Phi\\!\\bigl(\\frac{x}{\\sqrt{D t}}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x,t)\\approx C(Dt)^{-1/2}\\exp\\!\\left(-\\frac{x^2}{4Dt}\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{ y(x,t) \\sim \\alpha^{-1/4} \\,(T-t)^{-1/4}\\, \\Phi\\!\\Big(\\frac{x-x_0}{\\sqrt{D\\,(T-t)}}\\Big) \\qquad (t\\to T^-) }$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim \\alpha^{-1/4}\\,(T-t)^{-1/4}\\,\\chi\\!\\Big(\\frac{x}{\\sqrt{D(T-t)}}\\Big),\\qquad \\chi''-\\frac12\\eta\\chi'-\\frac14\\chi+\\chi^5=0,\\quad \\chi(\\eta)\\to0\\ (|\\eta|\\to\\infty). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim (T - t)^{-1/4} \\, F\\!\\big( x / \\sqrt{T - t}\\big) \\quad (t\\to T^-).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{ y(x,t) \\sim (\\alpha t_c)^{-1/4} (t - t_c)^{-1/4}\\,\\Phi\\!\\left(\\frac{x}{\\sqrt{D (t - t_c)}}\\right) }$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim \\bigl(\\alpha (t-t_{\\!b})\\bigr)^{-1/4}\\,\\Phi\\!\\Bigl(\\frac{x}{\\sqrt{D\\,(t-t_{\\!b})}}\\Bigr)\\qquad (t\\to t_{\\!b}^{+}) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (t-T)^{-1/4}F\\!\\left(\\frac{x}{\\sqrt{D(t-T)}}\\right)\\) with \\(D F''+\\alpha F^5+\\tfrac14F+\\tfrac12\\xi F'=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim\\Big(\\frac{3D}{4\\alpha\\,t\\,x^{2}}\\Big)^{1/4}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim t^{-1/2}\\,\\Phi\\!\\Big(\\frac{x}{\\sqrt{D\\,t}}\\Big),\\qquad D\\,\\Phi''(\\xi)+\\frac12\\,\\xi\\,\\Phi'(\\xi)+\\frac12\\,\\Phi(\\xi)+\\alpha\\,\\Phi^{5}(\\xi)=0,\\ \\ \\xi=\\frac{x}{\\sqrt{D\\,t}}.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim [\\alpha (t - t_*)]^{-1/4}\\,\\Phi\\!\\left(\\frac{x}{\\sqrt{D\\,(t - t_*)}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim t^{-1/2}\\,\\Phi\\!\\bigl(x/\\sqrt{t}\\bigr),\\quad D\\Phi''(\\xi)+\\tfrac12(\\Phi(\\xi)+\\xi\\Phi'(\\xi))-\\alpha\\Phi^5(\\xi)=0,\\quad \\Phi(\\xi)\\sim A e^{-\\xi^{2}/(4D)} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\;\\underset{t\\to\\infty}{\\sim}\\; (t - T^{*})^{-1/4}\\,\\Phi\\!\\Big(\\frac{x - x^{*}}{\\sqrt{t - T^{*}}}\\Big), \\qquad \\text{with }\\Phi(\\xi)\\text{ solving }\\Phi''(\\xi)-\\Phi(\\xi)^{5}+\\frac12\\,\\xi\\,\\Phi'(\\xi)+\\frac14\\,\\Phi(\\xi)=0. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim (t-t_0)^{-1/2}\\,\\Phi\\!\\Bigl(\\frac{x}{\\sqrt{D(t-t_0)}}\\Bigr),\\ \\ t\\downarrow t_0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{ y(x,t) \\sim \\frac{1}{\\bigl(\\alpha (t-t_0)\\bigr)^{1/4}}\\,"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\approx(\\alpha t)^{-1/4}F\\!\\big(x/\\sqrt{Dt}\\big)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim t^{-1/2}\\,\\psi(x\\,t^{-1/2})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim (\\alpha t)^{-1/4}\\,\\Phi\\!\\Bigl(\\frac{x}{\\sqrt{D\\,t}}\\Bigr),\\qquad D\\,\\Phi''(\\eta) + \\frac{\\eta}{2}\\,\\Phi'(\\eta) + \\frac{1}{4}\\,\\Phi(\\eta) - \\Phi^{5}(\\eta) = 0. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim t^{-1/2}\\,\\Phi\\!\\left(\\frac{x}{\\sqrt{Dt}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim (t-t_b)^{-1/4}\\,\\Phi\\!\\Bigl(\\frac{x}{\\sqrt{t-t_b}}\\Bigr),\\qquad D\\,\\Phi''(\\xi)+\\frac12\\,\\xi\\,\\Phi'(\\xi)+\\frac14\\,\\Phi(\\xi)-\\alpha\\,\\Phi^5(\\xi)=0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim t^{-1/2}\\,\\Phi\\!\\left(\\frac{x}{\\sqrt{t}}\\right)\\ \\text{with}\\ D\\Phi''+\\tfrac12\\xi\\Phi'+\\tfrac12\\Phi-\\alpha\\Phi^5=0\\ \\ (\\text{or }y\\sim (T-t)^{-1/4}\\Psi(\\tfrac{x}{\\sqrt{T-t}})\\text{ with a similar ODE})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim t^{-1/2}\\,\\Phi\\!\\big(x/\\sqrt{D t}\\big)\\) with \\(D\\,\\Phi''(\\xi)+\\tfrac12\\xi\\,\\Phi'(\\xi)+\\tfrac12\\Phi(\\xi)-\\alpha\\,\\Phi^5(\\xi)=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim\\alpha^{-1/4}\\,t^{-1/2}\\,F\\!\\bigl(\\frac{x}{\\sqrt{D t}}\\bigr)\\ \\text{with}\\ F''+\\frac{\\xi}{2}F'+\\frac12F=F^{5},\\ \\xi=\\frac{x}{\\sqrt{D t}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim (t-T)^{-1/4}\\,\\Phi\\!\\Big(\\frac{x}{\\sqrt{t-T}}\\Big),\\ \\Phi\\text{ solves }D\\Phi''+\\frac12\\,\\xi\\,\\Phi'+\\frac14\\,\\Phi+\\alpha\\Phi^{5}=0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim \\left(\\frac{D}{\\alpha t}\\right)^{1/4}\\,\\Phi\\!\\Bigl(\\frac{x}{\\sqrt{Dt}}\\Bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim (\\alpha (t-T))^{-1/4}\\,\\Phi\\!\\Big(\\frac{x}{\\sqrt{D\\,(t-T)}}\\Big),\\ \\Phi'' + \\frac{\\xi}{2}\\Phi' + \\frac14\\,\\Phi - \\Phi^5 = 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x,t)\\sim t^{-1/2}\\Phi\\!\\left(\\frac{x}{\\sqrt{t}}\\right)\\text{ (and/or }y(x,t)\\sim (T-t)^{-1/4}\\phi\\!\\left(\\frac{x}{\\sqrt{T-t}}\\right)\\text{)}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim t^{-\\frac12}\\,\\Phi\\!\\big(\\frac{x}{\\sqrt{t}}\\big),\\;\\;D\\Phi''(\\xi)+\\frac12\\xi\\Phi'(\\xi)+\\frac12\\Phi(\\xi)-\\alpha\\Phi^{5}(\\xi)=0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim \\bigl(\\alpha (t-T)\\bigr)^{-1/4}\\,\\Phi\\!\\left(\\frac{x}{\\sqrt{D\\,(t-T)}}\\right),\\quad t\\to T^{+},\\ \\Phi''+\\frac12\\xi\\Phi'+\\frac14\\Phi-\\Phi^5=0 }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x,t)\\sim (T-t)^{-1/4}\\,\\Phi\\!\\bigl((x-x_0)/\\sqrt{T-t}\\bigr)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim t^{-1/2}\\Phi\\!\\left(\\frac{x}{\\sqrt{t}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim t^{-1/2}\\,\\Phi\\!\\left(\\frac{x}{\\sqrt t}\\right)\\text{ (equivalently }y(x,t)\\sim (2\\alpha)^{-1/4}t^{-1/2}e^{-x^{2}/(4Dt)}\\text{)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim (T-t)^{-1/4}f\\!\\left(\\dfrac{x}{\\sqrt{D(T-t)}}\\right),\\ \\ f(\\xi)\\sim\\left(\\dfrac{3D}{4\\alpha}\\right)^{1/4}\\xi^{-1/2}\\ \\Rightarrow\\ y(x,t)\\sim\\left(\\dfrac{3D}{4\\alpha}\\right)^{1/4}|x|^{-1/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x,t)\\sim[\\alpha|t_c-t|]^{-1/4}\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim (2\\alpha)^{-1/4}\\,t^{-1/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t) \\sim t^{-1/2}\\,\\Phi\\!\\left(\\frac{x}{\\sqrt{t}}\\right)\\) with \\(D\\,\\Phi''(\\xi) + \\frac12\\,\\xi\\,\\Phi'(\\xi) + \\frac12\\,\\Phi(\\xi) - \\alpha\\,\\Phi(\\xi)^5 = 0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x,t)\\sim t^{-1/4}\\,\\Phi\\!\\big(x/t^{1/2}\\big)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\,\\Phi\\!\\left(\\frac{x}{\\sqrt{T-t}}\\right)\\) with \\(D\\Phi''+\\alpha\\Phi^5-\\frac12\\xi\\Phi'-\\frac14\\Phi=0\\) and \\(\\Phi(\\xi)\\sim C|\\xi|^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim t^{-1/4}\\,\\Phi\\!\\Bigl(\\frac{x}{\\sqrt{D\\,t}}\\Bigr)\\quad\\text{as }t\\to\\infty,\\qquad\\text{with }\\Phi\\text{ satisfying }\\Phi''+\\frac{\\xi}{2}\\Phi'+\\frac14\\Phi-\\alpha\\Phi^5=0. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x,t)\\sim C\\,t^{-1/2}\\exp\\!\\Bigl(-\\frac{x^{2}}{4Dt}\\Bigr)\\,,\\qquad |x|=O(t^{1/2})\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim (\\alpha t^{2})^{-1/4}\\,\\Phi\\!\\Big(\\frac{x}{\\sqrt{D t}}\\Big),\\qquad t\\to\\infty }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim (t - T)^{-1/4}\\,\\Phi\\!\\Big(\\frac{x}{\\sqrt{D(t - T)}}\\Big)\\quad (t\\downarrow T^+)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim (\\alpha t)^{-1/4}\\,\\Phi\\!\\big(\\frac{x}{\\sqrt{D t}}\\big)\\ (t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (t^*-t)^{-1/4}\\,\\Phi\\!\\left(\\frac{x}{\\sqrt{D(t^*-t)}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim (t-T)^{-1/4}\\,\\Phi\\!\\left(\\frac{x}{\\sqrt{t-T}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim t^{-1/2}\\psi(x/\\sqrt{t}),\\ \\psi\\text{ solves }D\\psi''+\\tfrac12\\xi\\psi'+\\tfrac12\\psi-\\alpha\\psi^5=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim (t-t_c)^{-1/2}\\,\\Phi\\!\\Bigl(\\frac{x-x_c}{\\sqrt{D\\,(t-t_c)}}\\Bigr)\\ \\text{with}\\ D\\,\\Phi'' + \\frac12 \\xi \\Phi' + \\frac12 \\Phi - \\alpha \\Phi^5 = 0 }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\max_{x}y(x,t)\\sim(2\\alpha)^{-1/4}\\,t^{-1/2}\\text{ as }t\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\ \\sim\\ \\frac{1}{\\bigl[\\alpha\\,(t-t_c)^2\\bigr]^{1/4}}\\,F\\!\\Big(\\frac{x}{\\sqrt{D\\,(t-t_c)}}\\Big)\\ \\ \\text{as } t\\downarrow t_c }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim (t-T)^{-1/2}\\,\\Phi\\!\\Bigl(\\frac{x-x_0}{\\sqrt{t-T}}\\Bigr),\\ \\ D\\Phi''(\\xi)\\pm\\alpha\\Phi^5(\\xi)+\\tfrac12\\xi\\Phi'(\\xi)+\\tfrac12\\Phi(\\xi)=0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim \\left(\\frac{D}{\\alpha}\\right)^{1/4} t^{-1/2}\\,\\Phi\\!\\left(\\frac{x}{\\sqrt{D\\,t}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x,t)\\sim\\left(\\frac{3}{4\\alpha}\\right)^{1/4}\\left(t-\\frac{x^2}{4D}\\right)^{-1/2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x,t)\\sim \\frac{C}{\\sqrt{t}}\\exp\\!\\Bigl(-\\frac{x^{2}}{4Dt}\\Bigr)\\,}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim\\left(\\frac{2}{\\alpha}\\right)^{1/4}t^{-1/2}\\Phi\\!\\left(\\frac{x}{\\sqrt{Dt}}\\right),\\ \\Phi''(\\xi)+\\frac12\\xi\\Phi'(\\xi)+\\frac12\\Phi(\\xi)=\\alpha\\Phi(\\xi)^5\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim (t - T)^{-1/4}\\,\\Phi\\!\\biggl(\\frac{x}{\\sqrt{t-T}}\\biggr),\\ \\Phi(\\xi)\\sim\\Bigl(\\frac{D}{\\alpha}\\Bigr)^{1/4}\\,\\xi^{-1/2}\\ \\text{as }\\xi\\to\\infty,\\ \\text{so }y(x,t)\\sim\\Bigl(\\frac{D}{\\alpha}\\Bigr)^{1/4}x^{-1/2}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle y(x,t)\\sim\\left(\\frac{D}{\\alpha}\\right)^{1/4}t^{-1/2}\\exp\\!\\left(-\\frac{x^{2}}{4Dt}\\right)\\quad\\text{as }t\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim t^{-1/2}\\,\\Phi\\!\\Bigl(\\frac{x}{\\sqrt{D t}}\\Bigr),\\qquad D\\,\\Phi''(\\xi)+\\frac12\\,\\xi\\,\\Phi'(\\xi)+\\frac12\\,\\Phi(\\xi)+\\alpha\\,\\Phi^{5}(\\xi)=0. }"
+  }
+]

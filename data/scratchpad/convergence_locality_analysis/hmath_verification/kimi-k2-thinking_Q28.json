@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+\\cdots}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim 5 - \\frac{2}{27}(x-2t)^{-1/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 5 - \\frac{2}{27\\sqrt{x-2t}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim 5-\\frac{2}{27}\\frac{\\operatorname{sgn}(x-2t)}{\\sqrt{|x-2t|}}+O(|x-2t|^{-1})\\ \\text{(equivalently piecewise }5\\mp \\frac{2}{27\\sqrt{\\pm(x-2t)}}\\text{)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t) \u2248 5 - (2/27)(x-2t)^{-1/2} for x > 2t and t \u2192 \u221e; u(x,t) \u2248 5 for x < 2t and t \u2192 \u221e"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=5"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\cdots\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim 5 - \\frac{2}{27} (x-2t)^{-1/2} + \\frac{5}{729} (x-2t)^{-3/2} + \\mathcal{O}((x-2t)^{-5/2})}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}+o((x-2t)^{-1/2})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{23}(x-2t)^{-1/2}+\\frac{325}{36501}(x-2t)^{-3/2}+O((x-2t)^{-5/2})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}+O((x-2t)^{-3/2})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(f(\\xi)=5-\\frac{2}{27}\\xi^{-1/2}+O(\\xi^{-3/2})\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim 5 - \\frac{2}{27}(x-2t)^{-1/2} \\quad \\text{as } t\\to\\infty,\\; x-2t\\to\\infty.}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "A=-2/27"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+O((x-2t)^{-3/2})\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "a_2=-20/19683"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim 5 - \\frac{2}{27}(x-2t)^{-1/2}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+O((x-2t)^{-3/2})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+O((x-2t)^{-3/2})\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5+\\frac{2}{23}(x-2t)^{-1/2}+O((x-2t)^{-3/2})\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 5 + \\frac{1}{3\\sqrt{15}} \\exp\\!\\Big(\\frac{27}{5}(x-2t)\\Big)\\Gamma\\!\\Big(-\\frac12,\\frac{27}{5}(x-2t)\\Big) - \\frac{2}{27}(x-2t)^{-1/2}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5-\\frac{2}{27\\sqrt{x-2t}}+O\\!\\left((x-2t)^{-3/2}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+ \\mathcal O\\big((x-2t)^{-1}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=U(x-2t)\\ \\text{with}\\ U'=\\frac{U^2}{3}+2+\\frac{2\\xi^{-1/2}-\\frac{155}{3}}{U},\\ U(\\xi)\\to5\\ \\text{as}\\ \\xi\\to+\\infty,\\ U(0)=5,\\ U(\\xi)=5\\ \\text{for}\\ \\xi<0;\\ U(\\xi)\\sim5+\\frac45\\sqrt{\\xi}\\ (\\xi\\to0^+),\\ U(\\xi)\\sim5-\\frac{2}{27\\sqrt{\\xi}}\\ (\\xi\\to+\\infty)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+\\frac{5}{729}(x-2t)^{-3/2}+\\mathcal O((x-2t)^{-5/2})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim 5 - \\frac{2}{27}(x-2t)^{-1/2} - \\frac{20}{19683}(x-2t)^{-1} + O\\big((x-2t)^{-3/2}\\big) \\quad \\text{as } t\\to\\infty,\\; x-2t\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+O\\big((x-2t)^{-1}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}+\\mathcal{O}\\big((x-2t)^{-1}\\big)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}\\,(x-2t)^{-1/2}+O\\big((x-2t)^{-3/2}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+O((x-2t)^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5+\\frac{2}{23}(x-2t)^{-1/2}+O\\big((x-2t)^{-3/2}\\big)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=5+\\frac{1}{27}\\Big[-2 (x-2t)^{-1/2}+\\big(\\frac{5}{27}\\big)^{5/2}\\exp\\!\\big(\\frac{27}{5}(x-2t)\\big)\\Gamma\\!\\big(-\\tfrac12,\\frac{27}{5}(x-2t)\\big)\\Big]}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 5 - \\frac{2}{27}(x-2t)^{-1/2} - \\frac{20}{19683}(x-2t)^{-1} + \\frac{98087}{14348907}(x-2t)^{-3/2} + O\\big((x-2t)^{-2}\\big) \\qquad (t\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5-\\frac{2\\sqrt{5\\pi}}{15\\sqrt{3}} \\exp\\!\\big(\\frac{27}{5}(x-2t)\\big)\\operatorname{erfc}\\!\\big(\\sqrt{\\frac{27}{5}(x-2t)}\\big)\\) (also states \\(u\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 5 - \\frac{2}{27}(x-2t)^{-1/2} - \\frac{20}{19683}(x-2t)^{-1} + \\frac{98087}{14348907}(x-2t)^{-3/2} + \\cdots.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim 5-\\frac{2}{27\\sqrt{x-2t}}\\ \\text{(or }u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\cdots\\text{)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 5 - \\frac{2}{23}(x-2t)^{-1/2} - \\frac{20}{12167}(x-2t)^{-1} + O((x-2t)^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim 5 - \\frac{2\\sqrt{\\pi}}{3\\sqrt{15}} \\exp\\!\\Big(\\frac{27}{5}(x-2t)\\Big) \\operatorname{erfc}\\!\\Big(\\sqrt{\\frac{27}{5}(x-2t)}\\Big)\\ \\text{(with a different piece for }x-2t<0\\text{)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5+\\epsilon(\\xi),\\ \\epsilon(\\xi)=-\\frac{1}{27}\\int_{0}^{\\infty}\\frac{1-e^{-(27/5)s}}{(\\xi+s)^{3/2}}\\,ds,\\ \\xi=x-2t>0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\mathcal{O}((x-2t)^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=5-\\frac{2}{15}\\sqrt{\\frac{5\\pi}{3}}\\exp\\!\\big(\\frac{27}{5}(x-2t)\\big)\\operatorname{erfc}\\!\\big(\\sqrt{\\frac{27}{5}(x-2t)}\\big)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t) \\sim 5 - \\dfrac{2}{27}(x-2t)^{-1/2}\\ \\text{as}\\ t\\to\\infty\\ \\text{for}\\ x-2t\\gg0.}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 5 - \\frac{2}{27}(x-2t)^{-1/2} - \\frac{20}{19683}(x-2t)^{-1} + \\frac{98087}{14348907}(x-2t)^{-3/2} + \\mathcal{O}\\big((x-2t)^{-2}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+O((x-2t)^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{5}e^{\\frac{27}{5}(x-2t)}\\int_{x-2t}^{\\infty}e^{-\\frac{27}{5}s}s^{-1/2}\\,ds}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+\\mathcal O((x-2t)^{-2})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+O((x-2t)^{-3/2})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+\\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}+O((x-2t)^{-1})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{196174}{28697814}(x-2t)^{-3/2}+\\mathcal{O}((x-2t)^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+\\cdots\\quad (t\\to\\infty,\\;x-2t\\gg1).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+O\\big((x-2t)^{-1}\\big)\\quad\\text{as }t\\to\\infty,\\;x-2t\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+O\\big((x-2t)^{-1}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=f(x-2t),\\ (1/3)f^3 - f f' + 2f + 2(x-2t)^{-1/2}=155/3,\\ \\lim_{\\xi\\to\\pm\\infty}f(\\xi)=5,\\ \\text{with }f(\\xi)=5-\\frac{2}{27}\\xi^{-1/2}-\\frac{20}{19683}\\xi^{-1}+\\frac{98087}{14348907}\\xi^{-3/2}+\\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\mathcal{O}((x-2t)^{-3/2})\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}\\,\\frac{\\operatorname{sgn}(x-2t)}{\\sqrt{|x-2t|}}+O\\!\\big(|x-2t|^{-3/2}\\big)\\quad\\text{as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5+\\frac{2}{25}(x-2t)^{-1/2}-\\frac{4}{3125}(x-2t)^{-1}-\\frac{1867}{234375}(x-2t)^{-3/2}+\\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+\\frac{5}{729}(x-2t)^{-3/2}-\\frac{25}{13122}(x-2t)^{-5/2}+\\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}+O\\big((x-2t)^{-1}\\big)\\quad\\text{as }t\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+\\mathcal{O}((x-2t)^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+O\\big((x-2t)^{-1}\\big)\\qquad(t\\to\\infty,\\;x-2t\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\xrightarrow[t\\to\\infty]{}5+\\frac{2}{27}(x-2t)^{-1/2}+O\\big((x-2t)^{-1}\\big)\\qquad (x>2t).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+O((x-2t)^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim 5 - \\frac{2}{27} (x-2t)^{-1/2}\\quad(\\text{as }t\\to\\infty,\\ x-2t\\to\\infty)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t) = 5 - \\frac{2}{27}(x-2t)^{-1/2} - \\frac{20}{19683}(x-2t)^{-1} + \\mathcal{O}\\big((x-2t)^{-3/2}\\big) \\quad \\text{as } t\\to\\infty, \\; x-2t\\gg1. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=f(x-2t),\\ f f'-\\bigl(2f+\\frac13f^3\\bigr)=2\\xi^{-1/2}-\\frac{155}{3},\\ f(\\xi)=5-\\frac{2}{27}\\xi^{-1/2}+O(\\xi^{-3/2}),\\ f(\\xi)=2\\sqrt2\\,\\xi^{1/4}+O(\\xi^{3/4})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=5-\\dfrac{2}{27}(x-2t)^{-1/2}+o\\big((x-2t)^{-1/2}\\big)\\qquad(t\\to\\infty).}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t) = 5 - \\frac{2}{27}(x-2t)^{-1/2} + O\\big((x-2t)^{-1}\\big)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim 5 - \\frac{2}{27}(x-2t)^{-1/2} \\quad (t\\to\\infty,\\;x-2t\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$u(x,t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+\\frac{5}{729}(x-2t)^{-3/2}+\\mathcal O((x-2t)^{-5/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{9}\\sqrt{\\frac{3\\pi}{5}}\\,\\exp\\!\\big(\\frac{27}{5}(x-2t)\\big)\\operatorname{erfc}\\!\\Big(\\sqrt{\\frac{27}{5}(x-2t)}\\Big)+o(1)\\ \\text{as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=5-\\frac{2}{27\\sqrt{x-2t}}+\\mathcal{O}((x-2t)^{-3/2})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 5 - \\frac{2}{27}(x-2t)^{-1/2} - \\frac{20}{19683}(x-2t)^{-1} + O\\big((x-2t)^{-3/2}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim 5+\\frac{2}{27}(x-2t)^{-1/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+O((x-2t)^{-1})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim 5 - \\frac{2}{27}\\,(x-2t)^{-1/2} - \\frac{20}{19683}\\,(x-2t)^{-1} + \\mathcal O\\big((x-2t)^{-3/2}\\big),\\qquad t\\to\\infty,\\;x-2t\\gg1.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+O((x-2t)^{-3/2})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t) \\sim 5 - \\frac{2}{27} (x-2t)^{-1/2} - \\frac{20}{19683} (x-2t)^{-1} + O\\big((x-2t)^{-3/2}\\big) \\quad\\text{as } t\\to\\infty, \\; x>2t. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}\\,(x-2t)^{-1/2}-\\frac{20}{19683}\\,(x-2t)^{-1}+\\frac{98087}{14348907}\\,(x-2t)^{-3/2}+\\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5+\\frac{2}{23}(x-2t)^{-1/2}-\\frac{20}{12167}(x-2t)^{-1}+\\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 5 - \\frac{2}{27}(x-2t)^{-1/2} + \\frac{5}{729}(x-2t)^{-3/2} + O\\big((x-2t)^{-5/2}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+O\\big((x-2t)^{-1}\\big)\\quad(|x-2t|\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\xrightarrow[t\\to\\infty]{}5-\\frac{2}{27}(x-2t)^{-1/2}+O((x-2t)^{-1})\\ (x>2t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim 5 - \\frac{2}{27}(x-2t)^{-1/2} \\quad \\text{as } t\\to\\infty,\\; x-2t\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim 5 - \\frac{2}{27}(x-2t)^{-1/2} + O((x-2t)^{-1})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}\\text{ as }t\\to\\infty,\\ x-2t\\gg1}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5+\\frac{2}{23}\\,(x-2t)^{-1/2}-\\frac{1}{23}\\,e^{\\frac{23}{5}(x-2t)}\\int_{x-2t}^{\\infty}s^{-3/2}e^{-\\frac{23}{5}s}\\,ds}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim 5 - \\frac{2}{27}(x-2t)^{-1/2} + \\frac{5}{729}(x-2t)^{-3/2} + O\\!\\big((x-2t)^{-5/2}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim 5-\\frac{2}{23}(x-2t)^{-1/2}-\\frac{20}{12167}(x-2t)^{-1}+\\frac{181489}{19309029}(x-2t)^{-3/2}+\\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}-\\frac{98743}{14348907}(x-2t)^{-3/2}+O\\big((x-2t)^{-2}\\big)\\quad (t\\to\\infty,\\;x\\neq2t).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim 5 - \\frac{2}{27}(x-2t)^{-1/2} - \\frac{20}{19683}(x-2t)^{-1} + \\cdots\\qquad (t\\to\\infty,\\;x-2t\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+O((x-2t)^{-1})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,\\frac{5}{27}\\ln|u-5|-\\frac{5}{54}\\ln\\bigl(u^2+5u+31\\bigr)+\\frac{29}{9\\sqrt{99}}\\arctan\\!\\Big(\\frac{2u+5}{\\sqrt{99}}\\Big)=x-2t+C\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+O\\!\\big((x-2t)^{-3/2}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=5-\\frac{2}{5}\\int_{0}^{\\infty} e^{-\\frac{27}{5}\\tau}\\,(x-2t+\\tau)^{-1/2}\\,d\\tau}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim 5 - \\frac{2}{27}(x-2t)^{-1/2}\\qquad (t\\to\\infty,\\;x-2t\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+O\\big((x-2t)^{-3/2}\\big)\\quad (t\\to\\infty,\\;x>2t).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\xrightarrow[t\\to\\infty]{x-2t\\gg1}5-\\frac{2}{23}(x-2t)^{-1/2}-\\frac{20}{12167}(x-2t)^{-1}+\\frac{60619}{6436343}(x-2t)^{-3/2}+O((x-2t)^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5+\\frac{2}{23}(x-2t)^{-1/2}+O((x-2t)^{-1})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+O((x-2t)^{-1})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim 5 - \\frac{2}{27} (x-2t)^{-1/2} \\quad \\text{as } t\\to\\infty,\\; (x-2t)\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=5+\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}-\\frac{98087}{14348907}(x-2t)^{-3/2}+\\dots}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t) = 5 - \\frac{2}{27}(x-2t)^{-1/2} - \\frac{20}{19683}(x-2t)^{-1} + \\frac{98087}{14348907}(x-2t)^{-3/2} + \\mathcal O\\big((x-2t)^{-2}\\big) \\qquad (t\\to\\infty). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+\\frac{20}{27^{3}}(x-2t)^{-1}+O\\big((x-2t)^{-3/2}\\big)\\ (t\\to\\infty,\\ x-2t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 5 - \\frac{2}{27}(x-2t)^{-1/2} + O\\big((x-2t)^{-1}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)\\sim5-\\frac{2}{27}(x-2t)^{-1/2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{2461103}{358722675}(x-2t)^{-3/2}+\\cdots\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=5+\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\mathcal O((x-2t)^{-3/2})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{5}\\int_{0}^{\\infty}e^{-\\frac{27}{5}y}\\,(x-2t+y)^{-1/2}\\,dy,\\qquad x>2t,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O\\big((x-2t)^{-2}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+\\mathcal{O}\\big((x-2t)^{-1}\\big)\\ (t\\to\\infty,\\ x>2t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+O((x-2t)^{-1})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5+\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+O\\big((x-2t)^{-3/2}\\big)\\quad\\text{as }t\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+ \\frac{5}{729}(x-2t)^{-3/2}+O\\big((x-2t)^{-5/2}\\big)\\quad(t\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}+\\frac{5}{729}(x-2t)^{-3/2}+O((x-2t)^{-5/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t) \\sim 5 - \\frac{2}{27}(x-2t)^{-1/2} - \\frac{20}{19683}(x-2t)^{-1} + \\mathcal{O}((x-2t)^{-3/2}) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{23}(x-2t)^{-1/2}+\\mathcal{O}((x-2t)^{-1})\\quad\\text{as }t\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t) = 5 - \\dfrac{2}{27}(x-2t)^{-1/2} + O\\big((x-2t)^{-1}\\big)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5+\\frac{2\\sqrt\\pi}{\\sqrt{115}}\\,e^{-\\frac{23}{5}(x-2t)}\\operatorname{erfi}\\!\\Big(\\sqrt{\\frac{23}{5}(x-2t)}\\Big),\\qquad x>2t.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}+\\frac{5}{729}(x-2t)^{-3/2}-\\frac{25}{13122}(x-2t)^{-5/2}+\\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+O((x-2t)^{-3/2})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u^3+6u+6(x-2t)^{-1/2}=155}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}\\,(x-2t)^{-1/2}+O\\big((x-2t)^{-1}\\big)\\qquad(t\\to\\infty,\\;|x-2t|\\gg1).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim 5 - \\dfrac{2}{27}(x-2t)^{-1/2}\\quad\\text{as }t\\to\\infty,\\;x-2t\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+O\\big((x-2t)^{-1}\\big)\\ \\text{as }t\\to\\infty}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}\\ \\text{as }t\\to\\infty,\\ x-2t\\gg 1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=5-\\frac{2}{15}\\sqrt{\\frac{5\\pi}{3}}\\exp\\!\\Big(\\frac{27}{5}(x-2t)\\Big)\\operatorname{erfc}\\!\\Big(\\sqrt{\\frac{27}{5}(x-2t)}\\Big)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim 5 - \\frac{2}{27}(x-2t)^{-1/2} - \\frac{20}{19683}(x-2t)^{-1} + \\frac{98087}{14348907}(x-2t)^{-3/2} + \\cdots \\quad (t\\to\\infty,\\;x-2t\\gg1).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{9}\\sqrt{\\frac{3\\pi}{5}}\\exp\\!\\Big(\\frac{27}{5}(x-2t)\\Big)\\operatorname{erfc}\\!\\Big(\\sqrt{\\frac{27}{5}(x-2t)}\\Big)\\ \\text{for }x>2t,\\quad u(x,t)=5\\ \\text{for }x\\le 2t.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+O\\big((x-2t)^{-3/2}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim 5 - \\frac{2}{27}(x-2t)^{-1/2} - \\frac{20}{19683}(x-2t)^{-1} - \\frac{98087}{14348907}(x-2t)^{-3/2} + \\mathcal{O}\\big((x-2t)^{-2}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=v(x-2t),\\qquad -v\\frac{dv}{d\\xi}+\\frac{v^3}{3}+2v=2\\xi^{-1/2}+\\frac{155}{3},\\quad \\lim_{\\xi\\to\\pm\\infty}v(\\xi)=5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+\\mathcal O((x-2t)^{-1})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5+\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\mathcal{O}((x-2t)^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+O\\!\\big((x-2t)^{-3/2}\\big)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{2,461,103}{358,722,675}(x-2t)^{-3/2}+\\cdots}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)= 5 - \\frac{2}{27}(x-2t)^{-1/2} - \\frac{20}{19683}(x-2t)^{-1} + \\mathcal{O}\\big((x-2t)^{-3/2}\\big) \\quad \\text{as } t\\to\\infty,\\; x-2t\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+O\\big((x-2t)^{-1}\\big)\\quad(x-2t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 5 - \\frac{2}{27}(x-2t)^{-1/2} - \\frac{20}{19683}(x-2t)^{-1} + \\frac{98087}{14348907}(x-2t)^{-3/2} + \\mathcal O\\big((x-2t)^{-2}\\big)\\qquad (t\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim 5 - \\frac{2}{27}(x-2t)^{-1/2} - \\frac{20}{19683}(x-2t)^{-1} + \\frac{97943}{14348907}(x-2t)^{-3/2} + \\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+\\mathcal{O}\\big((x-2t)^{-1}\\big)\\ \\text{as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+\\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t) \\sim 5 - \\frac{2}{27}(x-2t)^{-1/2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+O\\big((x-2t)^{-1}\\big)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\approx 5 - \\frac{2}{27}(x-2t)^{-1/2}\\text{ as }t\\to\\infty,\\;x-2t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 5 - \\frac{2}{27}(x-2t)^{-1/2} + O\\big((x-2t)^{-1}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+\\frac{5}{729}(x-2t)^{-3/2}+O\\big((x-2t)^{-5/2}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5-\\frac{2}{27}\\operatorname{sgn}(x-2t)\\,|x-2t|^{-1/2}+O(|x-2t|^{-1})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u^3+6u+6(x-2t)^{-1/2}=155}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+O((x-2t)^{-1})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+O((x-2t)^{-3/2})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+O((x-2t)^{-3/2})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 5 - \\frac{2}{27}(x-2t)^{-1/2} + O\\big((x-2t)^{-1}\\big)\\qquad (t\\to\\infty,\\;|x-2t|\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+O((x-2t)^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2})\\quad\\text{as }t\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\mathcal{O}((x-2t)^{-3/2})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\mathcal{O}((x-2t)^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+\\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\;\\xrightarrow{t\\to\\infty}\\; U(x-2t),\\qquad \\text{where }U(\\xi)\\text{ satisfies }U\\frac{dU}{d\\xi}= \\frac{1}{3}U^{3}+2U-\\frac{155}{3}+2\\xi^{-1/2},\\ \\lim_{\\xi\\to\\infty}U(\\xi)=5,\\ U(\\xi)\\sim2\\sqrt{2}\\,\\xi^{1/4}\\ (\\xi\\to0^+).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+\\frac{5}{729}(x-2t)^{-3/2}-\\frac{25}{13122}(x-2t)^{-5/2}+\\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim 5 - \\frac{2}{27} (x-2t)^{-1/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}+O((x-2t)^{-1})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 5 - \\frac{2}{27}(x-2t)^{-1/2} + \\frac{5}{729}(x-2t)^{-3/2} + O\\big((x-2t)^{-5/2}\\big)\\quad (t\\to\\infty,\\;|x-2t|\\gg1).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t) \\sim 5 - \\frac{2}{27}(x-2t)^{-1/2} - \\frac{20}{19683}(x-2t)^{-1} + \\frac{32381}{4782969}(x-2t)^{-3/2} + \\cdots}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim 5 - \\frac{2}{27}(x-2t)^{-1/2} - \\frac{20}{19683}(x-2t)^{-1} + \\frac{98087}{14348907}(x-2t)^{-3/2} + \\cdots\\ \\ (t\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}\\,(x-2t)^{-1/2}+O\\big((x-2t)^{-3/2}\\big)\\qquad (t\\to\\infty,\\;x-2t\\gg1)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5+\\frac{2}{27}\\,(x-2t)^{-1/2}-\\frac{20}{19683}\\,(x-2t)^{-1}-\\frac{98087}{14348907}\\,(x-2t)^{-3/2}+O((x-2t)^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{5}\\exp\\!\\Big(\\frac{27}{5}(x-2t)\\Big)\\int_{x-2t}^{\\infty}\\frac{\\exp\\!\\big(-\\frac{27}{5}s\\big)}{\\sqrt{s}}\\,ds}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+\\cdots}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim 5 - \\frac{2}{27}(x-2t)^{-1/2} \\text{ as } t\\to\\infty,\\; x-2t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+\\frac{5}{729}(x-2t)^{-3/2}+O\\big((x-2t)^{-5/2}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 5 - \\frac{2}{27}(x-2t)^{-1/2} - \\frac{20}{19683}(x-2t)^{-1} + \\frac{98087}{14348907}(x-2t)^{-3/2} + \\mathcal{O}\\big((x-2t)^{-2}\\big)\\quad\\text{as }t\\to\\infty,\\;x-2t\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}\\ \\text{(or }u=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+\\cdots\\text{)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 5 - \\frac{2}{27}(x-2t)^{-1/2} + \\frac{5}{729}(x-2t)^{-3/2} + O((x-2t)^{-5/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=U(x-2t),\\ U\\,U'=\\frac{U^3+6U-155}{3}+2\\,\\xi^{-1/2},\\ U(\\xi)\\to5\\text{ as }\\xi\\to\\infty,\\ U(\\xi)\\to2\\sqrt{2}\\,\\xi^{1/4}\\text{ as }\\xi\\to0^+;\\ \\text{or }u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+O((x-2t)^{-1})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{23}(x-2t)^{-1/2}-\\frac{20}{23^{3}}(x-2t)^{-1}+\\mathcal{O}((x-2t)^{-3/2})\\ (t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{2\\,458\\,007}{358\\,722\\,675}(x-2t)^{-3/2}+O((x-2t)^{-2})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 5 - \\frac{2}{27}(x-2t)^{-1/2} - \\frac{20}{19683}(x-2t)^{-1} + \\mathcal O\\big((x-2t)^{-3/2}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}\\ \\text{as}\\ t\\to\\infty\\ \\text{for}\\ x>2t}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t) = 5 - \\frac{2}{27}(x-2t)^{-1/2} + \\mathcal{O}\\big((x-2t)^{-3/2}\\big) \\qquad (t\\to\\infty,\\ |x-2t|\\to\\infty).}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=5-\\frac{2}{15}\\sqrt{\\frac{5\\pi}{3}}e^{\\frac{27}{5}(x-2t)}\\operatorname{erfc}\\!\\Big(\\sqrt{\\frac{27}{5}(x-2t)}\\Big)\\ \\text{(or leading term }u=5-\\frac{2}{27}(x-2t)^{-1/2}+O((x-2t)^{-3/2})\\text{)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim 5 - \\frac{2}{27}\\,(x-2t)^{-1/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+O\\big((x-2t)^{-1}\\big)\\qquad (x-2t\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}|x-2t|^{-1/2}+O(|x-2t|^{-1})\\text{ as }t\\to\\infty,\\;|x-2t|\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+O((x-2t)^{-3/2})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+O((x-2t)^{-1})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+O((x-2t)^{-1})\\quad(t\\to\\infty,\\;x-2t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim5-\\frac{2}{27}\\,(x-2t)^{-1/2}\\qquad (t\\to\\infty,\\;x-2t\\gg1).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{1}{27}\\int_{x-2t}^{\\infty}s^{-3/2}\\Bigl(1-e^{\\frac{27}{5}(x-2t-s)}\\Bigr)\\,ds}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}-\\frac{140}{531441}(x-2t)^{-3/2}+O((x-2t)^{-2})\\ (t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim 5 - \\frac{2}{27}(x-2t)^{-1/2} - \\frac{20}{19683}(x-2t)^{-1} + \\frac{98087}{14348907}(x-2t)^{-3/2} + \\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+O\\bigl((x-2t)^{-3/2}\\bigr)\\ (t\\to\\infty,\\;x>2t),\\qquad u(x,t)=5+O\\bigl(e^{\\frac{27}{5}(x-2t)}\\bigr)\\ (t\\to\\infty,\\;x<2t).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 5 - \\frac{2}{27}(x-2t)^{-1/2} - \\frac{20}{19683}(x-2t)^{-1} + \\frac{98\\,087}{14\\,348\\,907}(x-2t)^{-3/2} + \\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\approx 5 + \\frac{2}{27}(x-2t)^{-1/2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5+w(x-2t),\\ (5+w)w'=27w+5w^2+\\tfrac{w^3}{3}+2(x-2t)^{-1/2},\\ w(\\infty)=0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 5 + \\frac{2}{27}\\,(x-2t)^{-1/2} + O\\!\\big((x-2t)^{-1}\\big)\\qquad (t\\to\\infty,\\;x-2t\\gg1).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+O((x-2t)^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+O\\big((x-2t)^{-1}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+O\\big((x-2t)^{-3/2}\\big)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+O\\!\\big((x-2t)^{-1}\\big)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+O\\big((x-2t)^{-1}\\big)\\ (t\\to\\infty,\\ x>2t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5+W(x-2t),\\qquad W(\\xi)= -\\frac{2}{27}\\,\\xi^{-1/2}+\\frac{1}{27}\\,e^{\\frac{27}{5}\\xi}\\int_{\\xi}^{\\infty}e^{-\\frac{27}{5}s}s^{-3/2}\\,ds\\quad(\\xi=x-2t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t) \\sim 5 - \\frac{2}{27}(x-2t)^{-1/2} \\quad \\text{as } t\\to\\infty,\\; (x-2t)\\to\\infty.}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)\\sim 5-\\dfrac{2}{27}(x-2t)^{-1/2}+\\mathcal O((x-2t)^{-1})}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=5"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=f(x-2t)\\ \\text{where }f\\text{ satisfies }f f' + 2 f - \\frac13 f^3 = 2\\xi^{-1/2} - \\frac{95}{3},\\ f(\\infty)=5,\\ \\text{(implicit integral/expansion given)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim 5 - \\frac{2}{23}(x-2t)^{-1/2} - \\frac{20}{23^3}(x-2t)^{-1} + \\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+O((x-2t)^{-1})\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\dots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+O((x-2t)^{-3/2})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5+\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+O((x-2t)^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=5-\\frac{2}{27}\\operatorname{sgn}(x-2t)|x-2t|^{-1/2}+O(|x-2t|^{-1})\\ \\text{as }t\\to\\infty}\\)"
+  }
+]

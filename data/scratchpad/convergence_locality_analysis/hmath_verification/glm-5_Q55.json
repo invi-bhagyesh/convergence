@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$X_t=\\frac{1}{1+t^2}e^{k(t)B_t}\\left(1+\\frac{B_t^2}{t^2}-\\frac{2B_t}{t^2k(t)}+\\frac{2}{t^2k(t)^2}\\right)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2(t/3)e^{\\frac{t^3\\sin^2(t/3)}{6}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\frac{1}{3}\\sin^2(\\frac{t}{3})e^{\\frac{t^3}{6}\\sin^2(\\frac{t}{3})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\frac{t^2}{3}\\sin^2\\bigl(\\tfrac{t}{3}\\bigr)}{1+t^2} e^{\\frac{t^3}{6}\\sin^2\\bigl(\\tfrac{t}{3}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\frac{t^2\\sin^2(\\tfrac{t}{3})}{3(1+t^2)}e^{\\frac{t^3\\sin^2(\\tfrac{t}{3})}{6}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t^2}{3(1+t^2)} \\sin^2(\\frac{t}{3}) e^{\\frac{t^3}{6}\\sin^2(\\frac{t}{3})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$E[X_t]=\\frac{1}{1+t^2} e^{\\frac{t^3}{6}\\sin^2(\\frac{t}{3})}\\left(1-\\frac{1}{t}+\\frac{t^2}{3}\\sin^2(\\frac{t}{3})+\\frac{6}{t^4\\sin^2(\\frac{t}{3})}\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\frac{t^3}{6}\\sin^2(\\frac{t}{3})}}{1+t^2}\\left(1+\\frac{1}{t}+\\frac{t^2}{3}\\sin^2(\\frac{t}{3})\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2\\bigl(\\frac{t}{3}\\bigr)e^{\\frac{t^3}{6}\\sin^2\\bigl(\\frac{t}{3}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2(t/3)\\exp\\left(\\frac{t^3}{6}\\sin^2(t/3)\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "f(t)=\\frac{1}{1+t^2}\\left(K(t)^2+1-\\frac{1}{t}+\\frac{2}{t^2K(t)^2}\\right)e^{K(t)^2t/2},\\ \\ K(t)=\\frac{t}{\\sqrt3}\\sin(t/3)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\frac{t^2 \\sin^2(\\frac{t}{3})}{3(1+t^2)} e^{\\frac{t^3 \\sin^2(\\frac{t}{3})}{6}}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\frac{e^{\\frac{t^3}{6}\\sin^2(\\frac{t}{3})}}{1+t^2}\\left(\\frac{t^2}{3}\\sin^2(\\frac{t}{3})+1-\\frac{1}{t}+\\frac{6}{t^4\\sin^2(\\frac{t}{3})}\\right)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\frac{e^{\\frac{t^3}{6}\\sin^2(\\frac{t}{3})}}{1+t^2}\\left(1+\\frac{t^2}{3}\\sin^2(\\frac{t}{3})\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\frac{t^3}{6}\\sin^2(\\frac{t}{3})}}{1+t^2}\\left(1+\\frac{t^2}{3}\\sin^2(\\frac{t}{3})-\\frac{1}{t}+\\frac{6}{t^4\\sin^2(\\frac{t}{3})}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sin^2(\\frac{t}{3})}{3} e^{\\frac{t^3}{6} \\sin^2(\\frac{t}{3})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{1+t^2}\\left(\\frac{t^2}{3}\\sin^2\\left(\\frac{t}{3}\\right)+1\\right)e^{\\frac{t^3}{6}\\sin^2\\left(\\frac{t}{3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2\\left(\\frac{t}{3}\\right)e^{\\frac{t^3}{6}\\sin^2\\left(\\frac{t}{3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2\\bigl(\\frac{t}{3}\\bigr)e^{\\frac{t^3}{6}\\sin^2\\bigl(\\frac{t}{3}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t^2}{3(1+t^2)}\\sin^2\\!\\left(\\frac{t}{3}\\right)\\exp\\!\\left(\\frac{t^3}{6}\\sin^2\\!\\left(\\frac{t}{3}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathcal{E}(t)\\frac{t^2(1+\\phi^2)-t+\\frac{2}{\\phi^2}}{t^2(1+t^2)}\\approx \\frac{1}{3}\\sin^2(t/3)e^{\\frac{t^3}{6}\\sin^2(t/3)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\frac{t+1+\\frac{t^3}{3}\\sin^2(\\frac{t}{3})}{t(1+t^2)}\\exp\\!\\left(\\frac{t^3}{6}\\sin^2(\\frac{t}{3})\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2(\\frac{t}{3})e^{\\frac{t^3}{6}\\sin^2(\\frac{t}{3})}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\frac{1}{3}\\sin^2\\!\\left(\\frac{t}{3}\\right)e^{\\frac{t^3}{6}\\sin^2\\!\\left(\\frac{t}{3}\\right)}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\displaystyle E[X_t]\\approx \\frac{1}{1+t^2}\\left(1+\\frac{1}{t}+\\alpha(t)^2\\right)e^{\\frac12\\alpha(t)^2 t},\\ \\alpha(t)=\\frac{t}{\\sqrt3}\\sin\\!\\left(\\frac t3\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2(\\tfrac{t}{3})e^{\\frac{t^3}{6}\\sin^2(\\tfrac{t}{3})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t^2 \\sin^2(\\frac{t}{3})}{3(1+t^2)} e^{\\frac{t^3}{6} \\sin^2(\\frac{t}{3})}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$E[X_t]=\\frac{e^{\\frac{1}{2}\\lambda_t^2 t}}{t^2(1+t^2)}\\left[t^2(1+\\lambda_t^2)-t+\\frac{2}{\\lambda_t^2}\\right]$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2(\\frac{t}{3})e^{\\frac{t^3}{6}\\sin^2(\\frac{t}{3})}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{t^2 \\sin^2(\\frac{t}{3})}{3(1+t^2)} e^{\\frac{t^3 \\sin^2(\\frac{t}{3})}{6}}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\frac{t^3}{6}\\sin^2(\\frac{t}{3})}}{1+t^2}\\left(\\frac{t^2}{3}\\sin^2(\\frac{t}{3})+1+\\frac{1}{t}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\displaystyle E[X_t]=\\frac{t^2(1+a^2)-t+\\frac{2}{a^2}}{t^2(1+t^2)}e^{a^2t/2}\\text{ with }a(t)=\\frac{t}{\\sqrt3}\\sin(t/3)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sin^2\\left(\\frac{t}{3}\\right)}{3} e^{\\frac{t^3 \\sin^2\\left(\\frac{t}{3}\\right)}{6}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\frac{t^2\\sin^2(t/3)}{3(1+t^2)}e^{\\frac{t^3}{6}\\sin^2(t/3)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t^2 \\sin^2(\\frac{t}{3})}{3(1+t^2)} e^{\\frac{t^3 \\sin^2(\\frac{t}{3})}{6}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$E[X_t] \\approx \\frac{\\frac{t^2}{3}\\sin^2(t/3)}{1+t^2} e^{\\frac{t^3}{6}\\sin^2(t/3)}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2(t/3)\\,e^{\\frac{t^3}{6}\\sin^2(t/3)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\frac{t^2 \\sin^2(\\frac{t}{3})}{3(1+t^2)} e^{\\frac{t^3}{6} \\sin^2(\\frac{t}{3})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\mathbb{E}[X_t]=\\frac{e^{\\frac{t^3}{6}\\sin^2(\\frac{t}{3})}}{1+t^2}\\left(1+\\frac{t^2}{3}\\sin^2(\\frac{t}{3})-\\frac{1}{t}+\\frac{6}{t^4\\sin^2(\\frac{t}{3})}\\right)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$E[X_t] \\approx \\frac{e^{\\frac{t^3}{6}\\sin^2(t/3)}}{1+t^2}\\cdot\\frac{t^2}{3}\\sin^2(t/3)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$E[X_t]=\\frac{e^{\\frac{t f^2}{2}}}{1+t^2}(f^2+1-\\frac{1}{t})$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t^2 \\sin^2(\\frac{t}{3})}{3(1+t^2)} e^{\\frac{t^3 \\sin^2(\\frac{t}{3})}{6}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\frac{e^{\\frac{t^3}{6}\\sin^2(t/3)}}{1+t^2}\\left(1+\\frac{t^2}{3}\\sin^2(t/3)-\\frac{1}{t}+\\frac{6}{t^4\\sin^2(t/3)}\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{1+t^2}\\left(1+\\frac{t^2}{3}\\sin^2(\\frac{t}{3})+\\frac{1}{t}\\right)e^{\\frac{t^3}{6}\\sin^2(\\frac{t}{3})}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\frac{t^2 \\sin^2(t/3)}{3(1+t^2)} e^{\\frac{t^3}{6} \\sin^2(t/3)}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t^2 \\sin^2(t/3)}{3(1+t^2)} e^{\\frac{t^3}{6} \\sin^2(t/3)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2\\left(\\frac{t}{3}\\right)e^{\\frac{t^3}{6}\\sin^2\\left(\\frac{t}{3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2(t/3)\\,e^{\\frac{t^3}{6}\\sin^2(t/3)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2\\left(\\frac{t}{3}\\right)e^{\\frac{t^3}{6}\\sin^2\\left(\\frac{t}{3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$H(t)=\\frac{e^{\\frac{t^3}{6}\\sin^2(\\frac{t}{3})}}{t(1+t^2)}\\left(t+\\frac{t^3}{3}\\sin^2(\\frac{t}{3})+1\\right)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\frac{t^3}{6}\\sin^2(\\frac{t}{3})}}{1+t^2}\\left(1+\\frac{t^2}{3}\\sin^2(\\frac{t}{3})-\\frac{1}{t}+\\frac{6}{t^4\\sin^2(\\frac{t}{3})}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\displaystyle E[X_t]=e^{t\\alpha^2/2}\\frac{t^2(1+\\alpha^2)-t+2/\\alpha^2}{t^2(1+t^2)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\frac{1}{3}\\sin^2(t/3)\\exp\\!\\left(\\frac{t^3}{6}\\sin^2(t/3)\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{2 + \\frac{t^3}{3}\\sin^2(t/3)}{1+t^2}e^{\\frac{t^3}{6}\\sin^2(t/3)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\frac{t^3}{6}\\sin^2\\frac{t}{3}}}{1+t^2}\\left(1+\\frac{t^2}{3}\\sin^2\\frac{t}{3}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\mathbb{E}[X_t]\\approx \\frac{e^{a^2 t/2}}{1+t^2}\\left(1+a^2-\\frac{1}{t}+\\frac{2}{a^2 t^2}\\right)$ with $a=\\frac{t}{\\sqrt3}\\sin(t/3)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{1+t^2}\\left(1+\\frac{1}{t}+\\frac{t^2}{3}\\sin^2\\left(\\frac{t}{3}\\right)\\right)e^{\\frac{t^3}{6}\\sin^2\\left(\\frac{t}{3}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\mathbb{E}[X_t]=\\frac{2+\\frac{t^3}{3}\\sin^2(t/3)}{1+t^2}\\exp\\!\\left(\\frac{t^3}{6}\\sin^2(t/3)\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\frac{1}{3}\\sin^2\\!\\left(\\frac{t}{3}\\right)e^{\\frac{t^3}{6}\\sin^2\\!\\left(\\frac{t}{3}\\right)}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2(t/3)\\exp\\!\\left(\\frac{t^3}{6}\\sin^2(t/3)\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t\\sin^3(\\frac{t}{3})}{3\\sqrt{3}}e^{\\frac{t^3\\sin^2(\\frac{t}{3})}{6}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1 + \\frac{1}{t} + \\frac{t^2}{3}\\sin^2(\\frac{t}{3})}{1+t^2} e^{\\frac{t^3}{6}\\sin^2(\\frac{t}{3})}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle E[X_t]=\\frac{e^{\\frac{1}{2}k(t)^2t}}{1+t^2}\\left(k(t)^2+1-\\frac{1}{t}+\\frac{2}{k(t)^2t^2}\\right),\\quad k(t)=\\frac{t}{\\sqrt3}\\sin(t/3)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t^2}{3(1+t^2)}\\sin^2\\!\\left(\\frac{t}{3}\\right)\\exp\\!\\left(\\frac{t^3}{6}\\sin^2\\!\\left(\\frac{t}{3}\\right)\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1 + \\frac{t^2}{3}\\sin^2(\\frac{t}{3})}{1+t^2} e^{\\frac{t^3}{6}\\sin^2(\\frac{t}{3})}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\alpha^2 t/2}}{1+t^2}\\left(1-\\frac{1}{t}+\\alpha^2+\\frac{2}{\\alpha^2 t^2}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{\\frac{t^2 \\sin^2(\\tfrac{t}{3})}{3(1+t^2)} e^{\\frac{t^3 \\sin^2(\\tfrac{t}{3})}{6}}}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$E[X_t]=\\frac{e^{\\frac{t^3}{6}\\sin^2(\\frac{t}{3})}}{t^2(1+t^2)}\\left(\\frac{t^4}{3}\\sin^2(\\frac{t}{3})+t^2-t+\\frac{6}{t^2\\sin^2(\\frac{t}{3})}\\right)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2(t/3)\\,e^{\\frac{t^3}{6}\\sin^2(t/3)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t^2 \\sin^2(\\frac{t}{3})}{3(1+t^2)} e^{\\frac{t^3}{6}\\sin^2(\\frac{t}{3})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2\\left(\\frac{t}{3}\\right)e^{\\frac{t^3}{6}\\sin^2\\left(\\frac{t}{3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3}\\sin^2\\Bigl(\\frac{t}{3}\\Bigr)e^{\\frac{t^3}{6}\\sin^2\\Bigl(\\frac{t}{3}\\Bigr)}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\frac{e^{\\frac{t^3}{6}\\sin^2\\left(\\frac{t}{3}\\right)}}{1+t^2}\\left(1+\\frac{t^2}{3}\\sin^2\\left(\\frac{t}{3}\\right)\\right)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\frac{\\sin^2(\\frac{t}{3})}{3}\\exp\\!\\left(\\frac{t^3}{6}\\sin^2(\\frac{t}{3})\\right)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\frac{t^3}{6}\\sin^2(\\frac{t}{3})}}{1+t^2} (\\frac{t^2}{3}\\sin^2(\\frac{t}{3}) + 1 + \\frac{1}{t})"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t^2\\sin^2(t/3)}{3(1+t^2)}e^{\\frac{t^3}{6}\\sin^2(t/3)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(X_t=\\dfrac{1}{1+t^2}+\\dfrac{e^{cB_t}A(B_t)-A(0)}{1+t^2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\displaystyle m(t)\\approx \\frac{t^3\\sin^2(t/3)}{3(1+t^2)}\\,e^{\\frac{t^3}{6}\\sin^2(t/3)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2\\!\\left(\\frac{t}{3}\\right)e^{\\frac{t^3}{6}\\sin^2\\!\\left(\\frac{t}{3}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\displaystyle \\frac{t - 1 + \\frac{t^3}{3}\\sin^2(t/3)}{t(1+t^2)}\\,e^{\\frac{t^3}{6}\\sin^2(t/3)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2(t/3)e^{\\frac{t^3}{6}\\sin^2(t/3)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\infty$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(e^{\\frac{t^3}{6}\\sin^2(t/3)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2\\!\\left(\\frac{t}{3}\\right)\\exp\\!\\left(\\frac{t^3}{6}\\sin^2\\!\\left(\\frac{t}{3}\\right)\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\frac{1}{3}\\sin^2\\left(\\frac{t}{3}\\right)e^{\\frac{t^3}{6}\\sin^2\\left(\\frac{t}{3}\\right)}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t^2}{3(1+t^2)}\\sin^2\\!\\left(\\frac{t}{3}\\right)\\exp\\!\\left(\\frac{t^3}{6}\\sin^2\\!\\left(\\frac{t}{3}\\right)\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\frac{e^{\\frac{t^3}{6}\\sin^2(t/3)}}{1+t^2}\\left(1+\\frac{t^2}{3}\\sin^2(t/3)\\right)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\frac{t^3 \\sin^2(t/3)}{6}}}{1+t^2}(1+\\frac{t^2\\sin^2(t/3)}{3}-\\frac{1}{t}+\\frac{6}{t^4\\sin^2(t/3)})"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\frac{t^3 \\sin^2(\\frac{t}{3})}{6}} \\left( t^4 \\sin^2(\\frac{t}{3}) + 3 t^2 - 3 t + \\frac{18}{t^2 \\sin^2(\\frac{t}{3})} \\right)}{3 t^2 (1+t^2)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$E[X_t]=e^{\\frac12 t\\theta^2}\\frac{\\theta'}{\\theta^3(1+t^2)}\\left(\\theta^4+\\theta^2-\\frac{\\theta^2}{t}+\\frac{2}{t^2}\\right)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\frac{1}{3}\\sin^2(t/3)\\exp\\!\\left(\\frac{t^3}{6}\\sin^2(t/3)\\right)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t^2\\sin^2(t/3)}{3(1+t^2)}\\,e^{\\frac{t^3\\sin^2(t/3)}{6} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{t} e^{\\frac{t^3}{6}\\sin^2(t/3)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1+\\frac{1}{t}+\\frac{t^2}{3}\\sin^2(\\frac{t}{3})}{1+t^2}\\exp\\left(\\frac{t^3}{6}\\sin^2(\\frac{t}{3})\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t^2 \\sin^2(t/3)}{3(1+t^2)} e^{\\frac{t^3}{6} \\sin^2(t/3)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\frac{1}{3}\\sin^2(t/3)\\,e^{\\frac{t^3}{6}\\sin^2(t/3)}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\exp(\\frac{t^3}{6}\\sin^2(t/3))}{1+t^2}\\left(1+\\frac{t^2}{3}\\sin^2(t/3)+\\frac{1}{t}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{1+t^2} e^{\\frac{t^3}{6} \\sin^2(\\frac{t}{3})}\\left(1+\\frac{1}{t}+\\frac{t^2}{3}\\sin^2(\\frac{t}{3})\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\approx \\frac{1}{3}\\sin^2(t/3)\\,e^{\\frac{t^3}{6}\\sin^2(t/3)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$$E[X_t]=\\frac{e^{\\frac{t^3}{6}\\sin^2(t/3)}}{t^2(1+t^2)}\\left(t^2+\\frac{t^4}{3}\\sin^2(t/3)-t+\\frac{6}{t^2\\sin^2(t/3)}\\right)$$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{\\frac{t^3}{6}\\sin^2(\\frac{t}{3})}\\frac{1+\\frac{1}{t}+\\frac{t^2}{3}\\sin^2(\\frac{t}{3})}{1+t^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\displaystyle E[X_t]=\\frac{e^{\\alpha(t)^2 t/2}}{1+t^2}\\left(\\alpha(t)^2+1+\\frac1t\\right),\\ \\alpha(t)=\\frac{t}{\\sqrt3}\\sin\\!\\left(\\frac t3\\right)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$E[X_t]=\\frac{e^{\\psi^2/2}}{1+t^2}\\left(1+\\frac{\\psi^2-1}{t}+\\frac{2}{\\psi^2 t}\\right)=\\frac{e^{\\frac{t^3}{6}\\sin^2(t/3)}}{1+t^2}\\left(1+\\frac{t^2}{3}\\sin^2(t/3)-\\frac{1}{t}+\\frac{6}{t^4\\sin^2(t/3)}\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\frac{t^3}{6}\\sin^2(\\frac{t}{3})}}{1+t^2}\\left(1-\\frac{1}{t}+\\frac{t^2}{3}\\sin^2(\\frac{t}{3})+\\frac{6}{t^4\\sin^2(\\frac{t}{3})}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2(t/3)\\exp\\!\\left(\\frac{t^3}{6}\\sin^2(t/3)\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2\\left(\\frac{t}{3}\\right)e^{\\frac{t^3}{6}\\sin^2\\left(\\frac{t}{3}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t^2 \\sin^2(\\frac{t}{3})}{3(1+t^2)} e^{\\frac{t^3}{6} \\sin^2(\\frac{t}{3})}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\;E[X_t]\\approx \\frac{1}{3}\\sin^2(t/3)\\,e^{\\frac{t^3}{6}\\sin^2(t/3)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\frac{\\frac{t^2}{3} \\sin^2(\\frac{t}{3})}{1+t^2} e^{\\frac{t^3}{6} \\sin^2(\\frac{t}{3})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2\\left(\\frac{t}{3}\\right)e^{\\frac{t^3}{6}\\sin^2\\left(\\frac{t}{3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\displaystyle \\frac{t^2\\sin^2(t/3)}{3(1+t^2)}\\,e^{\\frac{t^3}{6}\\sin^2(t/3)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2\\!\\left(\\frac{t}{3}\\right)e^{\\frac{t^3}{6}\\sin^2\\!\\left(\\frac{t}{3}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\frac{e^{\\frac{t^3\\sin^2(\\frac{t}{3})}{6}}}{1+t^2}\\left(1+\\frac{1}{t}+\\frac{t^2\\sin^2(\\frac{t}{3})}{3}\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\frac{e^{\\frac{t^3}{6}\\sin^2\\bigl(\\frac{t}{3}\\bigr)}}{t^2(1+t^2)} \\left( t^2 + \\frac{t^4}{3}\\sin^2\\bigl(\\tfrac{t}{3}\\bigr) - t + \\frac{6}{t^2\\sin^2\\bigl(\\frac{t}{3}\\bigr)} \\right)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2(t/3)\\exp\\!\\left(\\frac{t^3}{6}\\sin^2(t/3)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2(t/3)e^{\\frac{t^3}{6}\\sin^2(t/3)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{1+t^2} e^{\\frac{t^3}{6} \\sin^2(t/3)} \\left( 1 - \\frac{1}{t} + \\frac{t^2}{3} \\sin^2(t/3) + \\frac{6}{t^4 \\sin^2(t/3)} \\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\infty$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\frac{t^3}{6}\\sin^2(t/3)}}{1+t^2}\\left(1+\\frac{t^2}{3}\\sin^2(t/3)\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  }
+]

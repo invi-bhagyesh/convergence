@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3\\ln|x|-x+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-x - 3\\ln|x| + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\big(\\frac{x}{\\sqrt{2\\varepsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y_{\\text{uniform}}(x)\\approx -3\\ln|x|-x+1+\\operatorname{erf}\\!\\bigl(x/\\sqrt{2\\epsilon}\\bigr)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{-3\\ln|x| - x + 1 + \\operatorname{erf}(x/\\sqrt{\\epsilon})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx -x-3\\ln|x|+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{comp}}(x; \\epsilon) = -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\bigl(\\frac{x}{\\sqrt{2\\varepsilon}}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{comp}}(x)=-3\\ln|x|-x+1+\\operatorname{erf}\\!\\big(x/\\sqrt{2\\epsilon}\\big)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{comp}}(x) = -3 \\ln|x| - x + 1 + \\operatorname{erf}\\big(x/\\sqrt{2\\epsilon}\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{-x - 3\\ln|x| + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{ y(x) \\sim -3\\ln|x| - x + 1 + \\operatorname{erf}\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big), \\quad \\epsilon\\to0^+. }\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx -x-3\\ln|x|+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\( y_{\\text{comp}}(x) = -x - 3 \\ln|x| + 1 + \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right) \\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-x - 3\\ln|x| + 1 + \\operatorname{sgn}(x)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx -3\\ln|x|-x+\\left[1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]\\,}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim -x - 3 \\ln|x| + \\frac{2}{\\pi} \\arctan\\left( \\frac{x}{\\sqrt{\\epsilon}} \\right) + \\text{higher-order terms}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx -3\\ln|x|-x+2\\phi(x),\\ \\phi(x)=\\tfrac12\\bigl(1+\\operatorname{erf}(x/\\sqrt{2\\epsilon})\\bigr)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim -3 \\ln |x| - x + 1 + \\operatorname{erf}\\!\\Big( \\frac{x}{\\sqrt{2\\varepsilon}} \\Big), \\qquad \\varepsilon \\to 0^+. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx -3\\ln|x| - x + 2 \\frac{1}{2} \\left[ 1 + \\operatorname{erf} \\Big( \\frac{x}{\\sqrt{2\\epsilon}} \\Big) \\right] }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\to\\begin{cases}-3\\ln(-x)-x,&-1\\le x<0\\\\2-3\\ln x-x,&0<x\\le 1\\end{cases}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx -x-3\\ln|x|+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln|x| - x + 1 + \\frac{ \\operatorname{erfi}( x / \\sqrt{2\\epsilon} ) }{ \\operatorname{erfi}( 1/ \\sqrt{2\\epsilon} ) }}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim -3\\ln|x| - x + 1 + \\operatorname{erf}\\left( \\frac{x}{\\sqrt{2\\varepsilon}} \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = -3\\ln|x| - x + 1 + \\operatorname{erf}( x/\\sqrt{2\\epsilon} ) }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-x - 3\\ln|x| + 1 + \\operatorname{erf}\\!\\bigl(\\tfrac{x}{\\sqrt{2\\epsilon}}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx -3 \\ln|x| - x + 1 + \\operatorname{erf}\\!\\big( x / \\sqrt{2\\epsilon} \\big) }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\approx -3 \\ln|x| - x + 2 H(x)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{-x-3\\ln|x|+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{-x-3\\ln|x|+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx -3\\ln|x|-x+1+\\operatorname{erf}\\!\\big(x/\\sqrt{2\\epsilon}\\big)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\Big(\\frac{x}{\\sqrt{2\\varepsilon}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3\\ln|x|-x+1+\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx -3\\ln|x|-x+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\bigl(\\frac{x}{\\sqrt{2\\varepsilon}}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -x - 3\\ln|x| + 1 + \\operatorname{erf}\\!\\Big(\\dfrac{x}{\\sqrt{2\\epsilon}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim -x-3\\ln|x|+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\big(\\frac{x}{\\sqrt{2\\varepsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3\\ln|x| - x + 1 + \\operatorname{erf}\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right), \\ \\epsilon\\to 0^+ }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{\\,y_{\\text{uniform}}(x)\\approx-3\\ln|x|-x+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\,}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{-x - 3\\ln|x| + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3\\ln|x|-x+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim -x-3\\ln|x|+1+\\operatorname{sgn}(x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=-3\\ln|x|-x+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx -3\\ln|x|-x+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{\\,y(x)\\approx -3\\ln|x|-x+1+\\operatorname{erf}\\!\\big(\\frac{x}{\\sqrt{\\epsilon}}\\big)\\,}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\( y(x) \\approx -3 \\ln|x| - x + \\frac{2}{1 + \\exp(- 2 x/\\sqrt{\\epsilon})} \\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim -3\\ln|x|-x+1+\\operatorname{erf}\\!\\big(\\frac{x}{\\sqrt{2\\varepsilon}}\\big)\\,(\\varepsilon\\to0+)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx -3\\ln|x|-x+\\big[1+\\operatorname{erf}(x/\\sqrt{2\\epsilon})\\big]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx -x-3\\ln|x|+\\big(1+\\operatorname{erf}(x/\\sqrt{2\\epsilon})\\big)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx -x - 3 \\ln|x| + 1 + \\operatorname{erf}\\!\\Big(\\frac{x}{\\sqrt{2\\epsilon}}\\Big) }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\bigl( \\frac{x}{\\sqrt{2\\epsilon}} \\bigr) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim -3\\ln|x| - x + \\left[1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right],\\ \\epsilon\\to 0^+}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx -3\\ln|x| - x + 2 + \\sqrt{2\\pi\\epsilon} \\exp\\!\\biggl(\\frac{x^2}{2\\epsilon}\\biggr) \\operatorname{erfc}\\!\\Bigl(\\frac{x}{\\sqrt{2\\epsilon}}\\Bigr) }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx -x-3\\ln|x|+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim -3\\ln|x| - x + \\frac{2}{1+e^{-x/\\sqrt{\\epsilon}}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x)\\sim -x - 3\\ln|x| + 1 + \\operatorname{erf}\\!\\biggl(\\frac{x}{\\sqrt{2\\epsilon}}\\biggr) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ -x - 3 \\ln|x| + \\operatorname{erfc}\\!\\Big(-\\frac{x}{\\sqrt{2\\epsilon}}\\Big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3\\ln|x| - x + 1 + \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx -x-3\\ln|x|+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\,}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{comp}}(x)=-x-3\\ln|x|+1+\\operatorname{erf}\\!\\big(\\tfrac{x}{\\sqrt{2\\epsilon}}\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3\\ln|x| - x + 1 + \\tanh\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}} \\big)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim -x-3\\ln|x|+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{comp}}(x)=-3\\ln|x|-x+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=-x-3\\ln|x|+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{comp}}(x)\\approx -x-3\\ln|x|+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx -3\\ln|x| - x + 2\\mathbf{H}(x)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\simeq -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\biggl(\\frac{x}{\\sqrt{2\\epsilon}} \\biggr) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(-x-3\\ln|x|+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx -3 \\ln|x| - x + \\left\\{ \\frac{3\\varepsilon}{\\sqrt{\\pi} (1-x^2)} \\exp\\!\\big(\\frac{x^2}{2\\varepsilon}\\big) \\operatorname{erfc}\\!\\big(\\frac{1}{\\sqrt{2\\epsilon}}\\big) - \\frac{3\\varepsilon}{\\sqrt{\\pi} (1+x^2)} \\exp\\Big(\\frac{x^2}{2\\epsilon}\\Big) \\operatorname{erfc}\\Big(\\frac{-\\sqrt{2}}{\\sqrt{2\\epsilon}}\\Big) \\right\\}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\biggl(\\frac{x}{\\sqrt{2\\epsilon}} \\biggr) }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{comp}}(x)=-x-3\\ln|x|+2\\exp\\!\\left(-\\frac{(1-x)^2}{2\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)\\approx e^{-(x+1)/\\epsilon}+e^{-(1-x)/\\epsilon}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$-3\\ln|x|-x + \\left(1+ \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim -x-3\\ln|x|+1+\\operatorname{erf}\\!\\bigl(\\tfrac{x}{\\sqrt{2\\epsilon}}\\bigr)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim -x - 3 \\ln|x| + 2 + \\frac{e^{-x/2} }{\\sqrt{\\epsilon}} \\Big[ \\Phi\\Big( \\frac{x}{\\sqrt{\\epsilon}} \\Big) - \\Phi\\Big( \\frac{ \\pm 1}{\\sqrt{\\epsilon}} \\Big) \\Big] }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx -3\\ln|x| - x + 2 \\frac{1}{1+e^{-2x/\\sqrt{\\epsilon}}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx -3\\ln|x|-x+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x) \\sim -x - 3 \\ln|x| + 1 + \\operatorname{erf}\\big(\\frac{x}{\\sqrt{2\\varepsilon}}\\big)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx -3\\ln|x|-x+1+\\operatorname{erf}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim -3\\ln|x|-x+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}(x/\\sqrt{2\\epsilon})\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3\\ln|x| - x + 1 + \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx -x - 3\\ln|x| + \\big(1 + \\operatorname{erf}(x / \\sqrt{2\\varepsilon})\\big)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-x - 3\\ln|x| + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x) \\sim -x - 3\\ln|x| + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx -3\\ln|x|-x+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3\\ln|x| - x + \\left[1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{-3 \\ln|x| - x + 1 + \\operatorname{sgn}(x)}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y_{\\text{uni}}(x)=-3\\ln|x|-x+\\bigl[1+\\operatorname{erf}(x/\\sqrt{2\\epsilon})\\bigr]\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\approx -x-3\\ln|x|+\\frac{2}{1+e^{-x/\\sqrt{\\epsilon}}}}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\Big(\\frac{x}{\\sqrt{2\\epsilon}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-x - 3\\ln|x| + 1 + \\operatorname{erf}\\!\\big( \\frac{x}{\\sqrt{2\\epsilon}} \\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim -x-3\\ln|x|+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{uniform}}(x)\\approx -3\\ln|x| - x + \\big(1+\\operatorname{erf}(x/\\sqrt{2\\epsilon})\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx -x - 3\\ln|x| + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}} \\right) }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{ y_{\\text{approx}}(x) = -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left( \\frac{x}{\\sqrt{2 \\varepsilon}} \\right) }\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-x - 3 \\ln|x| + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim -x - 3\\ln|x| + 1 + \\operatorname{erf}\\!\\big( \\frac{x}{\\sqrt{2\\epsilon}} \\big)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx -3\\ln|x|-x+1+\\operatorname{erf}\\!\\big(\\tfrac{x}{\\sqrt{2\\varepsilon}}\\big)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx -3 \\ln|x| - x + 2\\left[ \\frac{1}{2} \\operatorname{erf}\\!\\Big(\\frac{x}{\\sqrt{2\\epsilon}}\\Big) + \\frac12 \\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\big(\\frac{x}{\\sqrt{2\\varepsilon}}\\big)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\bigl(\\frac{x}{\\sqrt{2\\epsilon}}\\bigr)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx -x - 3 \\ln|x| + 1 + \\operatorname{erf}\\!\\Big(\\frac{x}{\\sqrt{2\\epsilon}}\\Big), \\quad \\epsilon \\to 0^{+}. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx -3\\ln|x|-x+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y_{\\text{comp}}(x)=-x-3\\ln|x|+1+\\operatorname{erf}\\!\\big(x/\\sqrt{2\\varepsilon}\\big)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{ y(x) = -3\\ln|x| - x + \\operatorname{erfc}\\!\\Big( -\\frac{x}{\\sqrt{2\\epsilon}} \\Big) }\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln|x| - x + 1 + \\operatorname{erf}\\left( \\dfrac{x}{\\sqrt{2 \\varepsilon}} \\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\mathrm{UI}}(x) \\approx -3\\ln|x| - x + \\big[ 1 + \\operatorname{erf}\\!\\big(\\tfrac{x}{\\sqrt{2\\epsilon}}\\big) \\big] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{-3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-x - 3 \\ln|x| + 1 + \\operatorname{erf}\\!\\big(\\frac{x}{\\sqrt{2\\varepsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{-x}\\big[D\\,x^{-3}+\\ldots\\big]\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\mathrm{comp}}(x) = -x - 3 \\ln|x| + 1 + \\operatorname{erf}\\!\\big(\\frac{x}{\\sqrt{2\\varepsilon}}\\big)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{-3\\ln |x| - x + 1 + \\operatorname{erf}\\!\\left( \\frac{x}{\\sqrt{2\\epsilon}} \\right)}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{-3 \\ln|x| - x + 1 + \\operatorname{erf}\\big(\\frac{x}{\\sqrt{2 \\varepsilon}}\\big)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-x - 3\\ln|x| + 1 + \\operatorname{erf}\\!\\bigl(\\frac{x}{\\sqrt{2\\epsilon}}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-x - 3\\ln|x| + \\frac{2}{1+ e^{-2x/\\sqrt{\\epsilon}}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx -x-3\\ln|x|+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{-x-3\\ln|x|+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx -x-3\\ln|x|+1+\\operatorname{sgn}(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim -3\\ln|x|-x+2H(x)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x) \\sim -x - 3 \\ln|x| + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\,}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  }
+]

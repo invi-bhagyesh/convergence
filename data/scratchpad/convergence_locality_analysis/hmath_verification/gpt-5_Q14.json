@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\operatorname{Si}(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\operatorname{Si}(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\operatorname{Si}(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right) (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt \\sim \\frac{\\pi}{2}\\;-\\;\\frac{\\cos x}{x}\\;-\\;\\frac{\\sin x}{x^{2}}\\;+\\;\\frac{2\\cos x}{x^{3}}\\;+\\;O\\!\\left(\\frac{1}{x^{4}}\\right),\\quad x\\to\\infty.\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+\\mathcal{O}\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\operatorname{Si}(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right),\\ x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt \\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\operatorname{Si}(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^{2}} + \\frac{2\\cos x}{x^{3}} + O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_0^x \\frac{\\sin t}{t}\\,dt \\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\frac{2\\cos x}{x^3}+O\\!\\left(\\frac{1}{x^4}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\operatorname{Si}(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\quad(x\\to\\infty)."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\operatorname{Si}(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}},\\ x\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\operatorname{Si}(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\quad(x\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\,I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\,,\\quad x\\to\\infty."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}-\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\operatorname{Si}(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\operatorname{Si}(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+\\mathcal{O}\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\,,\\quad x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right),\\qquad x\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ \\text{as }x\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\operatorname{Si}(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right),\\ x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\,\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\quad(x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\int_0^x \\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\frac{2\\cos x}{x^3}+O\\!\\left(\\frac{1}{x^4}\\right)\\quad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right),\\ x\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\operatorname{Si}(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right),\\ x\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right),\\quad x\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^{2}} + \\frac{2\\cos x}{x^{3}} \\quad (x \\to \\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right),\\ x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right),\\ x\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\,,\\quad x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt \\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)=\\int_0^x \\frac{\\sin t}{t}\\,dt \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3} + O\\!\\left(\\frac{1}{x^4}\\right)\\,,\\quad x\\to\\infty.\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\frac{2\\cos x}{x^3}+O\\!\\left(\\frac{1}{x^4}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\operatorname{Si}(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\,\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}\\quad\\text{as }x\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty)."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\int_{0}^{x} \\frac{\\sin t}{t}\\,dt \\;=\\; \\frac{\\pi}{2}\\;-\\;\\frac{\\cos x}{x}\\;-\\;\\frac{\\sin x}{x^{2}}\\;+\\;\\frac{2\\cos x}{x^{3}}\\;+\\;O\\!\\left(\\frac{1}{x^{4}}\\right),\\quad x\\to\\infty."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\quad(x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^{2}} + \\frac{2\\,\\cos x}{x^{3}} \\quad (x \\to \\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\mathcal{O}\\!\\left(\\frac{1}{x^{3}}\\right)\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt \\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ \\text{as }x\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt \\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^{2}} + \\frac{2\\cos x}{x^{3}} + O\\!\\left(\\frac{1}{x^{4}}\\right), \\quad x \\to \\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^{2}} \\quad (x \\to \\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} + \\frac{2\\cos x}{x^3} \\quad (x \\to \\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\operatorname{Si}(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right),\\ x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}},\\ x\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x) \\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}\\quad(x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\operatorname{Si}(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right),\\quad x\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\operatorname{Si}(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\operatorname{Si}(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\,\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad (x\\to\\infty)."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\displaystyle I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt \\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_0^x \\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+O\\!\\left(\\frac{1}{x^3}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right),\\ x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\int_{0}^{x} \\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\frac{2\\cos x}{x^3}+O\\!\\left(\\frac{1}{x^4}\\right),\\ x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^{2}} + \\frac{2\\cos x}{x^{3}} \\quad (x \\to \\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt \\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right),\\ x\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\quad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\quad(x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)\\sim \\frac{\\pi}{2}\\;-\\;\\frac{\\cos x}{x}\\;-\\;\\frac{\\sin x}{x^{2}}\\;+\\;\\frac{2\\cos x}{x^{3}}\\quad (x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(x^{-4}\\right)\\quad(x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\operatorname{Si}(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt \\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}} \\quad (x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt \\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right) (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x) \\sim \\frac{\\pi}{2}\\;-\\;\\frac{\\cos x}{x}\\;-\\;\\frac{\\sin x}{x^{2}}\\;+\\;\\frac{2\\cos x}{x^{3}}\\quad (x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}} \\quad (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\operatorname{Si}(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\,\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x) \\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^{2}} + \\frac{2\\,\\cos x}{x^{3}} \\quad (x \\to \\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\,\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\qquad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right),\\quad x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\displaystyle I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}\\quad(x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt \\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\qquad(x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right),\\quad x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^{2}} + \\frac{2\\cos x}{x^{3}} \\quad (x \\to \\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^2} \\quad (x \\to \\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right),\\qquad x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\text{ as }x\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\,,\\quad x\\to\\infty.\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\;\\sim\\;\\frac{\\pi}{2}\\;-\\;\\frac{\\cos x}{x}\\;-\\;\\frac{\\sin x}{x^{2}}\\;+\\;\\frac{2\\cos x}{x^{3}}\\;+\\;O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right),\\quad x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right),\\quad x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt \\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle \\int_{0}^{x}\\frac{\\sin t}{t}\\,dt \\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad\\text{as }x\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^{2}} + \\frac{2\\cos x}{x^{3}} + O\\!\\left(\\frac{1}{x^{4}}\\right) \\quad (x\\to\\infty) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right),\\quad x\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty)."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^{2}} + \\frac{2\\cos x}{x^{3}} + O\\!\\left(\\frac{1}{x^{4}}\\right), \\quad x \\to \\infty.\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\quad(x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\int_{0}^{x} \\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\frac{2\\cos x}{x^3}+O\\!\\left(\\frac{1}{x^4}\\right)\\quad(x\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}} \\quad (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\,,\\quad x\\to\\infty.\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\,\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt \\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^{2}} + \\frac{2\\cos x}{x^{3}} \\quad (x \\to \\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\,,\\quad x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\operatorname{Si}(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)=\\frac{\\pi}{2}\\;-\\;\\frac{\\cos x}{x}\\;-\\;\\frac{\\sin x}{x^{2}}\\;+\\;\\frac{2\\,\\cos x}{x^{3}}\\;+\\;O\\!\\left(\\frac{1}{x^{4}}\\right)\\,,\\quad x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\,,\\quad x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^{2}} + \\frac{2\\cos x}{x^{3}} + O\\!\\left(\\frac{1}{x^{4}}\\right),\\quad x\\to\\infty.\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right),\\ x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+\\mathcal{O}\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^{2}} + \\frac{2\\cos x}{x^{3}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^{2}} + \\frac{2\\cos x}{x^{3}} \\quad (x \\to \\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\,,\\quad x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)\\sim \\frac{\\pi}{2}\\;-\\;\\frac{\\cos x}{x}\\;-\\;\\frac{\\sin x}{x^{2}}\\;+\\;\\frac{2\\,\\cos x}{x^{3}}\\;+\\;O\\!\\left(\\frac{1}{x^{4}}\\right),\\qquad x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\;I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\,\\cos x}{x^{3}},\\quad x\\to\\infty\\;}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\quad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\qquad(x\\to\\infty)."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\quad(x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x) \\sim \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^{2}} + \\frac{2\\cos x}{x^{3}} \\quad (x \\to \\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty).\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}} \\quad (x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\,,\\quad x\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}} \\quad (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\int_0^x \\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}\\quad (x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right),\\quad x\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O(x^{-4})\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\;=\\;\\frac{\\pi}{2}\\;-\\;\\frac{\\cos x}{x}\\;-\\;\\frac{\\sin x}{x^{2}}\\;+\\;O\\!\\left(\\frac{1}{x^{3}}\\right),\\quad x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\,\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right),\\ x\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{\\,I(x) = \\frac{\\pi}{2} - \\frac{\\cos x}{x} - \\frac{\\sin x}{x^{2}} + \\frac{2\\cos x}{x^{3}} + O\\!\\left(\\frac{1}{x^{4}}\\right)\\,}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right)\\quad(x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}+O\\!\\left(\\frac{1}{x^{4}}\\right),\\ x\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{x}\\frac{\\sin t}{t}\\,dt\\sim \\frac{\\pi}{2}-\\frac{\\cos x}{x}-\\frac{\\sin x}{x^{2}}+\\frac{2\\cos x}{x^{3}}\\quad (x\\to\\infty)"
+  }
+]

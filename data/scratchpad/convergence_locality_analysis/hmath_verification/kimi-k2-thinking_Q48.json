@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx -x - 3\\ln|x| + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx -x - 3\\ln|x| + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{e^{-x}}{(x^2 + \\epsilon)^{3/2}} \\Big[ \\frac{\\exp(1) + \\exp(-1)}{2} + \\frac{\\exp(1) - \\exp(-1)}{2} \\, \\operatorname{erf}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big) \\Big] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\sim \\begin{cases}e^{1-x}x^{-3}, & x \\in (0,1],\\\\[6pt] e^{-x-1}(-x)^{-3}, & x \\in [-1,0).\\end{cases}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -x - 3 \\ln|x| + 1 + \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right) + O(\\sqrt{\\epsilon})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\approx -3 \\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_{unif}(x)=-3\\ln\\left(\\sqrt{x^2+\\epsilon^{2/3}}\\right)-x+\\begin{cases}0&x<0\\\\2&x>0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln|x| - x + 2e^{-\\frac{1-x}{\\epsilon}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\approx -x-3\\ln|x|+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\Bigl(\\frac{x}{\\sqrt{2\\epsilon}}\\Bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) \\approx \\frac{e^{1-x}}{(x^{2}+2\\epsilon)^{3/2}}\\,\\frac{1+\\operatorname{erf}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big)}{2} + \\frac{e^{-1-x}}{(x^{2}+2\\epsilon)^{3/2}}\\,\\frac{1-\\operatorname{erf}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big)}{2}. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\Big(\\frac{x}{\\sqrt{2\\epsilon}}\\Big) }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{ y(x) \\sim e^{(x^2-1)/(4\\epsilon)}\\,\\frac{D_{-3}\\!\\big(\\frac{x}{\\sqrt{\\epsilon}}\\big)+D_{-3}\\!\\big(-\\frac{x}{\\sqrt{\\epsilon}}\\big)}{D_{-3}\\!\\big(\\frac{1}{\\sqrt{\\epsilon}}\\big)+D_{-3}\\!\\big(-\\frac{1}{\\sqrt{\\epsilon}}\\big)} }$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x) = -x + Y\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right) - 3\\ln(\\sqrt{\\epsilon})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x)\\approx\\epsilon^{-3/2}\\,e^{x^{2}/(4\\epsilon)}\\Big(e\\,D_{-3}\\!\\big(\\tfrac{x}{\\sqrt{\\epsilon}}\\big)+e^{-1}\\,D_{-3}\\!\\big(-\\tfrac{x}{\\sqrt{\\epsilon}}\\big)\\Big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -x - 3\\ln|x| + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[y(x)\\approx\\begin{cases}-x-3\\ln(-x)+ 3\\sqrt{\\frac{\\pi}{2}}\\Big(e^{x^{2}/(2\\epsilon)}\\operatorname{erfc}\\!\\Big(\\frac{-x}{\\sqrt{2\\epsilon}}\\Big)-1\\Big),& -1\\le x<0,\\\\ -x-3\\ln x+2+ 3\\sqrt{\\frac{\\pi}{2}}\\Big(e^{x^{2}/(2\\epsilon)}\\operatorname{erfc}\\!\\Big(\\frac{x}{\\sqrt{2\\epsilon}}\\Big)-1\\Big),& 0<x\\le1 .\\end{cases}\\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -\\frac{3}{2}\\ln\\!\\bigl(x^{2}+\\varepsilon\\bigr) - x + 1 + \\operatorname{erf}\\!\\Bigl(\\frac{x}{\\sqrt{2\\varepsilon}}\\Bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim -\\frac{3}{2}\\ln\\!\\bigl(x^{2}+\\epsilon\\bigr) - x + 1 + \\operatorname{erf}\\!\\biggl(\\frac{x}{\\sqrt{2\\epsilon}}\\biggr)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)=e^{\\operatorname{sgn}(x)}\\left[e^{-x}|x|^{-3}+\\varepsilon^{-3/2}e^{x^{2}/(4\\varepsilon)}D_{-3}\\!\\left(\\frac{|x|}{\\sqrt{\\varepsilon}}\\right)-|x|^{-3}\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x) = -3 \\ln|x| - x + 1 + \\operatorname{erf}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 -3 \\ln|x| - x + 2 \\Phi\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\sim -3\\ln|x|-x+2\\Phi\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx-3\\ln\\!\\big(\\sqrt{x^{2}+\\epsilon}\\big)-x+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{ y(x) \\sim \\frac{e^{-x}}{|x|^{3}} \\Big[ \\cosh(1) + \\sinh(1) \\operatorname{erf}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big) \\Big] }$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx -3 \\ln|x| - x + 2 \\Phi\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx -x - 3\\ln|x| + 1 + \\operatorname{erf}\\!\\Big(\\frac{x}{\\sqrt{2\\epsilon}}\\Big) \\qquad (-1\\le x\\le 1). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx -3\\ln\\!\\big(\\sqrt{x^2+\\epsilon}\\big) - x + 1 + \\operatorname{erf}\\!\\bigg(\\frac{x}{\\sqrt{2\\epsilon}}\\bigg) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right). }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "For x>0: y(x) \u2248 (C/x^3)e^{-x} + (1 \u2212 C/e)e^{-(1\u2212x)/\u03b5}; for x<0: y(x) \u2248 (C/(-x)^3)e^{-x} + (1 \u2212 Ce)e^{-(x+1)/\u03b5} (with turning-point regularization implied)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3 \\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{\\,y(x)\\approx -3\\ln|x|-x+1+\\operatorname{erf}\\!\\bigl(\\tfrac{x}{\\sqrt{2\\epsilon}}\\bigr)\\,}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx -x - \\frac{3}{2}\\ln\\left(x^{2}+\\epsilon\\right) + \\begin{cases}0 & \\text{if }x<0,\\\\ 2 & \\text{if }x>0.\\end{cases}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln|x| - x + 2 - 2e^{-(x+1)/\\epsilon} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx -\\frac{3}{2}\\ln\\!\\bigl(x^{2}+\\epsilon\\bigr)-x+1+\\operatorname{erf}\\!\\Bigl(\\frac{x}{\\sqrt{2\\epsilon}}\\Bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln\\!\\big(\\sqrt{x^2+\\epsilon}\\big) - x + 1 + \\operatorname{sgn}(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx x^{-3} e^{-x} \\left[\\frac{e - e^{-1}}{2} \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right) + \\frac{e + e^{-1}}{2}\\right]}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=-x+2H(x)+3\\big[I(1/\\sqrt{\\epsilon})-I(|x|/\\sqrt{\\epsilon})\\big]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx -3 \\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{unif}(x)= -3\\ln(\\sqrt{x^2+\\epsilon})-x+2\\Phi(x/\\sqrt{\\epsilon})+3\\ln\\sqrt{\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx\\begin{cases}-3\\ln(\\sqrt{x^2+\\epsilon})-x&-1\\le x<0\\\\-3\\ln(\\sqrt{x^2+\\epsilon})-x+2&0<x\\le 1\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases} e^{-1-x}(-x)^{-3}, & -1 \\le x < 0, \\\\ e^{1-x}x^{-3}, & 0 < x \\le 1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_unif(x)=e\\,x^{-3}e^{-x}H(x)-\\frac1e x^{-3}e^{-x}H(-x)+\\varepsilon^{-3/2}\\left[\\frac{e-e^{-1}}{4\\sqrt2}U\\!\\left(\\frac32,\\frac12,\\frac{x^2}{2\\varepsilon}\\right)+\\frac{e+e^{-1}}{8}\\frac{x}{\\sqrt\\varepsilon}U\\!\\left(2,\\frac32,\\frac{x^2}{2\\varepsilon}\\right)\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\Bigl(\\frac{x}{\\sqrt{2\\epsilon}}\\Bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx -3 \\ln\\left(\\sqrt{x^2 + 2 \\varepsilon}\\right) - x + 1 + \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2 \\varepsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\epsilon^{-3/2} e^{x^2/(4\\epsilon)} \\left[ e\\, D_{-3}\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right) + e^{-1} D_{-3}\\!\\left(-\\frac{x}{\\sqrt{\\epsilon}}\\right) \\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 -3 ln(|x| + \u221a\u03b5) - x + 1 + erf(x/\u221a(2\u03b5))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\begin{cases} -3\\ln(-x+\\sqrt{\\epsilon}) - x, & -1\\le x<0,\\\\[4pt] -3\\ln(x+\\sqrt{\\epsilon}) - x + 2, & 0<x\\le 1, \\end{cases} \\qquad\\text{as }\\epsilon\\to0^+. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{-x}\\Big(\\frac{e^{-1}}{(-x)^{3}}H(-x)+\\frac{e}{x^{3}}H(x)\\Big)+\\varepsilon^{-3/2}e^{x^{2}/(4\\varepsilon)}\\Big(e\\,D_{-3}\\!\\big(\\tfrac{x}{\\sqrt{\\varepsilon}}\\big)+e^{-1}D_{-3}\\!\\big(-\\tfrac{x}{\\sqrt{\\varepsilon}}\\big)\\Big)-\\Big(\\frac{e^{-1}}{(-x)^{3}}H(-x)+\\frac{e}{x^{3}}H(x)\\Big).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\frac{\\varepsilon+x^2}{1+\\varepsilon}\\,e^{(x^2-1)/(2\\varepsilon)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\big(\\frac{x}{\\sqrt{2\\varepsilon}}\\big)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = -3\\ln\\!\\bigl(\\sqrt{x^2+\\epsilon}\\bigr) - x + 1 + \\operatorname{erf}\\!\\Bigl(\\frac{x}{\\sqrt{2\\epsilon}}\\Bigr) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx -3\\ln|x|-x+2\\Phi(x/\\sqrt{\\epsilon})\\ \\text{(or equivalent integral/step-function forms)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx-\\frac{3}{2}\\ln\\!\\bigl(x^2+2\\epsilon\\bigr)-x+1+\\operatorname{erf}\\!\\bigl(\\frac{x}{\\sqrt{2\\epsilon}}\\bigr)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -x - 3\\ln|x| + 1 + \\operatorname{erf}\\!\\bigl(\\frac{x}{\\sqrt{2\\epsilon}}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -x + \\frac{3\\sqrt{\\pi}}{\\sqrt{2\\epsilon}} \\int_{-1}^{x} \\exp\\!\\Bigl(\\frac{s^{2}}{2\\epsilon}\\Bigr)\\,\\operatorname{erf}\\!\\Bigl(\\frac{s}{\\sqrt{2\\epsilon}}\\Bigr)\\,ds + \\frac{2}{\\displaystyle\\int_{-1}^{1}\\exp\\!\\Bigl(\\frac{s^{2}}{2\\epsilon}\\Bigr)ds}\\,\\int_{-1}^{x}\\exp\\!\\Bigl(\\frac{s^{2}}{2\\epsilon}\\Bigr)ds}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\frac{e^{1-x}}{x^3} H(x) + \\frac{e^{-1-x}}{(-x)^3} H(-x) + \\frac{e^{x^2/(4\\epsilon)}}{\\epsilon^{3/2}} \\Big[ e D_{-3}\\!\\Big(\\frac{x}{\\sqrt{\\epsilon}}\\Big) H(x) - e^{-1} D_{-3}\\!\\Big(-\\frac{x}{\\sqrt{\\epsilon}}\\Big) H(-x) \\Big] - \\frac{e^{x^2/(4\\epsilon)}}{\\epsilon^{3/2}} \\Big[ e \\Big(\\frac{x}{\\sqrt{\\epsilon}}\\Big)^{-3} H(x) - e^{-1} \\Big(-\\frac{x}{\\sqrt{\\epsilon}}\\Big)^{-3} H(-x) \\Big] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3 \\ln|x| - x + 2 e^{-(1 - x)/\\epsilon} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln|x| - x + \\operatorname{erfc}\\!\\Bigl(-\\frac{x}{\\sqrt{2\\epsilon}}\\Bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3 \\ln\\big(|x| + \\sqrt{\\epsilon}\\big) - x + 1 + \\operatorname{erf}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx\\begin{cases}-3\\ln(-x)-x,&-1\\le x<0,\\\\-3\\ln x-x+2,&0<x\\le1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_{\\text{unif}}(x)=\\epsilon^{-3/2}e^{x^{2}/(4\\epsilon)}\\Big[e\\,D_{-3}\\!\\big(\\frac{x}{\\sqrt{\\epsilon}}\\big)+e^{-1}D_{-3}\\!\\big(-\\frac{x}{\\sqrt{\\epsilon}}\\big)\\Big]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx e^{-x}\\Big[e\\,x^{-3}H(x)+e^{-1}(-x)^{-3}H(-x)\\Big] + \\epsilon^{-3/2}e^{-x^2/(2\\epsilon)}\\,\\frac{e-e^{-1}}{\\sqrt{2\\pi}}\\,\\bigl(x^2+\\epsilon\\bigr) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx -x + 2\\,H(x) - 3\\sqrt{\\frac{\\pi}{2}} \\int_{|x|/\\sqrt{\\epsilon}}^{\\infty}\\!\\Bigl[ e^{t^{2}/2}\\operatorname{erfc}\\!\\Bigl(\\tfrac{t}{\\sqrt{2}}\\Bigr)-\\frac{\\sqrt{2}}{\\sqrt{\\pi}\\,t}\\Bigr]\\,dt }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\approx -3\\ln\\!\\Big(\\frac{\\sqrt{x^{2}+\\epsilon}}{\\sqrt{\\epsilon}}\\Big)-x+1+\\operatorname{erf}\\!\\Big(\\frac{x}{\\sqrt{2\\epsilon}}\\Big)."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx-3\\ln|x|-x+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx -x - 3\\ln|x| + 1 + \\operatorname{erf}\\!\\Bigl(\\frac{x}{\\sqrt{2\\epsilon}}\\Bigr) \\quad (\\epsilon\\to0^+). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right), \\qquad \\epsilon\\to 0^+.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -x - 3\\ln|x| + \\operatorname{erfc}\\!\\left(-\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3 \\ln|x| - x + 1 + \\operatorname{erf}\\!\\Big(\\frac{x}{\\sqrt{2\\varepsilon}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx -3\\ln|x|-x+2\\Theta(x)-\\frac{3}{2}E_1\\!\\Big(\\frac{x^{2}}{2\\epsilon}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\epsilon^{-3/2} e^{x^2/(4\\epsilon)}\\Bigl[e\\,D_{-3}\\!\\big(\\frac{x}{\\sqrt{\\epsilon}}\\big) - e^{-1}\\,D_{-3}\\!\\big(-\\frac{x}{\\sqrt{\\epsilon}}\\big)\\Bigr]}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\simeq -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\Big(\\frac{x}{\\sqrt{2\\varepsilon}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\Big(\\frac{x}{\\sqrt{2\\epsilon}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 -3\\ln(\\sqrt{x^{2}+\\epsilon}) - x + 1 + \\operatorname{erf}\\!\\bigl(x/\\sqrt{2\\epsilon}\\bigr)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -x - 3\\ln|x| + \\operatorname{erfc}\\!\\left(-\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\;\\approx\\; -3\\ln|x| - x + 2\\,H(x) - 3\\int_{0}^{x/\\sqrt{\\epsilon}} e^{t^{2}/2}\\int_{t}^{\\infty} e^{-s^{2}/2}\\,ds\\,dt }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\,\\varepsilon}}\\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx -x-3\\ln|x|+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -x - 3\\ln|x| + 1 + \\operatorname{erf}\\!\\bigl(\\frac{x}{\\sqrt{2\\varepsilon}}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases}\\displaystyle e^{-1}\\,\\frac{e^{-x} - 1}{(-x)^3} + \\epsilon^{-3/2} e^{-1}\\,e^{x^2/(4\\epsilon)} D_{-3}\\!\\Big(\\frac{|x|}{\\sqrt{\\epsilon}}\\Big), & -1 \\le x < 0,\\\\[12pt]\\displaystyle e\\,\\frac{e^{-x} - 1}{x^3} + \\epsilon^{-3/2} e\\,e^{x^2/(4\\epsilon)} D_{-3}\\!\\Big(\\frac{x}{\\sqrt{\\epsilon}}\\Big), & 0 < x \\le 1,\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\rm unif}(x) \\approx \\frac{2}{e+e^{-1}}\\Bigl[\\,|x|^{-3}e^{-x}+\\epsilon^{-3/2}e^{x^{2}/(4\\epsilon)}D_{-3}\\!\\Big(\\frac{|x|}{\\sqrt{\\epsilon}}\\Big)-|x|^{-3}\\Bigr]+(1-\\tfrac{2e}{e+e^{-1}})\\,e^{-(x+1)/\\epsilon}+(1-\\tfrac{2e^{-1}}{e+e^{-1}})\\,e^{(x-1)/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -x - 3\\ln|x| + 2\\,\\Phi\\!\\big(\\frac{x}{\\sqrt{\\epsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx -x - 3\\ln|x| + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right) \\quad \\text{as }\\epsilon\\to0^+. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_{\\text{unif}}(x)=-3\\ln(\\sqrt{x^2+2\\epsilon})-x+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)+O(\\epsilon)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\big(\\frac{x}{\\sqrt{2\\varepsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx -x - 3\\ln\\!\\bigl(|x| + \\sqrt{\\varepsilon}\\bigr) + 3\\ln\\!\\bigl(1 + \\sqrt{\\varepsilon}\\bigr) + 1 + \\operatorname{erf}\\!\\Bigl(\\frac{x}{\\sqrt{2\\varepsilon}}\\Bigr) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx e^{-x}\\left[e^{1}x^{-3}\\frac{1+\\operatorname{erf}\\!\\bigl(x/\\sqrt{2\\epsilon}\\bigr)}{2}+e^{-1}(-x)^{-3}\\frac{1-\\operatorname{erf}\\!\\bigl(x/\\sqrt{2\\epsilon}\\bigr)}{2}\\right]\\quad(\\epsilon\\to0^+)\\,}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -x + \\psi\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\Bigl(\\frac{x}{\\sqrt{2\\varepsilon}}\\Bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x)\\sim\\begin{cases} C_{+}\\,x^{-3}\\bigl(e^{-x}-1\\bigr)+C_{+}\\,\\epsilon^{-3/2}\\,e^{x^{2}/(4\\epsilon)}\\,D_{-3}\\!\\bigl(\\frac{x}{\\sqrt{\\epsilon}}\\bigr), & 0<x\\le1,\\\\[6pt] C_{-}\\,x^{-3}\\bigl(e^{-x}-1\\bigr)+|C_{-}|\\,\\epsilon^{-3/2}\\,e^{x^{2}/(4\\epsilon)}\\,D_{-3}\\!\\bigl(-\\frac{x}{\\sqrt{\\epsilon}}\\bigr), & -1\\le x<0, \\end{cases}} where C_{+}=e,\\ C_{-}=-e^{-1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\approx e^{1-x}x^{-3}\\ (x>0),\\quad y(x)\\approx e^{-1-x}(-x)^{-3}\\ (x<0)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x) \\;=\\; -x - \\frac{3}{2}\\,\\ln\\!\\bigl(x^{2}+\\epsilon\\bigr) \\;+\\; 2\\,\\Phi\\!\\Bigl(\\frac{x}{\\sqrt{\\epsilon}}\\Bigr)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) \\sim \\epsilon^{-3/2}\\exp\\!\\Bigl(\\frac{x^{2}}{4\\epsilon}\\Bigr)D_{-3}\\!\\Bigl(\\frac{x}{\\sqrt{\\epsilon}}\\Bigr) + (e^{-x}-1)\\Bigl(e\\,x^{-3}H(x)+e^{-1}(-x)^{-3}H(-x)\\Bigr) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3 \\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\frac{e^{-x}}{(x^{2} + \\epsilon)^{3/2}} \\left[ \\frac{e+e^{-1}}{2} + \\frac{e-e^{-1}}{2}\\,\\operatorname{erf}\\!\\Big(\\frac{x}{\\sqrt{2\\epsilon}}\\Big) \\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx -3\\ln|x|-x+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3 \\ln|x| - x + 1 + \\operatorname{erf}\\!\\bigl(\\frac{x}{\\sqrt{2\\epsilon}}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\begin{cases} (e^{-x} - 1) \\dfrac{e^{-1}}{|x|^{3}} + \\epsilon^{-3/2}\\,e^{x^{2}/(4\\epsilon)}\\,D_{-3}\\!\\big(\\frac{x}{\\sqrt{\\epsilon}}\\big), & -1\\le x<0,\\\\[6pt] (e^{-x} - 1)\\,\\dfrac{e}{x^{3}} + \\epsilon^{-3/2}\\,e^{x^{2}/(4\\epsilon)}\\,D_{-3}\\!\\big(\\frac{x}{\\sqrt{\\epsilon}}\\big), & 0<x\\le 1, \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{e^{-x}}{|x|^{3}}\\left[\\frac{e+e^{-1}}{2}+\\frac{e-e^{-1}}{2}\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx \\frac{e^{-x}}{|x|^{3}}\\frac{e\\,D_{-3}\\!\\big(\\frac{x}{\\sqrt{\\epsilon}}\\big)-e^{-1}D_{-3}\\!\\big(-\\frac{x}{\\sqrt{\\epsilon}}\\big)}{D_{-3}(0)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -x - 3\\ln|x| + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\begin{cases}-\\,e^{-1}\\,x^{-3}\\,e^{-x}, & -1\\le x<0,\\\\[6pt]\\;\\;e\\,x^{-3}\\,e^{-x}, & 0<x\\le 1.\\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -\\frac{3}{2}\\ln(x^2 + 2\\epsilon) - x + 1 + \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3 \\ln(|x| + \\sqrt{\\epsilon}) - x + 1 + \\frac{x}{|x|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx \\epsilon^{-3/2} e^{x^2/(4\\epsilon)} \\Big[ e\\, D_{-3}\\!\\big(\\tfrac{x}{\\sqrt{\\epsilon}}\\big) - e^{-1}\\, D_{-3}\\!\\big(-\\tfrac{x}{\\sqrt{\\epsilon}}\\big) \\Big] + \\frac{e^{1-x} - e}{x^3}\\, H(x) - \\frac{e^{-x-1} - e^{-1}}{x^3}\\, H(-x)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx-\\frac{3}{2}\\ln(x^{2}+\\epsilon)-x+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx\\begin{cases}-3\\ln(-x)-x&-1\\le x\\le0\\\\-3\\ln(x)-x+2e^{-(1-x)/\\epsilon}&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) \\sim \\epsilon^{-3/2} e^{-x} \\Big[ e^{1} e^{x^{2}/(4\\epsilon)} D_{-3}\\!\\Bigl(\\frac{x}{\\sqrt{\\epsilon}}\\Bigr) \\Theta(x) + e^{-1} e^{x^{2}/(4\\epsilon)} D_{-3}\\!\\Bigl(-\\frac{x}{\\sqrt{\\epsilon}}\\Bigr) \\Theta(-x) \\Big] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim -3\\ln|x|-x+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x)=\\varepsilon^{-3/2}e^{x^2/(4\\varepsilon)}\\Big[\\cosh(1)\\,D_{-3}\\!\\big(\\tfrac{x}{\\sqrt\\varepsilon}\\big)+\\sinh(1)\\,\\tfrac{x}{\\sqrt\\varepsilon}\\,D_{-4}\\!\\big(\\tfrac{x}{\\sqrt\\varepsilon}\\big)\\Big]+\\begin{cases}e^{-1}(-x)^{-3}(e^{-x}-1),&-1\\le x<0,\\\\ e\\,x^{-3}(e^{-x}-1),&0<x\\le1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_{\\text{unif}}(x)\\approx e^{-x}\\Big[\\frac{e}{x^{3}}\\frac{1+\\operatorname{erf}(x/\\sqrt{2\\epsilon})}{2}+\\frac{e^{-1}}{(-x)^{3}}\\frac{1-\\operatorname{erf}(x/\\sqrt{2\\epsilon})}{2}\\Big]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -x + \\frac{1 + \\operatorname{sgn}(x)}{2} + 3 \\int_{0}^{x/\\sqrt{\\epsilon}} \\left( e^{t^2/2} \\int_{t}^{\\infty} e^{-s^2/2} \\, ds - \\frac{H(t^2-1)}{t} \\right) dt}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x) = -3\\ln|x| - x + 2\\,H(x) - 3\\sqrt{\\frac{\\pi\\epsilon}{2}}\\,\\exp\\!\\Big(\\frac{x^2}{2\\epsilon}\\Big)\\,\\operatorname{erfc}\\!\\Big(\\frac{|x|}{\\sqrt{2\\epsilon}}\\Big)\\,\\operatorname{sgn}(x) + O(\\epsilon).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx \\frac{e^{1-x}}{x^3}\\frac{D_{-3}\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)}{D_{-3}\\!\\left(\\frac{1}{\\sqrt{\\epsilon}}\\right)}+\\frac{e^{-1-x}}{(-x)^3}\\frac{D_{-3}\\!\\left(-\\frac{x}{\\sqrt{\\epsilon}}\\right)}{D_{-3}\\!\\left(-\\frac{1}{\\sqrt{\\epsilon}}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3 \\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx -x + \\begin{cases} 2 - \\frac{3}{2}\\ln\\epsilon + \\frac{3\\sqrt{\\pi}}{2}\\displaystyle\\int_{0}^{x/\\sqrt{\\epsilon}} e^{t^{2}/2}\\operatorname{erfc}\\!\\bigl(t/\\sqrt{2}\\bigr)\\,dt, & x>0,\\\\[2ex] - \\frac{3}{2}\\ln\\epsilon + \\frac{3\\sqrt{\\pi}}{2}\\displaystyle\\int_{0}^{-x/\\sqrt{\\epsilon}} e^{t^{2}/2}\\operatorname{erfc}\\!\\bigl(t/\\sqrt{2}\\bigr)\\,dt, & x<0, \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx -3\\ln|x| - x + 1 + \\big( -3\\ln(-x) - x \\big)\\,e^{-(x+1)/\\epsilon} + \\big( -3\\ln x - x \\big)\\,e^{-(1-x)/\\epsilon} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x)=e^{-x}\\begin{cases}\\frac{e^{-1}}{(-x)^{3}},&-1\\le x<0\\\\[6pt]\\frac{e^{1}}{x^{3}},&0<x\\le1\\end{cases}+\\epsilon^{-3/2}\\Big[e^{x^{2}/(4\\epsilon)}\\big(e^{1}D_{-3}(x/\\sqrt{\\epsilon})+e^{-1}D_{-3}(-x/\\sqrt{\\epsilon})\\big)-e^{1}(x/\\sqrt{\\epsilon})^{-3}H(x)-e^{-1}(-x/\\sqrt{\\epsilon})^{-3}H(-x)\\Big]+O(\\epsilon^{-1/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim -3\\ln|x| - x + 1 + \\frac{3}{2}\\ln\\epsilon + \\operatorname{erf}\\!\\Big(\\frac{x}{\\sqrt{2\\epsilon}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -x - 3\\ln|x| + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right) \\qquad (\\varepsilon \\to 0^+).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{e^{1-x}\\,H(x) + e^{-1-x}\\,H(-x)}{(x^2 + \\epsilon)^{3/2}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x)\\approx -3\\ln|x| - x + 1 + H(x) + 3\\Bigl[\\ln\\!\\bigl|\\tfrac{x}{\\sqrt{\\epsilon}}\\bigr| - \\sqrt{\\tfrac{\\pi}{2}}\\,\\operatorname{sign}(x)\\,e^{x^{2}/(2\\epsilon)}\\operatorname{erfc}\\!\\Bigl(\\tfrac{|x|}{\\sqrt{2\\epsilon}}\\Bigr)\\Bigr]\\ (\\epsilon\\to0^{+}) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx -x - 3\\ln|x| + 2 H(x) + \\sqrt{2\\pi\\epsilon}\\,e^{x^2/(2\\epsilon)}\\,\\operatorname{erfc}\\!\\Bigl(\\frac{|x|}{\\sqrt{2\\epsilon}}\\Bigr) \\quad (\\epsilon\\to0^+). }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\begin{cases} \\displaystyle \\epsilon^{-3/2}\\Bigg[\\frac{e\\sqrt{2\\pi}}{8}\\Big(\\frac{x^2}{\\epsilon}+1\\Big)e^{x^2/(2\\epsilon)}\\operatorname{erfc}\\!\\Big(\\frac{x}{\\sqrt{2\\epsilon}}\\Big)-\\frac{e\\,x}{4\\sqrt{\\epsilon}}\\Bigg], & x>0,\\\\[12pt] \\displaystyle \\epsilon^{-3/2}\\Bigg[\\frac{e^{-1}\\sqrt{2\\pi}}{8}\\Big(\\frac{x^2}{\\epsilon}+1\\Big)e^{x^2/(2\\epsilon)}\\operatorname{erfc}\\!\\Big(-\\frac{x}{\\sqrt{2\\epsilon}}\\Big)+\\frac{e^{-1}x}{4\\sqrt{\\epsilon}}\\Bigg], & x<0. \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln\\!\\bigl(|x|+\\sqrt{\\epsilon}\\bigr) - x + 1 + \\operatorname{erf}\\!\\Bigl(\\frac{x}{\\sqrt{2\\epsilon}}\\Bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -x - 3\\ln|x| + 1 + \\operatorname{erf}\\!\\bigl(\\frac{x}{\\sqrt{2\\epsilon}}\\bigr)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x) = -3 \\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\begin{cases}\\varepsilon^{-3/2} e^{x^{2}/(4\\varepsilon)} \\, e\\, D_{-3}\\!\\bigl(x/\\sqrt{\\varepsilon}\\bigr), & 0 < x \\le 1,\\\\ \\varepsilon^{-3/2} e^{x^{2}/(4\\varepsilon)} \\, e^{-1}\\, D_{-3}\\!\\bigl(-x/\\sqrt{\\varepsilon}\\bigr), & -1 \\le x < 0.\\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx -\\tfrac{3}{2}\\ln(x^2+\\epsilon)-x+1+\\operatorname{erf}\\!\\bigl(x/\\sqrt{2\\epsilon}\\bigr)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x) \\approx -x - 3\\ln|x| + 1 + \\operatorname{sgn}(x)\\Bigl[1 + 3\\sqrt{\\epsilon}\\,e^{x^2/(2\\epsilon)}\\operatorname{erfc}\\!\\bigl(|x|/\\sqrt{2\\epsilon}\\bigr)\\Bigr] + O(\\epsilon)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\frac{e^{(x^2-1)/(4\\epsilon)}\\left[D_{-3}\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)+D_{-3}\\!\\left(-\\frac{x}{\\sqrt{\\epsilon}}\\right)\\right]}{D_{-3}\\!\\left(\\frac{1}{\\sqrt{\\epsilon}}\\right)+D_{-3}\\!\\left(-\\frac{1}{\\sqrt{\\epsilon}}\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3 \\ln|x| - x + 2\\,\\Phi\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx \\epsilon^{-3/2} e^{x^2/(4\\epsilon)} \\left[ e\\, D_{-3}\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right) + e^{-1}\\, D_{-3}\\!\\left(-\\frac{x}{\\sqrt{\\epsilon}}\\right) \\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\epsilon^{-3/2} e^{x^2/(4\\epsilon)} \\Big[ e^{1}\\, D_{-3}\\!\\Big(\\frac{x}{\\sqrt{\\epsilon}}\\Big) - e^{-1}\\, D_{-3}\\!\\Big(-\\frac{x}{\\sqrt{\\epsilon}}\\Big) \\Big] \\quad (\\epsilon\\to0^+). }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx \\frac{e^{-x}}{(x^2+\\epsilon)^{3/2}}\\left[e\\,\\frac12\\operatorname{erfc}\\!\\left(-\\frac{x}{\\sqrt{2\\epsilon}}\\right)+e^{-1}\\,\\frac12\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{e^{-x}}{x^{3}}\\left[\\frac{e^{1}+e^{-1}}{2} - \\frac{e^{1}-e^{-1}}{2}\\,\\operatorname{erf}\\!\\Big(\\frac{x}{\\sqrt{2\\epsilon}}\\Big)\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_unif(x) \u2248 e^{1-x} x^{-3} H(x) + e^{-1-x} (-x)^{-3} H(-x) + \u03b5^{-3/2} exp(x^2/(4\u03b5)) D_{-3}(x/\u221a\u03b5) - |x|^{-3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln|x| - x + 1 - e^{-(x+1)/\\varepsilon} + e^{-(1-x)/\\varepsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx -x - 3\\ln|x| + 1 + \\operatorname{erf}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim -x - 3\\ln|x| + 2\\,\\Theta(x) + 3\\sqrt{\\frac{\\pi}{2}}\\int_{|x|/\\sqrt{\\epsilon}}^{\\infty} \\operatorname{erfcx}\\!\\Bigl(\\frac{t}{\\sqrt{2}}\\Bigr)\\,dt\\qquad(\\epsilon\\to0^+)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx-3\\ln\\!\\Bigl(\\frac{|x|}{\\sqrt{\\varepsilon}}+1\\Bigr)-x+1+\\operatorname{erf}\\!\\Bigl(\\frac{x}{\\sqrt{2\\varepsilon}}\\Bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\frac{e^{1-x}}{x^{3}}\\,H(x) - \\frac{e^{-(x+1)}}{x^{3}}\\,H(-x) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln|x| - x + \\begin{cases}0, & x<0,\\\\ 2, & x>0\\end{cases} + \\sqrt{2\\pi\\epsilon}\\,e^{x^{2}/(2\\epsilon)}\\operatorname{erfc}\\!\\Big(\\frac{|x|}{\\sqrt{2\\epsilon}}\\Big).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln|x| - x + 2 - 2\\exp\\!\\big(-(x+1)/\\epsilon\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx -3\\ln\\left(\\sqrt{x^2 + \\epsilon}\\right) - x + 1 + \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\epsilon^{-3/2}e^{x^{2}/(4\\epsilon)}\\Big[e\\,D_{-3}\\!\\big(\\frac{x}{\\sqrt{\\epsilon}}\\big)-e^{-1}\\,D_{-3}\\!\\big(-\\frac{x}{\\sqrt{\\epsilon}}\\big)\\Big]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\biggl(\\frac{x}{\\sqrt{2\\varepsilon}}\\biggr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -x - 3\\ln|x| + 1 + \\text{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\begin{cases} e^{1-x} x^{-3} + \\epsilon^{-3/2} e^{x^2/(4\\epsilon)}\\{ e\\, D_{-3}(x/\\sqrt{\\epsilon}) - e (x/\\sqrt{\\epsilon})^{-3} \\}, & 0<x\\le 1,\\\\ e^{-1-x} (-x)^{-3} + \\epsilon^{-3/2} e^{x^2/(4\\epsilon)}\\{ e^{-1}\\, D_{-3}(-x/\\sqrt{\\epsilon}) - e^{-1} (|x|/\\sqrt{\\epsilon})^{-3} \\}, & -1\\le x<0,\\end{cases} (\\epsilon\\to0^+)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x)=\\frac{e^{-x}}{(x^{2}+2\\epsilon)^{3/2}}\\Bigg[\\,e\\,\\frac{\\operatorname{erfc}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big)}{2}+e^{-1}\\,\\frac{\\operatorname{erfc}\\!\\big(-\\frac{x}{\\sqrt{2\\epsilon}}\\big)}{2}\\Bigg] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -\\frac{3}{2}\\ln\\!\\bigl(x^2+\\epsilon\\bigr) - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x) = -3\\ln\\!\\big(\\sqrt{x^{2}+\\epsilon}\\big) - x + 1 + \\operatorname{erf}\\!\\big(\\tfrac{x}{\\sqrt{2\\epsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -x + 2\\,H(x) + 3\\sqrt{\\frac{\\pi}{2}} \\int_{|x|/\\sqrt{\\epsilon}}^{1/\\sqrt{\\epsilon}} e^{t^{2}/2}\\operatorname{erfc}\\!\\left(\\frac{t}{\\sqrt{2}}\\right)\\,dt}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln|x| - x + 2\\,H(x) + 3\\sqrt{\\frac{\\pi}{2}} \\int_{x/\\sqrt{\\varepsilon}}^{\\infty} e^{t^{2}/2}\\,\\operatorname{erfc}\\!\\bigl(t/\\sqrt{2}\\bigr)\\,dt}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases}\\epsilon^{-3/2}\\,e\\left(\\frac{x^{2}}{\\epsilon}+1\\right)e^{x^{2}/(2\\epsilon)}\\int_{x/\\sqrt{\\epsilon}}^{\\infty}\\frac{e^{-s^{2}/2}}{(s^{2}+1)^{2}}\\,ds + e(-x)^{-3}(e^{-x}-1) - (e^{2}-1)e^{-(x+1)/\\epsilon}, & -1\\le x<0,\\\\ \\epsilon^{-3/2}\\,e\\left(\\frac{x^{2}}{\\epsilon}+1\\right)e^{x^{2}/(2\\epsilon)}\\int_{x/\\sqrt{\\epsilon}}^{\\infty}\\frac{e^{-s^{2}/2}}{(s^{2}+1)^{2}}\\,ds + e\\,x^{-3}(e^{-x}-1), & 0<x\\le1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx -\\frac{3}{2}\\ln(x^2+2\\epsilon)-x+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle y(x) \\approx e^{-x}\\frac{e^{\\operatorname{sgn}(x)}}{(|x|+\\sqrt{\\epsilon})^{3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx 1 - \\frac{3}{2}\\ln\\!\\bigl(x^{2}+\\epsilon\\bigr) - x - \\exp\\!\\bigl[-(x+1)/\\epsilon\\bigr] + \\exp\\!\\bigl[-(1-x)/\\epsilon\\bigr] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx -x - \\frac{3}{2}\\ln\\!\\bigl(x^{2} + \\epsilon\\bigr) + 1 + \\operatorname{erf}\\!\\Big(\\frac{x}{\\sqrt{2\\epsilon}}\\Big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_{\\text{unif}}(x) \\approx -3\\ln\\!\\bigl(\\sqrt{x^2+\\epsilon}\\bigr) - x + 1 + \\operatorname{erf}\\!\\Bigl(\\frac{x}{\\sqrt{2\\epsilon}}\\Bigr)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -x - 3\\ln|x| + 2\\,H(x) + 3\\int_{x/\\sqrt{\\epsilon}}^{\\infty}\\Bigl[e^{t^{2}/2}\\int_{t}^{\\infty}e^{-s^{2}/2}\\,ds - \\frac{1}{t}\\Bigr]dt}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx -3\\ln\\!\\bigl(|x|+\\sqrt{\\epsilon}\\bigr) - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x)=\\begin{cases} e^{1-x}x^{-3}+\\epsilon^{-3/2}e^{x^2/(4\\epsilon)}e\\,D_{-3}\\!\\big(\\frac{x}{\\sqrt\\epsilon}\\big)-e\\,x^{-3},&x>0,\\\\[6pt] e^{-x-1}|x|^{-3}+\\epsilon^{-3/2}e^{x^2/(4\\epsilon)}e^{-1}\\,D_{-3}\\!\\big(-\\frac{x}{\\sqrt\\epsilon}\\big)-e^{-1}|x|^{-3},&x<0.\\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -x - 3\\ln|x| + 1 + \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln|x| - x + 1 + 3\\sqrt{\\frac{\\pi}{2}} \\int_0^{x/\\sqrt{\\epsilon}} \\left[\\operatorname{erf}\\left(\\frac{s}{\\sqrt{2}}\\right) - \\operatorname{sgn}(s)\\right] e^{s^2/2} ds}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3 \\ln\\!\\big(\\sqrt{x^2+\\epsilon}\\big) - x + 1 + \\operatorname{erf}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx -x+1-\\frac{3}{2}\\ln\\!\\bigl(x^{2}+\\varepsilon\\bigr)+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx -x - \\frac{3}{2}\\ln\\epsilon + \\begin{cases}- 3\\sqrt{\\pi}\\displaystyle\\int_{0}^{-x/\\sqrt{2\\epsilon}} e^{t^{2}}\\operatorname{erfc}(t)\\,dt, & x<0,\\\\[2ex]2 - 3\\sqrt{\\pi}\\displaystyle\\int_{0}^{x/\\sqrt{2\\epsilon}} e^{t^{2}}\\operatorname{erfc}(t)\\,dt, & x>0.\\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[y_{\\text{unif}}(x)=\\frac{e^{1-x}x^{-3}\\,e^{x^2/(4\\epsilon)}D_{-3}\\!\\big(x/\\sqrt{\\epsilon}\\big)+e^{-1-x}(-x)^{-3}\\,e^{x^2/(4\\epsilon)}D_{-3}\\!\\big(-x/\\sqrt{\\epsilon}\\big)}{e^{x^2/(4\\epsilon)}D_{-3}\\!\\big(x/\\sqrt{\\epsilon}\\big)+e^{x^2/(4\\epsilon)}D_{-3}\\!\\big(-x/\\sqrt{\\epsilon}\\big)}\\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\begin{cases}\\displaystyle \\frac{e^{-(x+1)}}{(-x)^3} + e^{-1}\\Bigl(\\epsilon^{-3/2}e^{x^{2}/(4\\epsilon)}D_{-3}\\!\\big(-\\tfrac{x}{\\sqrt\\epsilon}\\big)-(-x)^{-3}\\Bigr), & -1\\le x<0,\\\\[8pt]\\displaystyle \\frac{e^{-(x-1)}}{x^3} + e^{1}\\Bigl(\\epsilon^{-3/2}e^{x^{2}/(4\\epsilon)}D_{-3}\\!\\big(\\tfrac{x}{\\sqrt\\epsilon}\\big)-x^{-3}\\Bigr), & 0<x\\le1,\\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases}e\\,x^{-3}\\big(e^{-x}-1\\big)+\\dfrac{e}{\\epsilon^{3/2}}e^{x^{2}/(4\\epsilon)}D_{-3}\\!\\Big(\\dfrac{x}{\\sqrt{\\epsilon}}\\Big),&0<x\\le1,\\\\[8pt]e^{-1}(-x)^{-3}\\big(e^{-x}-1\\big)+\\dfrac{e^{-1}}{\\epsilon^{3/2}}e^{x^{2}/(4\\epsilon)}D_{-3}\\!\\Big(-\\dfrac{x}{\\sqrt{\\epsilon}}\\Big),&-1\\le x<0,\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y_{\\text{unif}}(x)=\\frac{e^{-x}}{x^{3}}\\big(e H(x)-e^{-1}H(-x)\\big)+\\frac{e^{x^{2}/(4\\epsilon)}}{\\epsilon^{3/2}}\\Big[e\\,D_{-3}\\!\\big(\\tfrac{x}{\\sqrt{\\epsilon}}\\big)H(x)+e^{-1}D_{-3}\\!\\big(-\\tfrac{x}{\\sqrt{\\epsilon}}\\big)H(-x)-\\big(e H(x)+e^{-1}H(-x)\\big)\\big(\\tfrac{x}{\\sqrt{\\epsilon}}\\big)^{-3}\\Big]\\, }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\epsilon^{-3/2}\\Big[\\frac{\\sinh 1}{2^{3/2}}U\\!\\Big(\\frac32,\\frac12,\\frac{x^2}{2\\epsilon}\\Big)+\\frac{\\cosh 1}{4}\\frac{x}{\\sqrt\\epsilon}U\\!\\Big(2,\\frac32,\\frac{x^2}{2\\epsilon}\\Big)\\Big]-x+\\begin{cases}2,&x>0,\\\\0,&x<0.\\end{cases}}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x)=e^{-x}\\epsilon^{-3/2}e^{x^{2}/(4\\epsilon)}\\left[e\\,U\\!\\left(\\frac{5}{2},\\frac{x}{\\sqrt{\\epsilon}}\\right)H(x)+e^{-1}U\\!\\left(\\frac{5}{2},-\\frac{x}{\\sqrt{\\epsilon}}\\right)H(-x)\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)\\approx \\frac{e^{-x+1}}{x^{3}} + \\frac{e^{-x-1}}{(-x)^{3}} + \\frac{1}{\\varepsilon^{3/2}}\\{\\cdots\\}-[e\\,x^{-3}H(x)+e^{-1}(-x)^{-3}H(-x)]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx -x - 3\\ln|x| + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -x - 3\\ln|x| + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -\\frac{3}{2}\\ln\\!\\bigl(x^2+2\\epsilon\\bigr) - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right) \\qquad (\\epsilon\\to0^+).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim \\epsilon^{-3/2}e^{x^2/(4\\epsilon)}\\frac{D_{-3}\\!\\bigl(\\tfrac{x}{\\sqrt{\\epsilon}}\\bigr)+D_{-3}\\!\\bigl(-\\tfrac{x}{\\sqrt{\\epsilon}}\\bigr)}{D_{-3}\\!\\bigl(\\tfrac{1}{\\sqrt{\\epsilon}}\\bigr)+D_{-3}\\!\\bigl(-\\tfrac{1}{\\sqrt{\\epsilon}}\\bigr)}\\ (\\epsilon\\to0^+)\\,}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\approx\\epsilon^{-3/2}e^{-x+\\frac{x^{2}}{4\\epsilon}}\\Big[e\\,D_{-3}\\!\\Big(\\frac{x}{\\sqrt\\epsilon}\\Big)\\Theta(x)-e^{-1}\\,D_{-3}\\!\\Big(-\\frac{x}{\\sqrt\\epsilon}\\Big)\\Theta(-x)\\Big]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx -\\frac{3}{2}\\ln\\!\\bigl(x^{2}+\\epsilon\\bigr) - x + 1 + \\operatorname{erf}\\!\\Bigl(\\frac{x}{\\sqrt{2\\epsilon}}\\Bigr)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\simeq -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\Big(\\frac{x}{\\sqrt{2\\epsilon}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\Big(\\frac{x}{\\sqrt{2\\varepsilon}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases}\\displaystyle e^{1-x} x^{-3} + \\frac{e}{\\epsilon^{3/2}} \\left[ \\frac{\\sqrt{\\pi}}{2\\sqrt{2}} \\left(1 + \\frac{x^2}{\\epsilon}\\right) e^{x^2/(2\\epsilon)} \\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right) - \\frac{x}{2\\sqrt{\\epsilon}} \\right], & 0 < x \\le 1,\\\\[12pt]\\displaystyle -e^{-1-x} x^{-3} + \\frac{e^{-1}}{\\epsilon^{3/2}} \\left[ \\frac{\\sqrt{\\pi}}{2\\sqrt{2}} \\left(1 + \\frac{x^2}{\\epsilon}\\right) e^{x^2/(2\\epsilon)} \\operatorname{erfc}\\!\\left(-\\frac{x}{\\sqrt{2\\epsilon}}\\right) + \\frac{x}{2\\sqrt{\\epsilon}} \\right], & -1 \\le x < 0.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\approx -3\\ln|x|-x+1+\\operatorname{erf}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx -3\\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx -3\\ln|x| - x + 1 + 2\\,H(x) + 3\\sqrt{\\frac{\\pi}{2}}\\,e^{x^{2}/(2\\epsilon)}\\operatorname{erfc}\\!\\bigl(|x|/\\sqrt{2\\epsilon}\\bigr). }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x) \\approx -3\\ln\\!\\bigl(\\sqrt{x^{2}+2\\varepsilon}\\bigr) - x + 1 + \\operatorname{erf}\\!\\Bigl(\\frac{x}{\\sqrt{2\\varepsilon}}\\Bigr)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3 \\ln|x| - x + 1 + \\operatorname{erf}\\!\\big(\\frac{x}{\\sqrt{2\\epsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -x - 3\\ln|x| + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  }
+]

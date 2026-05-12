@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{d^4 y}{dx^4} \\sim e^x \\text{ as } x \\to \\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y^{(4)}(x)=e^{x}+O(1)\\ \\text{as }x\\to\\infty\\ (\\text{in particular }y^{(4)}(x)/e^{x}\\to 1)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}\\,x^{4}+o(x^{4})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{x}+\\frac{\\pi}{48}x^{4}+o(x^{4}) and y^{(4)}(x)=e^{x}+\\frac{\\pi}{2}+o(1)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4}+o(x^{4})\\text{ as }x\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^x+\\frac{\\pi}{48}x^4"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)=e^{x}+\\frac{\\pi}{48}\\,x^{4}+A\\,x^{3}+B\\,x^{2}+C\\,x+D+o(1)\\quad\\text{as }x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}+o(x^{4})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}+O(x^{3})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^x+\\frac{\\pi}{48}x^4+O(x^3)\\text{ as }x\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)=e^{x}+O\\!\\left(x^{4}\\right)\\quad\\text{as }x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}\\quad\\text{as }x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x}+O(x^{4})\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^x+(\u03c0/48)x^4+o(x^4)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^x+(\\pi/48)x^4+O(x^3)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\,y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}\\quad(x\\to\\infty)\\,"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}\\quad\\text{as }x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}+O(x^{3})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}+A x^{3}+B x^{2}+C x+D"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x}+\\frac{\\pi}{48}x^{4}+O(x^{3})\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^x+\\frac{\\pi}{48}x^4+O(x^3)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\;=\\;e^{x}\\;+\\;\\frac{\\pi}{48}\\,x^{4}\\;+\\;O(x^{3})\\quad\\text{as }x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x) = e^{x} + \\frac{\\pi}{48}\\,x^{4} + O(x^{3})\\quad \\text{as } x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}+A x^{3}+B x^{2}+C x+D\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\;=\\;e^{x}\\;+\\;\\frac{\\pi}{48}\\,x^{4}\\;+\\;o(x^{4})\\quad(x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{d^4 y}{dx^4}(x)=e^{x}+\\frac{\\pi}{2}+o(1)\\ \\text{as}\\ x\\to\\infty\\;;\\quad\\Rightarrow\\quad y(x)=e^{x}+\\frac{\\pi}{48}\\,x^{4}+O(x^{3})\\ \\text{as}\\ x\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}+O(x^{3})\\quad(x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^x + (\u03c0/48)x^4 + O(x^3)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u223c e^x + (\u03c0/48)x^4 + (a+bx+cx^2+dx^3)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^x+\\frac{\\pi}{48}x^4"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\;=\\;e^{x}\\;+\\;\\frac{\\pi}{48}\\,x^{4}\\;+\\;O(x^{3})\\quad\\text{as }x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim \\frac{e^{x}}{16}+\\frac{\\pi}{48}\\,x^{4}\\quad\\text{as }x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x}+\\frac{\\pi}{48}x^{4}+O(x^{3})\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4}+o(x^{4})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y^{(4)}(x)=e^x+O(1)\\quad\\text{and}\\quad y(x)=e^x+O(x^4)\\ \\text{as}\\ x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4}+o(x^{4})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x} + \\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^x + (\\pi/48)x^4"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4} as x\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x) = e^{x} + \\frac{\\pi}{48}\\,x^{4} \\;+\\; o(x^{4}) \\;+\\; P_{3}(x)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^x+\\frac{\\pi}{48}x^4"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{x}+\\frac{\\pi}{48}x^{4}+C_{3}x^{3}+C_{2}x^{2}+C_{1}x+C_{0}+o(x^{4})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}\\quad(x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\;=\\;e^{x}\\;+\\;\\frac{\\pi}{48}\\,x^{4}\\;+\\;C_{3}x^{3}+C_{2}x^{2}+C_{1}x+C_{0}\\;+\\;o(1)\\quad(x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\;=\\;e^{x}\\;+\\;\\frac{\\pi}{48}\\,x^{4}\\;+\\;O(x^{3})\\quad\\text{as }x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)=e^{x}+\\frac{\\pi}{48}x^{4}+O(x^{3})$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^x+\\frac{\\pi}{48}x^4+(C_3x^3+C_2x^2+C_1x+C_0)+o(x^4)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}+O(x^{3})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}+A_{3}x^{3}+A_{2}x^{2}+A_{1}x+A_{0}\\quad(x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}\\quad\\text{as }x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^x + (pi/48)x^4 + O(x^3)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^x+\\frac{\\pi}{48}x^4+o(x^4)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^x+\\frac{\\pi}{48}x^4+C_3x^3+C_2x^2+C_1x+C_0+O(1)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{x}+\\frac{\\pi}{48}x^{4}+Ax^{3}+Bx^{2}+Cx+D+o(x^{4})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\sim e^{x} + \\frac{\\pi}{48}x^{4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4} (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}\\quad\\text{as }x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}\\quad\\text{as }x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\;=\\;e^{x}\\;+\\;\\frac{\\pi}{48}\\,x^{4}\\;+\\;P_{3}(x)\\;+\\;o(x^{3})\\qquad(x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}+O(x^{3})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^x+(\u03c0/48)x^4+Ax^3+Bx^2+Cx+D+O(1)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}+A x^{3}+B x^{2}+C x+D"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim e^{x}\\;+\\;\\frac{\\pi}{48}\\,x^{4}\\quad\\text{as }x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x} + \\frac{\\pi}{48}x^{4} + o(x^{4})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\;=\\;e^x\\;+\\;\\frac{\\pi}{48}\\,x^4\\;+\\;o(x^4)\\;+\\;A x^3+B x^2+C x+D\\quad(x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4}+Ax^{3}+Bx^{2}+Cx+D"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^x + (pi/48)x^4 + o(x^4)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{x}+\\frac{\\pi}{48}x^{4}+A x^{3}+B x^{2}+C x+D+o(1)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{x}+\\frac{\\pi}{48}x^{4}+Ax^{3}+Bx^{2}+Cx+D+O(e^{-x})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^x+(\u03c0/48)x^4+Ax^3+Bx^2+Cx+D+o(1)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^x+\\frac{\\pi}{48}x^4+o(x^4)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^x+\\frac{\\pi}{48}x^4+O(x^3)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\;=\\;e^{x}\\;+\\;\\frac{\\pi}{48}\\,x^{4}\\;+\\;c_{3}\\,x^{3}+c_{2}\\,x^{2}+c_{1}\\,x+c_{0}\\;+\\;o(x^{3})\\quad\\text{as }x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y''''(x)\\sim e^{x}+\\frac{\\pi}{2}\\quad;\\quad y(x)=e^{x}+\\frac{\\pi}{48}\\,x^{4}+O(x^{3}),\\quad x\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4}+A x^{3}+B x^{2}+C x+D\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}+o(x^{4})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4}+C_{3}x^{3}+C_{2}x^{2}+C_{1}x+C_{0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\;=\\;e^{x}\\;+\\;\\frac{\\pi}{48}\\,x^{4}\\;+\\;o(x^{4})\\quad(x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^x+O(x^4)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\;=\\;e^{x}\\;+\\;\\frac{\\pi}{48}\\,x^{4}\\;+\\;a_{3}x^{3}+a_{2}x^{2}+a_{1}x+a_{0}\\;+\\;o(1)\\quad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\;=\\;e^{x}\\;+\\;\\frac{\\pi}{48}\\,x^{4}\\;+\\;O(x^{3})\\quad\\text{as }x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}+o(x^{4})\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x}+\\frac{\\pi}{48}\\,x^{4}+P_{3}(x)+o(x^{4})\\quad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}\\,x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&y(x) \\sim e^{x} + \\frac{\\pi}{48}\\,x^{4} + o(x^{4})\\\\&y(x) \\sim e^{x} - \\frac{\\pi}{48}\\,x^{4} + o(x^{4})\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x}+\\frac{\\pi}{48}x^{4}+O(x^{3})\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim e^x + \\frac{\\pi}{48}x^4"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4} \\text{ as } x\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{d^{4}y}{dx^{4}}(x)\\sim e^{x}\\quad\\text{as }x\\to\\infty;\\qquad y(x)=e^{x}+\\frac{\\pi}{48}\\,x^{4}+o(x^{4})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^x+\\frac{\\pi}{48}x^4+a_3x^3+a_2x^2+a_1x+a_0+o(1)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\;=\\;e^{x}\\;+\\;\\frac{\\pi}{48}\\,x^{4}\\;+\\;A\\,x^{3}\\;+\\;B\\,x^{2}\\;+\\;C\\,x\\;+\\;D\\;+\\;O\\!\\big(e^{-x}\\big)\\,,\\quad x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}\\quad\\text{as }x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}+A x^{3}+B x^{2}+C x+D"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\;=\\;e^{x}\\;+\\;\\frac{\\pi}{48}\\,x^{4}\\;+\\;P_{3}(x)\\;+\\;o(x^{4})\\quad(x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}\\quad\\text{as }x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\;=\\;e^{x}\\;+\\;\\frac{\\pi}{48}\\,x^{4}\\;+\\;C_{3}x^{3}+C_{2}x^{2}+C_{1}x+C_{0}\\;+\\;o(x^{4})\\quad (x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^x+\\frac{\\pi}{48}\\,x^4"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{x}+\\frac{\\pi}{48}x^{4}+o(x^{4}) as x\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^x+\\frac{\\pi}{48}x^4"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\;=\\;e^{x}\\;+\\;\\frac{\\pi}{48}\\,x^{4}\\;+\\;O(x^{3})\\quad\\text{as}\\quad x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y^{(4)}(x)=e^{x}+O(1)\\text{ as }x\\to\\infty;\\ \\text{equivalently }y^{(4)}(x)\\sim e^{x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}+O(x^{3})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}+O(x^{3})\\quad\\text{as}\\quad x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{x}+\\frac{\\pi}{48}x^{4}+C_{3}x^{3}+C_{2}x^{2}+C_{1}x+C_{0}+o(1)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\;=\\;e^{x}\\;+\\;\\frac{\\pi}{48}\\,x^{4}\\;+\\;o(x^{4})\\qquad(x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4}+A x^{3}+B x^{2}+C x+D"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}+c_{3}x^{3}+c_{2}x^{2}+c_{1}x+c_{0}\\quad(x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}+O(x^{3})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{x}+\\dfrac{\\pi}{48}x^{4}+o(x^{4})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4}+C_{3}x^{3}+C_{2}x^{2}+C_{1}x+C_{0} \\text{ as } x\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}+Ax^{3}+Bx^{2}+Cx+D\\quad(x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}+o(x^{4})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}\\quad\\text{as }x\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x}+\\frac{\\pi}{48}\\,x^{4}+O(x^{3})\\quad\\text{as}\\ x\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}\\quad\\text{as }x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4}+c_{3}x^{3}+c_{2}x^{2}+c_{1}x+c_{0}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim e^{x} + \\frac{\\pi}{48}x^{4} + C_{3}x^{3} + C_{2}x^{2} + C_{1}x + C_{0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4}+O(x^{3}) as x\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4}+O(x^{3})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^x + (pi/48)x^4 + o(x^4)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{x}+\\frac{\\pi}{48}x^{4}+C_{3}x^{3}+C_{2}x^{2}+C_{1}x+C_{0}+o(1)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}+a_{3}x^{3}+a_{2}x^{2}+a_{1}x+a_{0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\,y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}+O(x^{3})\\quad\\text{as }x\\to\\infty\\,"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}\\quad\\text{as }x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)=e^{x}+O(x^{4})\\quad\\text{and}\\quad y^{(4)}(x)=e^{x}+O(1)\\quad\\text{as}\\ x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^x+\\frac{\\pi}{48}x^4+O(x^3)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{x}+\\frac{\\pi}{48}x^{4}+A x^{3}+B x^{2}+C x+D+o(x^{3})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}\\quad\\text{as }x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{x}+\\frac{\\pi}{48}x^{4}+o(x^{4})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^x+\\frac{\\pi}{48}x^4"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\;=\\;e^{x}\\;+\\;\\frac{\\pi}{48}\\,x^{4}\\;+\\;O\\!\\left(x^{3}\\right)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{x}+\\frac{\\pi}{48}x^{4}+O(x^{3})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4}+A x^{3}+B x^{2}+C x+D"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}+O(x^{3})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4} as x\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^x+\\frac{\\pi}{48}x^4+o(x^4)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\u223ce^x+(\u03c0/48)x^4"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{x}+\\frac{\\pi}{48}x^{4}+C_{3}x^{3}+C_{2}x^{2}+C_{1}x+C_{0}+O(e^{-x})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{x}+\\frac{\\pi}{48}x^{4}+C_{3}x^{3}+C_{2}x^{2}+C_{1}x+C_{0}+o(1)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{x}+\\frac{\\pi}{48}x^{4}+O(x^{3})\\quad\\text{as }x\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\,y(x)=e^{x}+\\frac{\\pi}{48}\\,x^{4}+P_{3}(x)+o(1)\\,"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)=e^{x}+\\frac{\\pi}{48}\\,x^{4}+a_{3}x^{3}+a_{2}x^{2}+a_{1}x+a_{0}+o(1)\\quad(x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{x}+O(x^{4}) as x\u2192\u221e"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\;\\sim\\;e^{x}\\;+\\;\\frac{\\pi}{48}\\,x^{4}\\qquad(x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}+A\\,x^{3}+B\\,x^{2}+C\\,x+D\\quad\\text{as }x\\to\\infty}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{x}+\\frac{\\pi}{48}x^{4}+O(x^{3}) as x\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^x + (pi/48)x^4 + O(x^3)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}+O(x^{3})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}+C_{3}x^{3}+C_{2}x^{2}+C_{1}x+C_{0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)=e^{x}+\\frac{\\pi}{48}x^{4}+O(x^{3})\\quad(x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}+O(x^{3})\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\;=\\;e^{x}\\;+\\;\\frac{\\pi}{48}\\,x^{4}\\;+\\;C_{3}x^{3}+C_{2}x^{2}+C_{1}x+C_{0}\\;+\\;o(x^{4})\\quad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^x + \\frac{\\pi}{48}x^4 + O(x^3)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^x+\\frac{\\pi}{48}x^4+o(x^4)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4}+Ax^{3}+Bx^{2}+Cx+D\\ (x\\to\\infty);\\ y''''(x)\\sim e^{x}+\\frac{\\pi}{2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}\\quad\\text{as}\\quad x\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\;\\sim\\;e^{x}\\;+\\;\\frac{\\pi}{48}\\,x^{4}\\;+\\;C_{3}x^{3}+C_{2}x^{2}+C_{1}x+C_{0}\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}+O(x^{3})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\;=\\;e^{x}\\;+\\;\\frac{\\pi}{48}\\,x^{4}\\;+\\;C_{3}x^{3}+C_{2}x^{2}+C_{1}x+C_{0}\\;+\\;o(x^{4})\\qquad(x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}+O(x^{3})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}+C_{3}x^{3}+C_{2}x^{2}+C_{1}x+C_{0}\\quad\\text{as }x\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}+O(x^{3})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^x+\\frac{\\pi}{48}x^4+C_3x^3+C_2x^2+C_1x+C_0+o(1)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^x+\\frac{\\pi}{48}x^4+o(x^4)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{x}+\\frac{\\pi}{48}x^{4}+C_{3}x^{3}+C_{2}x^{2}+C_{1}x+C_{0}+o(1)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^x + (\\pi/48)x^4"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{x}+\\frac{\\pi}{48}\\,x^{4}+\\frac{C_{3}}{6}\\,x^{3}+\\frac{C_{2}}{2}\\,x^{2}+C_{1}x+C_{0}+o(x^{4})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x}+\\frac{\\pi}{48}x^{4}+O(x^{3})\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\;=\\;e^{x}\\;+\\;\\frac{\\pi}{48}\\,x^{4}\\;+\\;o\\!\\left(x^{4}\\right)\\quad\\text{as }x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x}+\\frac{\\pi}{48}x^{4}+o(x^{4})\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim e^x+\\frac{\\pi}{48}\\,x^4\\quad\\text{as }x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}+o(x^{4})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x}+\\frac{\\pi}{48}x^{4}+O(x^{3})\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}+C_{3}x^{3}+C_{2}x^{2}+C_{1}x+C_{0}\\quad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^x+\\frac{\\pi}{48}x^4"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^x + (pi/48)x^4 + O(x^3)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\;\\sim\\;e^{x}\\;+\\;\\frac{\\pi}{48}\\,x^{4}\\;+\\;\\frac{C_{3}}{6}\\,x^{3}\\;+\\;\\frac{C_{2}}{2}\\,x^{2}\\;+\\;C_{1}\\,x\\;+\\;C_{0}\\quad(x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\;=\\;e^{x}\\;+\\;\\frac{\\pi}{48}\\,x^{4}\\;+\\;O(x^{3})\\quad\\text{as }x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{x}+\\frac{\\pi}{48}\\,x^{4}+A x^{3}+B x^{2}+C x+D+o(1)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\;=\\;e^{x}\\;+\\;\\frac{\\pi}{48}\\,x^{4}\\;+\\;c_{3}\\,x^{3}+c_{2}\\,x^{2}+c_{1}\\,x+c_{0}\\;+\\;o(x^{4})\\quad\\text{as }x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) ~ e^x + (\u03c0/48)x^4 + P_3(x)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^x + (pi/48)x^4 + A_3 x^3 + A_2 x^2 + A_1 x + A_0 + o(x^4)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{x}+\\frac{\\pi}{48}\\,x^{4}+O(x^{3})\\quad\\text{as }x\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^x + (pi/48)x^4 + O(x^3)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}+Ax^{3}+Bx^{2}+Cx+D+o(x^{3})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{x}+\\frac{\\pi}{48}x^{4}+O(x^{3})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{x}+\\frac{\\pi}{48}x^{4}+C_{3}x^{3}+C_{2}x^{2}+C_{1}x+C_{0}+o(x^{4})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{x}+\\frac{\\pi}{48}x^{4}+C_{3}x^{3}+C_{2}x^{2}+C_{1}x+C_{0}+o(1) (x\\to\\infty), so y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{x}\\;+\\;\\frac{\\pi}{48}\\,x^{4}\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim e^{x}+\\frac{\\pi}{48}\\,x^{4}\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x}+\\frac{\\pi}{48}x^{4}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^x + (pi/48)x^4 + O(x^3)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^x+\\frac{\\pi}{48}\\,x^4\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{x}+\\frac{\\pi}{48}x^{4}+P_{3}(x)+o(x^{4})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x}+\\frac{\\pi}{48}\\,x^{4}+O\\!\\left(x^{3}\\right)\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{x}+\\frac{\\pi}{48}\\,x^{4}+C_{3}x^{3}+C_{2}x^{2}+C_{1}x+C_{0}+o(x^{4})"
+  }
+]

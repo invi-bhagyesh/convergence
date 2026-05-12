@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\sim \\frac{x^3}{12}\\text{ as }x\\to\\infty}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=y_\\infty-\\frac{1}{2x^2}+O(x^{-5})\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\sim \\frac{x^3}{12}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{1}{12}x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim y_{\\infty} - \\frac{1}{2x^{2}} \\text{ as } x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\sim \\frac{x^3}{12}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{12}x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{1}{12}x^3 \\text{ as } x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{x^3}{12}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\dfrac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=C-\\frac{1}{2x^2}+O\\!\\bigl(x^{-5}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) = C - \\frac{1}{2x^{2}} + O(x^{-5})\\ \\text{as}\\ x\\to\\infty,\\quad C = 1 + \\int_{0}^{\\infty}\\frac{dt}{t^{3}+1} + \\int_{0}^{\\infty}[y''(t)]^{2}\\,dt \\approx 2.3.}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=y_{\\infty}-\\frac{1}{2x^{2}}+O(x^{-5})\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)=C-\\frac{1}{2x^2}+O(x^{-5})\\text{ as }x\\to\\infty;\\;y'(x)\\sim \\frac{1}{x^3}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) = C - \\frac{1}{2x^{2}} + O\\left(\\frac{1}{x^{5}}\\right)\\ (x\\to\\infty)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\sim \\frac{x^3}{12}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}\\ \\text{as}\\ x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{1}{12}x^3\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = C - \\frac{1}{2x^2} + O\\left(\\frac{1}{x^5}\\right)\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)=\\frac{2\\pi}{3\\sqrt{3}}-\\frac{1}{2x^{2}}+O(x^{-5})\\text{ as }x\\to\\infty}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y'(x)\\sim x^{-3};\\ y(x)=y_\\infty-\\frac{1}{2x^2}+O(x^{-5})\\ (x\\to\\infty)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12} \\text{ as } x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{x^3}{12}+O(x^2)\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\sim \\frac{x^3}{12}\\ (x\\to\\infty)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12} \\text{ as } x\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=y_{\\infty}-\\frac{1}{2x^2}+O(x^{-5})\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=y(\\infty)-\\frac{1}{2x^2}+O\\!\\left(\\frac{1}{x^5}\\right)\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{1}{12} x^3 \\text{ as } x \\to \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\displaystyle y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12} \\text{ as } x \\to \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = y(\\infty) - \\frac{1}{2x^{2}} + O\\!\\bigl(x^{-5}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=y_\\infty-\\frac{1}{2x^2}+o\\!\\left(\\frac{1}{x^2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=C-\\frac{1}{2x^2}+O(x^{-5})\\text{ as }x\\to\\infty\\;(\\text{with }y'(x)\\sim x^{-3},\\,y''(x)\\sim-3x^{-4},\\,y'''(x)\\sim12x^{-5},\\,y^{(4)}(x)\\sim-60x^{-6})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)=\\frac{x^3}{12}+o(x^3)\\text{ as }x\\to\\infty}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{1}{12}\\, x^3 \\text{ as } x \\to \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\sim \\frac{x^3}{12}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=C-\\frac{1}{2x^{2}}+O(x^{-5}),\\; y'(x)\\sim \\frac{1}{x^{3}},\\; y''(x)\\sim -\\frac{3}{x^{4}},\\; y'''(x)\\sim \\frac{12}{x^{5}},\\; y^{(4)}(x)\\sim -\\frac{60}{x^{6}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y'(x)\\sim \\frac{1}{x^3},\\quad y(x)\\sim C-\\frac{1}{2x^2}+O(x^{-5})\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=y_{\\infty}-\\frac{1}{2x^{2}}+O\\!\\left(\\frac{1}{x^{5}}\\right)\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)=C-\\frac{1}{2x^{2}}+o(x^{-2})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=C-\\frac{1}{2x^{2}}+O(x^{-5})\\text{ as }x\\to\\infty\\ (\\text{equivalently }y(x)\\to C)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\sim \\frac{x^3}{12}\\text{ as }x\\to\\infty}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)=y(\\infty)-\\frac{1}{2x^2}+O\\!\\left(\\frac{1}{x^5}\\right)\\text{ as }x\\to\\infty,\\ \\text{where }y(\\infty)=1+\\int_0^\\infty\\frac{dt}{t^3+1}+\\int_0^\\infty (y''(t))^2dt>1+\\frac{2\\pi}{3\\sqrt3}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=C-\\frac{1}{2x^2}+O(x^{-5})\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{1}{12} x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12} - \\frac{1}{8x^2} + O(x^{-5}) \\text{ as } x\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=C-\\frac{1}{2x^{2}}+O(x^{-5})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{1}{12} x^3 \\text{ as } x\\rightarrow\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=C-\\frac{1}{2x^2}+O(x^{-5})\\text{ as }x\\to\\infty\\ \\text{(and }y^{(4)}(x)\\sim-\\frac{60}{x^6}\\text{)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)\\sim \\frac{x^3}{12}\\text{ as }x\\to\\infty}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\sim\\frac{x^3}{12}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim \\frac{x^3}{12}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\sim \\dfrac{x^3}{12}\\ \\text{as }x\\to\\infty}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=C-\\frac{1}{2x^2}+O(x^{-5})\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)\\sim \\frac{x^3}{12}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=C-\\frac{1}{2x^{2}}+O(x^{-5})\\;(\\text{with derivative asymptotics also given})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)=L-\\frac{1}{2x^2}+O(x^{-5})\\text{ and }y^{(4)}(x)\\sim-\\frac{60}{x^6}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\sim \\frac{x^3}{12}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{x^3}{12}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)=y(\\infty)-\\frac{1}{2x^2}+O(x^{-5})\\ (x\\to\\infty)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x) \\sim \\frac{x^3}{12}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim \\frac{x^3}{12} \\text{ as } x\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=y_{\\infty}-\\frac{1}{2x^{2}}+O\\left(\\frac{1}{x^{5}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = y_\\infty - \\frac{1}{2x^2} + \\mathcal{O}(x^{-5}) \\text{ as } x\\to\\infty, \\text{ with } y_\\infty = 1 + \\int_0^\\infty [y''(t)]^2 dt + \\frac{2\\pi}{3\\sqrt{3}}.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim C-\\frac{1}{2x^2}\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\sim \\frac{x^3}{12}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim \\frac{x^3}{12} + C x^2 + O(x)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\sim \\frac{x^3}{12}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\sim \\frac{x^3}{12}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) = C - \\frac{1}{2x^2} + O\\left(\\frac{1}{x^5}\\right) \\text{ as } x\\to\\infty}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\to C\\ \\text{as}\\ x\\to\\infty,\\ \\text{with}\\ y(x)=C-\\frac{1}{2x^2}+O(x^{-5})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\sim \\frac{x^3}{12} \\text{ as } x \\to \\infty}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\sim\\frac{x^3}{12}\\text{ as }x\\to\\infty$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)=y_\\infty-\\frac{1}{2x^2}+O(x^{-5})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}\\text{ as }x\\to\\infty;\\; y(x)\\to C;\\; y^{(4)}(x)\\sim \\frac{1}{x^3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=y_\\infty-\\frac{1}{2x^2}+O(x^{-5})\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=y(\\infty)-\\frac{1}{2x^{2}}-\\frac{59}{5x^{5}}-\\frac{19825}{8x^{8}}+O(x^{-11})\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)=C-\\frac{1}{2x^2}+O(x^{-5})\\text{ as }x\\to\\infty}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=L-\\frac{1}{2x^{2}}+O(x^{-5})\\text{ as }x\\to\\infty\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=y(\\infty)-\\frac{1}{2x^{2}}+O\\!\\left(\\frac{1}{x^{5}}\\right)\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=y_\\infty-\\frac{1}{2x^2}+O(x^{-5})\\text{ as }x\\to\\infty;\\ y'(x)=\\frac{1}{x^3}+O(x^{-6});\\ y''(x)=-\\frac{3}{x^4}+O(x^{-7});\\ y'''(x)=\\frac{12}{x^5}+O(x^{-8});\\ y^{(4)}(x)=-\\frac{60}{x^6}+O(x^{-9})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)=C-\\frac{1}{2x^2}+O\\!\\left(\\frac{1}{x^5}\\right)\\text{ as }x\\to\\infty}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=C-\\frac{1}{2x^2}+O(x^{-5})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=C-\\frac{1}{2x^2}+O(x^{-5})\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)\\sim \\frac{x^3}{12}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)=C-\\frac{1}{2x^{2}}+O(x^{-5})\\quad (x\\to\\infty)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim \\frac{x^{3}}{12}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=L+O\\!\\big(\\frac{1}{x^{2}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=y(\\infty)-\\frac{1}{2x^2}+O(x^{-5})\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=C-\\frac{1}{2x^2}+O(x^{-5})\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\frac{x^3}{12}\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)=C-\\frac{1}{2x^2}+O(x^{-5})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=C-\\frac{1}{2x^2}+O(x^{-5})\\ \\text{as}\\ x\\to\\infty,\\ \\text{where }C=1+\\int_0^\\infty\\frac{dt}{t^3+1}+\\int_0^\\infty(y''(t))^2dt}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12} \\text{ as } x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)=y_\\infty-\\frac{1}{2x^2}+O(x^{-5})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{1}{12} x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)=L-\\frac{1}{2x^2}+O(x^{-5})\\text{ as }x\\to\\infty,\\ \\text{where }L=1+\\int_0^\\infty\\left[(y''(t))^2+\\frac{1}{t^3+1}\\right]dt}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=y(\\infty)-\\frac{1}{2x^{2}}+O(x^{-5})\\text{ as }x\\to\\infty};\\ \\boxed{y^{(4)}(x)\\sim-\\frac{60}{x^{6}}\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)=C-\\frac{1}{2x^2}+O(x^{-5})\\ (x\\to\\infty)};\\ \\boxed{y(x)\\sim\\frac{x^3}{12}+O(x^{-2})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=Y_{\\infty}-\\frac{1}{2x^{2}}+O\\!\\left(\\frac{1}{x^{5}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^{3}}{12}\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)=y_\\infty-\\frac{1}{2x^2}+O(x^{-5})\\ (x\\to\\infty)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim \\frac{x^3}{12}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)=y_\\infty-\\frac{1}{2x^2}+O\\!\\left(\\frac{1}{x^5}\\right)\\text{ as }x\\to\\infty}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\sim \\frac{x^3}{12}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=C-\\frac{1}{2x^2}+O(x^{-5})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\sim \\frac{x^3}{12}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = C - \\frac{1}{2x^2} + O\\left(\\frac{1}{x^5}\\right) \\text{ as } x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\sim \\frac{x^3}{12}\\ ;\\ y(x)\\sim -\\frac{1}{2x^2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\sim \\frac{x^3}{12}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=y_{\\infty}-\\frac{1}{2x^{2}}+O\\!\\left(\\frac{1}{x^{5}}\\right)\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12} \\text{ as } x\\to\\infty} ; \\boxed{y(x) \\to \\text{constant as } x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\frac{x^3}{12} + O(x^2)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^{3}}{12}\\,;\\; y(x) \\sim C\\,x^{-3/4}\\exp\\!\\big(\\frac{2}{3}x^{3/2}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim \\frac{x^3}{12}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) = C - \\frac{1}{2x^2} + O\\!\\left(\\frac{1}{x^5}\\right)\\text{ as }x\\to\\infty}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)=C-\\frac{1}{2x^2}+O(x^{-5})\\ (x\\to\\infty)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)=C-\\frac{1}{2x^2}+O(x^{-5})\\text{ as }x\\to\\infty,\\ \\text{with }C=\\lim_{x\\to\\infty}y(x)\\approx2.75}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)=C-\\frac{1}{2x^{2}}+O(x^{-5})\\ \\text{as }x\\to\\infty}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^{3}}{12}\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{1}{12} x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = C - \\frac{1}{2x^2} - \\frac{59}{5x^5} - \\frac{19825}{8x^8} + O(x^{-11})\\quad (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12} \\text{ as } x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)=C-\\frac{1}{2x^{2}}+O\\bigl(x^{-5}\\bigr)\\ \\text{as}\\ x\\to\\infty}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12} \\text{ as } x\\to\\infty ;\\; y'(x) \\sim \\frac{x^2}{4} ;\\; y''(x) \\sim \\frac{x}{2} ;\\; y'''(x) \\sim \\frac12 ;\\; y^{(4)}(x) \\sim \\frac{1}{x^3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\frac{x^3}{12} + O(x^2)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\sim \\frac{x^3}{12}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=y_{\\infty}-\\frac{1}{2x^{2}}+O(x^{-5})\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12} \\text{ as } x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=C-\\frac{1}{2x^2}+O(x^{-5})\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\sim \\frac{x^3}{12}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=y_{\\infty}-\\frac{1}{2x^{2}}+O(x^{-5})\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim \\frac{1}{12}x^3\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=y_\\infty-\\frac{1}{2x^2}+O\\!\\left(\\frac{1}{x^5}\\right)\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) = C - \\frac{1}{2x^2} + O(x^{-5}) \\text{ as } x\\to\\infty}$ ; $\\boxed{y(x) = \\frac{x^3}{12} + O(x^2) \\text{ as } x\\to\\infty}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim C-\\frac{1}{2x^2}\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}\\ \\text{as}\\ x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{x/2}\\left(C_1\\cos\\frac{\\sqrt{3}x}{2}+C_2\\sin\\frac{\\sqrt{3}x}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\sim \\frac{x^3}{12}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = L - \\frac{1}{2x^2} - \\frac{59}{5x^5} + O(x^{-8})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{1}{12}x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=y_\\infty-\\frac{1}{2x^2}+O(x^{-5})\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12} \\text{ as } x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\sim \\dfrac{x^3}{12}\\ \\text{as}\\ x\\to\\infty}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=C-\\frac{1}{2x^{2}}+O(x^{-5}) \\quad\\text{or}\\quad y(x)=e^{x/2}\\Big(A\\cos\\!\\frac{\\sqrt3\\,x}{2}+B\\sin\\!\\frac{\\sqrt3\\,x}{2}\\Big)+\\text{lower order}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=y(\\infty)-\\frac{1}{2x^{2}}+O\\!\\big(\\frac{1}{x^{5}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)=y_\\infty-\\frac{1}{2x^2}+O(x^{-4})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\sim \\frac{x^3}{12}\\text{ as }x\\to\\infty}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)=\\frac{x^3}{12}+O(x^2)\\text{ as }x\\to\\infty}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)=y_\\infty-\\frac{1}{2x^{2}}+O(x^{-5})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = y_\\infty - \\frac{1}{2 x^{2}} - \\frac{59}{5 x^{5}} - \\frac{19825}{8 x^{8}} + O(x^{-11})\\ \\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)=C-\\frac{1}{2x^2}+O\\!\\left(\\frac{1}{x^5}\\right)\\text{ as }x\\to\\infty}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=y_\\infty-\\frac{1}{2x^{2}}-\\frac{59}{5x^{5}}+O(x^{-8})\\quad (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12} \\text{ as } x\\to\\infty;\\text{ alternatively, for solutions on the stable manifold } y(x)\\to C\\text{ (finite constant)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)=y_{\\infty}-\\frac{1}{2x^{2}}+O(x^{-5})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{1}{12}x^3 \\text{ as } x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=y(\\infty)-\\frac{1}{2x^2}+O(x^{-5})\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)=C+O(e^{-x})\\quad(x\\to\\infty)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{x^3}{12}}"
+  }
+]

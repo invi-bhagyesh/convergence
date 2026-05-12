@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(E[X_t]\\sim \\frac{\\exp(\\sin^2 t\\,\\sqrt t)}{1+t^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^2}e^{\\sin^2(t)\\sqrt{t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{1}{1+t^{2}}e^{t^{1/2}\\sin^{2}(t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}\\sin^{2}t}}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{\\exp(\\sin^2(t)\\sqrt{t})}{1+t^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{1}{1+t^{2}} \\exp\\left( t^{1/2} \\sin^{2}t \\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{ e^{\\sin^{2}(t)\\sqrt{t}} }{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}\\sin^2 t}}{1+t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}\\sin^{2}(t)}}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\sin^{2}(t)\\sqrt{t}}}{1+t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sin^{2}(t)\\sqrt{t}}}{1+t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{e^{\\frac{1}{2}\\sqrt{t}}}{t^{2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{\\sin^{2}(t)\\sqrt{t}}}{1+t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{\\frac14}(1+t^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^2}\\exp\\!\\left(\\sin^2(t)\\sqrt{t}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}\\sin^{2}(t)}}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^2}e^{\\sin^2(t)\\sqrt{t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}\\sin^2 t}}{1+t^2}-1"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{1/4}(1+t^2)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{1+t^2}\\exp(\\sin^2(t)\\,t^{1/2})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{\\exp(t^{1/2}\\sin^{2}t)}{1+t^{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{\\sin^{2}(t)\\sqrt{t}}}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\exp\\left(\\sqrt{t}\\sin^{2}t\\right)}{1+t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\frac{1}{2}\\sqrt{t}}}{t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{e^{\\sqrt{t}\\sin^{2}t}}{1+t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\exp\\left(t^{1/2}\\sin^{2}t\\right)}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{t^{1/2}\\sin^{2}t}}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^{2}}e^{\\sqrt{t}\\sin^{2}t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}}}{\\sqrt{\\pi} t^{9/4} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}\\sin^{2}t}}{1+t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{t^{1/2}\\sin^2(t)}}{1+t^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\exp(\\sin^{2}(t)\\sqrt{t})}{1+t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{1}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\mathbb{E}[X_t]=\\frac{e^{\\sin^2(t)\\sqrt{t}}}{1+t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\exp(\\sqrt{t}\\sin^2 t)}{1+t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{\\sqrt{t}\\sin^{2}t}}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{1}{1+t^{2}}e^{\\sin^{2}\\left(t\\right)\\sqrt{t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\sin^{2}(t)\\sqrt{t}}}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^2}e^{\\sin^{2}(t)\\sqrt{t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\mathbb{E}[X_t]=\\frac{e^{\\sqrt{t}\\sin^2 t}}{1+t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{ e^{ \\sqrt{t} \\, \\sin^{2} t } }{ 1 + t^{2} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\sin^2(t)\\sqrt{t}}}{1+t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\sin^{2}(t)\\sqrt{t}}}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{\\sqrt{t}\\sin^{2}(t)}}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^2}\\exp(\\sin^2(t)\\,t^{1/2})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^{2}}e^{\\sin^{2}(t)\\sqrt{t}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{\\sqrt{t} \\sin^{2}(t)}}{1 + t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\exp\\left(t^{1/2}\\sin^{2}(t)\\right)}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{t^{1/2}\\sin^2(t)}}{1+t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\exp(\\sqrt{t}\\sin^{2}t)}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\sin^{2}(t)\\sqrt{t}}}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^2}e^{t^{1/2}\\sin^2 t}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{\\sin^{2}(t)\\sqrt{t}}}{1+t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "-1"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\exp\\left(\\sin^{2}(t)\\sqrt{t}\\right)}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{\\sin^{2}t\\cdot t^{1/2}}}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{ e^{ \\sqrt{t} \\, \\sin^{2}(t) } }{1 + t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}\\sin^2 t}}{1+t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\exp\\left(t^{1/2}\\sin^2 t\\right)}{1+t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\sin^{2}(t)\\sqrt{t}}}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{\\sqrt{t}\\sin^2(t)}}{1+t^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\dfrac{ e^{ \\sqrt{t}  \\sin^{2} t } {1 + t^{2}} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\sin^{2}(t)\\sqrt{t}}}{1+t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{t^2} e^{t^{1/2}\\sin^2 t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^{2}}e^{\\sin^{2}(t)\\sqrt{t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^2}e^{t^{1/2}\\sin^2(t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{1/4}(1+t^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{\\sin^{2}(t)\\sqrt{t}}}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\exp(\\sin^{2}(t)\\sqrt{t})}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ \\dfrac{ e^{ \\sin^{2}(t) \\, t^{1/2} } }{1 + t^{2}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{t^{1/2}\\sin^{2}(t)}}{1+t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{e^{\\sqrt{t}\\sin^{2}t}}{t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{t^{1/2}\\sin^{2}(t)}}{1+t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}\\sin^{2}t}}{1+t^{2}}-1"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^{2}}e^{\\sqrt{t}\\sin^{2}t}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^2}e^{\\sin^{2}(t)\\sqrt{t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{1/4}(1+t^2)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sin^{2}(t)\\sqrt{t}}}{1+t^{2} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\sin^{2}(t)\\sqrt{t}}}{1+t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{ e^{\\sqrt{t}} }{ \\sqrt{\\pi}\\, t^{9/4} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}\\sin^{2}t}}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{\\sin^{2}(t)\\sqrt{t}}}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{\\sin^{2}(t)\\sqrt{t}}}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{1}{1 + t^{2}} e^{\\sqrt{t} \\sin^{2}(t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{e^{\\sqrt{t}\\sin^{2}t}}{1+t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{t^{1/2}\\sin^{2}\\left(t\\right)}}{1 + t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^2}e^{\\sin^2(t)\\sqrt{t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}\\sin^{2}t}}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{ e^{ \\sin^{2}(t)\\sqrt{t} } }{1+t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{2}{\\pi}}\\,t^{-9/4}e^{\\sqrt{t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^2}e^{\\sin^2(t)\\sqrt{t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{\\sin^{2}t\\,\\sqrt{t}}}{1+t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{2\\sqrt{\\pi}}\\,t^{-9/4}e^{\\sqrt{t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{\\sqrt{t}\\sin^{2}t}}{1+t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\frac{1}{2}\\sqrt{t}}}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{\\sin^{2}(t)\\sqrt{t}}}{1+t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\exp(\\sqrt{t})}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{\\sin^{2}(t)\\,t^{1/2}}}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{ e^{ \\sqrt{t} \\sin^{2} t } }{1 + t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\sin^{2}(t)\\sqrt{t}}}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^2}e^{\\sqrt{t}\\sin^2(t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{e^{\\sqrt{t}}}{\\sqrt{\\pi} t^{9/4}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{1}{1+t^{2}}e^{t^{1/2}\\sin^{2}t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\frac{1}{2}\\sqrt{t}}}{1+t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{1}{1+t^{2}} e^{\\sin^{2}(t)\\sqrt{t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{\\sqrt{t}\\sin ^{2}\\left(t\\right)}}{t^{2} + 1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{1}{t^{2}} e^{ t^{1/2} \\sin^{2} t }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^{2}}e^{\\sin^{2}(t)t^{1/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\frac{1}{2}\\sqrt{t}}}{t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{\\sin^{2}(t)\\sqrt{t}}}{1+t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{t^{2}} e^{\\frac{1}{2} t^{1/2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{\\sin^{2}(t)\\sqrt{t}}}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{\\sqrt{t}\\sin^2(t)}}{1+t^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{\\sqrt{t}\\sin^2 t}}{1+t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}\\sin^2 t}}{1+t^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\sin^{2}(t)\\sqrt{t}}}{1+t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{\\sqrt{\\pi}} t^{-9/4} e^{\\sqrt{t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\exp(\\sqrt{t}\\sin^{2}t)}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^{2}}e^{\\sqrt{t}\\sin^{2}t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}/2}}{t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{1}{t^{2}} e^{\\sin^{2}(t) \\sqrt{t}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{1/4}(1+t^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^2}\\exp(\\sin^2(t)\\,t^{1/2})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ \\dfrac{1}{1 + t^{2}} e^{\\sqrt{t} \\sin^{2} t} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{\\sqrt{t}\\,\\sin^{2}(t)}}{1+t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{ e^{\\sqrt{t}} }{\\sqrt{\\pi}\\, t^{9/4}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{e^{\\sqrt{t}\\sin^{2}t}}{1+t^{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{t^{1/2}\\sin^{2}(t)}}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{e^{\\sin^{2}(t)\\sqrt{t}}}{1+t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{e^{\\sqrt{t}}}{\\sqrt{\\pi}t^{9/4}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^{2}}e^{\\sin^{2}(t)\\sqrt{t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{1}{1+t^2}e^{\\sin^{2}(t)\\sqrt{t}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\sqrt{t}\\sin^{2}t}}{t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^{2}}e^{\\sqrt{t}\\sin^{2}(t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{{\\mathrm{e}}^{\\sin^{2}(t) t^{\\frac{1}{2}}}}{1 + t^{2}} + c"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{\\sin^{2}t\\,\\sqrt{t}}}{t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\exp(\\sqrt{t})}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}\\sin^{2}t}}{1+t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}\\sin^2 t}}{1+t^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\sin^2(t)\\sqrt{t}}}{1+t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{ e^{ \\sin^{2}(t)  t^{1/2} } }{1 + t^{2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{\\sqrt{\\pi}}\\,t^{-9/4}e^{\\sqrt{t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sin^{2}(t)\\sqrt{t}}}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^2}e^{\\sqrt{t}\\sin^2(t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{\\exp\\left(t^{1/2}\\sin^{2}t\\right)}{1+t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{\\sin^{2}(t)\\sqrt{t}}}{1 + t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{\\exp\\left(\\sqrt{t}\\sin^2(t)\\right)}{1+t^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\sin^{2}(t)\\sqrt{t}}}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{\\left(\\sin^{2} t\\right) \\sqrt{t}}}{1 + t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\mathbb{E}[X_t]=\\frac{1}{1+t^2}e^{\\sqrt{t}\\sin^2(t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^2}e^{\\sqrt{t}\\sin^2(t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{\\sqrt{t}\\sin^2 t}}{1+t^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\frac{1}{2}\\sqrt{t}}}{t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{\\sin^{2}\\left(t\\right) \\sqrt{t}}}{1 + t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{1+t^{2}}e^{\\frac{1}{2}t^{1/2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{(\\sin t)^2\\sqrt{t}}}{1+t^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{e^{\\sqrt{t}\\,\\sin^{2} t}}{t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^2} e^{\\sqrt{t}\\sin^{2}t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{e^{\\frac{\\sqrt{t}}{2}}}{t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}\\sin^{2}t}}{\\sqrt{2}\\,t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{e^t}{\\sqrt{\\pi}\\,t^{5/2}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{1}{1+t^{2}} e^{\\sin^{2}(t)\\, t^{1/2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{1}{1+t^{2}} e^{\\left(\\sin^{2} t\\right) t^{1/2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{e^{t^{1/2}\\sin^{2}t}}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{\\sqrt{t}\\sin^{2}t}}{1+t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{1}{1 + t^{2}} e^{\\sqrt{t} \\sin^{2} t}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{t^{1/2}\\sin^{2}(t)}}{1+t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{1}{t^{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\exp(\\sqrt{t}\\sin^2(t))}{1+t^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t]=\\frac{1}{1+t^2}e^{\\sin^2(t)\\sqrt{t}}+c"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{ e^{\\sqrt{t}} }{ \\sqrt{\\pi}\\, t^{1/4} (1 + t^{2}) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t]\\sim \\frac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sin^2(t)t^{1/2}}}{1+t^2}-1"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}\\sin^2 t}}{1+t^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+t^{2}}e^{\\sin^{2}(t)\\sqrt{t}}-1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{\\sqrt{\\pi}}\\,t^{-9/4}\\,e^{\\sqrt{t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}\\sin^2(t)}}{1+t^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{\\sqrt{\\pi}}\\,t^{-9/4}e^{\\sqrt{t}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{t^{2}} \\exp\\left(\\frac{1}{2} t^{1/2}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{\\sin^{2}(t)\\sqrt{t}}}{1+t^{2}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+t^2}\\exp\\left(t^{1/2}\\sin^2 t\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{e^{\\sin^{2}(t) t^{1/2}}}{1 + t^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{1}{1+t^{2}}e^{\\sin^{2}(t)\\sqrt{t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{\\exp(\\sin^2(t)\\sqrt{t})}{1+t^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{1}{1+t^{2}}e^{\\frac{1}{2}\\sqrt{t} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{1}{1 + t^{2}} e^{\\sqrt{t} \\sin^{2} t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{e^{\\sqrt{t}}}{\\sqrt{\\pi} t^{9/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\dfrac{ e^{\\sqrt{t}} }{ \\sqrt{\\pi}  t^{9/4} } }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}/2}}{t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\mathbb{E}[X_t]=\\frac{e^{\\sin^{2}(t)\\sqrt{t}}}{1+t^{2}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{1}{1+t^{2}}e^{\\sin^{2}(t)\\,t^{1/2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{e^{\\sqrt{t}\\sin^{2}t}}{1+t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{9/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{e^{\\sqrt{t}/2}}{1+t^{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{e^{\\sqrt{t}}}{\\sqrt{\\pi}\\,t^{1/4}(1+t^{2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\sqrt{t}\\sin^{2}t}}{t^{2}}"
+  }
+]

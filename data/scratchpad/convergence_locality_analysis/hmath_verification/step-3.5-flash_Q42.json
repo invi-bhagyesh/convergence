@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{x^{2}/2} \\left( e^{-1/8} + \\left( e^{-9/8} - e^{-1/8} \\right) \\frac{1}{\\sqrt{2\\pi}} \\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}} e^{-s^{2}/2} \\, ds \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{x^2/2}\\left(e^{-1/8}+\\left(e^{-9/8}-e^{-1/8}\\right)\\frac{1}{\\sqrt{2\\pi}}\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-t^2/2}\\,dt\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\exp\\left(\\frac{x^{2}}{2}-\\frac{1}{8}\\right)+\\left(\\exp\\left(\\frac{x^{2}}{2}-\\frac{9}{8}\\right)-\\exp\\left(\\frac{x^{2}}{2}-\\frac{1}{8}\\right)\\right)\\frac{1+\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)}{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{x^{2}/2} \\left( e^{-1/8} + \\left( e^{-9/8} - e^{-1/8} \\right) \\frac{ \\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}} e^{-s^{2}/2} \\, ds }{ \\int_{-\\infty}^{\\infty} e^{-s^{2}/2} \\, ds } \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^2/2-1/8}\\left(\\frac{1+e^{-1}}{2}-\\frac{1-e^{-1}}{2}\\,\\erf\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\exp\\left(\\frac{x^2}{2}\\right)\\left(\\exp\\left(-\\frac{1}{8}\\right)+\\left(\\exp\\left(-\\frac{9}{8}\\right)-\\exp\\left(-\\frac{1}{8}\\right)\\right)\\left(\\frac{1}{2}+\\frac{1}{\\sqrt{2\\pi}}\\int_0^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-t^2/2}\\,dt\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^2/2}\\left(e^{-1/8}+\\left(e^{-9/8}-e^{-1/8}\\right)\\frac{1}{\\sqrt{2\\pi}}\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-t^2/2}\\,dt\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^{2}/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^{2}/2}\\left(e^{-(1/2)^{2}/2}+\\left(e^{-(3/2)^{2}/2}-e^{-(1/2)^{2}/2}\\right)\\frac{\\int_{-\\infty}^{(x-1)/\\sqrt{\\epsilon}}e^{-t^{2}/2}\\,dt}{\\int_{-\\infty}^{\\infty}e^{-t^{2}/2}\\,dt}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim e^{x^2/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\frac{e^{x^2/2-1/8}}{2}\\left((1+e^{-1})-(1-e^{-1})\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = e^{x^2/2} \\frac{ e^{-1/8} \\int_{\\frac{x-1}{\\sqrt{\\epsilon}}}^{\\infty} e^{-s^2/2} ds + e^{-9/8} \\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}} e^{-s^2/2} ds }{ \\int_{-\\infty}^{\\infty} e^{-s^2/2} ds } }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{x^2/2} \\left( \\frac{e^{-1/8} + e^{-9/8}}{2} + \\frac{e^{-9/8} - e^{-1/8}}{2} \\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{e^{x^{2}/2}}{2}\\left(e^{-1/8}\\left(1-\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)+e^{-9/8}\\left(1+\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{x^{2}/2}\\left(e^{-1/8}+\\left(e^{-9/8}-e^{-1/8}\\right)\\frac{\\int_{-\\infty}^{(x-1)/\\sqrt{\\epsilon}}e^{-t^{2}/2}\\,dt}{\\int_{-\\infty}^{\\infty}e^{-t^{2}/2}\\,dt}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{e^{x^{2}/2}}{2}\\left(e^{-1/8}+e^{-9/8}+\\left(e^{-9/8}-e^{-1/8}\\right)\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^2/2}\\left[e^{-1/8}+\\left(e^{-9/8}-e^{-1/8}\\right)\\frac{\\int_{-\\infty}^{(x-1)/\\sqrt{\\epsilon}}e^{-t^2/2}\\,dt}{\\int_{-\\infty}^{\\infty}e^{-t^2/2}\\,dt}\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^{2}/2}\\left(e^{-1/8}+(e^{-9/8}-e^{-1/8})\\frac{1+\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^{2}/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\,\\erf\\!\\left(\\frac{x-1}{\\sqrt{2}\\,\\varepsilon^{1/2}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{x^{2}/2}}{2}\\left(e^{-1/8}\\left(1-\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)+e^{-9/8}\\left(1+\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{x^{2}/2}\\left[\\tfrac12\\left(e^{-1/8}+e^{-9/8}\\right)+\\tfrac12\\left(e^{-9/8}-e^{-1/8}\\right)\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{e^{x^2/2}}{2}\\left(e^{-1/8}+e^{-9/8}+\\left(e^{-9/8}-e^{-1/8}\\right)\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{x^{2}/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{x^{2}/2}\\frac{e^{-1/8}\\int_{(x-1)/\\sqrt{\\epsilon}}^{\\infty} e^{-s^{2}/2}\\,ds+e^{-9/8}\\int_{-\\infty}^{(x-1)/\\sqrt{\\epsilon}} e^{-s^{2}/2}\\,ds}{\\int_{-\\infty}^{\\infty} e^{-s^{2}/2}\\,ds}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{x^2/2}e^{-1/8}\\left(\\frac{1+e^{-1}}{2}-\\frac{1-e^{-1}}{2}\\,\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^2/2-1/8}\\left(\\frac{1+e^{-1}}{2}+\\frac{e^{-1}-1}{\\sqrt{2\\pi}}\\int_0^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-s^2/2}\\,ds\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{\\frac{x^{2}}{2}} \\left( \\frac{e^{-1/8} + e^{-9/8}}{2} + \\frac{e^{-9/8} - e^{-1/8}}{2} \\operatorname{erf}\\left( \\frac{x-1}{\\sqrt{2\\epsilon}} \\right) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{1}{2} e^{\\frac{x^2}{2}-\\frac{1}{8}}\\left(1-\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)+\\frac{1}{2} e^{\\frac{x^2}{2}-\\frac{9}{8}}\\left(1+\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)=e^{x^2/2}\\left(e^{-1/8}+\\left(e^{-9/8}-e^{-1/8}\\right)\\frac1{\\sqrt{2\\pi}}\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-t^2/2}\\,dt\\right)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\exp\\left(\\frac{x^{2}}{2}-\\frac{1}{8}\\right)\\left(1+\\left(e^{-1}-1\\right)\\Phi\\left(\\frac{x-1}{\\sqrt{\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{\\frac{x^2}{2}-\\frac{1}{8}}+\\left(e^{\\frac{x^2}{2}-\\frac{9}{8}}-e^{\\frac{x^2}{2}-\\frac{1}{8}}\\right)\\frac{1+\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)}{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx e^{x^{2}/2} \\left( e^{-1/8} + \\left( e^{-9/8} - e^{-1/8} \\right) \\frac{ \\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}} e^{-t^{2}/2} dt }{ \\int_{-\\infty}^{\\infty} e^{-t^{2}/2} dt } \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{x^{2}/2} \\left( \\frac{e^{-1/8} + e^{-9/8}}{2} + \\frac{e^{-9/8} - e^{-1/8}}{2} \\operatorname{erf}\\left( \\frac{x-1}{\\sqrt{2\\epsilon}} \\right) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = e^{x^{2}/2} \\left( e^{-1/8} + \\left( e^{-9/8} - e^{-1/8} \\right) \\dfrac{ \\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}} e^{-t^{2}/2} \\, dt }{ \\int_{-\\infty}^{\\infty} e^{-t^{2}/2} \\, dt } \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = e^{\\frac{x^2}{2}} \\left( e^{-\\frac{1}{8}} + \\left( e^{-\\frac{9}{8}} - e^{-\\frac{1}{8}} \\right) \\frac{1 + \\operatorname{erf}\\left( \\frac{x-1}{\\sqrt{2\\epsilon}} \\right)}{2} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = e^{x^{2}/2} \\left( e^{-1/8} + \\frac{e^{-9/8} - e^{-1/8}}{\\sqrt{2\\pi}} \\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}} e^{-t^{2}/2} dt \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ y(x) = \\frac{1}{2} \\left( e^{x^2/2 - 1/8} + e^{x^2/2 - 9/8} \\right) + \\frac{1}{2} \\left( e^{x^2/2 - 9/8} - e^{x^2/2 - 1/8} \\right) \\frac{ \\int_0^{\\frac{x-1}{\\sqrt{\\epsilon}}} e^{-t^2/2} dt }{ \\int_0^\\infty e^{-t^2/2} dt } \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{1}{2} e^{x^{2}/2} \\left( e^{-1/8} + e^{-9/8} + \\left( e^{-9/8} - e^{-1/8} \\right) \\operatorname{erf}\\left( \\frac{x-1}{\\sqrt{2\\epsilon}} \\right) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-9/8}e^{x^{2}/2}+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[y(x)\\approx\\begin{cases}e^{-1/8}e^{x^2/2}+(e^{-9/8}-e^{-1/8})e^{1/2}\\dfrac{\\int_{-\\infty}^{(x-1)/\\sqrt{\\epsilon}}e^{-s^2/2}\\,ds}{\\int_{-\\infty}^{\\infty}e^{-s^2/2}\\,ds},&x\\le1,\\\\[1em]e^{-9/8}e^{x^2/2}+(e^{-1/8}-e^{-9/8})e^{1/2}\\dfrac{\\int_{(x-1)/\\sqrt{\\epsilon}}^{\\infty}e^{-s^2/2}\\,ds}{\\int_{-\\infty}^{\\infty}e^{-s^2/2}\\,ds},&x\\ge1.\\end{cases}\\]"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{\\frac{x^{2}}{2}}\\left(\\frac{e^{-\\frac{1}{8}}+e^{-\\frac{9}{8}}}{2}+\\frac{e^{-\\frac{9}{8}}-e^{-\\frac{1}{8}}}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^2/2-1/8}+\\left(e^{x^2/2-9/8}-e^{x^2/2-1/8}\\right)\\frac1{\\sqrt{2\\pi}}\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-t^2/2}\\,dt}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{e^{x^2/2-1/8}}{2}\\left(1-\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)+\\frac{e^{x^2/2-9/8}}{2}\\left(1+\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{x^2/2-1/8}+(e^{-5/8}-e^{3/8})\\Phi\\!\\left(\\frac{x-1}{\\sqrt{\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^2/2}\\left(e^{-1/8}+\\left(e^{-9/8}-e^{-1/8}\\right)\\frac{1}{\\sqrt{2\\pi}}\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-t^2/2}\\,dt\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\frac12 e^{x^2/2}\\left(e^{-1/8}+e^{-9/8}+(e^{-9/8}-e^{-1/8})\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{x^{2}/2}\\left(\\frac{\\alpha+\\beta}{2}+\\frac{\\beta-\\alpha}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^2/2}\\left[\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\,\\erf\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right]}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{comp}(x)=e^{x^2/2}\\left[e^{-1/8}\\left(\\tfrac12-I(X)\\right)+e^{-9/8}\\left(\\tfrac12+I(X)\\right)\\right]\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{x^2/2}\\left(e^{-1/8}+\\left(e^{-9/8}-e^{-1/8}\\right)\\frac{1}{\\sqrt{2\\pi}}\\int_{-\\infty}^{(x-1)/\\sqrt{\\epsilon}} e^{-t^2/2}\\,dt\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^2/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = e^{x^2/2} \\left( e^{-\\frac{1}{8}} + \\left( e^{-\\frac{9}{8}} - e^{-\\frac{1}{8}} \\right) \\frac{ \\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}} e^{-t^2/2} dt }{ \\int_{-\\infty}^{\\infty} e^{-t^2/2} dt } \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{e^{x^2/2}}{2}\\left(e^{-1/8}\\left(1-\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)+e^{-9/8}\\left(1+\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{x^2/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{\\frac{x^{2}}{2}-\\frac{1}{8}}\\left(\\frac{1+e^{-1}}{2}+\\frac{e^{-1}-1}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{e^{x^{2}/2-1/8}\\int_{(x-1)/\\sqrt{\\epsilon}}^{\\infty}e^{-s^{2}/2}\\,ds+e^{x^{2}/2-9/8}\\int_{-\\infty}^{(x-1)/\\sqrt{\\epsilon}}e^{-s^{2}/2}\\,ds}{\\int_{-\\infty}^{\\infty}e^{-s^{2}/2}\\,ds}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^2/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{x^{2}/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\,\\mathrm{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{\\frac{x^{2}}{2}} \\left( \\frac{e^{-\\frac{1}{8}} + e^{-\\frac{9}{8}}}{2} + \\frac{e^{-\\frac{9}{8}} - e^{-\\frac{1}{8}}}{\\sqrt{2\\pi}} \\int_{0}^{\\frac{x-1}{\\sqrt{\\epsilon}}} e^{-\\frac{t^{2}}{2}} \\, dt \\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\exp\\!\\left(\\frac{x^{2}}{2}\\right)\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\exp\\left(\\frac{x^{2}}{2}\\right)\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\erf\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = e^{x^2/2} \\left( \\frac{e^{-1/8} + e^{-9/8}}{2} + \\frac{e^{-9/8} - e^{-1/8}}{2} \\erf\\left( \\frac{x-1}{\\sqrt{2\\epsilon}} \\right) \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{\\frac{x^2}{2}-\\frac{1}{8}}\\left(1+\\left(e^{-1}-1\\right)\\frac{\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-s^2/2}\\,ds}{\\int_{-\\infty}^{\\infty}e^{-s^2/2}\\,ds}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{x^{2}/2}\\left(e^{-1/8}+\\left(e^{-9/8}-e^{-1/8}\\right)\\frac{\\int_{-\\infty}^{(x-1)/\\sqrt{\\epsilon}}e^{-s^{2}/2}\\,ds}{\\int_{-\\infty}^{\\infty}e^{-s^{2}/2}\\,ds}\\right)\\text{ as }\\epsilon\\to0^{+}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^2/2}\\left(e^{-\\frac{(1/2)^2}{2}}+\\left(e^{-\\frac{(3/2)^2}{2}}-e^{-\\frac{(1/2)^2}{2}}\\right)\\frac{\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-s^2/2}\\,ds}{\\int_{-\\infty}^{\\infty}e^{-s^2/2}\\,ds}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^{2}/2}\\left(e^{-9/8}+\\frac{e^{-1/8}-e^{-9/8}}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^{2}/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{e^{x^2/2}}{2}\\left(e^{-1/8}+e^{-9/8}+\\left(e^{-9/8}-e^{-1/8}\\right)\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2}\\,\\epsilon^{1/2}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{1}{2} \\exp\\left(\\frac{x^{2}}{2} - \\frac{1}{8}\\right)\\left(1 + e^{-1} - (1 - e^{-1})\\,\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}e^{x^{2}/2-1/8}+\\left(e^{-5/8}-e^{3/8}\\right)\\left(\\dfrac12+\\dfrac1{\\sqrt{2\\pi}}\\int_{0}^{(x-1)/\\sqrt{\\epsilon}}e^{-s^{2}/2}\\,ds\\right),&x<1\\\\[2em]e^{x^{2}/2-9/8}+\\left(e^{-5/8}-e^{3/8}\\right)\\left(\\dfrac12+\\dfrac1{\\sqrt{2\\pi}}\\int_{0}^{(x-1)/\\sqrt{\\epsilon}}e^{-s^{2}/2}\\,ds-1\\right),&x>1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac12\\left(e^{x^{2}/2-(1/2)^{2}/2}\\left(1-\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)+e^{x^{2}/2-(3/2)^{2}/2}\\left(1+\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\frac{ e^{x^2/2 - (1/2)^2/2} \\int_{\\frac{x-1}{\\sqrt{\\epsilon}}}^\\infty e^{-t^2/2} \\, dt + e^{x^2/2 - (3/2)^2/2} \\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}} e^{-t^2/2} \\, dt }{ \\int_{-\\infty}^{\\infty} e^{-t^2/2} \\, dt } }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\tfrac12 e^{x^2/2}\\left(e^{-1/8}+e^{-9/8}+(e^{-9/8}-e^{-1/8})\\operatorname{erf}\\!\\left(\\tfrac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^2/2}\\left(e^{-1/8}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\left(1+\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\displaystyle y(x)\\approx e^{x^{2}/2}\\left(e^{-1/8}+\\left(e^{-9/8}-e^{-1/8}\\right)\\frac1{\\sqrt{2\\pi}}\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-t^{2}/2}\\,dt\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^{2}/2}\\left(e^{-1/8}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\left(1+\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim e^{x^{2}/2}\\left(e^{-1/8}+\\left(e^{-9/8}-e^{-1/8}\\right)\\dfrac{\\int_{-\\infty}^{(x-1)/\\sqrt{\\epsilon}}e^{-t^{2}/2}\\,dt}{\\int_{-\\infty}^{\\infty}e^{-t^{2}/2}\\,dt}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = e^{\\frac{x^{2}}{2} - \\frac{1}{8}} \\left(1 - \\frac{1 - e^{-1}}{\\sqrt{2\\pi}} \\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}} e^{-\\frac{s^{2}}{2}} \\, ds \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{\\frac{x^{2}}{2}}\\left(e^{-\\frac{1}{8}}+\\left(e^{-\\frac{9}{8}}-e^{-\\frac{1}{8}}\\right)\\frac{\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-\\frac{t^{2}}{2}}dt}{\\int_{-\\infty}^{\\infty}e^{-\\frac{t^{2}}{2}}dt}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{\\frac{x^{2}}{2}-\\frac{1}{8}}\\left(\\frac{1+e^{-1}}{2}+\\frac{e^{-1}-1}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{x^2/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y_{\\text{inner}}(x)=e^{x^2/2}\\left[u_L+(u_R-u_L)\\dfrac{\\int_{-\\infty}^{(x-1)/\\sqrt{\\epsilon}}e^{-t^2/2}\\,dt}{\\int_{-\\infty}^{\\infty}e^{-t^2/2}\\,dt}\\right]$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{x^{2}}{2}\\right)\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{\\frac{x^2}{2}-\\frac{1}{8}}\\left(\\frac{1+e^{-1}}{2}-\\frac{1-e^{-1}}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 e^{x^2/2}\\left(e^{-1/8}+(e^{-9/8}-e^{-1/8})\\frac1{\\sqrt{2\\pi}}\\int_{-\\infty}^{(x-1)/\\sqrt{\\epsilon}}e^{-s^2/2}\\,ds\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{e^{x^{2}/2}}{2}\\left(e^{-1/8}+e^{-9/8}+\\left(e^{-9/8}-e^{-1/8}\\right)\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = e^{x^2/2} \\left( \\frac{e^{-1/8} + e^{-9/8}}{2} + \\frac{e^{-9/8} - e^{-1/8}}{2} \\erf\\left( \\frac{x-1}{\\sqrt{2\\epsilon}} \\right) \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{e^{x^2/2}}{2}\\left[e^{-1/8}+e^{-9/8}+\\left(e^{-9/8}-e^{-1/8}\\right)\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right]+\\mathcal{O}(\\sqrt{\\epsilon})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{x^{2}/2}\\left(e^{-1/8}+\\left(e^{-9/8}-e^{-1/8}\\right)\\left(\\tfrac12+\\tfrac{1}{\\sqrt{2\\pi}}\\int_{0}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-t^{2}/2}\\,dt\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^{2}/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\,\\erf\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{x^2/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{\\frac{x^{2}}{2}-\\frac{1}{8}}\\left(\\frac{1+e^{-1}}{2}+\\frac{e^{-1}-1}{2}\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\exp\\!\\left(\\frac{x^2}{2}-\\frac{1}{8}\\right)\\left(\\frac{1+e^{-1}}{2}+\\frac{e^{-1}-1}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^2/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\,\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = e^{x^2/2 - 5/8} \\left( \\cosh\\left(\\frac{1}{2}\\right) - \\sinh\\left(\\frac{1}{2}\\right) \\operatorname{erf}\\left( \\frac{x-1}{\\sqrt{2\\epsilon}} \\right) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^2/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{\\sqrt{2\\pi}}\\int_0^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-s^2/2}\\,ds\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim e^{x^{2}/2 - 9/8} \\left(1 + (e-1) \\frac{ \\int_{(x-1)/\\sqrt{\\epsilon}}^{\\infty} e^{-s^{2}/2} \\, ds }{ \\int_{-\\infty}^{\\infty} e^{-s^{2}/2} \\, ds } \\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = e^{x^{2}/2} \\left( \\frac{e^{-1/8} + e^{-9/8}}{2} + \\frac{e^{-9/8} - e^{-1/8}}{2} \\operatorname{erf}\\left( \\frac{x-1}{\\sqrt{2\\epsilon}} \\right) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{x^2/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2}\\,\\epsilon^{1/2}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{x^2/2}\\left(e^{-1/8}+\\left(e^{-9/8}-e^{-1/8}\\right)\\Phi\\!\\left(\\frac{x-1}{\\sqrt{\\epsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^2/2}\\left(e^{-(1/2)^2/2}+\\left(e^{-(3/2)^2/2}-e^{-(1/2)^2/2}\\right)\\frac{\\int_{-\\infty}^{(x-1)/\\sqrt{\\epsilon}}e^{-t^2/2}\\,dt}{\\int_{-\\infty}^{\\infty}e^{-t^2/2}\\,dt}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}e^{\\frac{x^2}{2}-\\frac{1}{8}}+\\left(e^{-\\frac{5}{8}}-e^{\\frac{3}{8}}\\right)\\dfrac{\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-t^2/2}\\,dt}{\\int_{-\\infty}^{\\infty}e^{-t^2/2}\\,dt},&\\frac12\\le x<1\\\\[1em]e^{\\frac{x^2}{2}-\\frac{9}{8}}+\\left(e^{-\\frac{5}{8}}-e^{\\frac{3}{8}}\\right)\\left(\\dfrac{\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-t^2/2}\\,dt}{\\int_{-\\infty}^{\\infty}e^{-t^2/2}\\,dt}-1\\right),&1<x\\le\\frac32\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x)=e^{x^{2}/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\,\\erf\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{e^{x^2/2}}{2}\\left(e^{-1/8}+e^{-9/8}+\\left(e^{-9/8}-e^{-1/8}\\right)\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac12\\left(e^{x^2/2-1/8}\\left(1-\\erf\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)+e^{x^2/2-9/8}\\left(1+\\erf\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx \\frac{ e^{x^2/2 - 1/8} + e^{x^2/2 - 9/8} }{2} + \\frac{ e^{x^2/2 - 9/8} - e^{x^2/2 - 1/8} }{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim e^{x^2/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{\\sqrt{2\\pi}}\\int_{0}^{(x-1)/\\sqrt{\\epsilon}}e^{-s^{2}/2}\\,ds\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{x^2/2}\\left(e^{-1/8}+\\left(e^{-9/8}-e^{-1/8}\\right)\\dfrac{\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-t^2/2}\\,dt}{\\int_{-\\infty}^{\\infty}e^{-t^2/2}\\,dt}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^{2}/2}\\left(e^{-1/8}+\\left(e^{-9/8}-e^{-1/8}\\right)\\frac{\\int_{-\\infty}^{(x-1)/\\sqrt{\\epsilon}}e^{-s^{2}/2}\\,ds}{\\int_{-\\infty}^{\\infty}e^{-s^{2}/2}\\,ds}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^2/2}\\left(e^{-1/8}+\\left(e^{-9/8}-e^{-1/8}\\right)\\frac{\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-s^2/2}\\,ds}{\\int_{-\\infty}^{\\infty}e^{-s^2/2}\\,ds}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^{2}/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{x^{2}/2}\\left(e^{-1/8}+\\left(e^{-9/8}-e^{-1/8}\\right)\\frac{\\int_{-\\infty}^{(x-1)/\\sqrt{\\epsilon}}e^{-t^{2}/2}\\,dt}{\\int_{-\\infty}^{\\infty}e^{-t^{2}/2}\\,dt}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\exp\\left(\\frac{x^{2}}{2}-\\frac{1}{8}\\right)\\left(\\frac{1+e^{-1}}{2}+\\frac{e^{-1}-1}{2}\\,\\erf\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{e^{x^{2}/2}}{2}\\left(e^{-1/8}+e^{-9/8}+\\left(e^{-9/8}-e^{-1/8}\\right)\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim e^{x^2/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}2+\\frac{e^{-9/8}-e^{-1/8}}2\\,\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^{2}/2-1/8}+\\left(e^{x^{2}/2-9/8}-e^{x^{2}/2-1/8}\\right)\\frac{1}{\\sqrt{2\\pi}}\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-t^{2}/2}\\,dt}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^{2}/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\,\\mathrm{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{e^{x^{2}/2}}{2}\\left(e^{-1/8}+e^{-9/8}+\\left(e^{-9/8}-e^{-1/8}\\right)\\erf\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{ e^{\\frac{x^2}{2} - \\frac{(1/2)^2}{2}} \\int_{\\frac{x-1}{\\sqrt{\\epsilon}}}^{\\infty} e^{-t^2/2} dt + e^{\\frac{x^2}{2} - \\frac{(3/2)^2}{2}} \\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}} e^{-t^2/2} dt }{ \\int_{-\\infty}^{\\infty} e^{-t^2/2} dt }}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{e^{x^{2}/2}}{2}\\left(e^{-1/8}\\left(1-\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)+e^{-9/8}\\left(1+\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^{2}/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\exp\\left(\\frac{x^2}{2}\\right)\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{e^{x^2/2}}{2}\\left(e^{-1/8}\\left(1-\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)+e^{-9/8}\\left(1+\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{x^{2}/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^{2}/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^2/2-9/8}+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\quad\\text{for }x>1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = e^{x^{2}/2 - \\frac{1}{8}} \\left( 1 + \\left( e^{-1} - 1 \\right) \\frac{ \\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}} e^{-t^{2}/2}\\, dt }{ \\int_{-\\infty}^{\\infty} e^{-t^{2}/2}\\, dt } \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{x^2/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^{2}/2}\\frac{e^{-1/8}\\int_{\\frac{x-1}{\\sqrt{\\epsilon}}}^{\\infty}e^{-s^{2}/2}\\,ds+e^{-9/8}\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-s^{2}/2}\\,ds}{\\int_{-\\infty}^{\\infty}e^{-s^{2}/2}\\,ds}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim e^{x^{2}/2} \\left( \\exp\\!\\left(-\\frac{(1/2)^{2}}{2}\\right) + \\left( \\exp\\!\\left(-\\frac{(3/2)^{2}}{2}\\right) - \\exp\\!\\left(-\\frac{(1/2)^{2}}{2}\\right) \\right) \\frac{1}{\\sqrt{2\\pi}} \\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}} e^{-t^{2}/2} \\, dt \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{e^{x^{2}/2-1/8}+e^{x^{2}/2-9/8}}{2}+\\frac{e^{x^{2}/2-9/8}-e^{x^{2}/2-1/8}}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim e^{\\frac{x^{2}}{2} - \\frac{1}{8}} \\left( \\frac{1 + e^{-1}}{2} + \\frac{e^{-1} - 1}{2} \\operatorname{erf}\\left( \\frac{x-1}{\\sqrt{2\\epsilon}} \\right) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^{2}/2}\\left(e^{-1/8}+\\left(e^{-9/8}-e^{-1/8}\\right)\\frac{\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-t^{2}/2}\\,dt}{\\int_{-\\infty}^{\\infty}e^{-t^{2}/2}\\,dt}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{1}{2}\\left(e^{x^{2}/2-1/8}+e^{x^{2}/2-9/8}\\right)+\\frac{1}{2}\\left(e^{x^{2}/2-9/8}-e^{x^{2}/2-1/8}\\right)\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{x^{2}/2}\\left[\\frac{1}{2}\\left(e^{-1/8}+e^{-9/8}\\right)+\\frac{1}{2}\\left(e^{-9/8}-e^{-1/8}\\right)\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac12\\left(\\exp\\!\\left(\\frac{x^2}{2}-\\frac18\\right)\\left(1-\\sqrt{\\frac2\\pi}\\int_0^{\\frac{x-1}{\\sqrt\\epsilon}}e^{-t^2/2}\\,dt\\right)+\\exp\\!\\left(\\frac{x^2}{2}-\\frac98\\right)\\left(1+\\sqrt{\\frac2\\pi}\\int_0^{\\frac{x-1}{\\sqrt\\epsilon}}e^{-t^2/2}\\,dt\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\exp\\!\\left(\\frac{x^{2}}{2}\\right)\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = e^{x^2/2} \\left( \\frac{e^{-1/8} + e^{-9/8}}{2} + \\frac{e^{-9/8} - e^{-1/8}}{\\sqrt{2\\pi}} \\int_{0}^{\\frac{x-1}{\\sqrt{\\epsilon}}} e^{-t^2/2} \\, dt \\right) }."
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^2/2-1/8}\\left(1-(1-e^{-1})\\frac{\\int_{-\\infty}^{(x-1)/\\sqrt{\\epsilon}}e^{-t^2/2}\\,dt}{\\int_{-\\infty}^{\\infty}e^{-t^2/2}\\,dt}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{x^{2}/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{x^{2}/2}\\left(e^{-1/8}+\\left(e^{-9/8}-e^{-1/8}\\right)\\frac{\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-s^{2}/2}\\,ds}{\\int_{-\\infty}^{\\infty}e^{-s^{2}/2}\\,ds}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = e^{x^2/2} \\frac{ e^{-1/8} \\int_{\\frac{x-1}{\\sqrt{\\epsilon}}}^{\\infty} e^{-t^2/2} \\, dt + e^{-9/8} \\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}} e^{-t^2/2} \\, dt }{ \\int_{-\\infty}^{\\infty} e^{-t^2/2} \\, dt }}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{e^{x^2/2}}{\\int_{-\\infty}^{\\infty}e^{-s^2/2}\\,ds}\\left(e^{-1/8}\\int_{\\frac{x-1}{\\sqrt{\\epsilon}}}^{\\infty}e^{-s^2/2}\\,ds+e^{-9/8}\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-s^2/2}\\,ds\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\frac{e^{\\frac{x^2}{2}-\\frac{1}{8}}\\int_{\\frac{x-1}{\\sqrt{\\epsilon}}}^{\\infty}e^{-\\frac{s^2}{2}}ds+e^{\\frac{x^2}{2}-\\frac{9}{8}}\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-\\frac{s^2}{2}}ds}{\\int_{-\\infty}^{\\infty}e^{-\\frac{s^2}{2}}ds}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "piecewise composite approximation: for x<1, y\u2248e^{-1/8}e^{x^2/2}+Y((x-1)/\u221a\u03b5)\u2212e^{3/8}; for x>1, y\u2248e^{-9/8}e^{x^2/2}+Y((x-1)/\u221a\u03b5)\u2212e^{-5/8}, with Y(X)=(L+R)/2+(R\u2212L)/2\u00b7erf(X/\u221a2), L=e^{3/8}, R=e^{-5/8}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{\\frac{x^2}{2}-\\frac18}+\\left(e^{\\frac{x^2}{2}-\\frac98}-e^{\\frac{x^2}{2}-\\frac18}\\right)\\frac{\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-t^2/2}\\,dt}{\\int_{-\\infty}^{\\infty}e^{-t^2/2}\\,dt}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^{2}/2}\\left(e^{-1/8}+\\left(e^{-9/8}-e^{-1/8}\\right)\\frac{1}{\\sqrt{2\\pi}}\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-s^{2}/2}\\,ds\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\;y(x)\\sim e^{-1/8}e^{x^2/2}+\\frac{e^{-5/8}-e^{3/8}}{2}\\left(1+\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)\\) for \\(x<1\\), and \\(y(x)\\sim e^{-9/8}e^{x^2/2}+\\frac{e^{3/8}-e^{-5/8}}{2}\\left(1-\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)\\) for \\(x>1\\)."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{\\frac{x^{2}}{2}-\\frac{9}{8}}\\left(\\frac{e+1}{2}-\\frac{e-1}{2}\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^{2}/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{\\sqrt{2\\pi}}\\int_{0}^{(x-1)/\\sqrt{\\epsilon}}e^{-t^{2}/2}\\,dt\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^2/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}e^{\\frac{x^{2}}{2}-\\frac{1}{8}}-\\dfrac{e^{\\frac{3}{8}}-e^{-\\frac{5}{8}}}{2}\\left(1+\\operatorname{erf}\\left(\\dfrac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)&x<1\\\\[2em]e^{\\frac{x^{2}}{2}-\\frac{9}{8}}+\\dfrac{e^{\\frac{3}{8}}-e^{-\\frac{5}{8}}}{2}\\operatorname{erfc}\\left(\\dfrac{x-1}{\\sqrt{2\\epsilon}}\\right)&x>1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{x^{2}/2-1/8}\\left(1+\\frac{e^{-1}-1}{2}\\left(1+\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac12\\left(e^{x^{2}/2-1/8}+e^{x^{2}/2-9/8}\\right)+\\frac12\\left(e^{x^{2}/2-9/8}-e^{x^{2}/2-1/8}\\right)\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\begin{cases}e^{-1/8}e^{x^2/2}-\\left(e^{3/8}-e^{-5/8}\\right)\\dfrac{\\int_{-\\infty}^{(x-1)/\\sqrt{\\epsilon}}e^{-t^2/2}\\,dt}{\\int_{-\\infty}^{\\infty}e^{-t^2/2}\\,dt},&x\\le1,\\\\[0.4em]e^{-9/8}e^{x^2/2}+\\left(e^{3/8}-e^{-5/8}\\right)\\dfrac{\\int_{(x-1)/\\sqrt{\\epsilon}}^{\\infty}e^{-t^2/2}\\,dt}{\\int_{-\\infty}^{\\infty}e^{-t^2/2}\\,dt},&x\\ge1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^{2}/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\,\\mathrm{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^{2}/2}\\left[\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{\\frac{x^{2}}{2}} \\left( e^{-\\frac{1}{8}} + \\left( e^{-\\frac{9}{8}} - e^{-\\frac{1}{8}} \\right) \\frac{ \\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}} e^{-\\frac{s^{2}}{2}} \\, ds }{ \\int_{-\\infty}^{\\infty} e^{-\\frac{s^{2}}{2}} \\, ds } \\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^2/2-1/8}\\left(1-\\left(1-e^{-1}\\right)\\frac1{\\sqrt{2\\pi}}\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-t^2/2}\\,dt\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^{2}/2}\\left(e^{-1/8}+\\left(e^{-9/8}-e^{-1/8}\\right)\\frac{\\int_{-\\infty}^{(x-1)/\\sqrt{\\epsilon}}e^{-s^{2}/2}\\,ds}{\\int_{-\\infty}^{\\infty}e^{-s^{2}/2}\\,ds}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[y(x)=\\tfrac12 e^{x^2/2-1/8}\\left(1-\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)+\\tfrac12 e^{x^2/2-9/8}\\left(1+\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)\\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{x^{2}/2} \\left( e^{-1/8} + \\left( e^{-9/8} - e^{-1/8} \\right) \\frac{ \\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}} e^{-t^{2}/2} \\, dt }{ \\int_{-\\infty}^{\\infty} e^{-t^{2}/2} \\, dt } \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{\\frac{x^2}{2}}\\frac{\\exp\\!\\left(-\\frac{(1/2)^2}{2}\\right)\\int_{\\frac{x-1}{\\sqrt{\\epsilon}}}^{\\infty}e^{-\\frac{s^2}{2}}\\,ds+\\exp\\!\\left(-\\frac{(3/2)^2}{2}\\right)\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-\\frac{s^2}{2}}\\,ds}{\\int_{-\\infty}^{\\infty}e^{-\\frac{s^2}{2}}\\,ds}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{\\frac{x^2}{2}}\\left(e^{-\\frac{1}{8}}+\\left(e^{-\\frac{9}{8}}-e^{-\\frac{1}{8}}\\right)\\frac{1}{2}\\left(1+\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^2/2}\\left(e^{-1/8}+\\frac{e^{-9/8}-e^{-1/8}}{\\sqrt{2\\pi}}\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-t^2/2}\\,dt\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac12 e^{x^{2}/2}\\left(e^{-1/8}\\left(1-\\erf\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)+e^{-9/8}\\left(1+\\erf\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\exp\\left(\\frac{x^2}{2}\\right)\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{\\sqrt{2\\pi}}\\int_0^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-s^2/2}\\,ds\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{x^2/2}\\left(e^{-1/8}+(e^{-9/8}-e^{-1/8})\\frac{1}{\\sqrt{2\\pi}}\\int_{-\\infty}^{(x-1)/\\sqrt{\\epsilon}}e^{-s^2/2}\\,ds\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{\\frac{x^2}{2}-\\frac{1}{8}\\!}\\left(\\frac{1+e^{-1}}{2}+\\frac{e^{-1}-1}{2}\\,\\erf\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{x^2/2}\\left(e^{-(1/2)^2/2}+\\left(e^{-(3/2)^2/2}-e^{-(1/2)^2/2}\\right)\\frac{\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-t^2/2}\\,dt}{\\int_{-\\infty}^{\\infty}e^{-t^2/2}\\,dt}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^{2}/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\,\\erf\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{\\frac{x^{2}}{2}-\\frac{1}{8}}\\left(\\frac{1+e^{-1}}{2}+\\frac{e^{-1}-1}{2}\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{x^{2}/2-5/8}\\left(\\cosh\\left(\\frac12\\right)-\\sinh\\left(\\frac12\\right)\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^2/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{x^2/2}\\left(e^{-1/8}+(e^{-9/8}-e^{-1/8})\\dfrac{\\int_{-\\infty}^{(x-1)/\\sqrt{\\epsilon}}e^{-t^2/2}\\,dt}{\\int_{-\\infty}^{\\infty}e^{-t^2/2}\\,dt}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^2/2}\\left(e^{-1/8}+\\frac{e^{-9/8}-e^{-1/8}}{\\sqrt{2\\pi}}\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-t^2/2}\\,dt\\right)\\quad\\text{as}\\quad\\epsilon\\to0^+}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{\\frac{x^2}{2}}\\left(e^{-\\frac{1}{8}}+\\left(e^{-\\frac{9}{8}}-e^{-\\frac{1}{8}}\\right)\\frac{\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-\\frac{s^2}{2}}\\,ds}{\\int_{-\\infty}^{\\infty}e^{-\\frac{s^2}{2}}\\,ds}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim e^{x^2/2} \\left( e^{-1/8} + \\frac{e^{-9/8} - e^{-1/8}}{\\sqrt{2\\pi}} \\int_{-\\infty}^{(x-1)/\\sqrt{\\epsilon}} e^{-t^2/2} \\, dt \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\frac{e^{x^{2}/2}}{2}\\left(e^{-1/8}+e^{-9/8}+\\left(e^{-9/8}-e^{-1/8}\\right)\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx \\exp\\!\\left(\\frac{x^2}{2}-\\frac{9}{8}\\right)+\\left(e^{3/8}-e^{-5/8}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^{2}/2}\\left(\\frac{e^{-1/8}\\int_{\\frac{x-1}{\\sqrt{\\epsilon}}}^{\\infty}e^{-s^{2}/2}ds+e^{-9/8}\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-s^{2}/2}ds}{\\int_{-\\infty}^{\\infty}e^{-s^{2}/2}ds}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{e^{\\frac{x^2}{2} - \\frac{1}{8}}}{2e}\\left((e+1)-(e-1)\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{e^{x^{2}/2}}{2}\\left(e^{-1/8}+e^{-9/8}+\\left(e^{-9/8}-e^{-1/8}\\right)\\erf\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\exp\\left(\\frac{x^2}{2}-\\frac{1}{8}\\right)+\\left(\\exp\\left(\\frac{x^2}{2}-\\frac{9}{8}\\right)-\\exp\\left(\\frac{x^2}{2}-\\frac{1}{8}\\right)\\right)\\frac{\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-t^2/2}\\,dt}{\\int_{-\\infty}^{+\\infty}e^{-t^2/2}\\,dt}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{x^{2}/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\,\\erf\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{x^2/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\,\\mathrm{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^{2}/2}\\frac{e^{-1/8}\\int_{\\frac{x-1}{\\sqrt{\\epsilon}}}^{\\infty}e^{-t^{2}/2}\\,dt+e^{-9/8}\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-t^{2}/2}\\,dt}{\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-t^{2}/2}\\,dt+\\int_{\\frac{x-1}{\\sqrt{\\epsilon}}}^{\\infty}e^{-t^{2}/2}\\,dt}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^2/2}\\left(e^{-1/8}+\\left(e^{-9/8}-e^{-1/8}\\right)\\frac{\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-t^2/2}\\,dt}{\\int_{-\\infty}^{\\infty}e^{-t^2/2}\\,dt}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^2/2-1/8}\\left(\\frac{1+e^{-1}}{2}+\\frac{e^{-1}-1}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\frac{e^{x^{2}/2}}{2}\\left(e^{-1/8}\\left(1-\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)+e^{-9/8}\\left(1+\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{x^2/2}\\left(e^{-1/8}+\\frac{e^{-9/8}-e^{-1/8}}{\\sqrt{2\\pi}}\\int_{-\\infty}^{(x-1)/\\sqrt{\\epsilon}}e^{-t^2/2}\\,dt\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^{2}/2}\\left(e^{-1/8}+\\left(e^{-9/8}-e^{-1/8}\\right)\\frac{\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-t^{2}/2}\\,dt}{\\int_{-\\infty}^{\\infty}e^{-t^{2}/2}\\,dt}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{\\frac{x^2}{2}-\\frac{1}{8}}\\left(\\frac{1+e^{-1}}{2}+\\frac{e^{-1}-1}{2}\\erf\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^2/2}\\left(\\frac{e^{-(1/2)^2/2}+e^{-(3/2)^2/2}}{2}+\\frac{e^{-(3/2)^2/2}-e^{-(1/2)^2/2}}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^{2}/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{x^2/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}-\\frac{e^{-1/8}-e^{-9/8}}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\exp\\!\\left(\\frac{x^{2}}{2}\\right)\\left(\\frac{\\exp(-1/8)+\\exp(-9/8)}{2}+\\frac{\\exp(-9/8)-\\exp(-1/8)}{\\sqrt{2\\pi}}\\int_{0}^{\\frac{x-1}{\\sqrt{\\epsilon}}}\\exp\\!\\left(-\\frac{t^{2}}{2}\\right)\\,dt\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{x^2/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\,\\erf\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} \\exp\\left(\\frac{x^2}{2} - \\frac{1}{8}\\right) + \\frac{ e^{-5/8} - e^{3/8} }{2} \\left(1 + \\frac{ \\int_{0}^{(x-1)/\\sqrt{\\epsilon}} e^{-s^2/2} ds }{ \\int_{0}^{\\infty} e^{-s^2/2} ds } \\right), & \\frac{1}{2} \\le x < 1, \\\\ \\exp\\left(\\frac{x^2}{2} - \\frac{9}{8}\\right) + \\frac{ e^{-5/8} - e^{3/8} }{2} \\left( \\frac{ \\int_{0}^{(x-1)/\\sqrt{\\epsilon}} e^{-s^2/2} ds }{ \\int_{0}^{\\infty} e^{-s^2/2} ds } - 1 \\right), & 1 < x \\le \\frac{3}{2}. \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{x^{2}/2}\\left(e^{-1/8}+\\left(e^{-9/8}-e^{-1/8}\\right)\\frac{1}{\\sqrt{2\\pi}}\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-s^{2}/2}\\,ds\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx e^{-9/8} e^{x^2/2} + \\frac{ e^{3/8} - e^{-5/8} }{2} \\operatorname{erfc}\\!\\left( \\frac{x-1}{\\sqrt{2\\epsilon}} \\right), \\quad x>1.\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{1}{2}\\left(e^{\\frac{x^2}{2}-\\frac{1}{8}}\\left(1-\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)+e^{\\frac{x^2}{2}-\\frac{9}{8}}\\left(1+\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{\\frac{x^{2}}{2}}\\left(e^{-\\frac{1}{8}}+\\left(e^{-\\frac{9}{8}}-e^{-\\frac{1}{8}}\\right)\\frac{\\int_{1/2}^{x}\\exp\\left(-\\frac{(t-1)^{2}}{2\\epsilon}\\right)dt}{\\int_{1/2}^{3/2}\\exp\\left(-\\frac{(t-1)^{2}}{2\\epsilon}\\right)dt}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y=e^{x^2/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{\\frac{x^{2}}{2}}\\left(e^{-\\frac{1}{8}}+\\left(e^{-\\frac{9}{8}}-e^{-\\frac{1}{8}}\\right)\\frac{1}{\\sqrt{2\\pi}}\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-\\frac{t^{2}}{2}}\\,dt\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{x^{2}/2}\\left(\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{x^2/2}\\left[\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right)\\right]"
+  }
+]

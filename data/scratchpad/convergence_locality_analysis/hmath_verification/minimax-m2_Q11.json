@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "sin(x/\u03b5)/sin(1/\u03b5)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "sin(x/\\epsilon)/sin(1/\\epsilon)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "sin(x/\u03b5)/sin(1/\u03b5)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)} + \\mathcal{O}(\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cos\\left(\\frac{1-x}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin\\big(\\frac{x}{\\epsilon}\\big)}{\\sin\\big(\\frac{1}{\\epsilon}\\big)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x;\\epsilon)\\sim \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}\\quad(\\epsilon\\to 0)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "sin(x/\u03b5)/sin(1/\u03b5)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "sin(x/\u03b5)/sin(1/\u03b5)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{-(1-x)/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{-(1-x)/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)} \\quad \\text{as} \\ \\epsilon \\to 0.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)} \\text{ as } \\epsilon\\to 0}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "sin(x/\u03b5)/sin(1/\u03b5)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "sin(x/\u03b5)/sin(1/\u03b5)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim e^{-(1-x)/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}\\quad(\\epsilon\\to0).}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\varepsilon)}{\\sin(1/\\varepsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\sin(x/\\epsilon)/\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "sin(x/\u03b5)/sin(1/\u03b5)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "sin(x/\u03b5)/sin(1/\u03b5)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "sin(x/\u03b5)/sin(1/\u03b5)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\csc(1/\\epsilon)\\sin(x/\\epsilon)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\csc\\left(\\frac{1}{\\epsilon}\\right)\\sin\\left(\\frac{x}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{-(1-x)/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) = \\frac{\\sin (x/\\varepsilon)}{\\sin (1/\\varepsilon)}\\;\\;\\;(\\varepsilon\\to 0^{+}) }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{e^{\\frac{x-1}{\\epsilon}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "sin(x/\u03b5)/sin(1/\u03b5)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim\\frac{\\sin(x/\\varepsilon)}{\\sin(1/\\varepsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim e^{-(1-x)/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "sin(x/\\epsilon)/sin(1/\\epsilon)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "sin(x/\u03b5)/sin(1/\u03b5)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim e^{-(1-x)/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim e^{-(1-x)/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim e^{(x-1)/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\csc(1/\\epsilon)\\sin(x/\\epsilon)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "sin(x/\u03b5)/sin(1/\u03b5)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "sin(x/\\epsilon)/sin(1/\\epsilon)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "sin(x/\u03b5)/sin(1/\u03b5)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) = \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)} + O(\\epsilon)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "sin(x/\u03b5)/sin(1/\u03b5)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\sin(x/\\epsilon)/\\sin(1/\\epsilon)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin\\left(\\frac{x}{\\varepsilon}\\right)}{\\sin\\left(\\frac{1}{\\varepsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "sin(x/\u03b5)/sin(1/\u03b5)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "sin(x/\u03b5)/sin(1/\u03b5)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim e^{-(1-x)/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}\\quad (\\epsilon \\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\begin{cases}0, & 0 \\le x \\le 1 - \\mathcal{O}(\\epsilon),\\\\[4pt]\\cos\\!\\big(\\frac{1-x}{\\epsilon}\\big), & 1-\\mathcal{O}(\\epsilon) \\le x \\le 1,\\end{cases}\\qquad (\\epsilon\\to0^+).}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}\\ (\\epsilon\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim e^{-(1-x)/\\epsilon} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim\\frac{\\sin\\!\\big(\\frac{x}{\\varepsilon}\\big)}{\\sin\\!\\big(\\frac{1}{\\varepsilon}\\big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\cos\\left(\\frac{1-x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "sin(x/\\epsilon)/sin(1/\\epsilon)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "sin(x/\u03b5)/sin(1/\u03b5)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "sin(x/\\epsilon)/sin(1/\\epsilon)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim e^{-(1-x)/\\epsilon} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\varepsilon)}{\\sin(1/\\varepsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "sin(x/\u03b5)/sin(1/\u03b5)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cos\\left(\\frac{1-x}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim e^{\\frac{x-1}{\\epsilon}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin\\left(\\tfrac{x}{\\varepsilon}\\right)}{\\sin\\left(\\tfrac{1}{\\varepsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "sin(x/\u03b5)/sin(1/\u03b5)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x;\\epsilon)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "sin(x/\u03b5)/sin(1/\u03b5)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim e^{-(1-x)/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}\\quad\\text{as }\\epsilon\\to0,\\qquad |y(x)| = O(1) \\text{ for }\\epsilon\\not\\approx 1/(n\\pi). }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\sim\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}\\quad(\\epsilon\\to0)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim e^{-\\frac{1-x}{\\epsilon}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "sin(x/\\epsilon)/sin(1/\\epsilon)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{e^{-(1-x)/\\sqrt{\\epsilon}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin\\left(\\frac{x}{\\epsilon}\\right)}{\\sin\\left(\\frac{1}{\\epsilon}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim e^{-(1-x)/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "sin(x/\u03b5)/sin(1/\u03b5)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sin(x/\\epsilon)}{\\sin(1/\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "sin(x/\\epsilon)/sin(1/\\epsilon)"
+  }
+]

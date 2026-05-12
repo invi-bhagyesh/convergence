@@ -1,0 +1,778 @@
+[
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{192(1+3x)^{-3} - 190\\exp(-x/\\varepsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{192 (1+3x)^{-3} - 190 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{192 (1+3x)^{-3} - 190 e^{-x/\\varepsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{192}{(1+3x)^3} - 190 \\exp\\!\\big(-\\frac{x}{\\epsilon}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx 3 \\left(\\frac{4}{1+3x}\\right)^3 - (2-3 \\cdot 4^3) e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ \\frac{192}{(1+3x)^3} - 190 e^{-x/\\varepsilon} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{ \\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon} }\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x)=\\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)\\approx \\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) \\simeq 3\\left( \\frac{4}{1+3x} \\right)^3 - \\bigl(3\\cdot4^3 - 2\\bigr) e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\frac{192}{(1+3x)^3} -190\\,\\exp\\!\\big(-\\frac{x}{\\epsilon}\\big) \\quad (\\epsilon \\to 0^+) }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ \\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{ \\displaystyle y_{\\text{comp}}(x) = \\frac{192}{(1+3 x)^3} - 190 \\, e^{-x/\\epsilon} }\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{2}{(1+3x)^3}+\\frac{95}{32}\\exp\\!\\left(-\\frac{4(1-x)}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\displaystyle y_{\\text{unif}}(x)=\\frac{192}{(1+3x)^3}-190\\,e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{192}{(1+3x)^3} - 190\\,e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)=\\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx \\frac{2}{(1+3x)^3}+\\frac{95}{32}\\exp\\!\\left(-\\frac{5-2x-3x^2}{2\\epsilon}\\right)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{ \\dfrac{2}{(1+3x)^3} + \\dfrac{95}{32}\\exp\\!\\bigl(-\\tfrac{4(1-x)}{\\epsilon}\\bigr)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y_{\\text{comp}}(x)=\\frac{192}{(1+3x)^3}-190\\exp\\!\\big(-\\frac{x}{\\epsilon}\\big)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx \\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{\\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{2}{(1+3x)^3}+\\frac{95}{32}\\exp\\!\\left(\\frac{4(x-1)}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y_{\\rm uniform}(x)=\\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u2248 192/(1+3x)^3 - 190 exp(-x/\u03b5)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\frac{2}{(1+3x)^3}+\\left(3-\\frac{1}{32}\\right)\\exp\\!\\left[-\\frac{(1-x)(5+3x)}{2\\varepsilon}\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{\\,y(x)\\approx \\frac{2}{(1+3x)^3}+\\frac{95}{32}\\exp\\!\\left(-\\frac{4(1-x)}{\\epsilon}\\right)\\,}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{2}{(1+3x)^3}+\\frac{95}{32}e^{-\\frac{4(1-x)}{\\epsilon}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{ \\frac{192}{(1+3x)^3} - 190\\, e^{-x/\\epsilon} }\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx \\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\frac{2}{(1+3x)^3}+\\frac{95}{32}\\exp\\!\\left(-\\frac{16-(1+3x)^2}{6\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)=\\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x) \\sim \\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{192}{(1+3x)^3} - 190 \\exp\\!\\left(-\\frac{x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{192}{(1+3x)^3} - 190 \\, e^{-x/\\epsilon},\\quad \\epsilon\\to0^+. }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{ y_{\\text{unif}}(x) = \\frac{192}{(1+3x)^3} - 190 \\exp\\left( -\\frac{x}{\\epsilon} \\right) }\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle \\frac{2}{(1+3x)^3} + \\frac{95}{32}\\exp\\!\\Big(-\\frac{4(1-x)}{\\epsilon}\\Big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{2}{(1+3x)^3}+\\frac{95}{32}\\exp\\!\\left[-\\frac{4(1-x)}{\\epsilon}\\right]}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\displaystyle \\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{192}{(1+3x)^3} - 190\\,e^{-x/\\epsilon} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{ \\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon} }\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{\\frac{192}{(1+3x)^3}-190\\exp\\!\\left(-\\frac{x}{\\varepsilon}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{2}{(1+3x)^3}+\\frac{95}{32}\\exp\\!\\left(-\\frac{5/2-x-\\frac{3}{2}x^2}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx\\frac{2}{(1+3x)^3}+\\frac{95}{32}\\exp\\!\\Big(-\\frac{4(1-x)}{\\epsilon}\\Big)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{ \\frac{192}{(1+3x)^3} - 190\\, e^{-x/\\varepsilon} }\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx \\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}\\,}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\displaystyle y(x) \\approx \\frac{192}{(1+3x)^3} - 190\\,e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{192}{(1+3x)^3} - 190\\, e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ \\displaystyle \\frac{192}{(1+3x)^3} - 190 \\, e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\frac{2}{(1+3x)^3}+\\frac{95}{32}\\exp\\!\\left(-\\frac{4(1-x)}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{\\,y(x)\\approx \\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}\\,}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ \\frac{192}{(1+3x)^3} - 190 \\, \\exp\\!\\big(-x/\\epsilon\\big) }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{192}{(1+3x)^3} -190 e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{ \\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon} }\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\,y(x)=\\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}\\,}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{192(1+3x)^{-3} - 190 e^{-x/\\varepsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{2}{(1+3x)^3}+\\frac{95}{32}\\exp\\!\\left(\\frac{4(x-1)}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\,\\frac{192}{(1+3x)^3} - 190 \\; e^{-x/\\varepsilon}\\,}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{\\,y(x)\\sim \\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}\\,}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{2}{(1+3x)^3}+\\frac{95}{32}\\exp\\!\\Big(-\\frac{16-(1+3x)^2}{6\\epsilon}\\Big)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y_{comp}(x)=192(1+3x)^{-3}-190e^{-x/\\varepsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx\\frac{192}{(1+3x)^3}-190\\,e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{192}{(1+3x)^3} - 190 e^{-x/\\varepsilon}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x)=192(1+3x)^{-3}-190e^{-x/\\epsilon}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{2}{(1+3x)^3} + \\frac{95}{32} \\exp\\!\\big(-\\frac{4(1-x)}{\\epsilon}\\big) }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) \\approx 192 (1+3x)^{-3} - 190 \\exp\\!\\Bigl(-\\frac{x}{\\epsilon}\\Bigr) }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x) \\approx \\frac{192}{(1+3x)^3} - 190\\,e^{-x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{\\,\\tilde y(x)=\\frac{2}{(1+3x)^3}+\\left(3-\\frac{1}{32}\\right)\\exp\\!\\left[-\\frac{4}{\\epsilon}(1-x)\\right]\\,}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y_{\\text{comp}}(x)=\\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\approx \\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{\\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ \\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x)=\\frac{192}{(1+3x)^3}-190\\,e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\frac{2}{(1+3x)^3}+\\frac{95}{32}\\exp\\!\\left(-\\frac{4(1-x)}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ \\displaystyle \\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{2}{(1+3x)^3}+\\frac{95}{32}\\exp\\!\\big(-\\frac{4(1-x)}{\\epsilon}\\big)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{192}{(1+3x)^3} - 190 \\, e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{192(1+3x)^{-3} - 190 e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{ \\frac{192}{(1+3x)^3} - 190 \\exp\\left(-\\frac{x}{\\epsilon}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{\\,y(x)\\approx \\frac{2}{(1+3x)^3}+\\left(3-\\frac{1}{32}\\right)\\exp\\!\\left(-\\frac{1}{\\epsilon}\\int_x^1(1+3s)\\,ds\\right)\\,}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = \\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx \\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle \\frac{2}{(1+3x)^3}+\\Big(3-\\frac{2}{(1+3\\cdot1)^3}\\Big)\\exp\\!\\Big(-\\frac{4(1-x)}{\\varepsilon}\\Big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim \\frac{2}{(1+3x)^3}+\\left(3-\\frac{1}{32}\\right)\\exp\\!\\left(\\frac{4(x-1)}{\\epsilon}\\right)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{2}{(1+3x)^3}+\\frac{95}{32}\\exp\\!\\left(-\\frac{4(1-x)}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{ y(x) = \\frac{192}{(1+3x)^3} -190 e^{-x/\\epsilon} }\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{192}{(1+3x)^3} - 190\\,\\exp\\!\\big(-\\frac{x}{\\epsilon}\\big)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)=192(1+3x)^{-3}-190e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{192}{(1+3x)^3} - 190 \\exp(-x/\\epsilon) }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{\\frac{192}{(1+3x)^3}-190\\exp\\left(-\\frac{x}{\\epsilon}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{\\frac{2}{(1+3x)^3}+\\frac{95}{32}\\exp\\!\\left(-\\frac{4}{\\epsilon}(1-x)\\right)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{192 (1+3x)^{-3} - 190 e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{\\,y(x)\\approx \\frac{2}{(1+3x)^3}+\\Bigl(3-\\frac{2}{4^3}\\Bigr)\\exp\\!\\bigl(\\tfrac{4(x-1)}{\\epsilon}\\bigr)\\,}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u2248 192/(1+3x)^3 - 190 e^{-x/\u03b5}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{\\frac{192}{(1+3x)^3}-190e^{-x/\\varepsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)=\\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\dfrac{2}{(1+3x)^3} + \\dfrac{95}{32}\\,e^{-\\frac{4(1-x)}{\\epsilon}} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{192 (1+3x)^{-3} - 190 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{192}{(1+3x)^3}-190\\,\\exp(-x/\\epsilon)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{ \\displaystyle y(x) \\approx \\frac{2}{(1+3x)^3} + \\Big(3 - \\frac{2}{(1+3\\cdot1)^3}\\Big) \\exp\\!\\Big( \\frac{4(x-1)}{\\epsilon} \\Big) }\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{192}{(1+3x)^3} - 190 e^{-x/\\varepsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{192(1+3x)^{-3} - 190e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\approx \\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\( y_{uni}(x) = \\frac{2}{(1+3x)^3} + \\frac{95}{32} \\exp\\left( -\\frac{4(1-x)}{\\epsilon} \\right) \\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\,y(x) \\approx \\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon}\\,}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y_{\\text{comp}}(x)=\\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y_{\\text{uniform}}(x) = \\frac{192}{(1+3x)^3} - 190 \\exp\\!\\biggl(-\\frac{x}{\\epsilon}\\biggr) }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx \\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{192(1+3x)^{-3} - 190 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{ y(x) = \\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon} }\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{2}{(1+3x)^3}+\\frac{95}{32}\\exp\\!\\Big(-\\frac{4(1-x)}{\\epsilon}\\Big)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\frac{2}{(1+3x)^3}+\\frac{95}{32}\\exp\\!\\left(-\\frac{4(1-x)}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{ \\frac{2}{(1+3x)^3} + \\frac{95}{32}\\exp\\!\\left(-\\frac{4(1-x)}{\\epsilon}\\right)}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\displaystyle y(x)\\approx \\frac{2}{(1+3x)^3}+\\frac{95}{32}\\exp\\!\\Big(-\\frac{4(1-x)}{\\epsilon}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{2}{(1+3x)^3}+\\frac{95}{32}\\exp\\!\\left(-\\frac{4(1-x)}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=\\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y_{\\text{comp}}(x)=\\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle y(x)=\\frac{2}{(1+3x)^3}+\\frac{95}{32}\\exp\\!\\left(\\frac{4(x-1)}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{192(1+3x)^{-3}-190e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{2}{(1+3x)^3}+\\frac{95}{32}\\exp\\!\\Big(\\frac{4(x-1)}{\\epsilon}\\Big)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ \\displaystyle y(x) \\sim \\frac{192}{(1+3x)^3} - 190 \\, e^{-x/\\epsilon} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{\\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x)=\\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{2}{(1+3x)^3} + \\frac{95}{32} \\exp\\!\\biggl(-\\frac{4 (1-x)}{\\epsilon}\\biggr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{192}{(1+3x)^3} - 190\\, e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{ \\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{ y(x) \\approx \\frac{2}{(1+3x)^3} + \\frac{95}{32} \\exp\\!\\big( -\\frac{4}{\\epsilon} (1 - x) \\big) }\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{192}{(1+3x)^3} - 190 \\exp\\!\\bigl(-\\frac{x}{\\epsilon}\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{192}{(1+3x)^3} - 190 \\exp\\!\\bigl(-\\frac{x}{\\epsilon}\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{192}{(1+3x)^3} - 190 \\exp\\!\\big(-\\frac{x}{\\epsilon}\\big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{2}{(1+3x)^3}+\\frac{95}{32}\\exp\\!\\left(-\\frac{4(1-x)}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{ y(x) \\approx \\frac{192}{(1+3x)^3} - 190\\,e^{-x/\\epsilon} }\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim \\dfrac{192}{(1+3x)^3} - 190\\,e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\frac{192}{(1+3x)^3} - 190 \\exp\\!\\Bigl(-\\frac{x}{\\varepsilon}\\Bigr), \\qquad \\varepsilon\\to 0^+ }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx \\frac{2}{(1+3x)^3}+\\frac{95}{32}\\exp\\!\\left(-\\frac{4(1-x)}{\\epsilon}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\displaystyle \\frac{2}{(1+3x)^3}+\\Bigl(3-\\frac{2}{(1+3)^3}\\Bigr)e^{-\\frac{4(1-x)}{\\epsilon}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\displaystyle \\frac{192}{(1+3x)^3} - 190 \\, e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{\\,y(x)\\approx \\frac{2}{(1+3x)^3}+\\frac{95}{32}\\exp\\!\\left(-\\frac{4(1-x)}{\\epsilon}\\right)\\,}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx \\frac{2}{(1+3x)^3}+\\left(3-\\frac{2}{(1+3)^3}\\right)\\exp\\!\\left(-\\frac{4(1-x)}{\\epsilon}\\right)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{uniform}}(x) = \\frac{2}{(1+3x)^3} + \\frac{95}{32} \\exp\\!\\left(-\\frac{4}{\\epsilon}(1-x)\\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{2}{(1+3x)^3} + \\frac{95}{32} \\exp\\!\\bigl(-\\frac{4(1-x)}{\\epsilon}\\bigr) }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{\\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x)=\\frac{2}{(1+3x)^3}+\\frac{95}{32}\\exp\\!\\Big(-\\frac{1}{\\epsilon}\\int_{x}^{1}(1+3s)\\,ds\\Big)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{192}{(1+3x)^3} - 190 e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{192(1+3x)^{-3} - 190 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)=\\frac{192}{(1+3x)^3}-190e^{-x/\\epsilon}}\\)"
+  }
+]

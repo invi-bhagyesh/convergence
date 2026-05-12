@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim x(6\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim \\sqrt[3]{6} \\, x (\\ln x)^{1/3} as x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim x(3\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y \\sim 6^{1/3} x (\\ln x)^{1/3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) ~ 6^{1/3} x (ln x)^{1/3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim 6^{1/3}\\,x\\,(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y ~ \\sqrt[3]{6}\\,x(\\ln x)^{1/3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\sim \\sqrt[3]{6}\\,x(\\log x)^{1/3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim 6^{1/3}x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim \\dfrac{K}{x}\\) as \\(x\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{1}{x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim \\frac{C}{x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{C}{x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim \\dfrac{C}{x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{C}{x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim x(3\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim \\frac{1}{x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim 6^{1/3}x(\\log x)^{1/3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim \\frac{1}{x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim 6^{1/3}x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{C}{x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y\\sim 6^{1/3}x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim \\sqrt[3]{6}\\,x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{C}{x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) ~ 6^{1/3} x (\\ln x)^{1/3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y \\sim 6^{1/3} x (\\ln x)^{1/3}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim x\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y ~ 1/x as x\u2192\u221e"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim x\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\sim x (3\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x) \\sim x(6\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim \\frac{1}{x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim 6^{1/3}x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3}\\,x(\\ln x)^{1/3}\\) as \\(x\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y\\sim x(6\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim x(6\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim 6^{1/3}x(\\log x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim \\sqrt[3]{6}\\,x(\\ln x)^{1/3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim C/x\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim 6^{1/3}\\,x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x)\\sim 6^{1/3}x(\\ln x)^{1/3}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\sim\\frac{1}{2x}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim x\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim x(6\\ln x)^{1/3}=6^{1/3}x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim \\sqrt[3]{6}\\,x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim 6^{1/3}x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim x(6\\ln x)^{1/3}\\) as \\(x\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) ~ 6^{1/3} x (\\ln x)^{1/3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y ~ 6^{1/3} x (\\ln x)^{1/3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{C}{x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x) \\sim \\sqrt[3]{6}\\,x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim x(6\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim \\frac{C}{x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) ~ 6^{1/3} x (\\ln x)^{1/3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y\\sim \\frac{1}{x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim \\frac{1}{x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim 6^{1/3}\\,x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim 6^{1/3}x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim \\frac{1}{x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim x(3\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim 6^{1/3}x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x)\\sim 6^{1/3}x(\\ln x)^{1/3}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim 6^{1/3}x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim \\frac{C}{x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim x(3\\log x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim \\frac{C}{x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim x(6\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim \\frac{C}{x}\\) as \\(x \\to \\infty\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim \\frac{C}{x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{1}{x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{C}{x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim \\sqrt[3]{6} x (\\ln x)^{1/3} as x \\to \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim \\frac{C}{x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3}x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim 1/x\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x)\\sim 6^{1/3}x(\\ln x)^{1/3}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) ~ 6^{1/3} x (log x)^{1/3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim 6^{1/3}x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim 6^{1/3}x(\\log x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim x(3\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim 6^{1/3}x(\\ln x)^{1/3}\\) as \\(x\\to\\infty\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim \\frac{C}{x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u223c 6^{1/3} x (\\ln x)^{1/3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim C x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y ~ x (3 ln x)^{1/3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim C/x\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim \\frac{1}{x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y \\sim 6^{1/3} x (\\ln x)^{1/3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y ~ 6^{1/3} x (ln x)^{1/3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim x(3\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y \\sim \\sqrt[3]{6}\\,x(\\ln x)^{1/3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{1}{x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y ~ \\sqrt[3]{6}\\,x(\\ln x)^{1/3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y\\sim 6^{1/3}x(\\ln x)^{1/3}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x) \\sim 6^{1/3}\\,x\\,(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim x (6 \\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y \\sim 6^{1/3} x (\\ln x)^{1/3}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{6^{1/3} x (\\ln x)^{1/3} as x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x)\\sim 6^{1/3}\\,x\\,(\\ln x)^{1/3}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim 6^{1/3}x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) ~ 6^{1/3} x (ln x)^{1/3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim \\frac{C}{x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim \\frac{1}{x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) ~ 6^{1/3} x (\\ln x)^{1/3} as x\u2192\u221e"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim 6^{1/3} x (\\ln x)^{1/3} as x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim \\sqrt[3]{6}\\,x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim x(3\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim x (3\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim \\frac{C}{x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim x (6 \\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim x \\text{ as } x\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim x(6\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y\\sim \\frac{K}{x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim \\frac{1}{x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y \\sim \\sqrt[3]{6}\\,x(\\log x)^{1/3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim x(3\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{C}{x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim 6^{1/3}x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim 6^{1/3}x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim \\dfrac{C}{x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y\\sim \\sqrt[3]{6}\\,x(\\log x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim 6^{1/3}x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{C}{x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y\\sim x(3\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y\\sim 6^{1/3}x(\\ln x)^{1/3}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim 6^{1/3}x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim x\\log x\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim x(6\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y ~ 6^{1/3} x (\\ln x)^{1/3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim x(3\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y ~ 6^{1/3} x (\\ln x)^{1/3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim \\dfrac{C}{x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{C}{x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y\\sim x\\log x\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim x\\ln x\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim x(3\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y\\sim 6^{1/3}x(\\ln x)^{1/3}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim x(6\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim \\sqrt[3]{6}\\,x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim x(6\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y ~ 6^{1/3} x (\\ln x)^{1/3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim 3^{1/3}x(\\log x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim C x (\\ln x)^{1/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim x (3 \\log x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{C}{x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim x(\\log x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim x(6\\ln x)^{1/3}=6^{1/3}x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim C/x\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{1}{x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) ~ K x (\\ln x)^{1/3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim x(3\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim \\sqrt[3]{6}\\,x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y\\sim \\frac{1}{x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim \\frac{C}{x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim 3^{1/3}x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim x(3\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{1}{x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y ~ \\sqrt[3]{6} x (\\ln x)^{1/3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim x (6 \\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim x(3\\ln x)^{1/3}=3^{1/3}x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\log x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x)\\sim 6^{1/3}x(\\ln x)^{1/3}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y \\sim 6^{1/3} x (\\ln x)^{1/3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim \\frac{1}{x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y\\sim \\frac{1}{x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim x(6\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim \\frac{C}{x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim x(3\\log x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y\\sim 6^{1/3}x(\\ln x)^{1/3}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) ~ 6^{1/3} x (\\ln x)^{1/3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim x (3 \\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim x(6\\log x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim \\frac{C}{x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim 6^{1/3}x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim \\sqrt[3]{6}\\,x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim 6^{1/3}x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim \\frac{1}{x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y\\sim \\sqrt[3]{6}\\,x(\\ln x)^{1/3}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim \\frac{1}{x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim x(3\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim \\sqrt[3]{6}\\,x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim \\frac{C}{x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim 6^{1/3}x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim \\frac{C}{x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim x\\ln x\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim x(6\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y \\sim 6^{1/3}x(\\ln x)^{1/3}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim x(6\\log x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\log x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) ~ 6^{1/3} x (\\ln x)^{1/3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim K x\\ln x\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{1}{x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim x(6\\log x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x) \\sim 6^{1/3}x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim 6^{1/3}x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\sim x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) ~ 6^{1/3} x (\\ln x)^{1/3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim \\frac{C}{x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim \\sqrt[3]{6} \\, x (\\ln x)^{1/3} as x \\to \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{C}{x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim 6^{1/3}x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y \\sim 6^{1/3} x (\\ln x)^{1/3}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x) \\sim x(6\\log x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\log x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y ~ 6^{1/3} x (log x)^{1/3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3}x(\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim \\frac{C}{x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim 6^{1/3}\\,x(\\log x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\sqrt[3]{3 \\ln x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim 3^{1/3}x(\\log x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim x(3\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3}x(\\log x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y ~ 3^{1/3} x (\\ln x)^{1/3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim x\\ln x\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y \\sim 6^{1/3} x (\\log x)^{1/3}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x) \\sim 6^{1/3} x (\\ln x)^{1/3}\\)"
+  }
+]

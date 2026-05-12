@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim C\\,(T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim C\\,(t_c-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim C\\,(T-t)^{-1/4}\\) as \\(t\\to T^{-}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim C\\,(T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}f\\!\\left(\\frac{x}{(T-t)^{1/2}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T-t)^{-1/4}\\) as \\(t\\to T^{-}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim K(T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\,\\phi\\!\\left(x/(T-t)^{1/2}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T - t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}F\\!\\left(\\frac{x}{\\sqrt{T-t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim C\\,(T-t)^{-1/4}\\) (more precisely \\(y(x,t)=(T-t)^{-1/4}g(x(T-t)^{-1/2})\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\) as \\(t\\to T^{-}\\) (or \\(y(x,t)=(T-t)^{-1/4}Y(x(T-t)^{-1/2})+o((T-t)^{-1/4})\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x,t)\\sim C\\,(T-t)^{-1/4}$ (with spatial scaling $x/(T-t)^{1/2}$)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim Cx^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4} f\\!\\left(\\frac{x}{(T-t)^{1/2}}\\right)\\) as \\(t\\to T^{-}\\), where \\(f\\) solves \\(f''+\\tfrac12\\xi f'-\\tfrac14 f=f^5\\) (equivalently \\(f''+\\tfrac12\\xi f'-\\tfrac14 f-f^5=0\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim C\\,(T-t)^{-1/4}\\) as \\(t\\to T^-\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T - t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\exp\\!\\left(-\\frac{x^{2}}{4(T-t)}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\,\\phi\\!\\left(x/(T-t)^{1/2}\\right)\\) as \\(t\\to T^{-}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x,t)\\sim (T-t)^{-1/4}F\\!\\left(\\frac{x}{\\sqrt{T-t}}\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}U(x(T-t)^{-1/2})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}f(x(T-t)^{-1/2})\\) (in particular \\(y\\sim C(T-t)^{-1/4}\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim C\\,(T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{(T - t)^{-1/4} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}f\\!\\left(\\frac{x}{(T-t)^{1/2}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}f\\!\\left(x/(T-t)^{1/2}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (t - T)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\) (or \\(y=(T-t)^{-1/4}\\eta(x/(T-t)^{1/2})\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x,t)\\sim (t_0-t)^{-1/4}\\phi\\!\\left(\\frac{x}{(t_0-t)^{1/2}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y \\sim (T - t)^{-1/4}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim C\\,(T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}f\\!\\left(x/(T-t)^{1/2}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\,\\phi\\!\\left(x\\,(T-t)^{-1/2}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim C (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim C\\,(t_{0}-t)^{-1/4}\\) (with spatial scaling \\(x/(t_{0}-t)^{1/2}\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\) as \\(t\\to T^{-}\\) (more generally \\(y(x,t)\\sim (T-t)^{-1/4}\\phi\\!\\left(x/(T-t)^{1/2}\\right)\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim K\\,(T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{(T-t)^{-1/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}f\\!\\left(\\frac{x}{(T-t)^{1/2}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim C\\,(T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim C\\,(T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\,v\\!\\left(x/(T-t)^{1/2}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4} f\\!\\left(\\frac{x}{\\sqrt{T-t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim C (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim \\dfrac{C}{(T-t)^{1/4}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (t_c-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}f(x(T-t)^{-1/2})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\) (self-similar form \\(y\\approx (T-t)^{-1/4}F(x/(T-t)^{1/2})\\) as \\(t\\to T^-\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}f\\!\\left(\\frac{x}{\\sqrt{T-t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\phi\\!\\left(x/\\sqrt{T-t}\\right)\\) (in particular \\(y\\sim (T-t)^{-1/4}\\) as \\(t\\to T^-\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{(T-t)^{-1/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x,t)\\sim K(T-t)^{-1/4}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\,\\phi\\!\\left(\\frac{x}{\\sqrt{T-t}}\\right)\\) as \\(t\\to T^{-}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim k\\,(T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\) as \\(t\\to T^-\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x,t)\\sim Cx^{-1/2}\\text{ with }C=(3/4)^{1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim K (T - t)^{-1/4}\\) as \\(t \\to T^{-}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim Cx^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim C\\,(T-t)^{-1/4}\\) as \\(t\\to T^-\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim C\\,(T-t)^{-1/4}\\) as \\(t\\to T^{-}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\,u\\!\\left(\\frac{x}{\\sqrt{T-t}}\\right)\\) as \\(t\\to T^-\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim C|x|^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (t-T)^{-1/4}\\phi\\!\\left(\\frac{x}{\\sqrt{t-T}}\\right)\\) (in particular \\(y\\sim (t-T)^{-1/4}\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{(T-t)^{-1/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\) (more generally \\(y\\sim (T-t)^{-1/4}f(x(T-t)^{-1/2})\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T-t)^{-1/4}\\) as \\(t\\to T^-\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim C\\,(T-t)^{-1/4}\\) (optionally \\(y(x,t)=(T-t)^{-1/4}\\phi(x(T-t)^{-1/2})\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\,\\phi\\!\\left(\\frac{x}{(T-t)^{1/2}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}f\\!\\left(x/(T-t)^{1/2}\\right)\\) (in particular \\(y\\propto (T-t)^{-1/4}\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim C\\,(T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x, t) \\sim (t_c - t)^{-1/4} v\\left( \\frac{x}{\\sqrt{t_c - t}} \\right)\\ \\text{as}\\ t\\to t_c^-}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim C (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\phi\\!\\left(\\frac{x}{\\sqrt{T-t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{(T - t)^{-1/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\phi\\!\\left(x(T-t)^{-1/2}\\right),\\ \\phi(\\xi)\\sim C\\xi^{-1/2}\\Rightarrow y(x,t)\\sim Cx^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}f\\!\\left(\\frac{x}{(T-t)^{1/2}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\) as \\(t\\to T^-\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim C\\,(T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim C\\,(T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim K(T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "(t - T)^(-1/4)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}f\\!\\left(\\frac{x}{(T-t)^{1/2}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{(t - T)^{-1/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (t_{\\text{blow}}-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim K (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim C\\,(T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{(T - t)^{-1/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\,\\phi\\!\\left(\\frac{x}{(T-t)^{1/2}}\\right)\\) as \\(t\\to T^{-}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}f\\!\\left(x/(T-t)^{1/2}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim C\\,(T-t)^{-1/4}\\) as \\(t\\to T^{-}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (t - T)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\phi\\!\\left(\\frac{x}{(T-t)^{1/2}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\) as \\(t\\to T^-\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim C\\,(T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}f\\!\\left(\\frac{x}{\\sqrt{T-t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T - t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\) (more generally \\(y(x,t)\\sim (T-t)^{-1/4}f(x(T-t)^{-1/2})\\) as \\(t\\to T^-\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\,f\\!\\left(x/(T-t)^{1/2}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}U\\!\\left(\\frac{x}{\\sqrt{T-t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim C\\,(T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{(t - T)^{-\\frac{1}{4}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4} f\\!\\left(\\frac{x}{\\sqrt{T-t}}\\right)\\text{ as }t\\to T^{-}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\) as \\(t\\to T^{-}\\) (more precisely \\((T-t)^{-1/4}\\eta(x(T-t)^{-1/2})\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim C\\,(T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim C\\,(T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}f\\!\\left(\\frac{x}{\\sqrt{T-t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim C\\,(T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim C\\,(T-t)^{-1/4}\\) as \\(t\\to T^{-}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim C\\,(T-t)^{-1/4}\\,f\\!\\left(\\frac{x}{(T-t)^{1/2}}\\right)\\) (in particular \\(y\\sim C\\,(T-t)^{-1/4}\\) as \\(t\\to T^-\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\phi\\!\\left(\\frac{x}{(T-t)^{1/2}}\\right)\\) (in particular \\(y\\sim (T-t)^{-1/4}\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{(t_c - t)^{-1/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}f\\!\\left(\\frac{x}{\\sqrt{T-t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t) \\sim C (T - t)^{-1/4}\\phi\\!\\left(\\frac{x}{\\sqrt{T-t}}\\right)\\) as \\(t\\to T^{-}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\) as \\(t\\to T^{-}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}f\\!\\left(x/(T-t)^{1/2}\\right)\\) as \\(t\\to T^-\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T - t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4} f\\!\\left(x/(T-t)^{1/2}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\) as \\(t\\to T^{-}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\,\\phi\\!\\left(\\frac{x}{(T-t)^{1/2}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T-t)^{-1/4}\\text{ as }t\\to T^-\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim C\\,(T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x,t)\\sim (T-t)^{-1/4}\\,g\\!\\left(\\frac{x}{(T-t)^{1/2}}\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y \\sim C\\,(T-t)^{-1/4} (in particular y \\sim (T-t)^{-1/4})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim K\\,(T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim C\\,(T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\,\\phi\\!\\left(\\frac{x}{\\sqrt{T-t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T - t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}F\\!\\left(\\frac{x}{\\sqrt{T-t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y\\sim (T-t)^{-1/4}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}f\\!\\left(x/(T-t)^{1/2}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim C\\,(t_c-t)^{-1/4}\\) as \\(t\\to t_c^-\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T - t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x,t)\\sim (t^*-t)^{-1/4}\\,\\eta\\!\\left(\\frac{x}{\\sqrt{t^*-t}}\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}u\\!\\left(\\frac{x}{(T-t)^{1/2}}\\right)\\) (or \\(y\\sim C(T-t)^{-1/4}\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim C\\,(T-t)^{-1/4}\\) (with \\(C=4^{-1/4}\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}f\\!\\left(\\frac{x}{(T-t)^{1/2}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T-t)^{-1/4}\\,f\\!\\left(x\\,(T-t)^{-1/2}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim C\\,(T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}f\\!\\big(x(T-t)^{-1/2}\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\,\\phi\\!\\left(\\frac{x}{(T-t)^{1/2}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}u\\!\\left(\\frac{x}{(T-t)^{1/2}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\phi\\!\\left(\\frac{x}{(T-t)^{1/2}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim C (t_b - t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim K\\,(T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\phi\\!\\left(\\frac{x}{(T-t)^{1/2}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\,f\\!\\left(x/\\sqrt{T-t}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim C\\,(T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\,\\phi\\!\\left(x\\,(T-t)^{-1/2}\\right)\\) as \\(t\\to T^{-}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x,t)\\sim (3/4)^{1/4}x^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim C (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x,t)\\sim (T-t)^{-1/4}\\,u\\!\\left(\\frac{x}{(T-t)^{1/2}}\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\,f\\!\\left(x\\,(T-t)^{-1/2}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{(T - t)^{-1/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim (T - t)^{-1/4} f\\left( \\frac{x}{\\sqrt{T - t}} \\right) \\text{ as } t \\to T^- }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim C (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim (T-t)^{-1/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim C\\,(T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{(T - t)^{-1/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}f\\!\\left(\\frac{x}{(T-t)^{1/2}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim \\frac{C}{(T - t)^{1/4}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T - t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T-t)^{-1/4} f\\!\\left(x (T-t)^{-1/2}\\right)\\) (in particular \\(y \\sim (T-t)^{-1/4}\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim C\\,(T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{(T-t)^{-1/4} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\,\\phi\\!\\left(\\frac{x}{(T-t)^{1/2}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x,t) ~ (T - t)^{-1/4} Y( x / (T - t)^{1/2} )"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\,u\\!\\left(x(T-t)^{-1/2}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\,\\phi\\!\\left(\\frac{x}{(T-t)^{1/2}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y\\sim C\\,(T-t)^{-1/4}\\) as \\(t\\to T^-\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim C\\,(T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\,u\\!\\left(x/(T-t)^{1/2}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim (T-t)^{-1/4}f\\!\\left(\\frac{x}{(T-t)^{1/2}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim C (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}F\\!\\left(x(T-t)^{-1/2}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim Cx^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\,f\\!\\left(\\frac{x}{\\sqrt{T-t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim Cx^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}f\\!\\left(\\frac{x}{\\sqrt{T-t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\,\\phi\\!\\left(\\frac{x}{(T-t)^{1/2}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{(T - t)^{-1/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\,\\phi\\!\\left(\\frac{x}{\\sqrt{T-t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{(T - t)^{-1/4}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\,\\phi\\!\\left(\\frac{x}{\\sqrt{T-t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y\\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}f\\!\\left(\\frac{x}{(T-t)^{1/2}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}Y\\!\\left(x(T-t)^{-1/2}\\right)\\) as \\(t\\to T^{-}\\) (with \\(Y''=Y^5+(1/4)Y\\))"
+  }
+]

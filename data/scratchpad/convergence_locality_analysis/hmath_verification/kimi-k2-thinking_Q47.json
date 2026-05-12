@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\Bigl(1 + \\frac{x}{\\sqrt{6}\\, t^{1/4}}\\Bigr)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t) = \\frac{1}{\\sqrt{t}} \\left( 1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}} \\right)^{-2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{6}{(x + \\sqrt{6}\\,t^{1/4})^2} = \\frac{t^{-1/2}}{\\left(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{t^{-1/2}}{\\bigl(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\bigr)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim t^{-1/2} \\bigl(1 + \\frac{x}{\\sqrt{6} t^{1/4}}\\bigr)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\approx \\frac{t^{-1/2}}{\\left(1 + \\frac{x}{\\sqrt{6} \\, t^{1/4}}\\right)^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=t^{-1}\\phi(x t^{-1/2}),\\ \\phi(\\eta)=6/\\eta^{2}\\ \\text{(so }u\\sim 6/x^{2}\\text{ as }t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{4}{\\sqrt{t}\\,\\bigl(2 + \\sqrt{2/3}\\,x/t^{1/4}\\bigr)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\left( 1 + \\frac{x}{\\sqrt{6}\\, t^{1/4}} \\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{\\sqrt{t}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\Bigl(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\Bigr)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim t^{-1/2}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\left( 1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}} \\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{\\sqrt{t}}\\,F\\!\\left(\\frac{x}{\\sqrt{t}}\\right)\\) with \\(F''+\\frac{\\eta}{2}F'+\\frac{1}{2}F-FF'=0,\\;F(0)=1,\\;F(\\infty)=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{1}{\\sqrt{t}} \\left(1 + \\frac{x}{\\sqrt{6}\\, t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{\\sqrt{t}}\\Bigl(1+\\frac{x}{\\sqrt{6}t^{1/4}}\\Bigr)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\left(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{6}{(x+\\sqrt{6}\\,t^{1/4})^2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\left(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{\\sqrt{t}}\\frac{1}{\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\left(1 + \\frac{x}{\\sqrt{6} t^{1/4}}\\right)^{-2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, t) = \\frac{1}{\\sqrt{t}} \\frac{1}{\\left(1 + \\frac{x}{\\sqrt{6} \\, t^{1/4}}\\right)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, t) = \\frac{t^{-1/2}}{\\left(1 + \\frac{x}{\\sqrt{6} t^{1/4}}\\right)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\approx \\frac{6}{\\left(x+\\sqrt{6}\\,t^{1/4}\\right)^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\frac{1}{\\left(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=t^{-1/2}\\left(1+\\frac{x}{\\sqrt6\\,t^{1/4}}\\right)^{-2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\left(1 + \\frac{x}{\\sqrt{6} t^{1/4}}\\right)^{-2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t) ~ t^{-1/2} (1 + x/(\u221a6 t^{1/4}))^{-2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = t^{-1/2}\\Bigl(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\Bigr)^{-2}\\ ;\\ \\ u(x,t) = \\frac{6}{\\bigl(x + \\sqrt{6}\\,t^{1/4}\\bigr)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\approx \\frac{1}{\\sqrt{t}} \\Bigl(1 + \\frac{x}{\\sqrt{6}\\, t^{1/4}}\\Bigr)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t} \\left(1 + \\frac{x}{\\sqrt{6} t^{1/4}}\\right)^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6}{(x+\\sqrt{6}\\,t^{1/4})^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\left( 1 + \\frac{x}{\\sqrt{6}\\, t^{1/4}} \\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\approx \\frac{6}{(x + \\sqrt{6}\\, t^{1/4})^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{6}{(x + \\sqrt{6} \\, t^{1/4})^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6}{\\big(x+\\sqrt{6}\\,t^{1/4}\\big)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{6}{(x + \\sqrt{6} t^{1/4})^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t) \\sim \\frac{1}{\\sqrt{t}} \\Big(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\Big)^{-2} \\; ; \\; u(x,t) \\sim \\frac{6}{\\big(x + \\sqrt{6}\\,t^{1/4}\\big)^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx t^{-1/2}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{\\big(t^{1/4}+\\frac{x}{\\sqrt{6}}\\big)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=t^{-1/2}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt6\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t) \\sim \\frac{1}{\\sqrt{t}} \\left( 1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}} \\right)^{-2} \\quad\\text{as }t\\to\\infty }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t) = \\frac{1}{\\left(t^{1/4} + \\frac{x}{\\sqrt{6}}\\right)^2} \\qquad (t\\to\\infty) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6}{(x+\\sqrt{6}\\,t^{1/4})^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=t^{-1/2}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{6}{(x+\\sqrt6\\,t^{1/4})^2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{6}{(x + \\sqrt{6}\\,t^{1/4})^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{6}{(x + \\sqrt{6}\\, t^{1/4})^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim \\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{1}{\\sqrt{t}} \\left(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{6}{(x + \\sqrt{6}\\,t^{1/4})^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6}{\\bigl(x+\\sqrt{6}\\,t^{1/4}\\bigr)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=t^{-1/2}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}\\ \\text{as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\left(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\approx\\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{t^{-1/2}}{\\bigl(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\bigr)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\frac{t^{-1/2}}{\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t) = \\frac{1}{\\sqrt{t}} \\left( 1 + \\frac{x}{\\sqrt{6} \\, t^{1/4}} \\right)^{-2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{1}{\\sqrt{t}} \\left(1 + \\frac{x}{\\sqrt{6} \\, t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=\\frac{1}{\\sqrt{t}}\\frac{1}{\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}\\,\\bigl(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\bigr)^2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6}{(x+\\sqrt{6}\\,t^{1/4})^2}\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\left(1 + \\frac{x}{\\sqrt{6}\\, t^{1/4}}\\right)^{-2} ;\\ u(x,t) = \\frac{6}{\\bigl(x + \\sqrt{6}\\, t^{1/4}\\bigr)^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6}{(x+\\sqrt{6}\\,t^{1/4})^2} ; u(x,t)=\\frac{1}{\\sqrt{t}}\\Bigl(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\Bigr)^{-2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\Big(1 + \\frac{x}{\\sqrt{6}\\, t^{1/4}}\\Big)^{-2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{t^{-1/2}}{\\left(1 + \\dfrac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{1}{\\sqrt{t}} \\left(1 + \\frac{x}{\\sqrt{6}\\, t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim\\frac{6}{(x+\\sqrt{6}\\,t^{1/4})^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{6}{(x+\\sqrt{6}\\,t^{1/4})^2};\\;u(x,t)=\\frac{6}{(x-\\sqrt{6}\\,t^{1/4})^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}\\,\\Bigl(1 + \\dfrac{x}{\\sqrt{6}\\,t^{1/4}}\\Bigr)^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{6}{\\sqrt{t}} \\frac{1}{\\big(\\sqrt{6} + \\frac{x}{t^{1/4}}\\big)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{ u(x,t) = \\frac{6}{(x + \\sqrt{6}\\, t^{1/4})^2} }\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\approx \\frac{1}{\\sqrt{t}} \\left( 1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}} \\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}\\left(1 + \\frac{x}{\\sqrt{6}t^{1/4}}\\right)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{6}{(x + \\sqrt{6}\\,t^{1/4})^2} ;\\ u(x,t) \\sim \\frac{1}{\\sqrt{t}} \\Bigl(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\Bigr)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{\\sqrt{t}}\\frac{1}{\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{6}{\\sqrt{t}\\Bigl(\\frac{x}{t^{1/4}} + \\sqrt{6}\\Bigr)^2} ; \\quad u(x,t) = \\frac{6}{(x + \\sqrt{6} t^{1/4})^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{t^{-1/2}}{\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^2}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\left(t^{1/4} + \\frac{x}{\\sqrt{6}}\\right)^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\left(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{1}{\\sqrt{t}}\\left(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2} \\text{ as } t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{6}{\\bigl(x + \\sqrt{6}\\,t^{1/4}\\bigr)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t) \\approx \\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2};\\;u(x,t)\\equiv 0}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{1}{\\sqrt{t}} \\left(1 + \\frac{x}{\\sqrt{6}\\, t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{1}{\\sqrt{t}} \\left(1 + \\frac{x}{\\sqrt{6} t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\approx \\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{t^{-1/2}}{\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{t^{-1/2}}{\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{6}{\\bigl(x + \\sqrt{6}\\,t^{1/4}\\bigr)^2 \\quad (t \\to \\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6}{\\big(x+\\sqrt{6}\\,t^{1/4}\\big)^2}} or equivalently \\boxed{u(x,t)=\\frac{1}{\\sqrt{t}}\\Big(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\Big)^{-2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\frac{1}{t}F\\!\\left(\\frac{x}{\\sqrt{t}}\\right),\\ \\ F''(\\xi)+\\frac{\\xi}{2}F'(\\xi)+F(\\xi)-F(\\xi)^2=0,\\ \\ F(\\xi)\\to0\\ \\text{as }\\xi\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{1}{\\sqrt{t}} \\frac{1}{\\Bigl(1 + \\frac{\\sqrt{6}}{6}\\,\\frac{x}{t^{1/4}}\\Bigr)^2\\quad\\text{as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}\\left(1 + \\frac{x}{\\sqrt{6} t^{1/4}}\\right)^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\frac{1}{t}\\,g\\!\\Big(\\frac{x}{\\sqrt{t}}\\Big),\\ g''(\\xi)+\\frac{\\xi}{2}g'(\\xi)+g(\\xi)-g(\\xi)^2=0,\\ \\xi=\\frac{x}{\\sqrt{t}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{6}{\\left(x+\\sqrt{6}\\,t^{1/4}\\right)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{6}{(x+\\sqrt{6}\\,t^{1/4})^2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\left(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=t^{-1/2}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\frac{6}{(x+\\sqrt{6}\\,t^{1/4})^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\frac{1}{t}\\,F\\!\\left(\\frac{x}{\\sqrt{t}}\\right),\\ \\text{where }F''+\\frac{\\xi}{2}F'+F-F^2=0,\\ F(\\xi)\\to0\\text{ as }\\xi\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}}\\left(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{6}{(x + \\sqrt{6}\\,t^{1/4})^2} ; \\quad u(x,t) = t^{-1/2}\\Bigl(1 + \\frac{\\sqrt{6}}{6}\\frac{x}{t^{1/4}}\\Bigr)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\left( 1 + \\frac{x}{\\sqrt{6}\\, t^{1/4}} \\right)^{-2}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t) = t^{-1/2} (1 + x/(\u221a6 t^{1/4}))^{-2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\frac{6}{\\bigl(x+\\sqrt{6}\\,t^{1/4}\\bigr)^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=t^{-1/2}\\left(1+\\frac{x}{\\sqrt6\\,t^{1/4}}\\right)^{-2}=\\frac{6}{\\left(x+\\sqrt6\\,t^{1/4}\\right)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\frac{6}{(x+\\sqrt{6}\\,t^{1/4})^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{6}{(x + \\sqrt{6}\\,t^{1/4})^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{1}{\\sqrt{t}\\left(1 + \\frac{x}{\\sqrt{6} t^{1/4}}\\right)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{6}{\\bigl(x + \\sqrt{6}\\,t^{1/4}\\bigr)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)\\sim t^{-1/2}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim\\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{6}{\\left(x + \\sqrt{6}\\, t^{1/4}\\right)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t) = \\frac{1}{\\sqrt{t}} \\left(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}} \\right)^{-2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{t^{-1/2}}{\\bigl(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\bigr)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{1}{\\sqrt{t}} \\left(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6}{(x+\\sqrt{6}\\,t^{1/4})^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t) = \\frac{6}{\\big(x + \\sqrt{6}\\,t^{1/4}\\big)^2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6}{\\bigl(x+\\sqrt{6}\\,t^{1/4}\\bigr)^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{1}{\\sqrt{t}} \\left(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=6/(x+\\sqrt6\\,t^{1/4})^2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\approx \\frac{6}{(x+\\sqrt{6}\\,t^{1/4})^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6}{(x+\\sqrt6\\,t^{1/4})^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t) = \\frac{6}{\\sqrt{t}\\,\\bigl(\\sqrt{6} + x\\,t^{-1/4}\\bigr)^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim\\frac{1}{\\sqrt{t}}\\,F\\!\\Bigl(\\frac{x}{\\sqrt{t}}\\Bigr),\\qquad F(\\xi)=\\frac{e^{-\\xi^{2}/4}}{\\displaystyle\\sqrt{\\pi}+\\int_{\\xi}^{\\infty}e^{-s^{2}/4}\\,ds},\\qquad t\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=t^{-1/2}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\left(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{1}{\\sqrt{t}} \\frac{1}{\\left(1 + \\frac{x}{\\sqrt{6} \\, t^{1/4}}\\right)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{1}{\\sqrt{t}} \\left(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{4}{\\sqrt{t}}\\left(2+\\sqrt{\\frac{2}{3}}\\frac{x}{t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\frac{1}{\\left(1 + \\frac{x}{\\sqrt{6} t^{1/4}}\\right)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\left( 1 + \\frac{x}{\\sqrt{6}\\, t^{1/4}} \\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=t^{-1/2}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "f(\\xi) = (1 + \\xi/\\sqrt{6})^{-2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\left(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\approx \\frac{1}{\\sqrt{t}}\\left(1 + \\frac{x}{\\sqrt{6} t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=t^{-1/2}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{4}{\\sqrt{t}\\,\\big(2 + \\sqrt{\\frac{2}{3}}\\, x\\, t^{-1/4}\\big)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{t^{-1/2}}{\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\left(1 + \\frac{x}{\\sqrt{6}\\, t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=t^{-1/2}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\frac{1}{\\sqrt{t}}\\frac{1}{\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\operatorname{erfc}\\!\\Big(\\frac{x}{2\\sqrt{t}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\approx\\frac{6}{(x+\\sqrt{6}\\,t^{1/4})^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\frac{1}{\\sqrt{t}}\\Big(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\Big)^{-2};\\;u(x,t)\\sim \\frac{6}{(x+\\sqrt{6}\\,t^{1/4})^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim t^{-1/2}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\frac{1}{\\left(1 + \\frac{x}{\\sqrt{6}\\, t^{1/4}}\\right)^2}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}}\\,\\text{erfc}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6}{\\bigl(x+\\sqrt{6}\\,t^{1/4}\\bigr)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}}\\frac{1}{\\left(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t) = t^{-1/2}(1 + \\frac{x}{\\sqrt{6}t^{1/4}})^{-2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\left(1 + \\frac{x}{\\sqrt{6} \\, t^{1/4}} \\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\left(1 + \\frac{x}{\\sqrt{6}\\, t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=6/(x+\u221a6\u00b7t^(1/4))^2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{t^{-1/2}}{\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t) = \\frac{6}{(x + \\sqrt{6}\\,t^{1/4})^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6}{(x+\\sqrt{6}\\,t^{1/4})^2}\\,;\\,u(x,t)=\\frac{6}{(x-\\sqrt{6}\\,t^{1/4})^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6}{(x+\\sqrt{6}\\,t^{1/4})^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=t^{-1/2}\\frac{6}{\\left(\\frac{x}{t^{1/4}}+\\sqrt{6}\\right)^2}=\\frac{6}{\\left(x+\\sqrt{6}\\,t^{1/4}\\right)^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{6}{(x + \\sqrt{6}\\,t^{1/4})^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{1}{\\left(t^{1/4}+\\frac{x}{\\sqrt{6}}\\right)^2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{6}{\\bigl(x + \\sqrt{6}\\,t^{1/4}\\bigr)^2 \\text{ as } t \\to \\infty}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{6}{(x + \\sqrt{6}\\, t^{1/4})^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t) \\sim \\frac{1}{\\sqrt{t}} \\left( 1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}} \\right)^{-2} \\quad (t \\to \\infty). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{6}{(x + \\sqrt{6}\\,t^{1/4})^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\exp\\!\\left(-\\frac{x^2}{4 t}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{6}{(x+\\sqrt6\\,t^{1/4})^2}\\;,\\qquad\\text{or equivalently}\\qquad u(x,t) \\sim \\frac{1}{\\sqrt{t}}\\Bigl(1+\\frac{x}{\\sqrt6\\,t^{1/4}}\\Bigr)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\left(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim\\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\Bigl(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\Bigr)^{-2}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u_{\\text{inner}}(x,t)=\\frac{1}{\\sqrt{t}}e^{-x^2/(4t)};\\quad u_{\\text{outer}}(x,t)=\\frac{1}{t}F\\!\\big(\\frac{x}{\\sqrt{t}}\\big)\\text{ with }F''+\\frac{\\xi}{2}F'-F+F^2=0.}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\Bigl(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\Bigr)^{-2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=t^{-1/2}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\left(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{ u(x,t) \\sim \\frac{1}{\\sqrt{t}} \\left(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2} }$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}\\left(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6}{(x+\\sqrt6\\,t^{1/4})^2}} (equivalently \\boxed{u(x,t)=\\frac{1}{\\sqrt t}\\left(1+\\frac{x}{\\sqrt6\\,t^{1/4}}\\right)^{-2}})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{6}{\\bigl(x + \\sqrt{6}\\,t^{1/4}\\bigr)^2} = \\frac{1}{\\sqrt{t}}\\Bigl(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\Bigr)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim\\frac{t^{-1/2}}{\\bigl(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\bigr)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{6}{\\left(x + \\sqrt{6}\\,t^{1/4}\\right)^2};}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\approx \\frac{6}{(x + \\sqrt{6} t^{1/4})^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t) \u2248 6/(x + \u221a6 t^{1/4})^2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{1}{\\sqrt{t}} \\frac{1}{\\bigl(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\bigr)^2} \\; ; \\; \\text{or equivalently} \\; u(x,t) \\sim \\frac{6}{\\bigl(x + \\sqrt{6}\\,t^{1/4}\\bigr)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{6}{\\bigl(x + \\sqrt{6}\\,t^{1/4}\\bigr)^2}=\\frac{t^{-1/2}}{\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\left(1 + \\frac{x}{\\sqrt{6} t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{1}{\\sqrt{t}} \\left( 1 + \\frac{x}{\\sqrt{6}\\, t^{1/4}} \\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\left(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim\\dfrac{6}{(x+\\sqrt6\\,t^{1/4})^{2}}\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{4}{\\left(2 t^{1/4} + \\sqrt{\\frac{2}{3}} x\\right)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{t^{-1/2}}{\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{t}f\\!\\bigl(\\frac{x}{t^{1/2}}\\bigr)\\ \\text{with}\\ f''+\\frac{\\xi}{2}f'+f-f^{2}=0;\\qquad f(\\xi)\\sim\\frac{6}{\\xi^{2}}\\ \\text{as}\\ \\xi\\to\\infty,\\ \\text{so that}\\ u(x,t)\\sim\\frac{6}{x^{2}}\\ \\text{for large}\\ t.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{6}{x^2}} ; \\boxed{u(x,t) = \\frac{1}{t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{6}{(x+\\sqrt{6}\\,t^{1/4})^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\left(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \u2248 \\frac{1}{\\sqrt{t}} \\left(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{6}{(x + \\sqrt{6}\\, t^{1/4})^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t) = \\frac{6 t^{-1/2}}{(\\sqrt{6} + x t^{-1/4})^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\left( 1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}} \\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{6}{\\big(x + \\sqrt{6}\\,t^{1/4}\\big)^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6}{(x+\\sqrt{6}\\,t^{1/4})^2}\\;;\\;u(x,t)=\\frac{1}{\\sqrt{t}}\\Bigl(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\Bigr)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim t^{-1/2}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)\\sim \\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim t^{-1/2}\\left(1+\\frac{x}{\\sqrt6\\,t^{1/4}}\\right)^{-2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim\\frac{6}{\\bigl(x+\\sqrt{6}\\,t^{1/4}\\bigr)^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{t-\\frac{x}{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{1}{\\sqrt{t}} \\left(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2} \\; ; \\; u(x,t) \\sim \\frac{4}{\\sqrt{t}} \\frac{1}{\\bigl(2 + \\sqrt{2/3}\\,x\\,t^{-1/4}\\bigr)^2} \\quad\\text{as }t\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = t^{-1/2} \\left(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\frac{1}{\\sqrt{t}}\\Big(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\Big)^{-2}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx t^{-1/2}\\left(1+\\frac{x}{\\sqrt6\\,t^{1/4}}\\right)^{-2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim t^{-1/2}F(\\eta),\\ \\eta=x\\,t^{-1/4},\\ \\text{with }F''+F^2=0,\\ F(0)=1.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=t^{-1/2}\\left(1+\\frac{x}{\\sqrt6\\,t^{1/4}}\\right)^{-2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{1}{\\sqrt{t}} \\frac{1}{\\bigl(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\bigr)^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\approx \\frac{6}{(x+\\sqrt{6}\\,t^{1/4})^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{\\sqrt{t}} \\left(1 + \\frac{x}{\\sqrt{6}\\, t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=t^{-1/2}\\left(1+\\frac{x}{\\sqrt6\\,t^{1/4}}\\right)^{-2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{t^{-1/2}}{\\left(1+\\dfrac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{6}{\\left(x + \\sqrt{6}\\,t^{1/4}\\right)^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = t^{-1/2}\\Bigl(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\Bigr)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{\\sqrt{t}}\\Bigl(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\Bigr)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{1}{\\sqrt{t}} \\Bigl(1 + \\frac{x}{\\sqrt{6}\\,t^{1/4}}\\Bigr)^{-2} \\; ; \\; u(x,t) \\sim \\frac{6}{\\bigl(x + \\sqrt{6}\\,t^{1/4}\\bigr)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle u(x,t) \\sim \\frac{6}{\\bigl(x + \\sqrt{6}\\,t^{1/4}\\bigr)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{6}{\\bigl(x+\\sqrt{6}\\,t^{1/4}\\bigr)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=t^{-1/2}\\left(1+\\frac{x}{\\sqrt6\\,t^{1/4}}\\right)^{-2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6}{\\bigl(x+\\sqrt{6}\\,t^{1/4}\\bigr)^2}=\\frac{1}{\\sqrt{t}}\\left(1+\\frac{x}{\\sqrt{6}\\,t^{1/4}}\\right)^{-2}}"
+  }
+]

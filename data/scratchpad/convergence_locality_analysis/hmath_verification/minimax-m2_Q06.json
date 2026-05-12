@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{-x^3/3}-e^{-x^3/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=e^{-x^{3}/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3} - \\exp\\!\\big(-x^3/(3\\epsilon)\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{-x^3/3}\\left(1-e^{-x^3/(3\\epsilon^2)}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) \\approx e^{-x^3/3}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{e^{-\\frac{x^{3}}{3}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{-\\frac{x^{3}}{3}} - e^{-\\frac{x^{3}}{3\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^3/3}+O(\\epsilon),\\quad 0<x\\le1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "e^{-\\frac{x^{3}}{3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx e^{-x^3/3}\\bigl(1-e^{-x^3/(3\\epsilon)}\\bigr)\\,}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "e^{-x^3/3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{-\\frac{x^3}{3}}\\left(1-e^{-\\frac{x}{\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim e^{-x^{3}/3}\\,\\operatorname{erf}\\!\\left(\\frac{x^{3/2}}{2\\sqrt{\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim e^{-x^3/3}-\\exp\\!\\big(-x^3/(3\\epsilon^{3/2})\\big)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^{3}/3}+O\\!\\big(e^{-1/(\\epsilon x)}\\big),\\qquad 0<x\\le1.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{-x^{3}/3}\\left[1-\\exp\\left(-\\frac{x^{3}}{3\\epsilon}\\right)\\right]}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=e^{-x^3/3}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{-x^3/3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-\\frac{x^3}{3}}\\Bigl(1 - e^{-\\frac{x^3}{3\\epsilon}}\\Bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=e^{-x^3/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "e^{-x^3/3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3} + \\frac{\\int_0^x e^{-s^3/(3\\epsilon)} ds}{\\int_0^\\infty e^{-s^3/(3\\epsilon)} ds} - 1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3} \\left(1 - e^{-x/\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y \\approx e^{-x^3/3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim e^{-x^3/3} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{-x^3/3} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3} - e^{-x^3/(3\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^{3}/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^3/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)=e^{-x^3/3}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=e^{-x^3/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = e^{-\\frac{x^3}{3}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y \\approx e^{-x^3/3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y \\approx e^{-x^3/3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^3/3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{-x^3/3}\\left(1-e^{-\\frac{1}{3\\epsilon x^3}}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{-x^{3}/3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim e^{-x^3/3} - e^{-x^3/(3\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{e^{-x^3/3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\approx e^{-x^3/3} - e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "e^{-x^3/3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{-x^3/3} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = e^{-\\frac{x^3}{3}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\approx e^{-\\frac{x^3}{3}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = e^{-x^3/3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{5}{4} e^{-\\frac{x^3}{3}} \\left( x^2 - \\frac{x^5}{5} \\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "e^{-x^{3}/3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\approx e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "e^{-x^{3}/3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=e^{-x^3/3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^3/3}-e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim e^{-x^3/3} \\quad (\\epsilon \\to 0^+)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\approx e^{-x^{3}/3}\\,\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{\\varepsilon}}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^3/3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-\\frac{x^3}{3}} - e^{-\\frac{x}{\\epsilon}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^3/3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3} \\left(1 - e^{-x/\\sqrt{\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\approx e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim e^{-x^3/3} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^3/3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx e^{-x^3/3} - e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)\\sim e^{-x^3/3},\\ 0<x\\le1,\\ y(0)=0}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) \\approx e^{-x^3/3}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{-\\frac{x^3}{3}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{-x^3/3}\\,\\mathrm{erf}\\!\\left(\\frac{x^{3/2}}{\\sqrt{3\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{e^{-\\frac{x^{3}}{3}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases} 0, & x = 0,\\\\[4pt] e^{-x^{3}/3}, & 0 < x \\le 1. \\end{cases}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "e^{-x^{3}/3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = e^{-x^3/3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{-x^3/3}-e^{-x^3/(3\\epsilon)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim e^{-x^3/3} - \\exp\\!\\left(-\\frac{x^3}{3\\epsilon}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=e^{-x^3/3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\approx e^{-x^3/3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\approx e^{-x^3/3} (1 - e^{-x/\\epsilon})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{e^{-x^3/3}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\approx e^{-x^3/3} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)=e^{-x^3/3}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = e^{-x^3/3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^3/3}-e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y = e^{-x^3/3} (1 - e^{-x/\\epsilon})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{e^{-x^3/3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim e^{-x^3/3} - e^{-x^3/(3\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u2248 e^{-x^3/3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-\\frac{x^3}{3}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=e^{-\\frac{x^3}{3}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\approx e^{-x^3/3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{-x^3/3}-\\exp\\!\\big(-\\frac{x^3}{3\\epsilon}\\big)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{e^{-\\frac{x^{3}}{3}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\approx e^{-x^3/3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3} - e^{-x^3/(3\\epsilon)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{-x^3/3}-e^{-x^3/(3\\epsilon)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3} - e^{-x^3/(3\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) \\approx e^{-x^3/3}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^3/3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^3/3}-e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{-x^{3}/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^3/3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3} - \\exp\\!\\bigl(-\\frac{x^3}{\\epsilon}\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^3/3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{-x^{3}/3}\\Bigl[1-\\exp\\!\\Bigl(-\\frac{x^{3}}{3\\epsilon}\\Bigr)\\Bigr]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx e^{-x^3/3}\\left[1-\\exp\\!\\left(-\\frac{x^3}{3\\epsilon}\\right)\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim e^{-\\frac{x^3}{3}} \\left( \\frac{1 - e^{-\\frac{x}{\\epsilon}}}{1 - e^{-\\frac{1}{\\epsilon}}} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{-x^3/3}-J_0\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "e^{-\\frac{x^{3}}{3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx e^{-\\frac{x^3}{3}}\\left(1-e^{-\\frac{1}{3\\epsilon x^3}}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = e^{-\\frac{x^3}{3}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-\\frac{x^3}{3}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=e^{-\\frac{x^3}{3}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-\\frac{x^3}{3}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)\\approx e^{-x^3/3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)=e^{-x^3/3}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)=e^{-x^3/3}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\approx e^{-x^3/3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=e^{-x^3/3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y=e^{-x^3/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^{3}/3}\\left(1-e^{-x^{3}/(3\\epsilon)}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{-x^{3}/3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)=e^{-x^3/3}\\left(1+\\epsilon\\left(\\frac12x^4-\\frac17x^7-\\frac{5}{14}\\right)+O(\\epsilon^2)\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{-x^3/3}\\left(1-e^{-1/(\\epsilon x)}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3} \\operatorname{erf}\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y = e^{-x^3/3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)=e^{-x^3/3}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim e^{-x^3/3} + \\exp\\!\\Big(\\frac{1}{2\\epsilon x} - \\frac{1}{2\\epsilon x^2}\\Big) - 1"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{e^{-\\frac{x^{3}}{3}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^3/3}-e^{-x^3/(3\\epsilon)}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{-x^3/3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx\\begin{cases}\\exp\\left(\\frac{x}{\\epsilon}-\\frac{1}{\\sqrt{\\epsilon}}\\right)&0\\le x\\le \\epsilon^{1/2}\\\\[4pt]\\exp\\left(-\\frac{x^3}{3}\\right)&x>\\epsilon^{1/2}\\end{cases}\\,}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y = e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)=e^{-x^3/3}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3} - e^{-x^3/(3\\epsilon)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx e^{-x^3/3} - e^{-x^3/(3\\epsilon)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3}\\,\\Big(1-\\exp\\big(-\\frac{x^3}{3\\epsilon}\\big)\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{-x^3/3} - J_0\\left(\\frac{x}{\\epsilon^2}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\approx e^{-x^3/3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx e^{-x^3/3} - e^{-x^3/(3\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "e^{-x^3/3}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^3/3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx e^{-x^3/3}\\left(1-e^{-x^2/(2\\epsilon)}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=e^{-x^3/3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=e^{-x^3/3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{-x^3/3}\\bigl(1-e^{-x/\\epsilon}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^3/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\approx e^{-x^3/3}-e^{-x^3/(3\\epsilon)}}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^3/3}\\left(1-e^{-\\frac{1}{\\epsilon x}}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "e^{-x^{3}/3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^3/3}-e^{-x^3/(3\\epsilon^{3/2})} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx e^{-x^3/3}\\,\\operatorname{erf}\\!\\big(\\frac{x^{3/2}}{\\sqrt{3\\epsilon}}\\big)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=e^{-\\frac{x^3}{3}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^3/3}-e^{-x^3/(3\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\approx e^{-x^3/3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{\\frac{2}{3}}\\left(e^{-x}-e^{-\\frac{x}{\\epsilon}}\\right)\\ (\\epsilon\\to0^+)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^3/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3} - e^{-x^3/(3\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^3/3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3} - e^{-x^3/(3\\epsilon)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y \\approx e^{-x^3/3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y \\approx e^{-x^3/3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^3/3} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y = e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y = e^{-x^3/3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^3/3}\\bigl(1-e^{-x^3/(3\\varepsilon)}\\bigr)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{e^{-\\frac{x^3}{3}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx e^{-x^3/3} - e^{-x^3/(3\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^3/3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3} - e^{-x^3/(3\\epsilon)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx x\\exp\\!\\left(\\frac{1}{2\\epsilon}-\\frac{x^{3}}{3}-\\frac{1}{2\\epsilon x^{2}}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "e^{-\\frac{x^3}{3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=e^{-\\frac{x^3}{3}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3} - e^{-\\frac{1}{\\epsilon x}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "e^{-x^3/3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim e^{-x^{3}/3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{2/3}\\left(e^{-x}-e^{-x/\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-\\frac{x^3}{3}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^3/3} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^3/3}-e^{-x/\\sqrt{\\varepsilon}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "e^{-x^{3}/3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,\\epsilon)\\sim e^{-x^3/3}\\left(1-\\exp\\!\\left[-\\frac{x^3}{3\\epsilon^{3/2}}\\right]\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{-\\frac13}\\exp\\!\\Big[(x-1)\\Big(\\frac1\\epsilon-\\frac12\\Big)\\Big]}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx e^{-x^3/3}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "e^{-x^3/3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{-x^3/3}\\left(1-e^{-x^3/(3\\epsilon)}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^3/3}\\bigl[1-\\exp(-x^3/(3\\epsilon))\\bigr]\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^3/3} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{-x^3/3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "e^{-x^{3}/3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y = e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{e^{-\\frac{x^{3}}{3}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3} - e^{-x/\\epsilon^3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim e^{-x^{3}/3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{-x^{3}/3}\\quad\\text{for }0<x\\le1,\\quad y(0)=0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = e^{-x^3/3} + \\epsilon e^{-x^3/3} \\left( \\frac{1}{2}x^4 - \\frac{1}{7}x^7 - \\frac{5}{14} \\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = e^{-x^3/3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{-x^3/3}+\\varepsilon\\left(x^2-\\frac{x^5}{5}\\right)e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{-x^3/3} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "e^{-x^3/3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{e^{-\\frac{1}{3}x^{3}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{-\\frac{x^{3}}{3}}\\left[1+\\epsilon\\left(\\frac{x^{4}}{2}-\\frac{x^{7}}{7}-\\frac{5}{14}\\right)\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "e^{-x^3/3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^3/3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx e^{-x^3/3}\\left(1-e^{-x/\\sqrt{\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = e^{-\\frac{x^3}{3}}\\left(1 - e^{-\\frac{x}{\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = e^{-\\frac{x^3}{3}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = e^{-x^3/3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^3/3}+\\frac{\\gamma\\!\\left(\\frac13,\\frac{x^3}{3\\epsilon}\\right)}{\\Gamma\\!\\left(\\frac13\\right)}-1\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=e^{-x^3/3} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim e^{-x^3/3} \\left(1 - \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\approx e^{-x^3/3}-e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim e^{-x^3/3}\\left(1 - e^{-x/\\sqrt{\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\approx e^{-x^3/3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = e^{-x^3/3}}"
+  }
+]

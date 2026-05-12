@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}+O(x^{-7})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^5} + O\\left(\\frac{1}{x^7}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{x}-\\frac{23}{x^5} \\text{ (equivalently } I(x)=\\frac{1}{x}-\\frac{23}{x^5}+O(x^{-7})\\text{)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^5}+O\\left(\\frac{1}{x^7}\\right)\\quad \\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^5} \\quad \\text{as } x \\to \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{x}-\\frac{23}{x^5}+\\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{1}{x} - \\frac{23}{x^5} + O\\left(\\frac{1}{x^7}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^5} + \\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^5}+O\\left(\\frac{1}{x^7}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^{5}} + O(x^{-7})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}+O(x^{-7})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+O(x^{-7})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x) = \\frac{1}{x} - \\frac{23}{x^{5}} + O\\!\\bigl(x^{-7}\\bigr)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^5}+O\\!\\left(\\frac{1}{x^{7}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+\\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^{5}} + O\\left(\\frac{1}{x^{7}}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\frac{1}{x}-\\frac{23}{x^5}+O\\!\\left(\\frac{1}{x^7}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^5} + O(x^{-7}) \\ (x\\to\\infty)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^{5}}+O(x^{-7})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}+O(x^{-7})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+O(x^{-7})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^{5}}+O\\left(\\frac{1}{x^{7}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+\\mathcal{O}\\!\\left(\\frac{1}{x^{7}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{x}-\\frac{23}{x^5} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}+\\cdots}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim\\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\bigl(x^{-7}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^{5}} + O\\!\\left(\\frac{1}{x^{7}}\\right) \\quad (x\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}+O\\!\\left(\\frac{1}{x^7}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(x)=\\frac{1}{x}-\\frac{23}{x^5}+O\\!\\left(\\frac{1}{x^7}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{1}{x} - \\frac{23}{x^{5}} + O\\!\\bigl(\\frac{1}{x^{7}}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{x}-\\frac{23}{x^5}+\\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}+O\\!\\left(\\frac{1}{x^7}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^{5}} + O\\!\\left(\\frac{1}{x^{7}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^5} + O\\left(\\frac{1}{x^7}\\right) \\text{ as } x\\to\\infty}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^{5}} + O(x^{-7})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^{5}}+O(x^{-7})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{x}-\\frac{23}{x^5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(x)\\sim \\frac{1}{x}-\\frac{20}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^{5}}+O(x^{-7})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+O\\left(\\frac{1}{x^{7}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{1}{x} - \\frac{23}{x^{5}} + O\\!\\left(\\frac{1}{x^{7}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}+O\\!\\left(\\frac{1}{x^7}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^{5}} + O\\left(\\frac{1}{x^{7}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}+O\\!\\left(\\frac{1}{x^7}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^{5}}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^5} \\quad \\text{as } x \\to \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^{5}} + O\\!\\left(\\frac{1}{x^{7}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{x}-\\frac{23}{x^5}+O\\left(\\frac{1}{x^7}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}+O(x^{-7})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^5} + O\\left(\\frac{1}{x^7}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(x)=\\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x) = 1/x - 23/x^5 + O(1/x^7)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{1}{x}-\\frac{23}{x^5}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^{5}}+\\cdots\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{x} - \\frac{23}{x^5} + O(x^{-7)} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^5} \\text{ as } x \\to \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}+O(x^{-7})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{1}{x} - \\frac{23}{x^5} + O(x^{-7})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}+\\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+O(x^{-7})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\frac{1}{x}+0\\cdot x^{-2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^5} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{x}-\\frac{23}{x^5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{x}-\\frac{23}{x^{5}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}+O(x^{-7})\\text{ as }x\\to\\infty}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^5} \\quad \\text{as } x \\to \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^{5}} + O\\!\\left(\\frac{1}{x^{7}}\\right) \\text{ as } x\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(x)=\\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\frac{1}{x}-\\frac{23}{x^5}+O(x^{-7})$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\bigl(x^{-7}\\bigr)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{x}-\\frac{23}{x^5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}+O\\!\\left(\\frac{1}{x^7}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+\\cdots\\quad(x\\to\\infty)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^5}+O(\\frac{1}{x^7})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(x)=\\frac{1}{x}-\\frac{23}{x^5}+O(x^{-7})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^5} + O\\left(\\frac{1}{x^7}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^5}\\quad \\text{as }x\\to\\infty}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+\\cdots}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}+O\\!\\left(\\frac{1}{x^7}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "1/x and -23/x^5"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(x)=\\frac1x-\\frac{23}{x^5}+O\\!\\left(\\frac1{x^7}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}+O\\!\\left(\\frac{1}{x^9}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^{5}} + O\\!\\big(x^{-7}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(x)=\\frac{1}{x}-\\frac{23}{x^5}+O\\!\\left(\\frac{1}{x^7}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^5}+O\\left(\\frac{1}{x^7}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{x}-\\frac{23}{x^5}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{x}-\\frac{23}{x^5}+\\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}+O\\!\\left(\\frac{1}{x^7}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{x} - \\frac{23}{x^5}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(h(s)=1-\\frac{23s^4}{24}+O(s^6)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^{5}}+O(x^{-9})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}+O\\left(\\frac{1}{x^7}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^{5}} + \\cdots}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^5}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}+\\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{1}{x} - \\frac{23}{x^{5}} + O\\!\\bigl(x^{-7}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^{5}} + O\\!\\bigl(x^{-9}\\bigr)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^5} \\quad \\text{as } x \\to \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^5}+O\\!\\left(\\frac{1}{x^7}\\right)\\ (x\\to\\infty)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^{5}} + O\\left(\\frac{1}{x^{7}}\\right) \\text{ as } x\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+O\\left(\\frac{1}{x^{7}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim\\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=1/x-23/x^5+O(1/x^7)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^{5}} + O\\!\\left(\\frac{1}{x^{7}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}+\\cdots}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}+O\\!\\left(\\frac{1}{x^7}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^{5}}+O(x^{-7})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^5}+O\\!\\left(\\frac{1}{x^7}\\right)\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{\\displaystyle I(x) \\sim \\frac{1}{x} - \\frac{23}{x^{5}} \\quad (x\\to\\infty)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^5}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{1}{x} - \\frac{23}{x^{5}} + O\\!\\bigl(\\frac{1}{x^{7}}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^5}+O\\!\\left(\\frac{1}{x^7}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^5} + O(x^{-7})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^{5}} + O\\left(\\frac{1}{x^{7}}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+O(x^{-7})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(x) \\sim \\frac{1}{x} - \\frac{23}{x^{5}} + O\\!\\left(\\frac{1}{x^{7}}\\right) \\quad (x\\to\\infty). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x) = \\frac{1}{x} - \\frac{23}{x^{5}} + O\\!\\left(\\frac{1}{x^{7}}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^{5}} + \\mathcal{O}\\!\\left(\\frac{1}{x^{7}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}+O\\!\\left(\\frac{1}{x^7}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^{5}} + O\\!\\bigl(\\frac{1}{x^{7}}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^5}+O\\!\\left(\\frac{1}{x^7}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^5} + \\mathcal{O}\\!\\big(\\frac{1}{x^7}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^5}+O\\!\\left(\\frac{1}{x^7}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{1}{x} - \\frac{23}{x^{5}} + O\\!\\big(\\frac{1}{x^{7}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}+O\\!\\left(\\frac{1}{x^7}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^{5}}+O(x^{-7})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^5}+O\\!\\left(\\frac{1}{x^9}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}+O\\!\\left(\\frac{1}{x^7}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^5} + O\\!\\big(\\frac{1}{x^7}\\big), \\quad x \\to \\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^5} + O\\!\\left(\\frac{1}{x^7}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^{5}} + O\\!\\bigl(x^{-7}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^5}+O\\left(\\frac{1}{x^6}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^5}+O\\!\\left(\\frac{1}{x^7}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{1}{x} - \\frac{23}{x^{5}} + O\\left(\\frac{1}{x^{7}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}+O\\!\\left(\\frac{1}{x^7}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^5} + O(x^{-7})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{1}{x} - \\frac{23}{x^{5}} + O\\!\\bigl(x^{-7}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(x) = \\frac{1}{x} - \\frac{23}{x^{5}} + O\\!\\bigl(x^{-7}\\bigr) \\quad (x\\to\\infty) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^5} + O\\left(\\frac{1}{x^7}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^5} + \\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}+O\\!\\left(\\frac{1}{x^9}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)\\ (x\\to\\infty)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^5}+O(x^{-9})\\quad(x\\to\\infty)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^{5}} + O(x^{-7})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^{5}} + O\\left(\\frac{1}{x^{9}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^{5}}+O\\left(\\frac{1}{x^{7}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim\\frac{1}{x}-\\frac{23}{x^5}+\\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}+O(x^{-7})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^5} + \\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\displaystyle I(x)=\\frac{1}{x}-\\frac{23}{x^{5}}+O(x^{-7})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^5}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(x) \\sim \\frac{1}{x} - \\frac{23}{x^5} + O\\!\\left(\\frac{1}{x^7}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}+O(x^{-7})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+\\ldots}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^{5}} + O\\left(\\frac{1}{x^{7}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^5}+O\\!\\left(\\frac{1}{x^7}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^5} + O\\left(\\frac{1}{x^7}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^{5}} + O\\!\\bigl(x^{-7}\\bigr)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{1}{x} - \\frac{23}{x^{5}} + O\\!\\left(\\frac{1}{x^{7}}\\right) \\quad (x \\to \\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^{5}} \\quad \\text{as } x \\to \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^{5}} + O\\!\\left(\\frac{1}{x^{7}}\\right)\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}+O(x^{-7})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}\\ (x\\to\\infty)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim\\frac{1}{x}-\\frac{23}{x^{5}}+O(x^{-7})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+O(x^{-7})\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{1}{x} - \\frac{20}{x^{5}} + O\\left(\\frac{1}{x^{7}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(x)=\\frac{1}{x}-\\frac{23}{x^5}+O\\!\\left(\\frac{1}{x^7}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+O(x^{-7})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(x)=\\frac{1}{x}-\\frac{23}{x^5}+O\\!\\left(\\frac{1}{x^7}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^5}+O(x^{-7})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=1/x-23/x^5+O(1/x^7)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{24 x^5} + O(x^{-9})}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(x)\\sim \\frac1x-\\frac{23}{x^5}+O\\!\\left(\\frac1{x^7}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^{5}} \\qquad (x\\to\\infty)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}+O\\left(\\frac{1}{x^7}\\right)}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{24 x^5} + \\mathcal{O}\\!\\left(\\frac{1}{x^7}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\frac{1}{x}-\\frac{23}{x^5}+O\\!\\left(\\frac{1}{x^7}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^5} + \\mathcal{O}\\!\\left(\\frac{1}{x^7}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim\\frac{1}{x}-\\frac{23}{x^{5}}+\\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^5} + \\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+O(x^{-9})\\ (x\\to\\infty)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{1}{x} - \\frac{23}{x^5} + O\\left(\\frac{1}{x^{7}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x) \\sim \\frac{1}{x} - \\frac{23}{x^{5}} + \\cdots"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{1}{x} - \\frac{23}{x^{5}} + O\\!\\left(\\frac{1}{x^{7}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+O(x^{-7})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^5} + O\\!\\left(\\frac{1}{x^7}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^5} + O\\left(\\frac{1}{x^7}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}+O(x^{-7})\\ (x\\to\\infty)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}+O\\!\\left(\\frac{1}{x^9}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^{5}} + O(x^{-7}) \\ (x\\to\\infty)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+O(x^{-7})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+O(x^{-7})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\displaystyle I(x) \\sim \\frac{1}{x} - \\frac{23}{x^{5}} + \\mathcal{O}\\!\\bigl(x^{-9}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{ I(x) = \\frac{1}{x} - \\frac{23}{x^{5}} + O(x^{-7}) }\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^{5}} + O\\!\\bigl(x^{-7}\\bigr)\\ \\text{as } x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^{5}} + O\\!\\left(\\frac{1}{x^{7}}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+\\cdots}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x)=\\frac{1}{x}-\\frac{23}{x^{5}}+O(x^{-7})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^{5}}+O\\!\\left(\\frac{1}{x^{7}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{x} - \\frac{23}{x^5} + O\\!\\left(\\frac{1}{x^7}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x)\\sim \\frac{1}{x}-\\frac{23}{x^5}+O(\\frac{1}{x^7})}$"
+  }
+]

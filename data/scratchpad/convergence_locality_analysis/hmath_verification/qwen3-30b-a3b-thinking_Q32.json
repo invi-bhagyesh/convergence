@@ -1,0 +1,206 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=1+\\frac{2}{1+e^{-3(x-9t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=1+\\frac{2}{1+e^{-3(x-9t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=3-\\frac{2}{1+e^{3(x-9t)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=1+\\frac{2}{1-e^{3(x-9t)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=1+\\frac{2}{1+e^{3(x-9t)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No such traveling wave solution exists."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=3-\\frac{2}{1+e^{3(x+9t)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=3-\\frac{2}{1+e^{-3(x-9t)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=1+\\frac{2}{1+e^{3(x-9t)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{3+e^{27t-3x}}{1+e^{27t-3x}}=1+\\frac{2}{1+e^{27t-3x}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=1+\\frac{2}{1+e^{3(x-9t)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=1+\\frac{2}{1+e^{3(x-9t)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{3+e^{3(x-9t)}}{1+e^{3(x-9t)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\coth\\!\\left(\\frac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=1+\\frac{2}{1-e^{3(x-9t)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=3\\tanh\\!\\big((x-t)/2\\big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=1+\\frac{2}{1-e^{3(x-9t)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=3-\\frac{2}{1+e^{2(x-4t)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\coth\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=2-\\coth\\!\\left(\\frac{3}{2}(x-9t)\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\coth\\!\\left(\\frac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{1+\\sqrt3}{2}\\left(x-(1+\\sqrt3)^2t\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=3-\\dfrac{2}{1+e^{3(x-9t)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\tfrac{3}{2}(x-9t)\\right)=\\dfrac{e^{3(x-9t)}+3}{e^{3(x-9t)}+1}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=1+\\frac{2}{1+e^{3(x-9t)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{3+e^{3(x-9t)}}{1+e^{3(x-9t)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\coth\\!\\left(\\tfrac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\coth\\left(\\frac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{e^{3(x-9t)}-3}{e^{3(x-9t)}-1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\big(2(x-8t)\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=1+\\frac{2}{1+e^{3(x-9t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\tfrac{3}{2}(9t-x)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{e^{3(x-9t)}-3}{e^{3(x-9t)}-1}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=1+\\frac{2}{1+e^{\\frac12(x-\\frac14 t)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=1+\\frac{2}{1+e^{3(x-9t)}}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\tfrac{3}{2}(9t-x)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\dfrac{e^{27t-3x}-3}{e^{27t-3x}-1} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=1+\\frac{2}{1+e^{3(x-9t)}}\\)"
+  }
+]

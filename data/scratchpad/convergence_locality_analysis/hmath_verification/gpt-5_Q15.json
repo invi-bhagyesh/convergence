@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)\\sim x\\text{ as }x\\to\\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as}\\quad x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)\\sim x,\\ x\\to\\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x-\\frac{1}{x}+\\frac{1}{x^{3}}+\\cdots\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as}\\quad x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim x+\\sqrt{\\frac{2}{\\pi x}}\\,C\\cos\\!\\big(x-\\tfrac{\\pi}{4}-\\phi\\big)\\ (x\\to\\infty);\\ \\text{if }C=0,\\ y(x)\\sim x-\\frac{1}{x}\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x \\text{ as } x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as}\\quad x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\ (x\\to\\infty);\\ \\text{more precisely, }y(x)=x+A\\cos x+B\\sin x+o(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim x \\text{ as } x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as}\\quad x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad(x\\to\\infty)\\,,\\ \\text{with first correction }y(x)=x-\\frac{1}{x}+O\\!\\left(x^{-3}\\right).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim x\\quad;\\quad y(x)\\sim -\\tfrac{1}{6}\\,x^{3}\\,}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as}\\ x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)\\sim x\\quad\\text{as }x\\to\\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)\\sim x\\text{ as }x\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim x \\quad \\text{as } x \\to \\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)\\sim x\\text{ as }x\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\ (x\\to\\infty);\\ \\text{more precisely }y(x)=x-\\frac{1}{x}+\\frac{1}{x^{3}}-\\frac{11}{x^{5}}+O\\!\\left(x^{-7}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim x\\;;\\quad y(x)\\sim -\\tfrac{1}{6}\\,x^{3}\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim x\\text{ as }x\\to\\infty\\text{ (more precisely, }y(x)=x-\\tfrac{1}{x}+O(x^{-3})\\text{)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty\\ \\ (\\text{more precisely }y(x)=x-\\frac{1}{x}+\\frac{1}{x^{3}}-\\frac{11}{x^{5}}+O(x^{-7}))}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as}\\quad x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)\\sim x\\text{ as }x\\to\\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\sim x\\text{ as }x\\to\\infty}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as}\\quad x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x+\\sqrt{\\frac{2}{\\pi x}}\\,R\\cos\\!\\big(x-\\tfrac{\\pi}{4}-\\delta\\big)\\,;\\quad y(x)\\sim x-\\frac{1}{x}\\,.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim x + C_{1}\\,J_{0}(x) + C_{2}\\,Y_{0}(x) - \\frac{1}{x}\\quad(x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as}\\quad x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as}\\quad x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)\\sim x\\ \\text{as }x\\to\\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim x + C_1 J_0(x) + C_2 Y_0(x) \\ (x \\to \\infty) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=x+x^{-1/2}(C_1\\cos x+C_2\\sin x)+o(x^{-1/2})\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as}\\ x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x-\\frac{1}{x}+O\\!\\left(x^{-3}\\right)\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x+\\sqrt{\\frac{2}{\\pi x}}\\Big[A\\cos\\!\\big(x-\\tfrac{\\pi}{4}\\big)+B\\sin\\!\\big(x-\\tfrac{\\pi}{4}\\big)\\Big]\\ (x\\to\\infty)\\,;\\ \\text{if }A=B=0:\\ y(x)\\sim x-\\frac{1}{x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty\\ \\ (\\text{with first corrections }y(x)\\sim x-\\tfrac{1}{x}+\\tfrac{1}{x^{3}}-11\\,x^{-5}+\\cdots)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim x\\quad\\text{as }x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as}\\quad x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as}\\quad x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x-\\frac{1}{x}+\\frac{1}{x^{3}}-\\frac{11}{x^{5}}+\\cdots\\;+\\;C\\,e^{-x^{2}/2}\\quad(x\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim x+\\sqrt{\\frac{2}{\\pi x}}\\left[C_1\\cos\\left(x-\\frac{\\pi}{4}\\right)+C_2\\sin\\left(x-\\frac{\\pi}{4}\\right)\\right]\\ (x\\to\\infty);\\ \\text{if }C_1=C_2=0:\\ y(x)\\sim x-\\frac{1}{x}+\\frac{1}{x^3}-\\frac{11}{x^5}+\\cdots"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x-\\frac{1}{x}+\\frac{1}{x^{3}}-\\frac{11}{x^{5}}+\\cdots\\text{ as }x\\to\\infty;\\ \\text{in particular, }y(x)\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty\\qquad\\text{(more precisely, }y(x)=x+A\\cos x+B\\sin x+o(1)\\text{)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x+C_{1}J_{0}(x)+C_{2}Y_{0}(x)-\\frac{1}{x}+O(x^{-3})\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x+\\sqrt{\\tfrac{2}{\\pi x}}\\,[A\\cos(x-\\tfrac{\\pi}{4})+B\\sin(x-\\tfrac{\\pi}{4})]\\ (x\\to\\infty);\\ \\text{if }A=B=0:\\ y(x)\\sim x-\\tfrac{1}{x}\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim x + C_{1}J_{0}(x)+C_{2}Y_{0}(x) as x\\to\\infty; distinguished: y(x)\\sim x-\\frac{1}{x}+\\frac{1}{x^{3}}-\\frac{11}{x^{5}}+\\cdots"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim x\\quad\\text{as }x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as}\\quad x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty;\\ \\text{more precisely, }y(x)=x+\\sqrt{\\tfrac{2}{\\pi x}}\\big[A\\cos(x-\\tfrac{\\pi}{4})+B\\sin(x-\\tfrac{\\pi}{4})\\big]+o(x^{-1/2}),\\ \\text{and in the special nonoscillatory case }y(x)=x-\\tfrac{1}{x}+O(x^{-3}).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\text{ as }x\\to\\infty\\text{ (more precisely, }y(x)=x-\\tfrac{1}{x}+\\tfrac{1}{x^{3}}-11x^{-5}+289x^{-7}+O(x^{-9})\\text{)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim x + C\\sqrt{\\frac{2}{\\pi x}}\\cos\\!\\Big(x-\\frac{\\pi}{4}-\\delta\\Big)\\ \\text{or}\\ y(x)\\sim x-\\frac{1}{x}+\\frac{1}{x^{3}}-\\frac{11}{x^{5}}+\\cdots"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as}\\quad x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad(x\\to\\infty);\\ \\text{more precisely,}\\ y(x)=x+C_1 J_0(x)+C_2 Y_0(x)-\\frac{1}{x}+O\\!\\left(\\frac{1}{x^3}\\right),\\ \\text{and for }C_1=C_2=0:\\ y(x)=x-\\frac{1}{x}+\\frac{1}{x^3}-\\frac{11}{x^5}+O\\!\\left(\\frac{1}{x^7}\\right).}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x+\\sqrt{\\tfrac{2}{\\pi x}}\\big[C_{1}\\cos(x-\\tfrac{\\pi}{4})+C_{2}\\sin(x-\\tfrac{\\pi}{4})\\big]\\ ;\\ \\text{(special branch)}\\ \\ y(x)\\sim x-\\frac{1}{x}+O(x^{-3})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\text{ as }x\\to\\infty;\\ \\text{more precisely }y(x)=x-\\frac{1}{x}+\\frac{1}{x^{3}}-\\frac{11}{x^{5}}+O(x^{-7})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x + C_1 J_0(x) + C_2 Y_0(x)\\quad\\text{as }x\\to\\infty;\\quad\\text{in particular, if }C_1=C_2=0,\\; y(x)\\sim x - \\frac{1}{x} + \\frac{1}{x^3} - \\frac{11}{x^5} + \\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x+\\sqrt{\\frac{2}{\\pi x}}\\big[A\\cos\\!\\big(x-\\tfrac{\\pi}{4}\\big)+B\\sin\\!\\big(x-\\tfrac{\\pi}{4}\\big)\\big]\\ (x\\to\\infty);\\ \\text{special: }y(x)\\sim x-\\frac{1}{x}+\\frac{1}{x^{3}}-\\frac{11}{x^{5}}+\\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as}\\quad x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim x\\;;\\quad y(x)\\sim -\\tfrac{1}{6}\\,x^{3}\\,}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim x\\quad\\text{as }x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\ (x\\to\\infty);\\ \\text{more precisely, }y(x)=x+C_{1}J_{0}(x)+C_{2}Y_{0}(x)-\\frac{1}{x}+O(x^{-3})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as}\\quad x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x+\\sqrt{\\frac{2}{\\pi x}}\\big[A\\cos(x-\\tfrac{\\pi}{4})+B\\sin(x-\\tfrac{\\pi}{4})\\big]\\ (x\\to\\infty);\\ \\text{if }A=B=0:\\ y(x)\\sim x-\\frac{1}{x}+\\frac{1}{x^{3}}-\\frac{11}{x^{5}}+\\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x+\\sqrt{\\frac{2}{\\pi x}}\\big[A\\cos(x-\\tfrac{\\pi}{4})+B\\sin(x-\\tfrac{\\pi}{4})\\big]\\quad;\\quad y(x)\\sim x-\\frac{1}{x}+\\frac{1}{x^{3}}-\\frac{11}{x^{5}}+\\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\ (x\\to\\infty);\\ \\text{more precisely }y(x)=x+C_1J_0(x)+C_2Y_0(x)+o(x^{-1/2}),\\ \\text{and if }C_1=C_2=0:\\ y(x)\\sim x-\\frac{1}{x}+\\frac{1}{x^3}-\\frac{11}{x^5}+\\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\;;\\quad y(x)\\sim -\\tfrac{1}{6}\\,x^{3} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=x+x^{-1/2}(C_1\\cos x+C_2\\sin x)-1/x+O(x^{-3/2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{Generic: } y(x)=x+\\sqrt{\\tfrac{2}{\\pi x}}\\,C\\cos\\!\\bigl(x-\\tfrac{\\pi}{4}+\\phi\\bigr)+o(x^{-1/2})\\quad;\\quad\\text{Special (nonoscillatory): } y(x)=x-\\tfrac{1}{x}+O(x^{-3})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\ \\text{as}\\ x\\to\\infty;\\quad y(x)\\sim -\\tfrac{1}{6}\\,x^{3}\\ \\text{as}\\ x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=x-\\frac{1}{x}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x-\\frac{1}{x}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\;;\\quad y(x)\\sim -\\frac{x^{3}}{6}-9\\,x\\ln x+O(x)\\quad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x+\\sqrt{\\frac{2}{\\pi x}}\\,A\\cos\\!\\bigl(x-\\tfrac{\\pi}{4}+\\phi\\bigr)\\,;\\quad\\text{(special nonoscillatory)}\\;y(x)\\sim x-\\frac{1}{x}+O(x^{-3}),\\qquad x\\to\\infty.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x+\\sqrt{\\frac{2}{\\pi x}}\\Big[A\\cos\\!\\Big(x-\\frac{\\pi}{4}\\Big)+B\\sin\\!\\Big(x-\\frac{\\pi}{4}\\Big)\\Big]\\ (x\\to\\infty);\\ \\text{if }A=B=0:\\ y(x)\\sim x-\\frac{1}{x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = x + A\\cos x + B\\sin x + o(1)\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as}\\quad x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad(x\\to\\infty)\\,;\\quad\\text{more precisely, }y(x)\\sim x-\\frac{1}{x}+\\frac{1}{x^{3}}-\\frac{11}{x^{5}}+\\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as}\\quad x\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\;=\\;x\\;+\\;\\sqrt{\\frac{2}{\\pi x}}\\Big[A\\cos\\!\\big(x-\\tfrac{\\pi}{4}\\big)+B\\sin\\!\\big(x-\\tfrac{\\pi}{4}\\big)\\Big]\\;-\\;\\frac{1}{x}\\;+\\;o\\!\\left(\\frac{1}{x}\\right)\\,,\\quad x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim x+\\sqrt{\\frac{2}{\\pi x}}\\Big[A\\cos\\big(x-\\tfrac{\\pi}{4}\\big)+B\\sin\\big(x-\\tfrac{\\pi}{4}\\big)\\Big]\\ (x\\to\\infty);\\ \\text{if }A=B=0:\\ y(x)\\sim x-\\frac{1}{x}\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty\\ \\ (\\text{more precisely }y(x)=x-\\tfrac{1}{x}+O(x^{-3}))}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as}\\quad x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x + A\\cos x + B\\sin x\\ (x\\to\\infty);\\ \\text{in particular }y(x)\\sim x-\\frac{1}{x}+\\frac{1}{x^{3}}-\\frac{11}{x^{5}}+\\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty;\\quad\\text{more precisely, }y(x)=x+A\\cos x+B\\sin x+o(1).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim x\\;;\\quad y(x)\\sim -\\tfrac{1}{6}\\,x^{3}\\quad (x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as}\\quad x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty,\\ \\text{more precisely}\\ y(x)=x-\\frac{1}{x}+O\\!\\left(\\frac{1}{x^{3}}\\right).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\ \\text{as}\\ x\\to\\infty;\\quad y(x)\\sim -\\frac{x^{3}}{6}\\ \\text{as}\\ x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as}\\quad x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x-\\frac{1}{x}+\\frac{1}{x^{3}}+\\cdots\\quad\\text{as }x\\to\\infty;\\qquad y(x)\\sim -\\frac{x^{3}}{6}-9\\,x\\ln x+O(x)\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\ (x\\to\\infty);\\ y(x)=x+\\sqrt{\\tfrac{2}{\\pi x}}\\big(A\\cos(x-\\tfrac{\\pi}{4})+B\\sin(x-\\tfrac{\\pi}{4})\\big)-\\tfrac{1}{x}+O(x^{-3/2});\\ \\text{if }A=B=0:\\ y(x)\\sim x-\\tfrac{1}{x}+\\tfrac{1}{x^{3}}-\\tfrac{11}{x^{5}}+\\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as}\\quad x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\ (x\\to\\infty);\\ y(x)=x+A\\sqrt{\\tfrac{2}{\\pi x}}\\cos(x-\\tfrac{\\pi}{4})+B\\sqrt{\\tfrac{2}{\\pi x}}\\sin(x-\\tfrac{\\pi}{4})+o(x^{-1/2});\\ \\text{if }A=B=0:\\ y(x)=x-\\tfrac{1}{x}+\\tfrac{1}{x^{3}}-\\tfrac{11}{x^{5}}+O(x^{-7})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad(x\\to\\infty);\\ \\ \\text{more precisely, generically }y(x)=x+\\sqrt{\\tfrac{2}{\\pi x}}\\big(A\\cos(x-\\tfrac{\\pi}{4})+B\\sin(x-\\tfrac{\\pi}{4})\\big)+\\cdots;\\ \\ \\text{if }A=B=0,\\ y(x)\\sim x-\\frac{1}{x}+\\frac{1}{x^{3}}-\\frac{11}{x^{5}}+\\frac{289}{x^{7}}+\\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as}\\quad x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x+\\sqrt{\\frac{2}{\\pi x}}\\,A\\cos\\!\\Big(x-\\frac{\\pi}{4}-\\phi\\Big)\\quad\\text{as }x\\to\\infty\\;;\\quad\\text{if }A=0,\\;y(x)\\sim x-\\frac{1}{x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x+C_{1}\\cos x+C_{2}\\sin x\\ (x\\to\\infty)};\\ \\boxed{\\text{special branch: }y(x)\\sim x-\\frac{1}{x}+\\frac{1}{x^{3}}-\\frac{11}{x^{5}}+\\cdots\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\ ;\\ y(x)\\sim -\\tfrac{1}{6}\\,x^{3}\\ \\text{(and in fact }-\\tfrac{1}{6}x^{3}-9x\\ln x+\\cdots\\text{)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\ (x\\to\\infty);\\ \\text{more precisely, }y(x)=x-\\frac{1}{x}+C_{1}J_{0}(x)+C_{2}Y_{0}(x)+o(x^{-1/2}),\\ \\text{and if }C_{1}=C_{2}=0:\\ y(x)\\sim x-\\frac{1}{x}+\\frac{1}{x^{3}}-\\frac{11}{x^{5}}+\\frac{299}{x^{7}}-\\cdots.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\ ;\\ y(x)\\sim -\\frac{x^{3}}{6} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x+ A\\,x^{-1/2}\\cos\\!\\bigl(x+\\phi\\bigr)\\quad(x\\to\\infty);\\ \\text{in particular, if }A=0:\\ y(x)\\sim x-\\frac{1}{x}+O\\!\\left(\\frac{1}{x^{3}}\\right).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x-\\frac{1}{x}+O(x^{-3})\\;;\\quad y(x)\\sim -\\frac{x^{3}}{6}-9x\\ln x+o(x\\ln x)\\quad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x+\\sqrt{\\frac{2}{\\pi x}}\\big(C_{1}\\cos(x-\\tfrac{\\pi}{4})+C_{2}\\sin(x-\\tfrac{\\pi}{4})\\big)\\ (x\\to\\infty);\\ \\text{if }C_{1}=C_{2}=0,\\ y(x)\\sim x-\\frac{1}{x}+\\frac{1}{x^{3}}-\\frac{11}{x^{5}}+\\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x+x^{-1/2}\\bigl(C_{1}\\cos x+C_{2}\\sin x\\bigr)\\quad(x\\to\\infty)\\;;\\quad\\text{in particular, if }C_{1}=C_{2}=0:\\;y(x)\\sim x-\\frac{1}{x}+\\frac{1}{x^{3}}-\\frac{11}{x^{5}}+\\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x+\\sqrt{\\frac{2}{\\pi x}}\\Big[C_{1}\\cos\\!\\big(x-\\tfrac{\\pi}{4}\\big)+C_{2}\\sin\\!\\big(x-\\tfrac{\\pi}{4}\\big)\\Big]+o\\!\\big(x^{-1/2}\\big)}\\ ;\\ \\boxed{y(x)=x-\\frac{1}{x}+O\\!\\big(x^{-3}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x+\\sqrt{\\frac{2}{\\pi x}}\\Big(C_1\\cos\\big(x-\\tfrac{\\pi}{4}\\big)+C_2\\sin\\big(x-\\tfrac{\\pi}{4}\\big)\\Big)-\\frac{1}{x}+O\\big(x^{-3/2}\\big)\\quad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as}\\quad x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x-\\frac{1}{x}+O\\!\\left(x^{-3}\\right)\\;;\\quad y(x)\\sim -\\frac{x^{3}}{6}-\\frac{3}{2}\\,x-\\frac{9}{8x}+O\\!\\left(x^{-3}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim x+\\sqrt{\\frac{2}{\\pi x}}\\Big(A\\cos(x-\\tfrac{\\pi}{4})+B\\sin(x-\\tfrac{\\pi}{4})\\Big);\\;y(x)\\sim x-\\frac{1}{x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\;;\\quad y(x)\\sim -\\tfrac{1}{6}\\,x^{3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\;;\\quad y(x)\\sim -\\tfrac{1}{6}\\,x^{3}\\quad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x-\\frac{1}{x}\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as}\\quad x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x+\\sqrt{\\frac{2}{\\pi x}}\\big[A\\cos\\big(x-\\tfrac{\\pi}{4}\\big)+B\\sin\\big(x-\\tfrac{\\pi}{4}\\big)\\big]\\ (x\\to\\infty)};\\ \\boxed{y(x)\\sim x-\\frac{1}{x}+\\frac{1}{x^{3}}-\\frac{11}{x^{5}}+\\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as}\\quad x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty\\quad\\text{(more precisely }y(x)=x-\\tfrac{1}{x}+\\tfrac{1}{x^{3}}- \\tfrac{11}{x^{5}}+O(x^{-7})\\text{).}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\ (x\\to\\infty);\\ \\text{more precisely, }y(x)=x+C_1J_0(x)+C_2Y_0(x)+O(1/x).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x+\\sqrt{\\frac{2}{\\pi x}}\\Big[C_{1}\\cos\\!\\Big(x-\\frac{\\pi}{4}\\Big)+C_{2}\\sin\\!\\Big(x-\\frac{\\pi}{4}\\Big)\\Big]\\ (x\\to\\infty)\\;;\\quad y(x)\\sim x-\\frac{1}{x}+\\frac{1}{x^{3}}-\\frac{11}{x^{5}}+\\cdots\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=x+x^{-1/2}\\big[C_{1}\\cos x+C_{2}\\sin x\\big]-\\frac{1}{x}+O(x^{-3/2})\\ (x\\to\\infty);\\ \\text{in particular }y(x)=x-\\frac{1}{x}+\\frac{1}{x^{3}}+O(x^{-5})\\text{ if }C_{1}=C_{2}=0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim x-\\frac{1}{x}+O\\!\\left(x^{-3}\\right)\\quad\\text{as }x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as}\\quad x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\ (x\\to\\infty)} ; \\boxed{y(x)=x+\\sqrt{\\frac{2}{\\pi x}}\\bigl[A\\cos(x-\\tfrac{\\pi}{4})+B\\sin(x-\\tfrac{\\pi}{4})\\bigr]-\\frac{1}{x}+o(\\frac{1}{x}),\\ x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x+\\frac{C_1\\cos x+C_2\\sin x}{\\sqrt{x}}\\ (x\\to\\infty);\\ \\text{in particular }y(x)\\sim x-\\frac{1}{x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x + A\\,\\sqrt{\\frac{2}{\\pi x}}\\,\\cos\\!\\Big(x-\\frac{\\pi}{4}+\\phi\\Big)\\quad(x\\to\\infty)\\;;\\quad\\text{in particular, if }A=0:\\; y(x)\\sim x-\\frac{1}{x}+\\frac{1}{x^{3}}-\\frac{11}{x^{5}}+\\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x+\\sqrt{\\frac{2}{\\pi x}}\\,C\\cos\\!\\bigl(x-\\tfrac{\\pi}{4}-\\phi\\bigr)\\,;\\quad\\text{(if the oscillatory amplitude vanishes) }y(x)\\sim x-\\frac{1}{x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as}\\quad x\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x \\text{ as } x\\to\\infty;\\quad y(x)\\sim x + C_1\\cos x + C_2\\sin x;\\quad \\text{special branch } y(x)\\sim x - x^{-1} + x^{-3} - 11x^{-5} + 289x^{-7} - \\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\ (x\\to\\infty);\\ \\text{more precisely, }y(x)=x+\\sqrt{\\frac{2}{\\pi x}}\\Big(C_{1}\\cos\\!\\big(x-\\tfrac{\\pi}{4}\\big)+C_{2}\\sin\\!\\big(x-\\tfrac{\\pi}{4}\\big)\\Big)-\\frac{1}{x}+o\\!\\big(\\tfrac{1}{x}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim x + A J_0(x)+B Y_0(x)-\\frac{1}{x}+o\\!\\left(\\frac{1}{x}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x+O(x^{-1/2})\\ \\text{(generic, oscillatory)}};\\ \\boxed{y(x)\\sim x-\\frac{1}{x}+O(x^{-3})\\ \\text{(special non-oscillatory branch)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x+\\sqrt{\\frac{2}{\\pi x}}\\Big(A\\cos\\!\\big(x-\\tfrac{\\pi}{4}\\big)+B\\sin\\!\\big(x-\\tfrac{\\pi}{4}\\big)\\Big)\\ (x\\to\\infty);\\ \\text{if }A=B=0:\\ y(x)\\sim x-\\frac{1}{x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as}\\quad x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\ (x\\to\\infty);\\ \\text{generically }y(x)=x+\\sqrt{\\frac{2}{\\pi x}}\\,[A\\cos(x-\\tfrac{\\pi}{4})+B\\sin(x-\\tfrac{\\pi}{4})]+o(x^{-1/2}),\\ \\text{and the unique nonoscillatory branch is }y(x)=x-\\frac{1}{x}+\\frac{1}{x^{3}}-\\frac{11}{x^{5}}+O(x^{-7}).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x \\,;\\, y(x)\\sim -\\tfrac{1}{6}\\,x^{3}\\quad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x-\\frac{1}{x}+O\\!\\left(x^{-3}\\right)\\;;\\quad y(x)\\sim -\\frac{x^{3}}{6}-9\\,x\\log x+O(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x-\\frac{1}{x}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty;\\ \\text{more precisely, }y(x)=x+\\frac{C_{1}\\cos x+C_{2}\\sin x}{\\sqrt{x}}-\\frac{1}{x}+O\\!\\left(x^{-5/2}\\right).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim x + C_{1}\\,J_{0}(x)+C_{2}\\,Y_{0}(x)-\\frac{1}{x}\\,,\\quad x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\;;\\quad y(x)\\sim -\\frac{x^{3}}{6}\\quad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim x\\quad\\text{as }x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x+\\sqrt{\\frac{2}{\\pi x}}\\left[C_{1}\\cos\\!\\left(x-\\frac{\\pi}{4}\\right)+C_{2}\\sin\\!\\left(x-\\frac{\\pi}{4}\\right)\\right]\\ (x\\to\\infty);\\ \\text{or}\\ y(x)\\sim x-\\frac{1}{x}+\\frac{1}{x^{3}}-\\frac{11}{x^{5}}+\\frac{289}{x^{7}}+\\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim x - \\frac{1}{x}\\quad (x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\text{Generic family: } y(x) \\sim x + C_1 J_0(x) + C_2 Y_0(x) - \\frac{1}{x} + O\\!\\left(\\frac{1}{x^{3}}\\right) \\ (x\\to\\infty) \\ ;\\ \\text{Special (tuned) family: } y(x) \\sim -\\frac{x^{3}}{6} - 9x\\ln x + C_1 x + C_2 \\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim x-\\frac{1}{x}+O\\!\\left(x^{-3}\\right)\\;;\\quad y(x)\\sim -\\frac{x^{3}}{6}-9\\,x\\ln x+O(x)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x+\\sqrt{\\frac{2}{\\pi x}}\\bigl[A\\cos(x-\\tfrac{\\pi}{4})+B\\sin(x-\\tfrac{\\pi}{4})\\bigr]\\ (x\\to\\infty);\\ \\text{if }A=B=0:\\ y(x)\\sim x-\\frac{1}{x}+O\\!\\left(\\frac{1}{x^{3}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\;;\\quad y(x)\\sim -\\frac{x^{3}}{6}-9\\,x\\ln x\\qquad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty;\\quad y(x)\\sim -\\frac{1}{6}\\,x^{3}\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\ ;\\ y(x)\\sim -\\tfrac{1}{6}\\,x^{3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\text{As }x\\to\\infty,\\ y(x)\\sim x;\\ \\text{more precisely }y(x)=x+C_1J_0(x)+C_2Y_0(x)-\\frac{1}{x}+O(x^{-3/2})\\ (\\text{etc.})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as}\\quad x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\;;\\quad y(x)\\sim -\\tfrac{1}{6}x^{3}-9\\,x\\ln x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\;;\\; y(x)\\sim -\\tfrac{1}{6}x^{3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)\\sim x-\\frac{1}{x}+\\frac{1}{x^{3}}+O(x^{-5})\\ \\text{as }x\\to\\infty;\\ \\text{in particular }y(x)\\sim x"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim x\\ ;\\ y(x)\\sim -\\frac{x^{3}}{6}\\,}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim x\\quad\\text{as}\\quad x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x + A\\cos x + B\\sin x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\ \\text{as}\\ x\\to\\infty\\ ;\\ y(x)\\sim -\\tfrac{1}{6}\\,x^{3}\\ \\text{as}\\ x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x + C_{1}\\sin x + C_{2}\\cos x\\ (x\\to\\infty);\\ \\text{in particular if }C_{1}=C_{2}=0:\\ y(x)\\sim x-\\frac{1}{x}+\\frac{1}{x^{3}}-\\frac{11}{x^{5}}+\\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad \\text{as}\\ x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim x\\;;\\quad y(x)\\sim -\\frac{x^{3}}{6}\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\;;\\quad y(x)\\sim -\\frac{1}{6}\\,x^{3}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)\\sim x\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad(x\\to\\infty)\\;;\\quad y(x)\\sim -\\frac{x^{3}}{6}\\quad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as}\\quad x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x+\\sqrt{\\tfrac{2}{\\pi x}}\\big[A\\cos(x-\\tfrac{\\pi}{4})+B\\sin(x-\\tfrac{\\pi}{4})\\big]\\ (x\\to\\infty)\\ ;\\ \\text{if }A=B=0,\\ y(x)\\sim x-\\tfrac{1}{x}+O(x^{-3})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x + A\\cos x + B\\sin x \\ (x\\to\\infty);\\ \\text{special non-oscillatory branch: } y(x)\\sim x-\\frac{1}{x}+\\frac{1}{x^{3}}-\\frac{11}{x^{5}}+\\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\;=\\;x\\;+\\;x^{-1/2}\\big[C_{1}\\cos x + C_{2}\\sin x\\big]\\;-\\;\\frac{1}{x}\\;+\\;O\\!\\left(x^{-3/2}\\right)\\quad(x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as}\\ x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\ ;\\ y(x)\\sim -\\,\\frac{x^{3}}{6} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad;\\quad y(x)\\sim-\\frac{x^{3}}{6}\\ \\ \\text{as}\\ \\ x\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim x + C_1 \\cos x + C_2 \\sin x \\ (x \\to \\infty);\\ \\text{in particular, } y(x) \\sim x - \\frac{1}{x} + O(x^{-3})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as}\\quad x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim x-\\frac{1}{x}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\;;\\quad y(x)\\sim -\\frac{x^{3}}{6}-9x\\ln x+O(x)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\ ;\\ y(x)\\sim -\\frac{x^{3}}{6} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)\\sim x\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty\\ \\ (\\text{more precisely }y(x)=x-\\tfrac{1}{x}+O(x^{-3}))}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)=x+C_{1}J_{0}(x)+C_{2}Y_{0}(x)-\\frac{1}{x}+o\\!\\left(\\frac{1}{x}\\right)\\quad(x\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)=x+\\frac{C_1\\cos x+C_2\\sin x}{\\sqrt{x}}+O\\!\\left(\\frac{1}{x}\\right),\\quad x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\ (x\\to\\infty);\\ \\text{more precisely }y(x)=x-\\frac{1}{x}+O(1/x^{3})\\ \\text{(non-oscillatory), and in general }y(x)=x-\\frac{1}{x}+C_{1}J_{0}(x)+C_{2}Y_{0}(x)+o(1).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x-\\frac{1}{x}+O(x^{-3})\\;;\\;y(x)\\sim -\\frac{1}{6}x^{3}-9x\\ln x+C x+o(x)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)\\sim x\\text{ as }x\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x + C_1 J_0(x) + C_2 Y_0(x)\\quad(x\\to\\infty);\\quad y(x)\\sim x - \\frac{1}{x} + \\frac{1}{x^3} - \\frac{11}{x^5} + \\frac{289}{x^7} + \\cdots\\ \\text{(if }C_1=C_2=0\\text{)} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\;;\\quad y(x)\\sim -\\tfrac{1}{6}\\,x^{3}\\,.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)\\sim x\\text{ as }x\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty,\\ \\ \\text{with}\\ \\ y(x)=x-\\frac{1}{x}+\\frac{1}{x^{3}}-\\,\\frac{11}{x^{5}}+\\frac{289}{x^{7}}+\\cdots.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim x\\;;\\quad y(x)\\sim -\\tfrac{1}{6}x^{3}-9\\,x\\ln x\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\ (x\\to\\infty);\\ \\text{more precisely }y(x)=x+\\frac{A\\cos(x-\\pi/4)+B\\sin(x-\\pi/4)}{\\sqrt{x}}-\\frac{1}{x}+o(x^{-1/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x + x^{-1/2}\\big(C_{1}\\cos x + C_{2}\\sin x\\big)\\quad(x\\to\\infty);\\quad\\text{if }C_{1}=C_{2}=0:\\; y(x)\\sim x-\\frac{1}{x}.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as}\\quad x\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{Generic: } y(x)\\sim x + C_{1}J_{0}(x)+C_{2}Y_{0}(x)\\sim x + \\sqrt{\\frac{2}{\\pi x}}\\bigl[A\\cos(x-\\tfrac{\\pi}{4})+B\\sin(x-\\tfrac{\\pi}{4})\\bigr]\\,,\\ x\\to\\infty;\\ \\text{Special: } y(x)\\sim x-\\frac{1}{x}+\\frac{1}{x^{3}}-\\frac{11}{x^{5}}+\\frac{289}{x^{7}}+O(x^{-9})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\ \\text{as}\\ x\\to\\infty\\ ;\\quad y(x)\\sim -\\tfrac{1}{6}\\,x^{3}\\ \\text{as}\\ x\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x-\\frac{1}{x}+\\frac{1}{x^{3}}-\\frac{11}{x^{5}}+O(x^{-7})\\ (x\\to\\infty);\\ \\text{more generally }y(x)\\sim x+A\\sqrt{\\frac{2}{\\pi x}}\\cos(x-\\tfrac{\\pi}{4}+\\phi)-\\frac{1}{x}+O(x^{-3/2}).}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty\\;\\;(\\text{more precisely }\\,y(x)=x-\\tfrac{1}{x}+o(1/x))}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\ (x\\to\\infty);\\ y(x)=x+\\rho\\,x^{-1/2}\\cos(x+\\phi)-\\frac{1}{x}+o(1/x)\\ \\text{(generic)};\\ y(x)=x-\\frac{1}{x}+\\frac{1}{x^{3}}+O(x^{-4})\\ \\text{(non-oscillatory branch)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x-\\frac{1}{x}+O\\!\\left(x^{-3}\\right)\\,;\\quad y(x)\\sim -\\frac{x^{3}}{6}-9\\,x\\ln x+O(x)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x+K\\,x^{1/4}\\cos\\big(x+\\phi\\big)\\,;\\quad y(x)\\sim x-\\frac{1}{x}+\\frac{1}{x^{3}}-\\frac{11}{x^{5}}+O(x^{-7})\\quad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim x \\text{ as } x\\to\\infty}"
+  }
+]

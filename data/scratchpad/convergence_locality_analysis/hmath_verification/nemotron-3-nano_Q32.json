@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\!\\big(\\frac{3}{2}(x+9t)\\big)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1+3\\exp(3(9t-x))}{1+\\exp(3(9t-x))}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=3-\\frac{2}{1+e^{-3(x-9t)}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=2-\\tanh\\!\\big(\\tfrac{3}{2}(x-9t)+C\\big)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=2-\\tanh\\!\\big(\\frac{3}{2}(x-9t)+C\\big)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\big(\\tfrac{3}{2}(x-9t)\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=2-\\tanh\\!\\bigl(\\frac{3}{2}(x-9t)\\bigr)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\Big(\\frac{3}{2}(x-9t+\\xi_0)\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\big(\\tfrac{3}{2}(x+9t)\\big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=3-\\frac{2}{1+A\\exp(3(x-9t))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\big(\\tfrac{3}{2}(x-9t)+\\xi\\big)\\;;\\;u(x,t)=2+\\tanh\\!\\big(\\tfrac{3}{2}(x+9t)+\\eta\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=2-\\tanh\\!\\big(\\frac{3}{2}(x-9t)\\big)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\left(\\frac{3}{2}(x-9t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=3-\\frac{2}{1+A\\,e^{-3(x-9t)}},\\; A\\in \\mathbb{R}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\big(\\tfrac{3}{2}(x-9t)\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\!\\Big(\\frac{3}{2}(x+9t)\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\!\\left(\\tfrac{3}{2}(x+9t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\big(\\frac{3}{2}(x+9t)+\\beta\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t+\\xi)\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t)=2+\\tanh\\Big( \\tfrac{3}{2}(x+9t)\\Big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\big(\\tfrac{3}{2}(x-9t)\\big)\\;;\\;u(x,t)=2+\\tanh\\!\\big(\\tfrac{3}{2}(x+9t)\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t+\\xi_0)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=2-\\tanh\\!\\big(\\frac{3}{2}(x-9t)\\big)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=1+\\frac{2}{1+e^{3(x-9t)}}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=1+\\frac{2}{1+\\exp\\big(3(x-9t)\\big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{e^{3(x-9t)}+3\\lambda}{e^{3(x-9t)}+\\lambda}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\tfrac{3}{2}(x-9t+\\theta)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\!\\Big(\\frac{3}{4}x+\\frac{27}{8}t\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\!\\big(\\tfrac{3}{2}(x+9t)\\big)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\bigl(\\frac{3}{2}(x-9t)\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\Big(\\frac{3}{2}\\big(x+\\frac{9}{4}t\\big)\\Big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 2 - \\tanh\\!\\big(\\frac{3}{2}(x-9t)\\big)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 2 - \\tanh\\!\\Big(\\frac{3}{2}(x - 9t)\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2\\pm\\tanh\\!\\big(\\tfrac{3}{2}(x+9t-x_0)\\big),\\ x_0\\in\\mathbb{R}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\left(\\frac32(x-9t)+\\xi_0\\right);\\quad u(x,t)=2+\\tanh\\!\\left(\\frac32(x+9t)+\\xi_0\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\big(\\frac{3}{2}(x-9t)\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\big(\\frac{3}{2}(x-9t)\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\left(\\frac{3}{2}(x-9t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\!\\Big(\\frac{3}{2}(x-9t)\\Big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\left(\\frac{3}{2}(x+18t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{3+e^{3(x-3t)}}{1+e^{3(x-3t)}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\Big(\\frac{3}{2}(x-9t)\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{3+ e^{3(x-9t)}}{1+ e^{3(x-9t)}};\\;\\; u(x,t)=1+ \\frac{2}{1+ e^{3(x-9t)}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\tfrac{3}{2}(x-9t)+\\beta\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=2+\\tanh\\!\\big(\\frac{3}{2}(x+9t)\\big)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\Big(\\frac{3}{2}(x-9t)+\\phi\\Big)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\!\\bigl(\\tfrac{3}{2}(x+6t-x_0)\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{e^{3(x-9t)}+3}{e^{3(x-9t)}+1}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)+\\phi\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x-9t+\\xi_0)\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\Big(\\frac{3}{2}(x-9t)+\\psi\\Big)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\dfrac{3+A e^{3(x-9t)}}{1+ A e^{3 (x-9t)}}\\ , \\quad A\\in\\mathbb{R}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t-x_0)\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\!\\big(\\tfrac{3}{2}(x-9t)\\big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,u(x,t)=2-\\tanh\\!\\Big(\\frac{3}{2}(x-9t)+\\phi\\Big);\\;u(x,t)=2+\\tanh\\!\\Big(\\frac{3}{2}(x+9t)+\\psi\\Big)\\,}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=3-\\dfrac{2}{1+ A\\, \\exp\\!\\big(3(x+9t)\\big)},\\quad A>0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=1+\\frac{2}{1+A e^{3(x-9t)}}\\;;\\;u(x,t)=1+\\frac{2}{1+A e^{-3(x-9t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\Big(\\frac{3}{2}(x+9t)\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\Big(\\frac{3}{2}(x-9t)\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=1+\\frac{2}{1+Ce^{3(x-9t)}}\\;;\\;u(x,t)=1+\\frac{2}{1+Ce^{-3(x-9t)}}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\!\\big(\\frac{3}{2}(x+9t-x_0)\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\tfrac{3}{2}(x+9t)+\\alpha\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = 2+\\tanh\\!\\big(\\frac{3}{2}(x-9t)\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=1+\\frac{2}{1+Ce^{3(x-9t)}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 2 - \\tanh\\!\\Big(\\frac32(x-9t)\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=1+\\frac{2}{1+e^{-3(x-9t)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t) = 2 + \\tanh\\!\\Big(\\frac{3}{2}(x+9t)\\Big)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1+3e^{3(x-9t)}}{1+e^{3(x-9t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\!\\big(\\tfrac32\\,(x+9t)+\\phi\\big)\\text{ and }u(x,t)=2-\\tanh\\!\\big(\\tfrac32\\,(x-9t)+\\phi\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{3+e^{\\sqrt{c}\\,(x-ct)}}{1+e^{\\sqrt{c}\\,(x-ct)}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 1 + \\frac{2}{1 + e^{3 (x - 9 t)}}\\; ;\\; u(x,t)=3-\\frac{2}{1+e^{-3(x-9t)}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\big(\\frac{3}{2}(x-9t)\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=1+\\frac{2}{1+e^{3(x-9t)}}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\left(\\frac32(x+9t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\big(\\frac{3}{2}(x-9t)\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\left(\\frac{3}{2}(x-9t)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t) = 2 - \\tanh\\!\\bigl(\\frac{3}{2} (x - 9 t) \\bigr ) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t) = 2 + \\tanh\\big(2(x+8t)\\big)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t)=3-\\frac{2}{1+\\exp\\!\\big(3(x+9t)\\big)} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=1+\\frac{2}{1+e^{-3(x-9t)}};\\;u(x,t)=3-\\frac{2}{1+e^{3(x-9t)}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\Big(\\frac{3}{2}(x-9t)+\\beta\\Big),\\ \\beta\\in\\mathbb{R}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2+\\tanh((3/2)(x+9t)+A)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=2-\\tanh\\left(\\frac{3}{2}(x-9t)+C\\right)}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\Big(\\frac{3}{2}\\,(x-9t+\\xi_0)\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-ct)\\right)\\) with \\(c=9?\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t) = 2 + \\tanh\\!\\big(\\frac{3}{2}(x+9t)+\\phi\\big)}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=3-\\frac{2}{1+e^{3(x+9t)}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t)=2-\\tanh\\!\\Big(\\frac{3}{2}(x-9t)\\Big); \\quad u(x,t)=2+\\tanh\\!\\Big(\\frac{3}{2}(x-9t)\\Big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)+\\beta\\right),\\ \\beta\\in\\mathbb{R}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{U(x,t) = 2 + \\frac{2}{\\pi} \\arctan\\left( \\frac{3\\pi}{4} \\big( x + \\frac{9\\pi^2}{4} t\\big) \\right)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=1+\\frac{2}{1+e^{3(x-9t)+\\xi}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\big(\\tfrac{3}{2}(x+9t)\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=3-\\frac{2}{1+Ae^{3(x-9t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$u(x,t)=2+\\tanh\\left(\\frac{3}{2}(x-9t)\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)+\\xi_0\\right)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=3-\\frac{2}{1+B e^{3(x+9t)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\left(\\frac{3}{2}(x-9t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\left(\\frac{3}{2}\\,(x-9t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\Bigl(\\frac{1+\\sqrt3}{2}(x-(5+3\\sqrt3)t)\\Bigr)\\;;\\;u(x,t)=2-\\tanh\\!\\Bigl(\\frac{1-\\sqrt3}{2}(x-(5-3\\sqrt3)t)\\Bigr)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{3+A\\,\\exp\\big(3(x-9t)\\big)}{1+A\\,\\exp\\big(3(x-9t)\\big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=3-\\frac{2}{1+e^{-3(x-9t)}}}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\left(\\frac{3}{2}(x-9t)+\\delta\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\Big(\\frac{3}{2}(x-9t)\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=3-\\frac{2}{1+\\exp\\big[3(x+9t)+\\theta\\big]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=1+\\frac{2}{1+e^{3(x-9t)}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\Big(\\frac{3}{2}(x-9t)\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 2 - \\tanh\\left( \\frac{3}{2}(x-9t) \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=2-\\tanh\\left(\\frac{3}{2}(x-9t)\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=2-\\tanh\\left(\\frac{3}{2}(x-9t)\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=1+\\frac{2}{1+K\\exp\\!\\bigl(3(x-9t)\\bigr)}\\,,\\qquad K\\in\\mathbb{R}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=1+\\frac{2}{1+e^{3(x-9t)}}}\\ \\text{(or }u(x,t)=2-\\tanh(\\tfrac{3}{2}(x-9t))\\text{)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=3-\\frac{2}{1+e^{-3(x-9t)}}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=3-\\frac{2}{1+A\\,\\exp(3(x+9t))}}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)+\\psi\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=1+\\frac{2}{1+\\exp(3(x-9t))} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\!\\Big(\\frac{3}{2}(x+9t - x_0)\\Big),\\qquad x_0\\in\\mathbb{R}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\big(3(x-36t)\\big)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\frac{1+3e^{-3(x-9t)}}{1+e^{-3(x-9t)}}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=1+\\frac{2}{1+\\exp(3(x-9t))}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{3+e^{k(x-ct)}}{1+e^{k(x-ct)}}=1+\\dfrac{2}{1+e^{k(x-ct)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=1+\\frac{2}{1+e^{-3(x+3t)}}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=1+\\frac{2}{1+\\exp(3(x-9t))}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\Big(\\frac{3}{2}(x-9t)\\Big)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\!\\Big(\\frac{3}{2}(x+9t)\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\big(\\frac{3}{2}(x-9t-\\xi_0)\\big),\\ \\xi_0\\in\\mathbb{R}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\left(\\frac32(x-9t)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\tfrac{3}{2}z\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = 2+\\tanh\\!\\Big(\\frac{3}{2}\\,(x-9t)\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\big(\\tfrac{3}{2}(x-9t)+\\beta\\big)\\;;\\;u(x,t)=2+\\tanh\\big(\\tfrac{3}{2}(x+9t)+\\beta\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\big(\\tfrac{3}{2}(x+9t)+\\Phi\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1+3e^{3(x+9t)}}{1+e^{3(x+9t)}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\big(\\frac{3}{2}(x-9t)+\\phi\\big),\\ \\phi\\in \\mathbb{R}.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t) = 1 + \\frac{2}{1 + e^{\\beta(x + ct)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=3-\\frac{2}{1+K e^{3(x-9t)}};\\quad u(x,t)=\\frac{1+3K e^{3(x-9t)}}{1+K e^{3(x-9t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=3-\\frac{2}{1+\\exp\\!\\big[-3(x-9t+\\xi_0)\\big]}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\big(\\phi+\\tfrac{3}{2}(x-9t)\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=2-\\tanh\\!\\big(\\frac{3}{2}(x-9t-\\theta)\\big)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\Big(\\frac{3}{2}\\,(x-9t)+C\\Big)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\big(\\tfrac{3}{2}(x+9t)+\\beta\\big)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\big(\\frac{3}{2}(x-9t)\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\!\\Big(\\frac{3}{2}(x+9\\,t)\\Big)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1+3e^{3(x+9t)}}{1+e^{3(x+9t)}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\big(\\tfrac{3}{2}(x-9t)\\big);\\;u(x,t)=2+\\tanh\\!\\big(\\tfrac{3}{2}(x+9t)\\big)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\left(\\frac{3}{2}(x-9t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\big(\\frac{3}{2}(x-9t)\\big)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\!\\big(\\frac{3}{2}(x+9t-x_0)\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\big(\\tfrac{3}{2}(x-9t)+C\\big)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\!\\Big(\\frac{3}{2}(x-9t)\\Big)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2-\\tanh\\big(\\frac{3}{2}(x-9t)\\big)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\!\\Big(\\frac{3}{2}(x+9t)\\Big)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  }
+]

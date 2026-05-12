@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left( \\frac{\\sin^{2} x}{x^{3}} \\log\\left(1 + t^{2} x^{2}\\right) \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=(xt)^{t^{2}\\sin^{2}x/x}=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x}{x}\\ln(xt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\exp\\left( t^{2} \\frac{\\sin^{2} x}{x} \\log(t x) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^3\\sin^2(x)\\log(xt)\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\exp\\left(t^3\\sin^2(x)\\ln(1+xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\exp\\left( \\frac{\\sin^{2} x}{x^{3}} \\log\\left(1 + x^{2} t^{2}\\right) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t^2\\sin^2 x}{x}\\log(tx)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t^2\\sin^2 x}{x}\\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^{3}\\sin^{2}(x)\\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\exp\\left(\\frac{t^{2}\\sin^{2}x}{x}\\log(tx)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^{3}\\sin^{2}x\\,\\log(tx)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t\\sin^2x}{x^2}\\log(1+xt)\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^3\\sin^2(x)\\ln(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=1"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\exp\\left(\\frac{\\sin^{2}x}{x^{3}}\\ln\\left(1+t^{2}x^{2}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\big(t^{3}\\sin^{2}(x)\\ln(tx)\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^3 \\sin^2(x) \\log(x t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(t^{2}\\frac{\\sin^{2}x}{x}\\log(xt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left( t^2 \\frac{\\sin^2 x}{x} \\log(xt) \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^{3}\\sin^{2}(x)\\log(tx)\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\exp\\left(t^{2}\\frac{\\sin^{2}(x)}{x}\\ln(tx)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\!\\left(t^{2}\\frac{\\sin^{2}x}{x}\\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\left(\\frac{t^2\\sin^2 x}{x}\\ln(xt)\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\exp\\left(\\frac{t\\sin^2 x}{x^2}\\log(1+xt)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=\\exp\\left(\\frac{\\sin^2 x}{x^3}\\log(1+(xt)^2)\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp( t^3 \\sin^2(x) \\ln(tx) )"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp(t^{3}\\sin^{2}x\\,\\ln(xt))\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t^{2} \\sin^{2} x}{x} \\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(c\\,t^{2}\\frac{\\sin^{2}x}{x}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\left(\\frac{t^2\\sin^2 x}{x}\\log(tx)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\exp\\left(\\frac{t^{2} \\sin^{2} x \\log(xt)}{x}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp(\\sin^2 x\\, t^3\\log(x t))\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^3 \\sin^2 x \\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=\\exp\\!\\left(\\frac{\\sin^2 x}{x}\\,t^2\\ln(tx)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^3\\sin^2(x)\\log(xt)\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t^{2}\\sin^{2}x}{x}\\ln(tx)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left( t^2 \\frac{\\sin^2 x}{x} \\log(tx) \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=\\exp\\!\\big(t^3\\sin^2(x)\\log(xt)\\big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(t^2\\frac{\\sin^2 x}{x}\\log(xt)\\right)=(xt)^{t^2\\sin^2 x/x}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\exp\\left(t^3\\sin^2(x)\\log(x t)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\exp\\left(t^3\\sin^2(x)\\log(xt)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left( \\frac{t \\sin^{2} x}{x^{2}} \\log(1 + x t) \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t^{2}\\sin^{2}x}{x}\\ln(tx)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x}{x}\\ln(xt)\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^{3}\\sin^{2}(x)\\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(\\frac{t^2\\sin^2 x\\,\\log(tx)}{x}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^3 \\sin^2 x \\log(t x)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^{3}\\sin^{2}x\\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\((xt)^{\\,t^2\\sin^2(x)/x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^3\\sin^2(x)\\ln(xt)\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\exp\\left(\\frac{t\\sin^{2}x}{x^{2}}\\ln(1+xt)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=1"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^{2}\\frac{\\sin^{2}x}{x}\\log(tx)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\exp\\!\\big(t^3\\sin^2(x)\\log(xt)\\big)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\exp\\left(\\frac{t^{2}\\sin^{2}(x)}{x}\\log(xt)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(\\frac{f(xt)\\sin^2(x)}{x^3}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\exp\\left(\\frac{t^{2}\\sin^{2}(x)}{x}\\ln(xt)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\left(\\dfrac{t^{2}\\sin^{2}x}{x}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\left(t^{3}\\sin^{2}(x)\\ln(tx)\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{\\sin^2 x}{x^3}\\ln(1+t^2x^2)\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\big(t^3\\sin^2(x)\\log(tx)\\big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^{3}\\sin^{2}(x)\\ln(tx)\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^{3}\\sin^{2}(x)\\log(x t)\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x}{x}\\log(xt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(t^{2}\\log(xt)\\,\\frac{\\sin^{2}(x)}{x}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\big(t^{3}\\sin^{2}x\\,\\log(xt)\\big)=(xt)^{t^{3}\\sin^{2}x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\left(t^{2}\\frac{\\sin^{2}x}{x}\\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left( \\frac{t \\sin^{2} x}{x^{2}} \\ln(1 + x t) \\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x}{x}\\ln(xt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t^2\\sin^2(x)}{x}\\log(xt)\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}(x)}{x}\\log(xt)\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\exp\\left(\\frac{t^2\\sin^2 x}{x}\\log(tx)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\exp\\left(t\\left(\\frac{\\sin x}{x}\\right)^2\\log(1+xt)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\exp\\left(t^3\\sin^2(x)\\log(tx)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\exp\\left(t^{3}\\sin^{2}(x)\\log(xt)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\exp\\left( t \\frac{\\sin^{2} x}{x^{2}} \\ln(1+xt) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\left(t^{2}\\frac{\\sin^{2}x}{x}\\log(xt)\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(t^2\\frac{\\sin^2 x}{x}\\log(x t)\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\left(t^{2}\\frac{\\sin^{2}x}{x}\\ln(tx)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\!\\left(t^3\\sin^2(x)\\log(xt)\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{\\sin^{2}x}{x^{3}}\\log\\left(1+x^{2}t^{2}\\right)\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\exp\\left( \\frac{t^{2} \\sin^{2} x \\log(t x)}{x} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left( \\frac{t^{2} \\sin^{2}(x)}{x} \\ln(xt) \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^{3}\\sin^{2}(x)\\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\!\\left(t^2\\frac{\\sin^2(x)}{x}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\left(\\sin^2(x)\\,t^3\\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\big(t^{3}\\sin^{2}x\\,\\ln(xt)\\big)=(xt)^{t^{3}\\sin^{2}x}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\exp\\left(t^3\\sin^2(x)\\log(xt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(\\frac{\\sin^2(x)}{x}\\,t^2\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\exp\\left(t^3\\sin^2(x)\\ln(xt)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^{3}\\sin^{2}x\\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{\\sin^2 x}{x^3}\\log\\left(1+t^2x^2\\right)\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^{3}\\sin^{2}(x)\\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\exp\\left( \\sin^2 x \\cdot t^3 \\log(xt) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\exp\\left( t^3 \\sin^2 x \\, \\log(xt) \\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\exp\\left(t^{3}\\sin^{2}(x)\\log(xt)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\big(t^{3}\\sin^{2}(x)\\log(xt)\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\left(\\frac{t^2\\sin^2(x)}{x}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\left(F(xt)\\,\\dfrac{\\sin^2 x}{x^3}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\big(t^{3}\\sin^{2}(x)\\,K(xt)\\big)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\exp\\left( t^{2} \\frac{\\sin^{2} x}{x} \\log(xt) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x}{x}\\log(xt)\\right)=(xt)^{t^{2}\\sin^{2}x/x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\exp\\left(t^{2}\\frac{\\sin^{2}x}{x}\\log(tx)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{\\sin^{2} x}{x^{3}} \\log\\left(1 + x^{2} t^{2}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(Ce^{-2x}\\sin^2(x)\\,t\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(t^{2}\\frac{\\sin^{2}x}{x}\\log(xt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left( t^{2} \\frac{\\sin^{2} x}{x} \\log(xt) \\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x}{x}\\ln(xt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t^{2} \\sin^{2}(x)}{x} \\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp(t^{3}\\sin^{2}x)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^{2}\\frac{\\sin^{2}x}{x}\\ln(tx)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^{3}\\sin^{2}(x)\\ln(tx)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\exp\\left(t^3\\sin^2 x\\,\\ln(xt)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{e^{t^{3} \\sin^{2}(x) \\ln(t x)}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(t^{3}\\sin^{2}x\\,\\log(tx)\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=1\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "1"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\exp\\left(t^{2} \\frac{\\sin^{2} x}{x} \\log\\left(t x\\right)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(\\frac{\\sin^2 x}{x}\\,t^2\\log(xt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\!\\left(t^3\\sin^2 x\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left( \\frac{t^{2} \\sin^{2} x}{x} \\log(t x) \\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\left(t^3\\sin^2 x\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t^{2}\\sin^{2}x}{x}\\ln(tx)\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u = \\exp\\left( \\frac{t^2 \\sin^2 x}{x} \\ln(xt) \\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=e^{K t^{3}\\sin^{2}x\\ln(tx)}=(tx)^{K t^{3}\\sin^{2}x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\big(x^{-3}\\sin^2(x)\\,H(xt)\\big)\\) with \\(H(0)=0,\\ H(\\xi)=o(\\xi)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^3\\sin^2 x\\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=1"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\big(t^{3}\\sin^{2}(x)\\log(xt)\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\big(t^3\\sin^2 x\\big)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "v(x,t)=K \\frac{\\sin^2 x}{x^{3-\\gamma}} t^{\\gamma} \\text{ for any constant } K \\text{ and any } \\gamma>1"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^3\\sin^2(x)\\log(xt)\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^{3}\\sin^{2}(x)\\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\exp\\left(t^3\\sin^2(x)\\log(tx)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\exp\\left(\\frac{\\sin^{2}x}{x^{3}}\\log\\left(1+(xt)^{2}\\right)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  }
+]

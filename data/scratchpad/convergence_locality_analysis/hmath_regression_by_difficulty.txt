@@ -1,0 +1,54 @@
+================================================================================
+DIFFICULTY-STRATIFIED REGRESSION (paper aux analysis 2)
+================================================================================
+
+Base pool: 491 (model, question) observations across 8 models and 63 questions.
+Question difficulty proxy = per-question mean correct_rate across models. Range: [0.000, 0.996], median 0.360.
+
+Difficulty regimes:
+  hard:   q_mean_correct < 0.25 -> 26 questions, 201 observations
+  middle: 0.25 <= q_mean_correct <= 0.75 -> 17 questions, 134 observations
+  easy:   q_mean_correct > 0.75 -> 20 questions, 156 observations
+
+--- [hard subset] n=201, models=8, questions=26 ---
+R^2 = 0.4177, Adj R^2 = 0.2984, F = 3.502, F p = 4.207e-08
+convergence_log_linear: coef=-0.0109, se=0.0112, t=-0.969, p=0.3339
+locality_log_linear:    coef=-0.0833, se=0.0329, t=-2.535, p=0.0122
+
+
+--- [middle subset] n=134, models=8, questions=17 ---
+R^2 = 0.4168, Adj R^2 = 0.2818, F = 3.088, F p = 2.828e-05
+convergence_log_linear: coef=-0.1067, se=0.0682, t=-1.564, p=0.1207
+locality_log_linear:    coef=+0.1091, se=0.1827, t=+0.597, p=0.5516
+
+
+--- [easy subset] n=156, models=8, questions=20 ---
+R^2 = 0.3927, Adj R^2 = 0.2588, F = 2.933, F p = 2.229e-05
+convergence_log_linear: coef=-0.0415, se=0.0322, t=-1.288, p=0.2001
+locality_log_linear:    coef=+0.0923, se=0.0676, t=+1.366, p=0.1745
+
+
+--- [full pool (recap)] n=491, models=8, questions=63 ---
+R^2 = 0.8827, Adj R^2 = 0.8628, F = 44.416, F p = 1.547e-155
+convergence_log_linear: coef=-0.0451, se=0.0202, t=-2.236, p=0.0259
+locality_log_linear:    coef=+0.0281, se=0.0505, t=+0.556, p=0.5783
+
+
+Cutoff sweep on q_mean_correct (one-sided thresholds):
+  cutoff   side     n  qs  conv coef   p_conv   loc coef    p_loc    R^2
+    0.10  lower   185  24    -0.0039   0.6927    -0.0330   0.3168  0.348
+    0.10  upper   306  39    -0.0670   0.0456    +0.0931   0.2037  0.719
+    0.20  lower   201  26    -0.0109   0.3339    -0.0833   0.0122  0.418
+    0.20  upper   290  37    -0.0669   0.0513    +0.1315   0.0933  0.672
+    0.30  lower   217  28    -0.0025   0.8895    -0.0506   0.3549  0.458
+    0.30  upper   274  35    -0.0937   0.0084    +0.1554   0.0494  0.659
+    0.40  lower   265  34    -0.0301   0.2252    -0.0308   0.6754  0.545
+    0.40  upper   226  29    -0.0684   0.0508    +0.1461   0.0506  0.564
+    0.50  lower   280  36    -0.0342   0.1938    -0.0458   0.5467  0.559
+    0.50  upper   211  27    -0.0708   0.0395    +0.1849   0.0130  0.488
+    0.60  lower   288  37    -0.0344   0.1907    -0.0525   0.4952  0.593
+    0.60  upper   203  26    -0.0717   0.0435    +0.1833   0.0135  0.439
+    0.70  lower   296  38    -0.0416   0.1147    -0.0567   0.4621  0.637
+    0.70  upper   195  25    -0.0686   0.0567    +0.1938   0.0099  0.416
+    0.80  lower   358  46    -0.0562   0.0412    +0.0070   0.9282  0.769
+    0.80  upper   133  17    -0.0384   0.1935    +0.0268   0.6693  0.302

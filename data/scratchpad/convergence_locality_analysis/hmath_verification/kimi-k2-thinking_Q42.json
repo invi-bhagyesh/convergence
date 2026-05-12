@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim e^{\\frac{x^2}{2}} \\left[ \\frac{e^{-1/8} + e^{-9/8}}{2} + \\frac{e^{-9/8} - e^{-1/8}}{2} \\operatorname{erf}\\!\\left( \\frac{x-1}{\\sqrt{2\\epsilon}} \\right) \\right] }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\, y(x)\\approx \\exp\\!\\big(\\frac{x^{2}}{2}-\\frac{9}{8}\\big)+\\frac{\\exp(3/8)-\\exp(-5/8)}{2}\\,\\operatorname{erfc}\\!\\big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\big)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_unif(x)=\\frac{e^{x^2/2}}{2}\\left[e^{-1/8}+e^{-9/8}+(e^{-9/8}-e^{-1/8})\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{x^{2}/2-9/8}+\\frac{e-1}{2}e^{-5/8}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim e^{-9/8}e^{x^{2}/2}+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\big)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\Big(\\frac{x^2}{2} - \\frac{9}{8}\\Big) + \\frac{\\exp\\!\\big(\\frac{3}{8}\\big) - \\exp\\!\\big(-\\frac{5}{8}\\big)}{2}\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2}\\,\\epsilon^{1/2}}\\Big) \\quad (\\epsilon\\to0^+,\\;x>1) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx e^{\\frac{x^2}{2}-\\frac{9}{8}}+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx e^{\\frac{x^2}{2} - \\frac{9}{8}} + \\frac{e^{\\frac{x^2}{2} - \\frac{1}{8}} - e^{\\frac{x^2}{2} - \\frac{9}{8}}}{2} \\operatorname{erfc}\\!\\bigg(\\frac{x-1}{\\sqrt{2\\epsilon}}\\bigg) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\Big(\\frac{x^2 - (3/2)^2}{2}\\Big) + \\frac{\\exp\\!\\Big(\\frac{1 - (1/2)^2}{2}\\Big) - \\exp\\!\\Big(\\frac{1 - (3/2)^2}{2}\\Big)}{2}\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\Big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx e^{\\frac{x^2}{2} - \\frac{9}{8}} + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right) \\quad (x>1). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = e^{\\frac{x^2-9/4}{2}} + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\Bigl(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Bigr) + O(\\varepsilon^{1/2}) \\quad (x>1). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\exp(\\tfrac{x^2}{2}-\\tfrac{9}{8})+\\tfrac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\big(\\tfrac{x-1}{\\sqrt{2\\epsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim e^{\\frac{x^2}{2} - \\frac{9}{8}} + \\frac{e^{\\frac{3}{8}} - e^{-\\frac{5}{8}}}{2}\\,\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\big(\\frac{x^2}{2} - \\frac{9}{8}\\big) + \\frac{e^{3/8} - e^{-5/8}}{2} \\operatorname{erfc}\\!\\big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\exp\\!\\left(\\frac{x^2}{2} - \\frac{9}{8}\\right) + \\frac{\\exp\\!\\left(\\frac{3}{8}\\right) - \\exp\\!\\left(-\\frac{5}{8}\\right)}{2}\\,\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\exp\\left(\\frac{x^2}{2} - \\frac{9}{8}\\right) + \\frac{\\exp\\left(\\frac{3}{8}\\right) - \\exp\\left(-\\frac{5}{8}\\right)}{2}\\,\\operatorname{erfc}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right) \\qquad (\\epsilon\\to0^+,\\;x>1). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{-9/8}e^{x^{2}/2}+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right),\\ x>1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{x^2/2 - 9/8} + \\frac{e^{3/8} - e^{-5/8}}{2}\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\exp\\!\\Big(\\frac{x^2 - (3/2)^2}{2}\\Big) + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{\\frac{x^2}{2}-\\frac{9}{8}}+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\, y(x) \\approx e^{\\frac{x^2}{2}} \\Bigg[ e^{-\\frac{1}{8}} + \\big(e^{-\\frac{9}{8}} - e^{-\\frac{1}{8}}\\big)\\frac{1+\\operatorname{erf}\\!\\big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\big)}{2} \\Bigg] \\quad \\text{for } x>1 \\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{ y(x) \\approx \\frac{\\exp\\!\\big(\\frac{x^{2} - (1/2)^{2}}{2}\\big) + \\exp\\!\\big(\\frac{x^{2} - (3/2)^{2}}{2}\\big)}{2} + \\frac{\\exp\\!\\big(\\frac{x^{2} - (3/2)^{2}}{2}\\big) - \\exp\\!\\big(\\frac{x^{2} - (1/2)^{2}}{2}\\big)}{2}\\,\\operatorname{erf}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big) \\quad (x>1) }\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx \\exp\\!\\big(\\frac{x^2}{2}-\\frac{9}{8}\\big)+\\frac{e^{3/8}-e^{-5/8}}{2}\\Bigl[1-\\operatorname{erf}\\!\\big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\big)\\Bigr]\\text{ for }x>1,\\ \\varepsilon\\ll1\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx e^{\\frac{x^2}{2} - \\frac{9}{8}} + \\frac{e^{3/8} - e^{-5/8}}{2} \\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right) \\quad\\text{for } x>1. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\exp\\!\\big(\\frac{x^2}{2}-\\frac{9}{8}\\big)+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\Big(\\frac{4x^{2} - 9}{8}\\Big) + \\frac{e - 1}{2}\\,\\exp\\!\\Big(-\\frac{5}{8}\\Big)\\,\\operatorname{erfc}\\!\\Big(\\frac{x - 1}{\\sqrt{2\\varepsilon}}\\Big) \\quad (x>1). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x) \\approx \\exp\\!\\Big(\\frac{x^{2}}{2} - \\frac{9}{8}\\Big) + \\frac{\\exp(3/8) - \\exp(-5/8)}{2}\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\Big),\\qquad x>1\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\Bigl(\\frac{x^2}{2} - \\frac{9}{8}\\Bigr) + \\frac{e^{3/8} - e^{-5/8}}{2} \\operatorname{erfc}\\!\\Bigl(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Bigr) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)=e^{x^{2}/2-9/8}+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{x^2/2 - 9/8} + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\text{erfc}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)\\sim \\exp\\!\\bigl(\\frac{x^2}{2}-\\frac18\\bigr)\\left[1+(e^{-1}-1)\\Phi\\!\\bigl(\\frac{x-1}{\\sqrt{\\epsilon}}\\bigr)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\Big(\\frac{x^2}{2} - \\frac{9}{8}\\Big) + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big) \\quad\\text{for }x>1\\text{ as }\\varepsilon\\to0^+. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx e^{\\frac{x^2}{2} - \\frac{9}{8}} + \\frac{e^{3/8} - e^{-5/8}}{2} \\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right), \\qquad x>1,\\ \\epsilon\\ll1. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{\\,y(x)\\sim \\exp\\!\\big(\\frac{x^2}{2}-\\frac{9}{8}\\big)+\\frac{1}{2}\\big(\\exp(\\tfrac{3}{8})-\\exp(-\\tfrac{5}{8})\\big)\\operatorname{erfc}\\!\\big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\big)\\,}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim e^{x^2/2-9/8}+\\frac{e^{3/8}-e^{-5/8}}{2}\\,\\mathrm{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{\\frac{x^2}{2}}\\left[e^{-9/8}+\\frac{e^{-1/8}-e^{-9/8}}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{x^2/2-9/8}+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) \\approx \\exp\\left(\\frac{x^2}{2} - \\frac{9}{8}\\right) + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right), \\qquad x>1. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{\\frac{x^{2}}{2}-\\frac{9}{8}}+\\frac{e^{\\frac{3}{8}}-e^{-\\frac{5}{8}}}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx e^{\\frac{x^2}{2} - \\frac{9}{8}} + \\frac{e^{3/8} - e^{-5/8}}{2} \\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big), \\quad x>1. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\exp\\!\\left(\\frac{x^2}{2}-\\frac{9}{8}\\right)+\\frac{\\exp\\!\\left(\\frac{3}{8}\\right)-\\exp\\!\\left(-\\frac{5}{8}\\right)}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx e^{\\frac{x^2}{2} - \\frac{9}{8}} + \\frac{e^{3/8} - e^{-5/8}}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{x^2/2-9/8}+\\frac{e^{3/8}-e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{\\frac{x^2}{2} - \\frac{9}{8}} + \\frac{e^{3/8} - e^{-5/8}}{2}\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x) = e^{\\frac{x^2 - (3/2)^2}{2}} + \\frac{e^{\\frac{1^2 - (1/2)^2}{2}} - e^{\\frac{1^2 - (3/2)^2}{2}}}{2} \\operatorname{erfc}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\exp\\!\\Big(\\frac{x^2}{2}-\\frac{9}{8}\\Big)+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim e^{\\frac{x^{2}}{2}-\\frac{9}{8}}+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\,\\varepsilon}}\\Big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\big(\\frac{x^2}{2}-\\frac{9}{8}\\big)+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\big)\\ \\text{for }x>1 }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx e^{\\frac{x^2}{2}-\\frac{9}{8}}+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right),\\ x>1\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\exp\\!\\Big(\\frac{x^2}{2} - \\frac{9}{8}\\Big) + \\frac{\\exp(3/8) - \\exp(-5/8)}{2} \\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y_{unif}(x)=e^{x^2/2-9/8}+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx \\exp\\left(\\frac{x^2}{2} - \\frac{9}{8}\\right) + \\frac{e^{3/8} - e^{-5/8}}{2}\\operatorname{erfc}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\( y(x) \\approx \\exp\\!\\big(\\frac{x^{2}}{2} - \\frac{9}{8}\\big) + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\big) \\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[y(x) \\approx e^{x^2/2 - 9/8} + \\frac{e^{3/8} - e^{-5/8}}{2} \\operatorname{erfc}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) \\approx e^{\\frac{x^2}{2}} \\left[ \\frac{e^{-1/8} + e^{-9/8}}{2} + \\frac{e^{-9/8} - e^{-1/8}}{2} \\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right) \\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle y(x) \\approx \\exp\\!\\Big(\\frac{x^2}{2} - \\frac{9}{8}\\Big) + \\frac{e-1}{2}\\,\\exp\\!\\Big(-\\frac{5}{8}\\Big)\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\Big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x) \\approx \\exp\\!\\bigl(\\tfrac{x^2}{2} - \\tfrac{9}{8}\\bigr) + \\frac{\\exp(\\tfrac{3}{8}) - \\exp(-\\tfrac{5}{8})}{2}\\,\\operatorname{erfc}\\!\\Bigl(\\frac{x-1}{\\sqrt{2\\epsilon}}\\Bigr)\\quad \\text{for }x>1\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\Big(\\frac{x^2}{2} - \\frac{9}{8}\\Big) + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\,\\varepsilon}}\\Big) \\qquad (x>1,\\;\\varepsilon\\ll1). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{unif}(x) = e^{\\frac{x^2}{2} - \\frac{9}{8}} + \\frac{e^{3/8} - e^{-5/8}}{2} \\left[1 - \\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\left(\\frac{x^2 - \\bigl(\\frac32\\bigr)^2}{2}\\right) + \\frac{\\exp\\!\\left(\\frac{1^2 - \\bigl(\\frac12\\bigr)^2}{2}\\right) - \\exp\\!\\left(\\frac{1^2 - \\bigl(\\frac32\\bigr)^2}{2}\\right)}{2}\\Bigl[1 - \\operatorname{erf}\\Bigl(\\frac{x-1}{\\sqrt{2\\,\\varepsilon}}\\Bigr)\\Bigr] \\quad (x>1). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\exp\\!\\Big(\\frac{x^2 - (3/2)^2}{2}\\Big) + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big) \\qquad (x>1,\\ \\varepsilon\\ll 1). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\exp\\left(\\frac{x^2}{2} - \\frac{9}{8}\\right) + \\frac{e-1}{2}\\exp\\left(-\\frac{5}{8}\\right)\\operatorname{erfc}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\exp\\left(\\frac{x^2}{2} - \\frac{9}{8}\\right) + \\left[\\exp\\left(\\frac{3}{8}\\right) - \\exp\\left(-\\frac{5}{8}\\right)\\right]\\left(1 - \\frac{1}{\\sqrt{2\\pi}}\\int_{-\\infty}^{\\frac{x-1}{\\sqrt{\\epsilon}}}\\exp\\left(-\\frac{s^2}{2}\\right)\\,ds\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{\\frac{x^2}{2}-\\frac{9}{8}}+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right),\\quad x>1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\big(\\frac{x^2}{2} - \\frac{9}{8}\\big) + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_{unif}(x)=e^{x^2/2-9/8}+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{1 - \\operatorname{erf}\\!\\big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\big)}{2}\\,e^{\\frac{x^2}{2}-\\frac{1}{8}} + \\frac{1 + \\operatorname{erf}\\!\\big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\big)}{2}\\,e^{\\frac{x^2}{2}-\\frac{9}{8}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\exp\\left(\\frac{x^2}{2} - \\frac{9}{8}\\right) + \\frac{e^{3/8} - e^{-5/8}}{2} \\, \\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\exp\\!\\big(\\tfrac{x^{2}}{2}-\\tfrac{9}{8}\\big)+\\tfrac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\big(\\tfrac{x-1}{\\sqrt{2\\epsilon}}\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\exp\\!\\big(\\frac{x^2}{2}-\\frac{9}{8}\\big)+\\frac{e^{3/8}-e^{-5/8}}{2}\\Big[1-\\operatorname{erf}\\!\\big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\big)\\Big]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim y_R(x)+\\frac{y_L(1)-y_R(1)}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right)\\,},\\ \\text{with }y_R(x)=e^{x^2/2-9/8}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-9/8}e^{x^2/2}+\\frac{e^{3/8}-e^{-5/8}}{2}\\,\\mathrm{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{\\frac{x^2}{2}-\\frac{9}{8}}+\\frac{e^{-5/8}-e^{3/8}}{2}\\left[\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right)-1\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\approx e^{x^2/2} \\left[ \\frac{e^{-1/8} + e^{-9/8}}{2} + \\frac{e^{-9/8} - e^{-1/8}}{2} \\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right) \\right]}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim e^{x^2/2}\\left[ e^{-1/8}\\,\\frac{1-\\operatorname{erf}\\!\\big(\\tfrac{x-1}{\\sqrt{2\\varepsilon}}\\big)}{2} + e^{-9/8}\\,\\frac{1+\\operatorname{erf}\\!\\big(\\tfrac{x-1}{\\sqrt{2\\varepsilon}}\\big)}{2} \\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\frac{e^{x^2/2}}{2}\\Big[(e^{-1/8}+e^{-9/8})+(e^{-9/8}-e^{-1/8})\\operatorname{erf}\\!\\big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\big)\\Big]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx \\exp(\\tfrac{x^2}{2})\\left[\\tfrac{e^{-9/8}+e^{-1/8}}{2}+\\tfrac{e^{-9/8}-e^{-1/8}}{2}\\operatorname{erf}\\!\\left(\\tfrac{x-1}{\\sqrt{2\\varepsilon}}\\right)\\right]\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\Big(\\frac{x^2}{2} - \\frac{9}{8}\\Big) + \\frac{\\exp(3/8) - \\exp(-5/8)}{2}\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big) \\quad\\text{for } x>1. }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx e^{x^{2}/2-9/8}+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{\\epsilon}}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\( \\boxed{ y(x) \\approx \\exp\\!\\big(\\frac{x^2}{2} - \\frac{9}{8}\\big) + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\big) } \\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\left(\\frac{x^2}{2} - \\frac{9}{8}\\right) + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\exp\\!\\Big(\\frac{x^2 - 9/4}{2}\\Big) + \\frac{e^{3/8} - e^{-5/8}}{2} \\, \\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\,\\varepsilon}}\\Big) \\qquad (\\varepsilon\\to0^+,\\;x>1). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\Big(\\frac{x^2}{2} - \\frac{9}{8}\\Big) + \\frac{\\exp(3/8) - \\exp(-5/8)}{2}\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\Big) \\quad (x>1). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\left(\\frac{x^2}{2}-\\frac{9}{8}\\right)+\\frac{e^{3/8}-e^{-5/8}}{2}\\left[1-\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{ \\exp(\\frac{x^2}{2} - \\frac{9}{8}) + \\exp(\\frac{x^2}{2} - \\frac{1}{8})}{2} + \\frac{ \\exp(\\frac{x^2}{2} - \\frac{9}{8}) - \\exp(\\frac{x^2}{2} - \\frac{1}{8})}{2}\\,\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx \\exp\\!\\left(\\frac{x^2}{2}-\\frac{9}{8}\\right)+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{unif}(x)=e^{x^{2}/2-9/8}+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx \\exp\\!\\left(\\frac{x^{2}-9/4}{2}\\right)+\\frac{e^{3/8}-e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim \\exp\\!\\left(\\frac{x^2}{2}-\\frac{9}{8}\\right)+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\exp\\!\\Big(\\frac{x^2 - 9/4}{2}\\Big) + \\frac{e^{3/8} - e^{-5/8}}{2}\\, \\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\exp\\!\\big(\\tfrac{x^2}{2}-\\tfrac{9}{8}\\big)+\\tfrac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\big(\\tfrac{x-1}{\\sqrt{2\\epsilon}}\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-9/8} e^{x^2/2} + \\frac{e^{3/8} - e^{-5/8}}{2} \\operatorname{erfc}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\exp\\!\\Bigl(\\frac{x^2}{2} - \\frac{9}{8}\\Bigr) + \\frac{\\exp(3/8) - \\exp(-5/8)}{2}\\,\\operatorname{erfc}\\!\\Bigl(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Bigr),\\qquad x>1,\\ \\varepsilon\\to0^+.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\exp\\!\\bigl(\\frac{x^2}{2} - \\frac{9}{8}\\bigr) + \\frac{e^{3/8} - e^{-5/8}}{2}\\operatorname{erfc}\\!\\bigl(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\bigr)\\ (\\text{equiv. } \\exp(\\frac{x^2}{2}-\\frac{9}{8})+(e^{3/8}-e^{-5/8})\\Phi(-\\frac{x-1}{\\sqrt{\\varepsilon}})) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\Big(\\frac{x^2}{2} - \\frac{1}{8}\\Big) \\frac{1 - \\operatorname{erf}\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big)}{2} + \\exp\\!\\Big(\\frac{x^2}{2} - \\frac{9}{8}\\Big) \\frac{1 + \\operatorname{erf}\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big)}{2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\left(\\frac{x^2}{2} - \\frac{9}{8}\\right) \\left[ 1 + \\frac{e-1}{2} \\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right) \\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x) \\sim e^{\\frac{x^2}{2} - \\frac{9}{8}} + \\frac{e^{3/8} - e^{-5/8}}{2}\\operatorname{erfc}\\!\\big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\big)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx \\frac{e^{x^2/2-1/8}+e^{x^2/2-9/8}}{2}+\\frac{e^{x^2/2-9/8}-e^{x^2/2-1/8}}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{ y(x) \\approx e^{\\frac{x^2}{2} - \\frac{9}{8}} + \\frac{e^{3/8} - e^{-5/8}}{2} \\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\Big) }$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\exp\\!\\big(\\frac{x^2}{2} - \\frac{9}{8}\\big) + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\left(\\frac{x^2}{2} - \\frac{9}{8}\\right) + \\frac{\\exp\\!\\left(\\frac{3}{8}\\right) - \\exp\\!\\left(-\\frac{5}{8}\\right)}{2} \\, \\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)=e^{x^2/2-9/8}+\\frac{e^{-5/8}(e-1)}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\exp\\!\\Big(\\frac{x^2}{2} - \\frac{9}{8}\\Big) + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big)\\qquad (x>1,\\;\\varepsilon\\ll1).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx e^{\\frac{x^2-1}{2}}\\left[e^{3/8}+\\left(e^{-5/8}-e^{3/8}\\right)\\Phi\\!\\left(\\frac{x-1}{\\sqrt{\\epsilon}}\\right)\\right]\\,(x>1)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx e^{x^2/2-9/8}+\\frac{e^{-1/8}-e^{-9/8}}{2}\\,e^{x^2/2}\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{x^2/2-9/8}+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\sim e^{\\frac{x^2}{2}-\\frac{9}{8}}+\\frac{e^{3/8}-e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{comp}}(x)=\\exp(x^2/2-9/8)+\\frac{\\exp(3/8)-\\exp(-5/8)}{2}\\operatorname{erfc}\\!\\big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\exp\\!\\big(\\frac{x^2}{2}-\\frac{9}{8}\\big)+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big),\\ x>1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\exp\\left(\\frac{x^2 - 9/4}{2}\\right) + \\frac{e^{3/8} - e^{-5/8}}{2} \\operatorname{erfc}\\!\\left(\\frac{x - 1}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx \\exp\\!\\big(\\frac{x^{2}}{2}-\\frac{9}{8}\\big)+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\big)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y_{\\text{unif}}(x) \\sim e^{\\frac{x^2}{2} - \\frac{9}{8}} + \\frac{e^{3/8} - e^{-5/8}}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ y(x) \\approx e^{-9/8} e^{x^2/2} + \\frac{e^{3/8} - e^{-5/8}}{2}\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big) \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx e^{\\,x^2/2 - 9/8} + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big) \\quad (x>1,\\; \\varepsilon\\ll 1). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx e^{-9/8}\\,e^{x^{2}/2} + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\Big) \\quad\\text{for } x>1. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\exp\\left(\\frac{x^2}{2}-\\frac{9}{8}\\right)+\\frac{\\exp\\left(\\frac{3}{8}\\right)-\\exp\\left(-\\frac{5}{8}\\right)}{2}\\operatorname{erfc}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\ \\text{for }x>1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\exp\\!\\left(\\frac{x^{2}-9/4}{2}\\right)+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\Big(\\frac{x^2 - (3/2)^2}{2}\\Big) + \\frac{\\exp\\!\\big(\\frac{1 - (1/2)^2}{2}\\big) - \\exp\\!\\big(\\frac{1 - (3/2)^2}{2}\\big)}{2} \\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\Big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\exp\\left(\\frac{x^2}{2} - \\frac{9}{8}\\right) + \\frac{1}{2}\\exp\\left(\\frac{1}{2}\\right)\\left[\\exp\\left(-\\frac{1}{8}\\right) - \\exp\\left(-\\frac{9}{8}\\right)\\right]\\operatorname{erfc}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\exp\\!\\Big(\\frac{x^2}{2} - \\frac{9}{8}\\Big) + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big), \\qquad x>1. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\left(\\frac{x^2}{2} - \\frac{9}{8}\\right) + \\frac{\\exp\\!\\big(\\frac{3}{8}\\big) - \\exp\\!\\big(-\\frac{5}{8}\\big)}{2}\\,\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x) \\approx \\exp\\!\\big(\\frac{x^2}{2} - \\frac{9}{8}\\big) + \\frac{e^{3/8} - e^{-5/8}}{2}\\operatorname{erfc}\\!\\big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\big)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{\\frac{x^2}{2} - \\frac{9}{8}} + \\frac{e^{3/8} - e^{-5/8}}{2}\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\Big),\\quad x>1,\\ \\epsilon\\to0^+}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\big(\\tfrac{x^2}{2}-\\tfrac{9}{8}\\big)+\\tfrac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\big(\\tfrac{x-1}{\\sqrt{2\\varepsilon}}\\big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{e^{x^2/2-1/8}+e^{x^2/2-9/8}}{2}+\\frac{e^{x^2/2-9/8}-e^{x^2/2-1/8}}{2}\\operatorname{erf}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\exp\\!\\left(\\frac{x^2}{2}\\right)\\left[\\frac{e^{-9/8}+e^{-1/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right]}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx \\exp\\!\\left(\\frac{x^2}{2}-\\frac{9}{8}\\right)+\\frac{e^{3/8}-e^{-5/8}}{2}\\left[1-\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right)\\right],\\ x>1\\,}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{\\frac{x^2}{2} - \\frac{9}{8}} + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx e^{x^2/2 - 9/8} + \\frac{e^{3/8} - e^{-5/8}}{2} \\operatorname{erfc}\\!\\big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\big) \\quad (x>1). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx \\exp\\!\\left(\\frac{x^2}{2}-\\frac{9}{8}\\right)+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\exp\\left(\\frac{x^2}{2}-\\frac{9}{8}\\right)+\\frac{\\exp\\left(\\frac{3}{8}\\right)-\\exp\\left(-\\frac{5}{8}\\right)}{2}\\operatorname{erfc}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x) \\approx \\exp\\!\\left(\\frac{x^2}{2}-\\frac{9}{8}\\right)+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{x^{2}/2 - 9/8} + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\Bigl(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx e^{\\frac{x^2}{2} - \\frac{9}{8}} + \\frac{e^{3/8} - e^{-5/8}}{2} \\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\left(\\frac{x^2}{2} - \\frac{9}{8}\\right) + \\frac{\\exp\\!\\left(\\frac{3}{8}\\right) - \\exp\\!\\left(-\\frac{5}{8}\\right)}{2} \\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\frac{e^{\\frac{x^2}{2} - \\frac{1}{8}} + e^{\\frac{x^2}{2} - \\frac{9}{8}}}{2} + \\frac{e^{\\frac{x^2}{2} - \\frac{9}{8}} - e^{\\frac{x^2}{2} - \\frac{1}{8}}}{2} \\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\left(\\frac{x^2}{2} - \\frac{9}{8}\\right) + \\frac{\\exp\\left(-\\frac{5}{8}\\right) - \\exp\\left(\\frac{3}{8}\\right)}{2} \\left[ \\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right) - 1 \\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\simeq \\exp\\!\\left(\\frac{x^2}{2} - \\frac{9}{8}\\right) + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right) \\quad (\\epsilon\\to0^+,\\; x>1). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\Big(\\frac{x^{2}}{2}\\Big)\\left[ \\frac{1-\\operatorname{erf}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big)}{2}\\,\\exp\\!\\Big(-\\frac{1}{8}\\Big) + \\frac{1+\\operatorname{erf}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big)}{2}\\,\\exp\\!\\Big(-\\frac{9}{8}\\Big) \\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\biggl(\\frac{x^2}{2} - \\frac{9}{8}\\biggr) + \\frac{\\exp\\!\\bigl(\\frac{3}{8}\\bigr) - \\exp\\!\\bigl(-\\frac{5}{8}\\bigr)}{2} \\, \\operatorname{erfc}\\!\\biggl(\\frac{x-1}{\\sqrt{2\\,\\varepsilon}}\\biggr) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\Big(\\frac{x^2}{2} - \\frac{9}{8}\\Big) + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\Big(\\frac{x^2}{2} - \\frac{9}{8}\\Big) + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx e^{\\frac{4x^2-9}{8}}+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\bigl(\\frac{x^2}{2} - \\frac{9}{8}\\bigr) + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\bigl(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\bigr) \\quad (x>1,\\ \\varepsilon\\to0^+) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\left(\\frac{x^2}{2} - \\frac{9}{8}\\right) + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{e^{x^2/2 - 1/8} + e^{x^2/2 - 9/8}}{2} + \\frac{e^{x^2/2 - 9/8} - e^{x^2/2 - 1/8}}{2} \\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\exp\\!\\Big(\\frac{x^2 - (3/2)^2}{2}\\Big) + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\Big),\\qquad x>1.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{1}{2}\\Big[e^{x^2/2-1/8}\\bigl(1-\\operatorname{erf}((x-1)/\\sqrt{2\\varepsilon})\\bigr) + e^{x^2/2-9/8}\\bigl(1+\\operatorname{erf}((x-1)/\\sqrt{2\\varepsilon})\\bigr)\\Big]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx e^{\\frac{x^2}{2} - \\frac{9}{8}} + \\frac{e^{\\frac{3}{8}} - e^{-\\frac{5}{8}}}{2} \\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\Big(\\frac{x^2}{2} - \\frac{9}{8}\\Big) + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\Big) \\qquad (x>1,\\ \\epsilon\\to0^+). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\exp\\!\\Big(\\frac{x^2}{2} - \\frac{9}{8}\\Big) + \\frac{e^{3/8} - e^{-5/8}}{2} \\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\Big) \\quad (x>1). }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{\\,y(x)\\approx \\exp\\!\\bigl(\\tfrac{x^2}{2}-\\tfrac{9}{8}\\bigr)+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\bigl(\\tfrac{x-1}{\\sqrt{2\\epsilon}}\\bigr)\\,}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\Big(\\frac{x^2}{2} - \\frac{9}{8}\\Big) + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\Big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\Big(\\frac{x^2}{2} - \\frac{9}{8}\\Big) + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{\\frac{x^2}{2}-\\frac{9}{8}}+\\frac{e^{-5/8}-e^{3/8}}{\\sqrt{2\\pi}}\\int_{0}^{\\frac{x-1}{\\sqrt{\\epsilon}}}e^{-s^{2}/2}\\,ds+\\frac{e^{3/8}-e^{-5/8}}{2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{\\frac{x^2}{2} - \\frac{9}{8}} + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big) \\qquad (x>1,\\;\\varepsilon\\to0^+).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\big(\\frac{x^2}{2} - \\frac{9}{8}\\big) + \\frac{e^{3/8} - e^{-5/8}}{2} \\, \\operatorname{erfc}\\!\\big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)=\\exp\\!\\left(\\frac{x^2-9/4}{2}\\right)+\\frac{\\exp(3/8)-\\exp(-5/8)}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\Bigl(\\frac{x^{2}}{2} - \\frac{9}{8}\\Bigr) + \\frac{e^{-5/8} - e^{3/8}}{2}\\,\\Bigl[\\operatorname{erf}\\!\\Bigl(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Bigr)-1\\Bigr] \\qquad (\\varepsilon\\to0^{+},\\; x>1). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\exp\\!\\big(\\frac{x^2}{2}-\\frac{9}{8}\\big)+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx e^{x^2/2-9/8}+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\big)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{\\frac{x^2}{2}-\\frac{9}{8}}+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big),\\qquad x>1.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{\\frac{x^2}{2}-\\frac{9}{8}}+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\exp\\!\\Big(\\frac{x^2}{2} - \\frac{9}{8}\\Big) + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big) \\qquad (\\varepsilon \\to 0^+). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{x^2/2 - 9/8} + \\frac{e^{3/8} - e^{-5/8}}{2}\\left[1 + \\operatorname{erf}\\!\\left(\\frac{1-x}{\\sqrt{2\\epsilon}}\\right)\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim e^{x^2/2-9/8}+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{x^2/2}\\left[\\frac{e^{-9/8}+e^{-1/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\exp(x^2/2-9/8)+\\frac{e^{3/8}-e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\big((x-1)/\\sqrt{2\\varepsilon}\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)=\\exp\\!\\big(\\tfrac{x^{2}-(3/2)^{2}}{2}\\big)+\\tfrac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\big(\\tfrac{x-1}{\\sqrt{2\\varepsilon}}\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\( y(x) \\approx e^{\\frac{x^2}{2} - \\frac{9}{8}} + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right) \\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\exp\\left(\\frac{x^2}{2}-\\frac{9}{8}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\Big(\\frac{x^2}{2} - \\frac{9}{8}\\Big) + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\,\\varepsilon}}\\Big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\exp\\!\\Big(\\frac{x^2 - 9/4}{2}\\Big) + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\Big), \\qquad x>1.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\exp\\!\\Big(\\frac{x^2}{2}-\\frac{9}{8}\\Big)+\\frac{\\exp(\\frac{3}{8})-\\exp(-\\frac{5}{8})}{2}\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big),\\ x>1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{x^2/2-9/8}+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{comp}}(x)=\\exp\\!\\left(\\frac{x^2}{2}-\\frac{9}{8}\\right)+\\frac{e^{3/8}-e^{-5/8}}{2}\\left[1-\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\left(\\frac{x^2}{2}\\right) \\left[ \\exp\\left(-\\frac{1}{8}\\right) + \\left(\\exp\\left(-\\frac{9}{8}\\right) - \\exp\\left(-\\frac{1}{8}\\right)\\right) \\frac{1 + \\operatorname{erf}\\!\\bigl(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\bigr)}{2} \\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx \\exp(\\frac{x^{2}}{2}-\\frac{9}{8})+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\big)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx e^{\\,x^{2}/2 - 9/8} + \\frac{e^{3/8} - e^{-5/8}}{2}\\Bigl[1 - \\operatorname{erf}\\Bigl(\\frac{x-1}{\\sqrt{2\\epsilon}}\\Bigr)\\Bigr] \\qquad (x>1). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = e^{-9/8}\\,e^{x^{2}/2} + \\frac{e^{1/2}}{2}\\bigl(e^{-9/8} - e^{-1/8}\\bigr)\\Bigl[\\operatorname{erf}\\bigl(\\frac{x-1}{\\sqrt{2\\,\\varepsilon}}\\bigr) - 1\\Bigr] \\ (x>1,\\; \\varepsilon\\ll 1). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim e^{x^2/2 - 9/8} + \\frac{e^{3/8} - e^{-5/8}}{2} \\text{erfc}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\exp(\\frac{x^2}{2}-\\frac{9}{8})+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\exp\\!\\bigg(\\frac{x^2 - 9/4}{2}\\bigg) + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\bigg(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\bigg)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\exp\\!\\big(\\frac{x^2}{2} - \\frac{9}{8}\\big) + \\frac{e^{3/8} - e^{-5/8}}{2}\\operatorname{erfc}\\!\\big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\exp\\!\\Big(\\frac{x^2 - (3/2)^2}{2}\\Big) + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big),\\qquad x>1.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx \\exp\\!\\big(\\frac{x^2}{2}-\\frac{9}{8}\\big)+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\big)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x) \\approx e^{x^2/2 - 9/8} + \\frac{e^{-5/8} - e^{3/8}}{2}\\left[\\operatorname{erf}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right) - 1\\right]$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\exp(\\frac{x^2}{2} - \\frac{9}{8}) + \\frac{\\exp(3/8) - \\exp(-5/8)}{2}\\,\\operatorname{erfc}(\\frac{x-1}{\\sqrt{2\\,\\varepsilon}}),\\qquad x>1.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\exp\\!\\Big(\\frac{x^2}{2} - \\frac{9}{8}\\Big) + \\frac{e^{3/8} - e^{-5/8}}{2}\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{x^2/2}\\left[\\frac{e^{-9/8}+e^{-1/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{\\frac{x^2 - (3/2)^2}{2}} + \\frac{e^{3/8} - e^{-5/8}}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\ (\\epsilon\\ll1)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\Big(\\frac{x^2}{2}\\Big) \\left[ \\frac{\\exp\\!\\big(-\\frac{1}{8}\\big) + \\exp\\!\\big(-\\frac{9}{8}\\big)}{2} + \\frac{\\exp\\!\\big(-\\frac{9}{8}\\big) - \\exp\\!\\big(-\\frac{1}{8}\\big)}{2} \\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\,\\varepsilon}}\\right) \\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\Big(\\frac{x^2}{2} - \\frac{9}{8}\\Big) + \\frac{e^{3/8} - e^{-5/8}}{2} \\, \\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big), \\qquad x>1. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\Big(\\frac{x^2}{2} - \\frac{9}{8}\\Big) + \\frac{e^{3/8} - e^{-5/8}}{2} \\, \\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\Big), \\qquad x>1. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{unif}(x)=e^{(x^{2}-9/4)/2}+\\frac{(e-1)e^{-5/8}}{2}\\operatorname{erfc}\\!\\big((x-1)/\\sqrt{2\\epsilon}\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\exp\\!\\bigl(\\tfrac{x^2}{2} - \\tfrac{9}{8}\\bigr) + \\tfrac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\bigl(\\tfrac{x-1}{\\sqrt{2\\varepsilon}}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\exp\\!\\big(\\tfrac{x^2}{2} - \\tfrac{9}{8}\\big) + \\frac{\\exp(3/8) - \\exp(-5/8)}{2}\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\Big(\\frac{x^2}{2} - \\frac{9}{8}\\Big) + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\,\\varepsilon}}\\Big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\, y(x) \\approx e^{x^{2}/2}\\Big[\\frac{e^{-1/8}+e^{-9/8}}{2}-\\frac{e^{-1/8}-e^{-9/8}}{2}\\operatorname{erf}\\!\\big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\big)\\Big] \\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx e^{x^2/2 - 9/8} + e^{-1/8}\\sinh(1/2)\\left[1-\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\big(\\frac{x^2}{2} - \\frac{9}{8}\\big) + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\exp\\!\\big(\\frac{x^2}{2} - \\frac{9}{8}\\big) + \\frac{\\exp(\\frac{3}{8}) - \\exp(-\\frac{5}{8})}{2}\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\Big)\\ \\text{for }x>1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{x^{2}/2-1/8} + \\frac{e^{x^{2}/2-9/8} - e^{x^{2}/2-1/8}}{2}\\Big[1 + \\operatorname{erf}\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big)\\Big]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{uniform}}(x)=e^{(x^{2}-9/4)/2}+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_{\\text{unif}}(x)=\\frac{1-\\operatorname{erf}\\!\\bigl(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\bigr)}{2}e^{\\frac{x^2}{2}-\\frac{1}{8}}+\\frac{1+\\operatorname{erf}\\!\\bigl(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\bigr)}{2}e^{\\frac{x^2}{2}-\\frac{9}{8}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx e^{\\frac{x^2}{2} - \\frac{9}{8}} + \\frac{e^{\\frac{x^2}{2} - \\frac{1}{8}} - e^{\\frac{x^2}{2} - \\frac{9}{8}}}{2}\\,\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\,\\varepsilon}}\\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{ y(x) \\approx \\exp\\!\\big(\\frac{x^2-(3/2)^2}{2}\\big) + \\frac{e^{3/8} - e^{-5/8}}{2}\\Big[1 - \\operatorname{erf}\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big)\\Big] }$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x) \\approx \\exp\\{x^2/2\\}\\left[\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\operatorname{erf}\\!\\big((x-1)/\\sqrt{2\\varepsilon}\\big)\\right]\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\exp\\!\\big(\\frac{x^2}{2} - \\frac{9}{8}\\big) + \\frac{e^{3/8} - e^{-5/8}}{2}\\operatorname{erfc}\\!\\big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx e^{\\frac{x^2}{2}}\\left[\\frac{e^{-1/8}+e^{-9/8}}{2}+\\frac{e^{-9/8}-e^{-1/8}}{2}\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\right]\\ (x>1)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\exp\\!\\big(\\frac{x^2}{2}\\big)\\left[\\exp\\!\\big(-\\frac{9}{8}\\big)+\\big(\\exp\\!\\big(-\\frac{1}{8}\\big)-\\exp\\!\\big(-\\frac{9}{8}\\big)\\big)\\frac{1-\\operatorname{erf}\\!\\big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\big)}{2}\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim e^{\\frac{x^2}{2}-\\frac{9}{8}}\\left[1+\\frac{e-1}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\Big(\\frac{x^2}{2} - \\frac{9}{8}\\Big) + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\,\\varepsilon}}\\Big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim e^{\\frac{x^{2}}{2}-\\frac{9}{8}}+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx e^{\\frac{x^2}{2}} \\left[ e^{-\\frac{1}{8}} + \\frac{e^{-\\frac{9}{8}}-e^{-\\frac{1}{8}}}{2} \\left(1 + \\operatorname{erf}\\!\\big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\big)\\right) \\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx \\exp\\!\\big(\\frac{x^{2}-9/4}{2}\\big)+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\big)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\exp\\left(\\frac{x^2}{2} - \\frac{9}{8}\\right) + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx e^{x^2/2 - 9/8} + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\Big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x)\\approx\\frac{1-\\operatorname{erf}\\!\\big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\big)}{2}\\,e^{\\frac{x^2}{2}-\\frac{1}{8}}+\\frac{1+\\operatorname{erf}\\!\\big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\big)}{2}\\,e^{\\frac{x^2}{2}-\\frac{9}{8}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{unif}(x)=e^{x^{2}/2-9/8}+\\frac{e^{-5/8}-e^{3/8}}{2}\\left[\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)-1\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x)\\sim\\exp\\!\\left(\\frac{x^{2}}{2}\\right)\\left[ \\frac{\\exp(-1/8)+\\exp(-9/8)}{2} + \\frac{\\exp(-9/8)-\\exp(-1/8)}{2}\\,\\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right) \\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx e^{\\frac{x^2}{2} - \\frac{9}{8}} + \\frac{e^{\\frac{x^2}{2} - \\frac{1}{8}} - e^{\\frac{x^2}{2} - \\frac{9}{8}}}{2} \\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\Big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\bigl(\\frac{x^2}{2} - \\frac{9}{8}\\bigr) + \\frac{\\exp(3/8) - \\exp(-5/8)}{2}\\,\\operatorname{erfc}\\!\\bigl(\\frac{x-1}{\\sqrt{2\\epsilon}}\\bigr) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx e^{x^2/2-9/8}+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big),\\quad x>1\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\exp\\!\\Big(\\frac{x^2}{2} - \\frac{1}{8}\\Big) \\Big[ 1 - (1 - e^{-1})\\,\\Phi\\!\\Big(\\frac{x-1}{\\sqrt{\\varepsilon}}\\Big) \\Big] \\qquad (\\varepsilon \\to 0^+). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\exp\\left(\\frac{x^2}{2}\\right)\\left[ \\frac{e^{-1/8}+e^{-9/8}}{2} + \\frac{e^{-9/8} - e^{-1/8}}{2} \\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\,\\varepsilon}}\\right)\\right] \\quad (\\varepsilon\\ll1).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\exp\\!\\Big(\\frac{x^2-9/4}{2}\\Big)+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim e^{x^2/2} \\Bigg[ \\frac{e^{-1/8} + e^{-9/8}}{2} + \\frac{e^{-9/8} - e^{-1/8}}{2} \\operatorname{erf}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big) \\Bigg] \\qquad (\\varepsilon \\to 0^+). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\exp\\!\\left(\\frac{x^2}{2}-\\frac{9}{8}\\right)+\\frac12\\left(\\exp\\!\\left(\\frac{3}{8}\\right)-\\exp\\!\\left(-\\frac{5}{8}\\right)\\right)\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx e^{\\frac{x^2}{2} - \\frac{9}{8}} + \\frac{e^{\\frac{3}{8}} - e^{-\\frac{5}{8}}}{2}\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\Big)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\exp\\!\\Bigl(\\frac{x^2-(3/2)^2}{2}\\Bigr)+\\frac{e-1}{2}\\exp\\!\\Bigl(-\\frac{5}{8}\\Bigr)\\operatorname{erfc}\\!\\Bigl(\\frac{x-1}{\\sqrt{2\\epsilon}}\\Bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\left(\\frac{x^2}{2} - \\frac{9}{8}\\right) + \\frac{e^{3/8} - e^{-5/8}}{2} \\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\Big(\\frac{x^2}{2} - \\frac{9}{8}\\Big) + \\frac{\\exp\\!\\big(\\frac{3}{8}\\big) - \\exp\\!\\big(-\\frac{5}{8}\\big)}{2} \\, \\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big), \\qquad x>1. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-9/8} e^{x^2/2} + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx e^{x^2/2} \\left[ \\frac{e^{-1/8} + e^{-9/8}}{2} + \\frac{e^{-9/8} - e^{-1/8}}{2} \\operatorname{erf}\\!\\Big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\Big) \\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\exp\\!\\left(\\frac{x^2}{2}-\\frac{9}{8}\\right)+\\frac{\\exp(3/8)-\\exp(-5/8)}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 e^{(x^2 - 9/4)/2} + (e^{3/8} - e^{-5/8})/2 erfc((x-1)/\u221a(2\u03b5))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x) \\approx \\exp\\!\\big(\\frac{x^2}{2} - \\frac{9}{8}\\big) + \\frac{\\exp(3/8) - \\exp(-5/8)}{2}\\, \\operatorname{erfc}\\!\\big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\big)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx \\exp\\!\\big(\\frac{x^{2}}{2}-\\frac{9}{8}\\big)+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\big)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim e^{\\frac{x^2}{2}} \\left[ \\frac{e^{-1/8} + e^{-9/8}}{2} + \\frac{e^{-9/8} - e^{-1/8}}{2} \\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right) \\right] \\quad \\text{for } x>1. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\Big(\\frac{x^{2} - (3/2)^{2}}{2}\\Big) + \\frac{\\exp(3/8) - \\exp(-5/8)}{2}\\,\\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\Big) \\quad \\text{for } x>1. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)=e^{x^2/2-9/8}+\\frac{e-1}{2}e^{-5/8}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\exp\\!\\Big(\\frac{x^2}{2} - \\frac{9}{8}\\Big) + \\frac{\\exp(3/8) - \\exp(-5/8)}{2} \\operatorname{erfc}\\!\\Big(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\Big),\\qquad x>1.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{-9/8}e^{x^2/2}+\\frac{e^{3/8}-e^{-5/8}}{2}\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx \\frac{\\exp\\!\\big(\\frac{x^2-(1/2)^2}{2}\\big)+\\exp\\!\\big(\\frac{x^2-(3/2)^2}{2}\\big)}{2}+\\frac{\\exp\\!\\big(\\frac{x^2-(3/2)^2}{2}\\big)-\\exp\\!\\big(\\frac{x^2-(1/2)^2}{2}\\big)}{2}\\operatorname{erf}\\!\\Big(\\frac{x-1}{\\sqrt{2\\epsilon}}\\Big)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx e^{x^2/2 - \\frac{9}{8}} + \\bigl(e^{3/8} - e^{-5/8}\\bigr)\\,\\Phi\\!\\Bigl(\\frac{1-x}{\\sqrt{\\epsilon}}\\Bigr) \\qquad (x>1) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx e^{\\frac{x^2}{2}} \\left[ \\frac{e^{-1/8} + e^{-9/8}}{2} + \\frac{e^{-9/8} - e^{-1/8}}{2} \\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right) \\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) \\approx \\exp\\left(\\frac{x^2 - \\frac{9}{4}}{2}\\right) + \\frac{e^{3/8} - e^{-5/8}}{2} \\, \\operatorname{erfc}\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right), \\qquad x>1,\\ \\epsilon\\ll1. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\left(\\frac{x^2}{2} - \\frac{9}{8}\\right) + \\frac{e^{3/8} - e^{-5/8}}{2}\\,\\operatorname{erfc}\\!\\left(\\frac{x-1}{\\sqrt{2\\epsilon}}\\right) \\qquad (\\epsilon\\to0^+,\\;x>1). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\, y(x) \\approx \\exp\\left(\\frac{x^2}{2} - \\frac{9}{8}\\right) + \\frac{e^{-5/8} - e^{3/8}}{2}\\left[ \\operatorname{erf}\\!\\left(\\frac{x-1}{\\sqrt{2\\varepsilon}}\\right) - 1\\right], \\qquad x>1. \\,}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  }
+]

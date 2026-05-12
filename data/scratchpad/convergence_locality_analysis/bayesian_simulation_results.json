@@ -1,0 +1,116 @@
+{
+  "unimodal_bayesian": {
+    "name": "Unimodal Bayesian",
+    "graph_stats": {
+      "n_nodes": 1055,
+      "n_edges": 3622,
+      "n_walks": 256,
+      "walk_length": 36
+    },
+    "metrics": {
+      "convergence_log_log": -1.0701553264191122,
+      "locality_log_log": -0.3653098130951907,
+      "convergence_log_linear": -1.8900013494323498,
+      "locality_log_linear": -2.257128357630501
+    },
+    "ci_90": {
+      "convergence_log_log": {
+        "point_estimate": -1.0701553264191122,
+        "lower": -1.4325746417848686,
+        "upper": -1.047993537917364,
+        "ci": [
+          -1.4325746417848686,
+          -1.047993537917364
+        ],
+        "n_valid_samples": 512
+      },
+      "locality_log_log": {
+        "point_estimate": -0.3653098130951907,
+        "lower": -0.04155658546067957,
+        "upper": 0.3129159910704992,
+        "ci": [
+          -0.04155658546067957,
+          0.3129159910704992
+        ],
+        "n_valid_samples": 512
+      },
+      "convergence_log_linear": {
+        "point_estimate": -1.8900013494323498,
+        "lower": -2.4284533759697724,
+        "upper": -2.2519098901567776,
+        "ci": [
+          -2.4284533759697724,
+          -2.2519098901567776
+        ],
+        "n_valid_samples": 512
+      },
+      "locality_log_linear": {
+        "point_estimate": -2.257128357630501,
+        "lower": -2.461108376387564,
+        "upper": -2.288484875304183,
+        "ci": [
+          -2.461108376387564,
+          -2.288484875304183
+        ],
+        "n_valid_samples": 512
+      }
+    }
+  },
+  "bimodal_bayesian": {
+    "name": "Bimodal Bayesian",
+    "graph_stats": {
+      "n_nodes": 1812,
+      "n_edges": 5084,
+      "n_walks": 256,
+      "walk_length": 36
+    },
+    "metrics": {
+      "convergence_log_log": 0.3263475475324419,
+      "locality_log_log": -1.8020974043087792,
+      "convergence_log_linear": -2.067233227120849,
+      "locality_log_linear": -1.6926269536019147
+    },
+    "ci_90": {
+      "convergence_log_log": {
+        "point_estimate": 0.3263475475324419,
+        "lower": -0.17566109238555155,
+        "upper": -0.002440776580179757,
+        "ci": [
+          -0.17566109238555155,
+          -0.002440776580179757
+        ],
+        "n_valid_samples": 512
+      },
+      "locality_log_log": {
+        "point_estimate": -1.8020974043087792,
+        "lower": -4.805560646357156,
+        "upper": -2.006637358393681,
+        "ci": [
+          -4.805560646357156,
+          -2.006637358393681
+        ],
+        "n_valid_samples": 512
+      },
+      "convergence_log_linear": {
+        "point_estimate": -2.067233227120849,
+        "lower": -2.617806555791125,
+        "upper": -2.4460671727577705,
+        "ci": [
+          -2.617806555791125,
+          -2.4460671727577705
+        ],
+        "n_valid_samples": 512
+      },
+      "locality_log_linear": {
+        "point_estimate": -1.6926269536019147,
+        "lower": -1.868051798828448,
+        "upper": -1.6491897427619726,
+        "ci": [
+          -1.868051798828448,
+          -1.6491897427619726
+        ],
+        "n_valid_samples": 512
+      }
+    }
+  }
+}

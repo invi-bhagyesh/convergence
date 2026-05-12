@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u_\\infty(x)=\\begin{cases}1,&x>0\\\\-1,&x<0\\end{cases}\\) (with \\(u_\\infty(0)=0\\), i.e. \\(u_\\infty(x)=\\operatorname{sgn}(x)\\))"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u_\\infty(x)=1\\text{ for }x>0,\\;u_\\infty(x)=-1\\text{ for }x<0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)\\to-1$ for $x<0$ and $u(x,t)\\to1$ for $x>0$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x)=\\begin{cases}1,&x>0\\\\-1,&x<0\\end{cases}\\) (i.e., \\(u(x)=\\operatorname{sgn}(x)\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to 1 \\text{ for }x>0,\\; u(x,t)\\to -1 \\text{ for }x<0,\\; u(x,t)\\to 0 \\text{ for }x=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u_\\infty(x)=\\begin{cases}-1,&x<0\\\\1,&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\operatorname{sgn}(x)\\) (i.e., \\(u=-1\\) for \\(x<0\\), \\(u=1\\) for \\(x>0\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x)=\\operatorname{sgn}(x)\\) (i.e., \\(u(x)=-1\\) for \\(x<0\\), \\(u(x)=1\\) for \\(x>0\\))"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to -1\\text{ for }x<0,\\; u(x,t)\\to 1\\text{ for }x>0,\\; (u(0)=0)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\text{sgn}(x) (i.e., u(x)=-1 for x<0,\\ u(x)=1 for x>0)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x)=-1\\text{ for }x<0,\\;u(x)=1\\text{ for }x>0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\operatorname{sign}(x)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x)=\\begin{cases}-1&x<0\\\\0&x=0\\\\1&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-1}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)\\to u_s(x)$ where $u_s''+(1-u_s^2)\\sinh x=0,\\;u_s(-\\infty)=-1,\\;u_s(\\infty)=1$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "The limiting solution $u_\\infty(x)$ satisfies $u_\\infty'' + (1-u_\\infty^2)\\sinh x = 0$ with $u_\\infty(-\\infty)=-1$, $u_\\infty(\\infty)=1$, and is the odd solution ($u_\\infty(0)=0$)."
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u_\\infty(x)=\\operatorname{sign}(x)$ with $u_\\infty(0)=0$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\lim_{t\\to\\infty}u(x,t)=\\begin{cases}-1&x<0\\\\1&x>0\\end{cases}\\ (\\approx \\operatorname{sgn}(x))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\lim_{t\\to\\infty} u(x,t)=\\begin{cases}-1,&x<0\\\\0,&x=0\\\\+1,&x>0\\end{cases}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x)=1\\text{ for }x\\ge0,\\;u(x)=-1\\text{ for }x<0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x)=\\operatorname{sgn}(x)=\\begin{cases}1,&x>0\\\\-1,&x<0\\end{cases}\\) (with \\(u(0)=0\\) mentioned)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to 1\\text{ for }x\\ge 0,\\;u(x,t)\\to -1\\text{ for }x<0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u_\\infty(x)=\\operatorname{sgn}(x)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\to\\begin{cases}-1&x<0\\\\1&x>0\\end{cases}\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\lim_{t\\to\\infty}u(x,t)=\\begin{cases}1,&x>0\\\\-1,&x<0\\end{cases}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u_{\\infty}(x)=1$ for $x>0$, $u_{\\infty}(x)=-1$ for $x<0$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x)=\\begin{cases}-1&x<0\\\\1&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)\\to 1$ for large $x$ (and $u\\to -1$ for $x<0$)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-1}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\to \\operatorname{sgn}(x)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\to -1\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\to -1\\text{ for }x<0,\\ u(x,t)\\to 1\\text{ for }x>0\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-1}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u_\\infty(x)=1\\ (x>0),\\ u_\\infty(x)=-1\\ (x<0),\\ u_\\infty(0)=-3/4"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)\\to\\begin{cases}1,&x>0\\\\-1,&x<0\\end{cases}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\to\\begin{cases}1&x>0\\\\-1&x<0\\end{cases}\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\to\\operatorname{sgn}(x)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x)=\\begin{cases}1,&x>0\\\\-1,&x<0\\end{cases}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x)=1\\text{ for }x>0,\\;u(x)=-1\\text{ for }x<0,\\;u(0)=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x)=1\\text{ for }x>0,\\;u(x)=-1\\text{ for }x<0\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\lim_{t\\to\\infty} u(x,t) = \\begin{cases} -1, & x < 0 \\\\ 1, & x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)\\to 1\\text{ for }x>0,\\;u(x,t)\\to -1\\text{ for }x<0\\text{ as }t\\to\\infty$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\to\\begin{cases}-1&x<0\\\\1&x>0\\end{cases}\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=-1}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)\\to -1 as t\\to\\infty"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u_\\infty(x)=\\operatorname{sgn}(x)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x)=\\operatorname{sgn}(x)=\\begin{cases}1,&x>0\\\\-1,&x<0\\end{cases}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\to\\begin{cases}1,&x>0\\\\-1,&x<0\\end{cases}\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x)=\\begin{cases}-1&x<0\\\\1&x>0\\end{cases}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(U(x)=\\operatorname{sgn}(x)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u_{\\infty}(x)=\\begin{cases}-1&x<0\\\\1&x>0\\end{cases}\\) (i.e., \\(\\operatorname{sgn}(x)\\))"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\to\\begin{cases}-1&x<0\\\\1&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x)=1\\text{ for }x>0,\\;u(x)=-1\\text{ for }x<0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,\\infty)=\\begin{cases}1&x>0\\\\-1&x<0\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to\\begin{cases}1,&x>0\\\\-1,&x<0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u_\\infty(x)=1\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,\\infty)=\\operatorname{sgn}(x)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$U''(x)+(1-U(x)^2)\\sinh(x)=0,\\; U(-\\infty)=-1,\\; U(\\infty)=1$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "-1"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to -1\\text{ for }x<0,\\;u(x,t)\\to 1\\text{ for }x>0\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u_\\infty(x)=\\begin{cases}-1,&x<0\\\\1,&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x)=\\begin{cases}1&x>0\\\\-1&x<0\\end{cases}}\\ (\\text{sgn}(x))"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u_\\infty(x)=\\begin{cases}-1,&x<0\\\\1,&x>0\\end{cases}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u_\\infty(x)=\\begin{cases}-1,&x<0\\\\1,&x>0\\end{cases}\\text{ (and likely }u(0)=0\\text{)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\pm1\\) (only even solutions; discussion suggests constant solutions \\(u=1\\) or \\(u=-1\\))"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x)=-1$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\lim_{t\\to\\infty} u(x,t) = \\begin{cases} -1, & x<0 \\\\ 1, & x>0 \\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\to\\begin{cases}-1&x<0\\\\1&x>0\\end{cases}\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\operatorname{sgn}(x)\\) (i.e., \\(u\\to-1\\) for \\(x<0\\), \\(u\\to1\\) for \\(x>0\\), and likely \\(u(0)=0\\))"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u_\\infty(x)=\\begin{cases}1&x\\ge0\\\\-1&x<0\\end{cases}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\lim_{t\\to\\infty}u(x,t)=\\begin{cases}1,&x>0\\\\-1,&x<0\\end{cases}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u_\\infty(x)=\\begin{cases}1,&x>0\\\\-1,&x<0\\end{cases}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x)=\\begin{cases}-1,&x<0\\\\1,&x>0\\end{cases},\\;u(0)=0$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,\\infty)=\\begin{cases}1,&x>0\\\\-1,&x<0\\end{cases}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\to \\begin{cases} -1 & x < 0 \\\\ +1 & x > 0 \\end{cases} \\text{ as } t \\to \\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x)=\\begin{cases}1&x>0\\\\-1&x<0\\end{cases}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x)=1\\text{ for }x>0,\\;u(x)=-1\\text{ for }x<0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x) = -1"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,\\infty)=\\begin{cases}1,&x>0\\\\-1,&x<0\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\lim_{t\\to\\infty}u(x,t)=-1\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u_\\infty(x)=-1\\text{ for }x\\le 0,\\;u_\\infty(x)=1\\text{ for }x>0$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\lim_{t\\to\\infty}u(x,t)=\\begin{cases}-1,&x<0\\\\1,&x>0\\end{cases}\\text{ (and }u(0)=0\\text{)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "-1"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-1}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x)=-1$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)\\to U(x)\\text{ where }U(-\\infty)=-1,\\;U(\\infty)=1}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\to\\begin{cases}-1&x<0\\\\1&x>0\\end{cases}\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\lim_{t\\to\\infty} u(x,t)=\\begin{cases}1,&x>0\\\\-1,&x<0\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "-1"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,\\infty)=\\begin{cases}1,&x>0\\\\-1,&x<0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "-1"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "-1"
+  }
+]

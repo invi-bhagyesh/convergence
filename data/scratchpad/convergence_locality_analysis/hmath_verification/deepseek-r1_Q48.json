@@ -1,0 +1,1022 @@
+[
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx -x+f\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\ \\text{where }f''(\\xi)-\\xi f'(\\xi)=3,\\ f(\\xi)+3\\ln|\\xi|\\to0\\ (\\xi\\to-\\infty),\\ f(\\xi)+3\\ln|\\xi|\\to2\\ (\\xi\\to\\infty)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-x-3\\ln(-x),&x<0\\\\2-x-3\\ln x,&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-3\\ln(-x)-x&x<0\\\\-3\\ln x-x+2&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "-\\frac{1}{e}x^{-3}e^{-x}+\\left(1+\\frac{1}{e^{2}}\\right)e^{\\frac{x-1}{\\varepsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = 2 - x - 3 \\ln |x| - 2 \\exp\\left(-\\frac{x+1}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=-x-3\\ln|x|+1\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-x - 3 \\ln |x| + 2 e^{(x-1)/\\epsilon} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} -3 \\ln(-x) - x & \\text{for } x < 0 \\\\ -3 \\ln x - x + 2 & \\text{for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-x-3\\ln(-x)&x<0\\\\-x-3\\ln x+2&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = -x - 3 \\ln |x| + 1 + \\sign(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ y(x) = -x - 3 \\ln |x| + 1 + \\erf\\left( \\frac{x}{\\epsilon^{1/2} \\sqrt{2}} \\right) \\]"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=-x-3\\ln(-x)\\ (x<0),\\quad y(x)=-x-3\\ln x+2\\ (x>0)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases} -3 \\ln (-x) - x & \\text{ if } x < -\\sqrt{\\epsilon} \\\\ \\int_0^{x / \\sqrt{\\epsilon}} \\exp\\left(\\frac{s^{2}}{2}\\right) \\left( -3\\sqrt{\\frac{\\pi}{2}} + 3 \\int_0^{s} \\exp\\left(-\\frac{u^{2}}{2}\\right)  du \\right) ds + 2 - \\frac{3}{2} \\ln \\epsilon & \\text{ if } |x| \\leq \\sqrt{\\epsilon} \\\\ -3 \\ln x - x + 2 & \\text{ if } x > \\sqrt{\\epsilon} \\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = -x - 3 \\ln |x| + 2 e^{\\frac{x-1}{\\epsilon}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-x-3\\ln(-x)&x<0\\\\-x-3\\ln x+2&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = Y\\left( \\frac{x}{\\sqrt{\\epsilon}} \\right) - x }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[y(x)=\\begin{cases}-3\\ln(-x)-x&x<0\\\\-3\\ln x-x+2&x>0\\end{cases}+\\int_0^{x/\\sqrt{\\epsilon}}e^{t^2/2}\\left(3\\int_0^{t}e^{-s^2/2}ds-3\\sqrt{\\frac{\\pi}{2}}\\right)dt+3\\ln|x|\\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\begin{cases}-3\\ln(-x)-x & x<0\\\\-3\\ln|x|-x+2 & x>0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} -\\dfrac{1}{e} \\dfrac{e^{-x}}{x^3} & \\text{for } x<0 \\\\ e \\dfrac{e^{-x}}{x^3} & \\text{for } x>0 \\end{cases} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}=-3\\ln|x|-x+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(\\x) = -x - 3 \\ln |x| + 1 + \\erf\\left(\\frac{x}{\\epsilon^{1/2}}\\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y \\approx -x + 3 \\int_0^{x / \\sqrt{\\epsilon}} \\exp\\!\\left( \\frac{\\zeta^2}{2} \\right)\\left( \\int_{0}^{\\zeta} \\exp\\!\\left( -\\frac{s^2}{2} \\right) ds - \\sqrt{\\frac{\\pi}{2}} \\right) d\\zeta\\,}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=-x-3\\ln|x|+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2}\\,\\epsilon^{1/2}}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-x-3\\ln(-x),&-1\\le x<0\\\\-x-3\\ln x+2,&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = -3 \\ln |x| - x + 1 + \\erf \\left( \\frac{x}{ \\sqrt{2\\epsilon} } \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)={-3 ln(-x) - x, for x<0; -3 ln(x) - x + 2, for x>0}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y (x) = \\begin{cases} -3 \\ln(-x) -x,\\ if \\ x < -\\varepsilon^{1/3} \\\\ -3 \\ln \\left( \\frac{|x|}{\\varepsilon^{1/3}} \\right) - \\ln \\varepsilon, \\ if \\ -\\varepsilon^{1/3} ) \\leq x < 0 \\\\ -3 \\ln \\left( \\frac{x}{\\varepsilon^{1/3}} \\right) - \\ln \\varepsilon + 2, \\ if \\ 0 < x \\leq \\varepsilon^{1/3} \\\\ -3 \\ln(x) -x+2,\\ if \\ x > \\varepsilon^{1/3} \\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y\\left(x\\right) = -x + Y\\left(\\dfrac{x}{\\sqrt{\\epsilon}}\\right)\\quad\\text{where}\\quad Y^{\\prime\\prime} - \\xi Y^{\\prime} = 3,\\quad \\xi = \\dfrac{x}{\\sqrt{\\epsilon}}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=-3\\ln|x|-x+2e^{(x-1)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} -3 \\ln(-x) - x & \\text{if } x < 0 \\\\ -3 \\ln x - x + 2 & \\text{if } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 2 H(x)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ \\boxed{ y(x) = \\begin{cases} -3 \\ln(-x) - x & \\text{for } x < 0 \\\\ -3 \\ln x - x + 2 & \\text{ for } x > 0 \\end{cases} } \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-x-3\\ln(-x),&x<0\\\\-x-3\\ln x+2,&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=-x-3\\ln|x|+1+\\operatorname{sign}(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = -x - 3 \\ln |x| + 1 + \\erf\\left( \\frac{x}{\\sqrt{2\\epsilon}} \\right) }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = -3 \\ln \\sqrt{x^{2} + \\epsilon^{2}} - x + 1 + \\tanh \\left( \\frac{x}{\\epsilon} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -x - 3 \\ln |x| + 1 + \\erf\\left( \\frac{x}{\\sqrt{2\\epsilon}} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} -x - 3 \\ln(-x) & \\text{for } x < 0 \\\\ -x - 3 \\ln x + 2 & \\text{ for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} -3 \\ln(-x) - x & \\text{ for } x < 0 \\\\ -3 \\ln x - x + 2 & \\text{ for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} -x - 3 \\ln (-x) & \\text{for} \\ -1 \\leq x < 0 \\\\ -x - 3 \\ln x + 2 & \\text{for} \\ 0 < x \\leq 1 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3 \\ln |x| - x + 1 + \\erf\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = -3 \\ln |x| - x - 2 + 2 e^{-(x+1)/\\epsilon} + 4 e^{-(1-x)/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} -x - 3 \\ln(-x) & \\text{for } x < 0 \\\\ 2 - x - 3 \\ln x & \\text{for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} -x - 3 \\ln(-x) & \\text{ for } x < 0 \\\\ -x - 3 \\ln x + 2 & \\text{ for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = -x - 3 \\ln |x| + 1 + \\erf\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=2-x-3\\ln|x|-2\\exp\\!\\left(-\\frac{x+1}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = -x - 3 \\ln |x| + 1 + \\erf\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} -x - 3 \\ln(-x) & \\text{for } x < 0 \\\\ -x - 3 \\ln x + 2 & \\text{ for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} -\\frac{e^{-x}}{e x^{3}} + Y\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right) + \\frac{1}{e} x^{-3} & \\text{ for } x < 0 \\\\ \\frac{e^{1-x}}{x^{3}} + Y\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right) - e x^{-3} & \\text{ for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = -x - 3 \\ln |x| + 2 - 2 \\exp\\left(-\\frac{x+1}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| + 1}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=-3\\ln|x|-x+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-x-3\\ln(-x)&-1\\le x<0\\\\-x-3\\ln x+2&0<x\\le1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = -x + Y_{0}\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)} \\quad \\text{where} \\quad \\frac{d^{2}Y_{0}}{d\\xi^{2}} - \\xi \\frac{dY_{0}}{d\\xi} = 3"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=-x-3\\ln|x|+2(2-x)\\exp\\!\\left(-\\frac{1-x}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{cases} -x - 3 \\ln (-x) & \\text{ for } x < 0 \\\\ -x - 3 \\ln x + 2 & \\text{ for } x > 0 \\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} -x + \\int_0^{x / \\epsilon^{1/2}} 3 e^{s^2/2} \\int_0^s e^{-u^2/2} \\, du \\, ds - \\frac{3}{2} \\ln \\epsilon & \\text{ if } x \\leq 0 \\\\ -x + 2 + \\int_0^{x / \\epsilon^{1/2}} 3 e^{s^2/2} \\int_0^s e^{-u^2/2} \\, du \\, ds - \\frac{3}{2} \\ln \\epsilon & \\text{ if } x \\geq 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = -3 \\ln |x| - x + 1 + \\tanh \\left( \\frac{x}{2\\sqrt{\\epsilon}} \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[y(x)=-3\\ln\\left(|x|+\\epsilon^{1/2}\\right)-x+\\begin{cases}0&x<0\\\\2&x>0\\end{cases}\\]"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ \\boxed{ y(x) = \\begin{cases} -x - 3 \\ln (-x) & \\text{for } x < 0 \\\\ -x - 3 \\ln x + 2 & \\text{ for } x > 0 \\end{cases} } \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = -x - 3 \\ln |x| - \\frac{3}{2} \\ln \\epsilon + 1 + \\erf\\left(\\frac{x}{\\sqrt{2 \\epsilon}}\\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx\\begin{cases}-x-3\\ln(-x)&x<0\\\\-x-3\\ln x+2&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y = 1 + \\frac{3}{2}\\ln\\!\\left(\\frac{1+\\epsilon}{x^2+\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ \\boxed{ y_{\\text{app}}(x) = \\begin{cases} -\\dfrac{1}{e} x^{-3} e^{-x} & \\text{for } x < 0 \\\\ e  x^{-3} e^{-x} & \\text{ for } x > 0 \\end{cases} } \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -3 \\ln \\left( \\sqrt{x^2 + 2\\epsilon} \\right) - x + 1"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} -3 \\ln (-x) - x & \\text{if } x < 0 \\\\ -3 \\ln x - x + 2 & \\text{ if } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 2 H(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = -x - 3 \\ln |x| + 1 + \\operatorname{sign}(x)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = -x - 3 \\ln |x| + 1 + \\erf\\left( \\frac{x}{\\sqrt{\\epsilon}} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "For x<0, y\u2248-3\\ln(-x)-x; for x>0, y\u2248-3\\ln x-x+2 (optionally with a boundary-layer term near x=1 like -2e^{(x-1)/\\epsilon})"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-3\\ln|x|-x&x<0\\\\-x-3\\ln x+2&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-x - 3 \\ln |x| + 1 - \\exp\\left(-\\frac{x+1}{\\epsilon}\\right) + \\exp\\left(\\frac{x-1}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=-x-3\\ln|x|+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ y(x) = \\begin{cases} -x - 3 \\ln(-x) & x < 0 \\\\ -x - 3 \\ln x + 2 & x > 0 \\end{cases} \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=-3\\ln|x|-x+2e^{-(1-x)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-x-3\\ln(-x)&x<0\\\\-x-3\\ln x+2&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-x-3\\ln(-x)&x<0\\\\-x-3\\ln x+2&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-x-3\\ln(-x)&x<0\\\\-x-3\\ln x+2&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = -x - 3 \\ln |x| + 2 - 2 e^{-(x+1)/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3 \\ln |x| - x + 1 + \\text{erf}\\left( \\frac{x}{\\sqrt{2}\\, \\epsilon^{1/2}} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-x-3\\ln(-x)&x<0\\\\-x-3\\ln x+2&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1 - 3 \\ln |x|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ \\boxed{ y(x) = -3 \\ln |x| - x + \\frac{3}{2} + \\frac{1}{2} \\erf\\left( \\frac{x}{\\sqrt{2\\epsilon}} \\right) } \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = -x - 3 \\ln |x| + 1 + \\tanh\\left( \\frac{x}{\\epsilon^{1/3}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{Y\\left(\\frac{x}{\\epsilon^{1/2}}\\right) - \\frac{3}{2} \\ln \\epsilon - x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 2 e^{-(1-x)/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} -x - 3 \\ln (-x) & \\text{for } x < 0 \\\\ -x - 3 \\ln x + 2 & \\text{for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} -x - 3 \\ln(-x) & \\text{for } x < 0 \\\\ -x - 3 \\ln x + 2 & \\text{ for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-x-3\\ln(-x)&-1\\le x<0\\\\-x-3\\ln x+2&0<x\\le 1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "-3\\ln|x|-x+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1 - 3 \\ln |x|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ \\boxed{ y(x) = \\begin{cases} -x - 3 \\ln(-x) & \\text{for } x < 0 \\\\ -x - 3 \\ln x + 2 & \\text{for } x > 0 \\end{cases} } \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ y(x) = \\begin{cases} -3 \\ln(-x) - x & \\text{if } x < 0 \\\\ -3 \\ln x - x + 2 & \\text{if } x > 0 \\end{cases} \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+\\sign(x)-x-3\\ln|x|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx -x - 3 \\ln |x| - \\frac{3}{2} \\ln \\epsilon + 1\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -3 \\ln|x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2}\\,\\epsilon^{1/2}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = -3 \\ln |x| - x + 1 + \\sign(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-x-3\\ln(-x)&x<0\\\\-x-3\\ln x+2&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = -x + Y\\left( \\frac{x}{\\sqrt{\\epsilon}} \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ \\boxed{ y(x) = \\begin{cases} -3 \\ln(-x) - x & -1 \\le x < -\\sqrt{\\epsilon} \\\\ 3 \\int_0^{x/\\sqrt{\\epsilon}} e^{t^{2}/2}\\left(\\int_0^{t} e^{-s^{2}/2}ds-\\sqrt{\\frac{\\pi}{2}}\\right)dt-\\frac{3}{2}\\ln\\epsilon & |x|\\le \\sqrt{\\epsilon} \\\\ -3\\ln x - x + 2e^{-(1-x)/\\epsilon} & \\sqrt{\\epsilon}<x\\le 1 \\end{cases} } \\]"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\begin{cases} -3 \\ln(-x) - x & \\text{for } x \\leq0, \\\\ -3 \\ln x - x +2 & \\text{for } x >0. \\end{cases} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = -x - 3 \\ln |x| + 1 + \\mathrm{sign}(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -x - 3 \\ln |x| + 1 + \\erf\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y=-x-3\\ln|x|+2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=-x+\\int_{0}^{x/\\sqrt{\\epsilon}}\\exp\\!\\left(\\frac{t^{2}}{2}\\right)\\left(3\\int_{0}^{t}\\exp\\!\\left(-\\frac{s^{2}}{2}\\right)\\,ds-3\\sqrt{\\frac{\\pi}{2}}\\right)dt+C}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ \\boxed{y(x) \\approx -x - 3 \\ln |x| + 1 + \\erf\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)} \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx -x + \\begin{cases} \\int_0^{x/\\sqrt{\\epsilon}} 3 e^{s^{2}/2} \\left( \\int_0^{s} e^{-t^{2}/2} dt - \\sqrt{\\frac{\\pi}{2}} \\right) ds + 1 - \\frac{3}{2} \\ln \\epsilon & x \\ge 0 \\\\ \\int_0^{x/\\sqrt{\\epsilon}} 3 e^{s^{2}/2} \\left( \\int_0^{s} e^{-t^{2}/2} dt + \\sqrt{\\frac{\\pi}{2}} \\right) ds + 1 - \\frac{3}{2} \\ln \\epsilon & x < 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = -x - 3 \\ln |x| + 2 e^{\\frac{x-1}{\\epsilon}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -3 \\ln |x| - 2 - x + 2 \\exp\\left(-\\frac{x+1}{\\epsilon}\\right) + 4 \\exp\\left(\\frac{x-1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-x-3\\ln(-x)&x<0\\\\-x-3\\ln x+2&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} -x - 3 \\ln (-x) & \\text{if } x < 0 \\\\ -x - 3 \\ln x + 2 & \\text{if } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx-3\\ln|x|+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)-x\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} -x - 3 \\ln (-x) & \\text{for } x < 0 \\\\ -x - 3 \\ln x + 2 & \\text{for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} -3 \\ln(-x) - x & \\text{ for } x \\leq 0 \\\\ -3 \\ln x - x + 2 & \\text{ for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -x - 3 \\ln |x| + 1 + \\erf\\left( \\frac{x}{\\sqrt{2\\epsilon}} \\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = -x - 3 \\ln |x| + 2 - 2 e^{- (x+1)/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=-x-3\\ln|x|+1+\\operatorname{sign}(x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{app}}(x)=-|x|+Y\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y = -x - 3 \\ln |x| + 1 + \\sign(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx\\begin{cases}-x-3\\ln(-x),&-1\\le x<0\\\\-x-3\\ln x+2,&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ \\boxed{ y(x) = \\begin{cases} -x - 3 \\ln(-x) & \\text{if } x < 0 \\\\ -x - 3 \\ln x + 2 & \\text{if } x > 0 \\end{cases} } \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=-x-3\\ln|x|+\\frac{2}{\\sqrt{\\pi}}\\int_{-\\infty}^{x/\\sqrt{2\\epsilon}}e^{-t^{2}}\\,dt}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = -3 \\ln |x| - x + 2 e^{(x-1)/\\epsilon} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -3 \\ln |x| - x + 1 + \\sign(x)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-3\\ln(-x)-x+Y\\!\\left(\\frac{x}{\\epsilon^{1/2}}\\right)+3\\ln|x|+\\dfrac{3}{2}\\ln\\epsilon & x<0\\\\-3\\ln x-x+2+Y\\!\\left(\\frac{x}{\\epsilon^{1/2}}\\right)+3\\ln|x|+\\dfrac{3}{2}\\ln\\epsilon & x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y=-3\\ln|x|-x\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -x + \\int_{-\\infty}^{x / \\epsilon^{1/2}} 3 \\exp\\left(\\frac{u^{2}}{2}\\right)\\left(\\int_{-\\infty}^{u}\\exp\\left(-\\frac{t^{2}}{2}\\right)\\,dt\\right)du}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)=\\begin{cases}-x-3\\ln(-x)&x<0\\\\-x-3\\ln x+2&x>0\\end{cases}\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} -x - 3 \\ln (-x) & \\text{for } x < 0 \\\\ -x - 3 \\ln x + 2 & \\text{for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-x-3\\ln(-x)&x<0\\\\-x-3\\ln x+2&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ \\boxed{y(x) = \\begin{cases} -3 \\ln(-x) - x & \\text{ if } x < 0 \\\\ -3 \\ln x - x + 2 & \\text{ if } x > 0 \\end{cases}} \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = -3 \\ln |x| - x + 1 + \\frac{x}{|x|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=-3\\ln|x|-x+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-x-3\\ln(-x)&x<0\\\\-x-3\\ln x+2&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_comp = -x - 3\\ln|x| + 2 - 2e^{-(x+1)/\\epsilon^{1/2)} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ \\boxed{ y(x) = \\begin{cases} -x - 3 \\ln(-x) & \\text{if } x < 0 \\\\ -x - 3 \\ln x + 2 & \\text{if } x > 0 \\end{cases} } \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -3 \\ln \\left(\\sqrt{\\epsilon} + |x|\\right) - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1-3\\ln|x|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ \\boxed{ y(x) = \\begin{cases} -x - 3 \\ln(-x) & \\text{if } x < 0 \\\\ -x - 3 \\ln x + 2 & \\text{if } x > 0 \\end{cases} } \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=-3\\ln|x|-x+1+\\operatorname{sign}(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y = -3 \\ln |x| - x + 1 + \\frac{2}{\\pi} \\arctan\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} -x - 3 \\ln(-x) & \\text{for } x < 0 \\\\ -x - 3 \\ln(x) + 2 & \\text{for } x > 0 \\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -x -3 \\ln |x| + 1 - e^{-(x+1)/\\epsilon} + e^{(x-1)/\\epsilon}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{comp}}(x)=-x+Y\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)+\\frac{3}{2}\\ln\\epsilon,\\;\\;Y(\\xi)=\\int_{0}^{\\xi}e^{s^{2}/2}\\left(3\\int_{0}^{s}e^{-t^{2}/2}\\,dt+3\\sqrt{\\frac{\\pi}{2}}\\right)ds\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -3 \\ln |x| - x + 1 + \\erf\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = -x - 3 \\ln |x| + 1 + \\erf\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = -x - 3 \\ln\\left|x\\right| + 1 + \\erf\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-x-3\\ln(-x)&x<0\\\\-x-3\\ln x+2&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = -x - 3 \\ln |x| + 1 + \\erf\\left( \\frac{x}{\\sqrt{2\\epsilon}} \\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-3\\ln(-x)-x,&x<0\\\\-3\\ln x-x+2,&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{approx}}(x) = -x - 3 \\ln |x| + 1 + \\text{sign}(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y=-\\frac{3}{2}\\ln\\left(x^2+\\epsilon\\right)-x+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=-3\\ln|x|-x+2e^{(x-1)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = -x - 3 \\ln |x| + 1 + \\erf\\left( \\frac{x}{\\sqrt{2\\epsilon}} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = -x - \\frac{3}{2} \\ln \\epsilon + \\int_{-1}^{x / \\sqrt{\\epsilon}} \\exp\\left(\\frac{s^{2}}{2}\\right) \\left( 3 \\int_{0}^{s} \\exp\\left(-\\frac{t^{2}}{2}\\right)  dt - 3 \\sqrt{\\frac{\\pi}{2}} \\right) ds}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} -3 \\ln(-x) - x + \\frac{3}{2} \\left( \\int_{0}^{x / \\sqrt{\\epsilon}} e^{-t^{2}/2}  dt \\right)^{2} - \\frac{3\\pi}{4} & \\text{for } x \\leq 0 \\\\ -3 \\ln x - x + 2 + \\frac{3}{2} \\left( \\int_{0}^{x / \\sqrt{\\epsilon}} e^{-t^{2}/2}  dt \\right)^{2} - \\frac{3\\pi}{4} & \\text{for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ \\boxed{ y(x) = \\begin{cases} -x - 3 \\ln(-x) & \\text{if } x < 0 \\\\ -x - 3 \\ln x + 2 & \\text{if } x > 0 \\end{cases} } \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-3\\ln(-x)-x&-1\\le x<0\\\\-3\\ln x-x+2&0<x\\le1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = -x - 3 \\ln |x| + 2 e^{(x-1)/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx\\begin{cases}-x-3\\ln(-x),&x<0\\\\-x-3\\ln x+2,&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ y(x) = -3 \\ln|x| - x + 1 + \\erf\\left(\\frac{x}{\\sqrt{2 \\, \\epsilon}}\\right) \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = - \\frac{3}{2} \\ln \\left( x^{2} + \\epsilon \\right) - x + 1 + \\erf\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} -3 \\ln (-x) - x & \\text{ if } x < 0 \\\\ -3 \\ln x - x + 2 & \\text{ if } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} -x - 3 \\ln(-x) & \\text{for } x < 0 \\\\ -x - 3 \\ln x + 2 & \\text{for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} -x - 3 \\ln(-x) & \\text{for } x < 0 \\\\ -x - 3 \\ln x + 2 & \\text{ for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = -3 \\ln |x| - x + 1 + \\sign(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -x - 3 \\ln |x| + 1 + \\operatorname{sign}(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = -x - 3 \\ln |x| + 1 + \\erf\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = -x - 3 \\ln |x| + 1 + \\erf\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = -x - 3 \\ln |x| + \\erf\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right) + 1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-x-3\\ln(-x)&x<0\\\\-x-3\\ln x+2&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = -3 \\ln |x| - x + 1 + \\erf\\left( \\frac{x}{\\sqrt{2\\epsilon}} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = -3 \\ln |x| - x + 1 + \\erf\\left(\\frac{x}{\\sqrt{2} \\epsilon^{1/2}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=-3\\ln|x|-x+2\\,\\Phi\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 2 e^{(x-1)/\\epsilon} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = -3 \\ln \\left|x\\right| - x + \\frac{3}{2} \\ln \\frac{1}{\\epsilon} + W\\left( \\frac{x}{\\epsilon^{1/2}} \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{app}}(x)=-x-3\\ln|x|+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-3\\ln|x|-x&x<0\\\\-3\\ln x-x+2&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} -3 \\ln(-x) - x - \\frac{3\\epsilon}{2 x^{2}} & \\text{for } x < 0 \\\\ -3 \\ln x - x + 2 - \\frac{3\\epsilon}{2 x^{2}} & \\text{for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx\\begin{cases}-3\\ln(-x)-x,&x<0\\\\-3\\ln x-x+2,&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\approx -x-3\\ln|x|+2 \\text{ with boundary layer correction } 3-2e^{-(x+1)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = -x - 3 \\ln |x| + 1 + \\operatorname{sign}(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx -x - \\frac{3}{2} \\ln \\epsilon + 3 \\int_{0}^{x / \\sqrt{\\epsilon}} \\exp\\left(\\frac{s^{2}}{2}\\right) \\left( \\int_{0}^{s} \\exp\\left(-\\frac{u^{2}}{2}\\right)  du - \\sqrt{\\frac{\\pi}{2}} \\right) ds}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-3\\ln(-x)-x&-1<x<0\\\\-3\\ln x-x+2&0<x<1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim -3\\ln|x|-x+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}-x-3\\ln(-x),&x<0\\\\-x-3\\ln x+2,&x>0\\end{cases}"
+  }
+]

@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp(t^3\\sin^2 x)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp(t^3\\sin^2 x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(t^{3}\\sin^{2}x\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\left(\\frac{t^{2}\\sin^{2}x}{x}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=e^{t^{3}\\sin^{2}x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp(t^3\\sin^2 x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp(\\sin^2 x\\, t^3\\log(x t))\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^3\\sin^2x\\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\left(\\frac{t^{2}\\sin^{2}x\\log(tx)}{x}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp(\\sin^2(x)\\,t^3\\log(tx))\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(-\\frac{t^2\\sin^2 x}{x}\\log(tx)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "exp(t^3 sin^2 x log(x t))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=e^{t^{3}\\sin^{2}x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\big(t^3\\sin^2(x)\\log(xt)\\big)=(xt)^{t^3\\sin^2(x)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\((xt)^{\\frac{\\sin^2 x}{x^3}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=(tx)^{\\sin^2(x)/x^3}=\\exp\\!\\left(\\frac{\\sin^2 x}{x^3}\\log(tx)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\left(\\frac{t^2\\sin^2(x)\\ln(tx)}{x}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=(xt)^{\\sin^{2}x/x^{3}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\!\\left(t^2\\frac{\\sin^2 x}{x}\\log(tx)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\!\\left(\\frac{t^2\\sin^2 x}{x}\\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "exp( t^2 sin^2(x) / x log(xt) )"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=1\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\left(t^2\\frac{\\sin^2 x}{x}\\ln(tx)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x}{x}\\log(xt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x}{x}\\log(xt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\left(\\frac{t^2\\sin^2x}{x}\\log(tx)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=e^{t^3\\sin^2 x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x}{x}\\ln(tx)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x\\,\\ln(tx)}{x}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^{3}\\sin^{2}(x)\\ln(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(t^3\\sin^2(x)\\ln(x t)\\right)=(x t)^{t^3\\sin^2(x)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=(tx)^{\\sin^2(x)/x^3}=\\exp\\!\\big(\\frac{\\sin^2 x}{x^3}\\ln(tx)\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^3\\sin^2(x)\\log(tx)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=(xt)^{\\sin^2(x)/x^3}=\\exp\\!\\left(\\frac{\\sin^2 x}{x^3}\\log(xt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\left(\\log(tx)\\frac{\\sin^2 x}{x^3}\\right)=(tx)^{\\sin^2 x/x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\left(\\frac{\\sin^2 x}{x^3}\\log(xt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=(tx)^{\\sin^2(x)/x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(\\dfrac{t^{2}\\sin^{2}x\\,\\ln(tx)}{x}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=(tx)^{\\sin^{2}x/x^{3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=(xt)^{(t^{2}\\sin^{2}x)/x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=e^{t^2\\sin^2 x/x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t^2\\sin^2 x}{x}\\log(tx)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t\\sin^2 x}{x^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=e^{t^3\\sin^2 x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\((tx)^{\\sin^2(x)/x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x}{x}\\log(xt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\left(\\log(xt)\\,\\frac{\\sin^2 x}{x^3}\\right)=(xt)^{\\sin^2 x/x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x}{x}\\ln(tx)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp(t^{3}\\sin^{2}x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t^2\\sin^2 x}{x}\\ln(tx)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\left(\\frac{\\sin^2 x}{x^3}\\log(xt)\\right)=(xt)^{\\frac{\\sin^2 x}{x^3}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(\\frac{\\sin^2 x}{x^3}\\log(xt)\\right)=(xt)^{\\sin^2x/x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t^2\\sin^2 x\\,\\log(xt)}{x}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\!\\left(\\frac{t^2\\sin^2 x}{x}\\ln(tx)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=e^{t^3\\sin^2 x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\!\\left(\\frac{t^2\\sin^2 x}{x}\\log(tx)\\right)=(tx)^{t^2\\sin^2 x/x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t^2\\sin^2 x}{x}\\log(tx)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=(tx)^{t^3\\sin^2 x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp(t^3\\sin^2 x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "(xt)^{\\frac{\\sin^2 x}{x^3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(t^{3}\\sin^{2}x\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\((x t)^{t^3 \\sin^2 x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "(tx)^{\\frac{\\sin^2 x}{x^3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp(t^3\\sin^2(x)\\ln(xt))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=(tx)^{\\sin^2(x)/x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=(xt)^{\\sin^2(x)/x^3}=\\exp\\!\\left(\\frac{\\sin^2 x}{x^3}\\log(xt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=(xt)^{\\sin^2 x/x^3}=\\exp\\!\\left(\\frac{\\sin^2 x}{x^3}\\log(xt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^3\\sin^2(x)\\ln(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\left(\\frac{1}{xt}\\right)^{t^{3}\\sin^{2}x}=\\exp\\!\\left(-t^{3}\\sin^{2}x\\,\\log(xt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp(t^3\\sin^2 x)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=(xt)^{t^3\\sin^2 x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\left(\\frac{\\sin^2 x}{x^3}\\log(tx)\\right)=(tx)^{\\sin^2 x/x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\left(\\frac{\\sin^2 x}{x^3}\\log(tx)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t^2\\sin^2 x\\,\\ln(xt)}{x}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "exp(t^3 sin^2(x) ln(t x))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x}{x}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\left(\\dfrac{t^{2}\\sin^{2}x}{x}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\left(t\\frac{\\sin^2 x}{x^2}\\log(tx)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\big(t^{3}\\sin^{2}x\\,\\log(xt)\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "(x t)^{t^3\\sin^2(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp(t^3\\sin^2 x\\,\\log(tx))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^3\\sin^2(x)\\ln(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\left(\\frac{t^2\\sin^2x}{x}\\log(tx)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^3\\sin^2(x)\\log(tx)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\exp\\!\\left(\\frac{\\sin^{2}x}{x^{3}}\\ln(tx)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x}{x}\\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x}{x}\\log(xt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^3 \\sin^2(x) \\ln(t x)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(t^{3}\\sin^{2}x\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{\\sin^2 x}{x^3}\\log(tx)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\left(t^{2}\\frac{\\sin^{2}x}{x}\\log(tx)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\left(\\frac{t^{2}\\sin^{2}x\\,\\log(tx)}{x}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\left(\\frac{\\sin x}{x}\\right)^{t^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\left(\\frac{\\sin^2 x}{x^3}\\log(xt)\\right)=(xt)^{\\sin^2 x/x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=(tx)^{t^3\\sin^2 x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\big(t^3\\sin^2(x)\\log(tx)\\big)=(tx)^{t^3\\sin^2(x)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(t^{3}\\sin^{2}x\\,\\log(xt)\\right)=(xt)^{t^{3}\\sin^{2}x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(t^{2}\\frac{\\sin^{2}x}{x}\\ln(xt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\((xt)^{\\sin^2(x)/x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\!\\left(\\frac{t^2\\sin^2 x\\,\\ln(xt)}{x}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp(t^3\\sin^2(x)\\log(tx))=(tx)^{t^3\\sin^2(x)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=(xt)^{t^3\\sin^2 x}=\\exp\\!\\big(t^3\\sin^2(x)\\log(xt)\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^{3}\\sin^{2}x\\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{(xt)^{\\frac{\\sin^2 x}{x^3}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=1"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{\\sin^2 x}{x^3}\\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\left(t^2\\frac{\\sin^2 x}{x}\\log(tx)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp(t^3\\sin^2x\\,\\log(tx))=(tx)^{t^3\\sin^2x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\left(\\frac{\\sin^2 x}{x^3}\\log(xt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\big(t^{3}\\sin^{2}x\\,\\log(tx)\\big)=(tx)^{t^{3}\\sin^{2}x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\left(\\ln(tx)\\frac{\\sin^2x}{x^3}\\right)=(tx)^{\\frac{\\sin^2x}{x^3}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\big(t^{3}\\sin^{2}x\\,\\ln(xt)\\big)=(xt)^{t^{3}\\sin^{2}x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=(tx)^{\\sin^2(x)/x^3}=\\exp\\!\\left(\\frac{\\sin^2 x}{x^3}\\log(tx)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\left(t^{2}\\frac{\\sin^{2}x}{x}\\log(tx)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{\\sin^2(x)\\log(xt)}{x^3}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\left(\\log(xt)\\frac{\\sin^2x}{x^3}\\right)=(xt)^{\\sin^2x/x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\left(t^3\\sin^2 x\\,\\log(tx)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=(tx)^{\\sin^2(x)/x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=(xt)^{\\frac{t^{2}\\sin^{2}x}{x}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp(t^3\\sin^2(x)\\log(xt))=(xt)^{t^3\\sin^2(x)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\left(\\frac{\\sin^2 x}{x^3}\\log(tx)\\right)=(tx)^{\\sin^2 x/x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\big(t^{3}\\sin^{2}x\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\big(t^{3}\\sin^{2}x\\ln(tx)\\big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(t^3\\sin^2 x\\,\\log(tx)\\right)=(tx)^{t^3\\sin^2 x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\left(\\dfrac{t^{2}\\sin^{2}x\\,\\log(tx)}{x}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\dfrac{t^{2}\\sin^{2}(x)\\ln(xt)}{x}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t^2\\sin^2 x}{x}\\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x}{x}\\ln(tx)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(\\frac{t^2\\sin^2 x}{x}\\ln(xt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=(tx)^{\\sin^2 x/x^3}=\\exp\\!\\left(\\frac{\\sin^2 x}{x^3}\\log(tx)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=(xt)^{\\sin^2(x)/x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x}{x}\\ln(xt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^3\\sin^2 x\\cdot\\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=e^{\\,t^{2}\\frac{\\sin^{2}x}{x}\\log(tx)}=(tx)^{\\frac{t^{2}\\sin^{2}x}{x}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "exp(t^3 sin^2(x) ln(x t))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=(xt)^{\\frac{t^2\\sin^2 x}{x}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x}{x}\\ln(xt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=1\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=e^{t^{3}\\sin^{2}x\\,\\ln(xt)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x\\,\\log(xt)}{x}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^3 \\sin^2 x \\log(t x)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^3\\sin^2 x\\,\\log(x t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\left(\\frac{t^{2}\\sin^{2}x}{x}\\ln(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\((x t)^{\\sin^2 x / x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left( \\dfrac{\\sin^{2} x}{x^{3} \\ln(x t)} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=e^{t^3\\sin^2 x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=(xt)^{\\frac{t^{2}\\sin^{2}x}{x}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=(xt)^{\\sin^2(x)/x^3}=\\exp\\!\\left(\\frac{\\sin^2 x}{x^3}\\ln(xt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\;u=\\exp(t^3\\sin^2 x)\\;\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x}{x}\\log(tx)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(t^{3}\\sin^{2}x\\,\\ln(tx)\\right)=(tx)^{t^{3}\\sin^{2}x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x}{x}\\ln(tx)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\left(\\frac{t^2\\sin^2(x)\\ln(xt)}{x}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x}{x}\\log(tx)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\((x t)^{t^3 \\sin^2 x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(t^{3}\\sin^{2}x\\,\\log(x t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=(xt)^{\\frac{t^{2}\\sin^{2}x}{x}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=(xt)^{\\sin^2(x)/x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x}{x}\\log(xt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t^2\\sin^2 x}{x}\\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\big(t^{3}\\sin^{2}x\\,\\log(xt)\\big)=(xt)^{t^{3}\\sin^{2}x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x}{x}\\ln(tx)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=(xt)^{\\sin^2(x)/x^3}=\\exp\\!\\big((\\sin^2 x/x^3)\\log(xt)\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x}{x}\\log(xt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t^2\\sin^2 x\\log(tx)}{x}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\left(\\log(xt)\\frac{\\sin^2x}{x^3}\\right)=(xt)^{\\sin^2x/x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=e^{t^{3}\\sin^{2}x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\left(\\frac{\\sin^2 x}{x^3}\\log(xt)\\right)=(xt)^{\\sin^2 x/x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=(tx)^{t^{2}\\sin^{2}x/x}=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x}{x}\\log(tx)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\!\\left(\\frac{t^2\\sin^2x}{x}\\ln(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\left(t^{3}\\sin^{2}x\\,\\ln(xt)\\right)=(xt)^{t^{3}\\sin^{2}x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t^2\\sin^2 x}{x}\\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x}{x}\\ln(tx)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp(t^3\\sin^2(x)\\log(xt))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=e^{t^3\\sin^2(x)\\log(tx)}=(tx)^{t^3\\sin^2(x)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\((t x)^{\\sin^2 x / x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=(xt)^{\\sin^2(x)/x^3}=\\exp\\!\\left(\\frac{\\sin^2 x}{x^3}\\log(xt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^3\\sin^2(x)\\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\!\\left(\\frac{t^2\\sin^2 x}{x}\\ln(tx)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\left(\\frac{\\sin^2 x}{x^3}\\log(tx)\\right)=(tx)^{\\sin^2 x/x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\((x t)^{\\sin^2 x / x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp(t^3\\sin^2 x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\!\\big(t^3\\sin^2(x)\\ln(xt)\\big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "1"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(\\frac{t^{2}(\\sin x)^{2}}{x}\\log(xt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\left(\\frac{\\sin^2 x}{x^3}\\log(tx)\\right)=(tx)^{\\sin^2 x/x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(t^{3}\\sin^{2}x\\,\\log(xt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp(t^{3}\\sin^{2}x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(t^3\\sin^2(x)\\log(xt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=(xt)^{t^{3}\\sin^{2}x}=e^{t^{3}\\sin^{2}x\\log(xt)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(t^{3}\\sin^{2}(x)\\log(xt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=e^{t^{3}\\sin^{2}x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp(t^3\\sin^2 x)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\((xt)^{\\frac{\\sin^{2} x}{x^{3}}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(t^{2}\\frac{\\sin^{2}x}{x}\\log(tx)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\left(\\frac{t^2\\sin^2x}{x}\\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=(xt)^{\\sin^2(x)/x^3}=\\exp\\!\\big((\\sin^2(x)/x^3)\\log(xt)\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t^2\\sin^2 x}{x}\\ln(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(\\frac{\\sin^2 x}{x^3}\\log(tx)\\right)=(tx)^{\\frac{\\sin^2 x}{x^3}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\left(\\frac{t^{2}\\sin^{2}x}{x}\\ln(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\left(\\frac{\\sin^2 x}{x^3}\\log(xt)\\right)=(xt)^{\\sin^2 x/x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=(xt)^{\\sin^2 x/x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x}{x}\\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=(tx)^{\\sin^2(x)/x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=(tx)^{\\sin^2 x/x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x}{x}\\ln(xt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t^2\\sin^2 x}{x}\\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(t^3\\sin^2(x)\\log(xt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=(xt)^{\\frac{t^{2}\\sin^{2}x}{x}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\left(\\frac{t^2\\sin^2 x}{x}\\ln(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x}{x}\\log(tx)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x\\,\\log(xt)}{x}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\exp\\left(t\\frac{\\sin^2 x}{x^2}\\ln(tx)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t^2\\sin^2 x}{x}\\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\!\\left(\\frac{t^2\\sin^2 x}{x}\\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=(xt)^{\\sin^2x/x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=(tx)^{t^3\\sin^2 x}=\\exp\\!\\big(t^3\\sin^2(x)\\log(tx)\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=(tx)^{\\frac{t^{2}\\sin^{2}x}{x}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x}{x}\\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=(xt)^{(\\sin x)^2/x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{\\sin^2 x}{x^3}\\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\left(\\frac{t^2\\sin^2 x}{x}\\log(xt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp(t^3\\sin^2 x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\left(\\log(tx)\\,\\frac{\\sin^2 x}{x^3}\\right)=(tx)^{\\sin^2 x/x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x}{x}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^3\\sin^2(x)\\ln(tx)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\left(\\frac{\\sin^2 x}{x^3}\\log(tx)\\right)=(tx)^{\\sin^2 x/x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\left(\\frac{t^2\\sin^2(x)\\ln(tx)}{x}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t^2\\sin^2 x}{x}\\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t^2\\sin^2x\\log(tx)}{x}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=(xt)^{(\\sin x)^2/x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\!\\left(\\frac{t^2\\sin^2 x}{x}\\log(tx)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x}{x}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "exp((t^2*sin^2(x)/x)*ln(x*t))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t^2\\sin^2 x}{x}\\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=(tx)^{\\frac{t^2\\sin^2 x}{x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=(xt)^{t^{3}\\sin^{2}x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\left(t^{2}\\frac{\\sin^{2}x}{x}\\log(tx)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t^2\\sin^2 x\\,\\ln(tx)}{x}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t^2\\sin^2 x}{x}\\log(tx)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\!\\big(t^3\\sin^2(x)\\ln(xt)\\big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t) = \\exp\\left( \\frac{t^2 \\sin^2 x}{x} \\log(x t) \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(t^3\\sin^2(x)\\log(xt)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\left(\\frac{\\sin^2 x}{x^3}\\log(tx)\\right)=(tx)^{\\sin^2 x/x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\((xt)^{\\sin^2 x/x^3}=\\exp\\!\\left(\\frac{\\sin^2 x}{x^3}\\log(xt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\left(xt\\right)^{\\frac{\\sin^2 x}{x^3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=(tx)^{\\sin^2(x)/x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\left(\\frac{\\sin^2 x}{x^3}\\log(xt)\\right)=(xt)^{\\sin^2x/x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t^2\\sin^2 x}{x}\\log(x t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\exp\\!\\left(\\frac{t^{2}\\sin^{2}x}{x}\\log(1+xt)\\right)=(1+xt)^{t^{2}\\sin^{2}x/x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=t^{3\\sin^2(x)/x^3}=\\exp\\!\\left(3\\frac{\\sin^2 x}{x^3}\\log t\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\!\\big(t^{3}\\sin^{2}(x)\\log(x t)\\big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t^2\\sin^2(x)\\ln(tx)}{x}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp\\!\\big(t^{3}\\sin^{2}x\\,\\ln(tx)\\big)=(tx)^{t^{3}\\sin^{2}x}\\)"
+  }
+]

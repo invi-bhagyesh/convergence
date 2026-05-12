@@ -1,0 +1,602 @@
+{
+  "discrete_d0.5_L1": {
+    "name": "Discrete (d=0.5, L=1)",
+    "d": 0.5,
+    "L": 1,
+    "graph_stats": {
+      "n_nodes": 416,
+      "n_edges": 830,
+      "n_walks": 51200,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.01398487042225538,
+      "locality_log_log": -0.02203051661154598,
+      "convergence_log_linear": 0.17439783886918292,
+      "locality_log_linear": 0.5555677860166348,
+      "diamond_count_raw": 118349094507.63797,
+      "v_count_raw": 238820.9646969541,
+      "lambda_count_raw": 284323.3106388241,
+      "log_diamond": 25.496904521906607,
+      "log_v": 12.383469448510395,
+      "log_lambda": 12.557867287379578,
+      "W_sum": 4159584.000000441
+    }
+  },
+  "discrete_d0.5_L2": {
+    "name": "Discrete (d=0.5, L=2)",
+    "d": 0.5,
+    "L": 2,
+    "graph_stats": {
+      "n_nodes": 943,
+      "n_edges": 22530,
+      "n_walks": 51200,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.0038230883728331833,
+      "locality_log_log": -0.014183232485076136,
+      "convergence_log_linear": 0.04431513207486226,
+      "locality_log_linear": 0.3311516682359823,
+      "diamond_count_raw": 16294230942.494072,
+      "v_count_raw": 105799.92356372249,
+      "lambda_count_raw": 110593.89946677709,
+      "log_diamond": 23.514076952202814,
+      "log_v": 11.569305075945985,
+      "log_lambda": 11.613620208020848,
+      "W_sum": 9429057.000000034
+    }
+  },
+  "discrete_d0.5_L4": {
+    "name": "Discrete (d=0.5, L=4)",
+    "d": 0.5,
+    "L": 4,
+    "graph_stats": {
+      "n_nodes": 2274,
+      "n_edges": 93936,
+      "n_walks": 51200,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.2718006672194382,
+      "locality_log_log": -0.05820467718023625,
+      "convergence_log_linear": 3.326334491023035,
+      "locality_log_linear": 1.4759299758516455,
+      "diamond_count_raw": 216901064537.72342,
+      "v_count_raw": 42201.9348259411,
+      "lambda_count_raw": 1174738.16091388,
+      "log_diamond": 26.102707162732724,
+      "log_v": 10.650221347929023,
+      "log_lambda": 13.976555838952057,
+      "W_sum": 19386975.621596575
+    }
+  },
+  "discrete_d0.5_L8": {
+    "name": "Discrete (d=0.5, L=8)",
+    "d": 0.5,
+    "L": 8,
+    "graph_stats": {
+      "n_nodes": 4508,
+      "n_edges": 331222,
+      "n_walks": 51200,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.3618273299144441,
+      "locality_log_log": -0.05748291178656162,
+      "convergence_log_linear": 4.342255701829355,
+      "locality_log_linear": 1.4355789804232408,
+      "diamond_count_raw": 144808610813.47232,
+      "v_count_raw": 21171.729358629498,
+      "lambda_count_raw": 1627698.7277256746,
+      "log_diamond": 25.698678782073806,
+      "log_v": 9.960422049910605,
+      "log_lambda": 14.30267775173996,
+      "W_sum": 35968523.21837315
+    }
+  },
+  "discrete_d0.5_L16": {
+    "name": "Discrete (d=0.5, L=16)",
+    "d": 0.5,
+    "L": 16,
+    "graph_stats": {
+      "n_nodes": 8622,
+      "n_edges": 1072442,
+      "n_walks": 51200,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": -0.09778064371716333,
+      "locality_log_log": 0.01543212277374284,
+      "convergence_log_linear": -0.8717475017508853,
+      "locality_log_linear": -0.2732703950909716,
+      "diamond_count_raw": 42781241.536703035,
+      "v_count_raw": 11594.82422164444,
+      "lambda_count_raw": 4849.188197597297,
+      "log_diamond": 17.571610282625727,
+      "log_v": 9.358314089733792,
+      "log_lambda": 8.486566587982907,
+      "W_sum": 51464433.22709015
+    }
+  },
+  "discrete_d0.6_L1": {
+    "name": "Discrete (d=0.6, L=1)",
+    "d": 0.6,
+    "L": 1,
+    "graph_stats": {
+      "n_nodes": 86,
+      "n_edges": 170,
+      "n_walks": 51200,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.1467205529910749,
+      "locality_log_log": -0.004407435870677379,
+      "convergence_log_linear": 2.191255858574406,
+      "locality_log_linear": 0.13217631964413812,
+      "diamond_count_raw": 11296659320998.75,
+      "v_count_raw": 1051836.2373087972,
+      "lambda_count_raw": 9410191.393985009,
+      "log_diamond": 30.055528162628264,
+      "log_v": 13.86604799220486,
+      "log_lambda": 16.057303850779267,
+      "W_sum": 859914.0000001356
+    }
+  },
+  "discrete_d0.6_L2": {
+    "name": "Discrete (d=0.6, L=2)",
+    "d": 0.6,
+    "L": 2,
+    "graph_stats": {
+      "n_nodes": 248,
+      "n_edges": 5133,
+      "n_walks": 51200,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.151777571753394,
+      "locality_log_log": -0.0022601246787203877,
+      "convergence_log_linear": 2.1100976272393837,
+      "locality_log_linear": 0.06303486279431425,
+      "diamond_count_raw": 1337098241177.3848,
+      "v_count_raw": 390114.3577273637,
+      "lambda_count_raw": 3218071.5072345003,
+      "log_diamond": 27.92152289016521,
+      "log_v": 12.874195200065756,
+      "log_lambda": 14.98429282730514,
+      "W_sum": 2479751.9999993527
+    }
+  },
+  "discrete_d0.6_L4": {
+    "name": "Discrete (d=0.6, L=4)",
+    "d": 0.6,
+    "L": 4,
+    "graph_stats": {
+      "n_nodes": 489,
+      "n_edges": 22088,
+      "n_walks": 51200,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.14676205915573748,
+      "locality_log_log": -0.00149471418736713,
+      "convergence_log_linear": 1.9307829131323757,
+      "locality_log_linear": 0.03942856436825792,
+      "diamond_count_raw": 291522752138.173,
+      "v_count_raw": 201609.15121107618,
+      "lambda_count_raw": 1390076.1950588266,
+      "log_diamond": 26.398383891623048,
+      "log_v": 12.214086207061207,
+      "log_lambda": 14.144869120193583,
+      "W_sum": 4889510.999996793
+    }
+  },
+  "discrete_d0.6_L8": {
+    "name": "Discrete (d=0.6, L=8)",
+    "d": 0.6,
+    "L": 8,
+    "graph_stats": {
+      "n_nodes": 1007,
+      "n_edges": 80463,
+      "n_walks": 51200,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.15177908674174034,
+      "locality_log_log": -0.00125582900962673,
+      "convergence_log_linear": 1.8847584147338576,
+      "locality_log_linear": 0.03126868410242167,
+      "diamond_count_raw": 66102766710.61543,
+      "v_count_raw": 98639.2634013658,
+      "lambda_count_raw": 649516.2181567252,
+      "log_diamond": 24.914476439367057,
+      "log_v": 11.49922467026539,
+      "log_lambda": 13.383983084999247,
+      "W_sum": 10068992.999993093
+    }
+  },
+  "discrete_d0.6_L16": {
+    "name": "Discrete (d=0.6, L=16)",
+    "d": 0.6,
+    "L": 16,
+    "graph_stats": {
+      "n_nodes": 2019,
+      "n_edges": 267445,
+      "n_walks": 51200,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.15815462590997553,
+      "locality_log_log": -0.0011625744103369584,
+      "convergence_log_linear": 1.851745237392839,
+      "locality_log_linear": 0.027296470442994547,
+      "diamond_count_raw": 15954117500.861427,
+      "v_count_raw": 49363.69617549631,
+      "lambda_count_raw": 314492.5841917361,
+      "log_diamond": 23.492982783386378,
+      "log_v": 10.806970537775273,
+      "log_lambda": 12.658715775168112,
+      "W_sum": 20187980.999999136
+    }
+  },
+  "discrete_d0.7_L1": {
+    "name": "Discrete (d=0.7, L=1)",
+    "d": 0.7,
+    "L": 1,
+    "graph_stats": {
+      "n_nodes": 39,
+      "n_edges": 76,
+      "n_walks": 51200,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.13724968464757925,
+      "locality_log_log": -0.007387536590580002,
+      "convergence_log_linear": 2.1412284023517376,
+      "locality_log_linear": 0.23172209933012766,
+      "diamond_count_raw": 47068729498458.51,
+      "v_count_raw": 2094529.9922082745,
+      "lambda_count_raw": 17824208.888107367,
+      "log_diamond": 31.482629979230097,
+      "log_v": 14.554839738774115,
+      "log_lambda": 16.696068141125853,
+      "W_sum": 389961.00000019313
+    }
+  },
+  "discrete_d0.7_L2": {
+    "name": "Discrete (d=0.7, L=2)",
+    "d": 0.7,
+    "L": 2,
+    "graph_stats": {
+      "n_nodes": 116,
+      "n_edges": 2707,
+      "n_walks": 51200,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.14263003034673938,
+      "locality_log_log": -0.002795536105330676,
+      "convergence_log_linear": 2.0848120727831443,
+      "locality_log_linear": 0.08197729832971845,
+      "diamond_count_raw": 5665207244789.369,
+      "v_count_raw": 805555.685655578,
+      "lambda_count_raw": 6479148.684060167,
+      "log_diamond": 29.365364593109064,
+      "log_v": 13.5992876109981,
+      "log_lambda": 15.684099683781245,
+      "W_sum": 1159883.9999999758
+    }
+  },
+  "discrete_d0.7_L4": {
+    "name": "Discrete (d=0.7, L=4)",
+    "d": 0.7,
+    "L": 4,
+    "graph_stats": {
+      "n_nodes": 291,
+      "n_edges": 12207,
+      "n_walks": 51200,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.15501446809018704,
+      "locality_log_log": -0.001438406881289822,
+      "convergence_log_linear": 2.13256941744606,
+      "locality_log_linear": 0.039684737573359996,
+      "diamond_count_raw": 978430580156.6025,
+      "v_count_raw": 333861.2480149494,
+      "lambda_count_raw": 2816625.7332538255,
+      "log_diamond": 27.609215676101382,
+      "log_v": 12.71848076054098,
+      "log_lambda": 14.851050177987041,
+      "W_sum": 2909708.999998969
+    }
+  },
+  "discrete_d0.7_L8": {
+    "name": "Discrete (d=0.7, L=8)",
+    "d": 0.7,
+    "L": 8,
+    "graph_stats": {
+      "n_nodes": 575,
+      "n_edges": 44972,
+      "n_walks": 51200,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.156371149505536,
+      "locality_log_log": -0.0008622249909429058,
+      "convergence_log_linear": 2.040058116410801,
+      "locality_log_linear": 0.022553162088893686,
+      "diamond_count_raw": 231584833427.18408,
+      "v_count_raw": 171579.2276928458,
+      "lambda_count_raw": 1319625.4764989642,
+      "log_diamond": 26.168212094435244,
+      "log_v": 12.052800407967775,
+      "log_lambda": 14.092858524378576,
+      "W_sum": 5749425.000000376
+    }
+  },
+  "discrete_d0.7_L16": {
+    "name": "Discrete (d=0.7, L=16)",
+    "d": 0.7,
+    "L": 16,
+    "graph_stats": {
+      "n_nodes": 1132,
+      "n_edges": 151730,
+      "n_walks": 51200,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.16018775956646047,
+      "locality_log_log": -0.0006270568297805923,
+      "convergence_log_linear": 1.9774720406105928,
+      "locality_log_linear": 0.015519630476671153,
+      "diamond_count_raw": 56512012682.27995,
+      "v_count_raw": 87760.22841148794,
+      "lambda_count_raw": 634019.9743706955,
+      "log_diamond": 24.75771906634535,
+      "log_v": 11.382363697629042,
+      "log_lambda": 13.359835738239635,
+      "W_sum": 11269322.379900578
+    }
+  },
+  "discrete_d0.8_L1": {
+    "name": "Discrete (d=0.8, L=1)",
+    "d": 0.8,
+    "L": 1,
+    "graph_stats": {
+      "n_nodes": 28,
+      "n_edges": 54,
+      "n_walks": 51200,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.14079605120227656,
+      "locality_log_log": -0.01049601663386257,
+      "convergence_log_linear": 2.2362044149782214,
+      "locality_log_linear": 0.33571698594996846,
+      "diamond_count_raw": 92048117702223.6,
+      "v_count_raw": 2651684.315759325,
+      "lambda_count_raw": 24813787.441852096,
+      "log_diamond": 32.15333257475351,
+      "log_v": 14.790705586912662,
+      "log_lambda": 17.026910001890883,
+      "W_sum": 279971.99999999045
+    }
+  },
+  "discrete_d0.8_L2": {
+    "name": "Discrete (d=0.8, L=2)",
+    "d": 0.8,
+    "L": 2,
+    "graph_stats": {
+      "n_nodes": 87,
+      "n_edges": 1902,
+      "n_walks": 51200,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.1488135463730873,
+      "locality_log_log": -0.0038893046332000303,
+      "convergence_log_linear": 2.2227406407781505,
+      "locality_log_linear": 0.11662550666855509,
+      "diamond_count_raw": 11173442319405.93,
+      "v_count_raw": 1037783.0931676812,
+      "lambda_count_raw": 9581435.628242293,
+      "log_diamond": 30.04456085695019,
+      "log_v": 13.852597354751742,
+      "log_lambda": 16.075337995529893,
+      "W_sum": 869912.9999999462
+    }
+  },
+  "discrete_d0.8_L4": {
+    "name": "Discrete (d=0.8, L=4)",
+    "d": 0.8,
+    "L": 4,
+    "graph_stats": {
+      "n_nodes": 185,
+      "n_edges": 8453,
+      "n_walks": 51200,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.14802259446194377,
+      "locality_log_log": -0.0018236388650114677,
+      "convergence_log_linear": 2.0990147073309764,
+      "locality_log_linear": 0.05186141059229854,
+      "diamond_count_raw": 2300988717757.9634,
+      "v_count_raw": 517488.1746423095,
+      "lambda_count_raw": 4221734.667748211,
+      "log_diamond": 28.46436002377895,
+      "log_v": 13.156741952927838,
+      "log_lambda": 15.255756660258815,
+      "W_sum": 1849814.9999997355
+    }
+  },
+  "discrete_d0.8_L8": {
+    "name": "Discrete (d=0.8, L=8)",
+    "d": 0.8,
+    "L": 8,
+    "graph_stats": {
+      "n_nodes": 383,
+      "n_edges": 31499,
+      "n_walks": 51200,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.1523219035789305,
+      "locality_log_log": -0.0009592336723409645,
+      "convergence_log_linear": 2.0488459578004043,
+      "locality_log_linear": 0.025867129895566165,
+      "diamond_count_raw": 521194324890.61975,
+      "v_count_raw": 255847.75843516705,
+      "lambda_count_raw": 1985107.8651422362,
+      "log_diamond": 26.979388793593344,
+      "log_v": 12.452337852948686,
+      "log_lambda": 14.50118381074909,
+      "W_sum": 3829616.9999993173
+    }
+  },
+  "discrete_d0.8_L16": {
+    "name": "Discrete (d=0.8, L=16)",
+    "d": 0.8,
+    "L": 16,
+    "graph_stats": {
+      "n_nodes": 764,
+      "n_edges": 106580,
+      "n_walks": 51200,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.1573091565083904,
+      "locality_log_log": -0.0005527593662058017,
+      "convergence_log_linear": 2.0054850078245856,
+      "locality_log_linear": 0.014126867184923952,
+      "diamond_count_raw": 126569444328.06874,
+      "v_count_raw": 129601.87666674572,
+      "lambda_count_raw": 962902.6073874477,
+      "log_diamond": 25.56405696150702,
+      "log_v": 11.772222543248755,
+      "log_lambda": 13.777707551073341,
+      "W_sum": 7639236.000000356
+    }
+  },
+  "discrete_d0.9_L1": {
+    "name": "Discrete (d=0.9, L=1)",
+    "d": 0.9,
+    "L": 1,
+    "graph_stats": {
+      "n_nodes": 17,
+      "n_edges": 32,
+      "n_walks": 51200,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.12491774194079319,
+      "locality_log_log": -0.013726048868378804,
+      "convergence_log_linear": 2.0224964170649056,
+      "locality_log_linear": 0.448112836961414,
+      "diamond_count_raw": 188753137894621.44,
+      "v_count_raw": 3994487.8740984546,
+      "lambda_count_raw": 30187012.926747236,
+      "log_diamond": 32.87146112852676,
+      "log_v": 15.200425937250222,
+      "log_lambda": 17.222922354315127,
+      "W_sum": 169982.9999999905
+    }
+  },
+  "discrete_d0.9_L2": {
+    "name": "Discrete (d=0.9, L=2)",
+    "d": 0.9,
+    "L": 2,
+    "graph_stats": {
+      "n_nodes": 67,
+      "n_edges": 1410,
+      "n_walks": 51200,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.1491154005420121,
+      "locality_log_log": -0.005008107262722827,
+      "convergence_log_linear": 2.2641115284638538,
+      "locality_log_linear": 0.1527462541498501,
+      "diamond_count_raw": 19014704774547.215,
+      "v_count_raw": 1302359.2356412339,
+      "lambda_count_raw": 12532044.761059161,
+      "log_diamond": 30.576233731263827,
+      "log_v": 14.079687974325061,
+      "log_lambda": 16.343799502788915,
+      "W_sum": 669933.0000001004
+    }
+  },
+  "discrete_d0.9_L4": {
+    "name": "Discrete (d=0.9, L=4)",
+    "d": 0.9,
+    "L": 4,
+    "graph_stats": {
+      "n_nodes": 143,
+      "n_edges": 6343,
+      "n_walks": 51200,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.14813962898654864,
+      "locality_log_log": -0.002307557171855823,
+      "convergence_log_linear": 2.1395671118444124,
+      "locality_log_linear": 0.06685463406864756,
+      "diamond_count_raw": 3952929921985.0,
+      "v_count_raw": 659691.9173871398,
+      "lambda_count_raw": 5604583.623041592,
+      "log_diamond": 29.00547817228049,
+      "log_v": 13.399528213183714,
+      "log_lambda": 15.539095325028127,
+      "W_sum": 1429856.9999997392
+    }
+  },
+  "discrete_d0.9_L8": {
+    "name": "Discrete (d=0.9, L=8)",
+    "d": 0.9,
+    "L": 8,
+    "graph_stats": {
+      "n_nodes": 293,
+      "n_edges": 23705,
+      "n_walks": 51200,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.1511958086971208,
+      "locality_log_log": -0.001166726186702327,
+      "convergence_log_linear": 2.075136174058809,
+      "locality_log_linear": 0.03210594089527419,
+      "diamond_count_raw": 907564171521.0193,
+      "v_count_raw": 332167.28750624997,
+      "lambda_count_raw": 2645922.0749322735,
+      "log_diamond": 27.534030113005265,
+      "log_v": 12.713393999025591,
+      "log_lambda": 14.7885301730844,
+      "W_sum": 2929706.999999584
+    }
+  },
+  "discrete_d0.9_L16": {
+    "name": "Discrete (d=0.9, L=16)",
+    "d": 0.9,
+    "L": 16,
+    "graph_stats": {
+      "n_nodes": 581,
+      "n_edges": 80251,
+      "n_walks": 51200,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.1553148111131364,
+      "locality_log_log": -0.0006286146201301968,
+      "convergence_log_linear": 2.0234940663394685,
+      "locality_log_linear": 0.016417682305082337,
+      "diamond_count_raw": 221891667546.06473,
+      "v_count_raw": 169867.10644358417,
+      "lambda_count_raw": 1284995.4685200443,
+      "log_diamond": 26.125455115689,
+      "log_v": 12.042771683522226,
+      "log_lambda": 14.066265749861694,
+      "W_sum": 5809419.0000006985
+    }
+  }
+}

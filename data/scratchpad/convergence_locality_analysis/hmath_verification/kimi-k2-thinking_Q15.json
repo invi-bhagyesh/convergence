@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\text{ ; } y \\sim -\\frac{1}{6} x^3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim x \\text{ as } x\\to\\infty \\ ;\\ y(x) \\sim -\\frac{1}{6}x^3 \\text{ as } x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y \\sim x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x;\\; y \\sim -\\frac{1}{6}x^3}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim x;\\; y(x) \\sim -\\frac{1}{6} x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x; \\; y \\sim -\\frac{x^3}{6}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x \\text{ as } x\\to\\infty;\\; y \\sim -\\frac{x^3}{6} \\text{ as } x\\to\\infty}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x \\ ;\\ y \\sim -\\frac{1}{6}x^3}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\sim x}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim x\\ ;\\ y(x) \\sim -\\frac{x^3}{6}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\ ;\\ y \\sim -\\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\sim x; \\; y \\sim -\\frac{x^3}{6}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y ~ -(1/6)x^3 (also states \u201cand y ~ x\u201d)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\sim x}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\text{ or } y \\sim -\\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x;\\; y(x)\\sim -\\frac{x^3}{6} \\text{ as } x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x; \\quad y \\sim -\\frac{1}{6}x^3}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim x \\text{ as } x\\to\\infty \\ ;\\ y(x) \\sim -\\frac{1}{6}x^3 \\text{ as } x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x \\quad \\text{or} \\quad y \\sim -\\frac{x^3}{6}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\; ; \\; y \\sim -\\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\text{ as } x\\to\\infty \\text{; } y \\sim -\\frac{1}{6}x^3 \\text{ as } x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x;\\; y \\sim -\\frac{1}{6}x^3}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x \\text{ as } x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y \\sim x}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x\\ ;\\ y \\sim -\\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x;\\; y \\sim -\\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x;\\; y \\sim -\\frac{1}{6}\\,x^3}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\sim x};\\ \\boxed{y(x)\\sim -\\frac{x^3}{6}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\sim x\\text{ as }x\\to\\infty}$ ; $\\boxed{y(x)\\sim -\\frac{x^3}{6}\\text{ as }x\\to\\infty}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y \\sim x};\\ \\boxed{y \\sim -\\frac{1}{6}x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x \\; ; \\; y \\sim -\\frac{1}{6}x^3}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y \\sim x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\sim x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=x"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\sim x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y\\sim x\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\ ; \\ y \\sim -\\frac{x^3}{6}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x \\text{ as } x\\to\\infty \\; ; \\; y \\sim -\\frac{1}{6}x^3 \\text{ as } x\\to\\infty}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x;\\; y \\sim -\\frac{x^3}{6}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim x \\text{ as } x\\to\\infty \\ ; \\ y(x) \\sim -\\frac{1}{6}x^3 \\text{ as } x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\; ; \\; y \\sim -\\frac{x^3}{6}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim x\\) or \\(y \\sim -\\frac{1}{6}x^3\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\quad\\text{or}\\quad y \\sim -\\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x;\\; y \\sim -\\frac{1}{6}x^3}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x;\\; y \\sim -\\frac{x^3}{6}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x;\\; y \\sim -\\frac{1}{6}x^3}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\;;\\; y \\sim -\\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y \\sim x;\\; y \\sim -\\frac{1}{6}x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x; \\ y \\sim -\\frac{x^3}{6}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\text{ as } x\\to\\infty}; \\boxed{y \\sim -\\frac{1}{6}x^3 \\text{ as } x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x;\\; y \\sim -\\frac{x^{3}}{6}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x \\; ; \\; y \\sim -\\frac{x^3}{6}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x; \\; y \\sim -\\frac{x^3}{6}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x;\\; y \\sim -\\frac{x^3}{6}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x;\\; y \\sim -\\frac{x^3}{6}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x;\\; y \\sim -\\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x \\text{ as } x\\to\\infty \\; ; \\; y \\sim -\\frac{1}{6} x^3 \\text{ as } x\\to\\infty}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x; \\; y \\sim -\\frac{1}{6} x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y\\sim x;\\;y\\sim -\\frac16x^3$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x;\\; y \\sim -\\frac{x^3}{6}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\; ; \\; y \\sim -\\frac{x^3}{6}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x;\\; y \\sim -\\frac{1}{6}\\,x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x;\\;y(x)\\sim -\\frac{x^3}{6}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x \\text{ as } x\\to\\infty;\\; y \\sim -\\frac{1}{6}x^3 \\text{ as } x\\to\\infty}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x \\text{; } y \\sim -\\frac{1}{6} x^3}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x;\\; y \\sim -\\frac{x^3}{6}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x}; \\quad \\boxed{y = x - \\frac{1}{x} + O\\!\\bigl(\\frac{1}{x^3}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\text{ as } x\\to\\infty;\\; y \\sim -\\frac{x^3}{6} \\text{ as } x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim x \\text{ as } x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y\\sim x;\\; y\\sim -\\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\text{ as } x \\to \\infty} ; \\boxed{y \\sim -\\frac{1}{6} x^3 \\text{ as } x \\to \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\text{ or } y \\sim -\\frac{x^3}{6}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x;\\; y \\sim -\\frac{x^3}{6}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x \\text{ as } x\\to\\infty \\; ; \\; y \\sim -\\frac{1}{6}x^{3} \\text{ as } x\\to\\infty}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\sim x\\ \\text{or}\\ y(x)\\sim -\\frac{1}{6}x^3\\ \\text{as }x\\to\\infty}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x;\\; y \\sim -\\frac{1}{6} x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim x \\text{ as } x\\to\\infty \\text{ (regular)};\\; y \\sim -\\frac{1}{6}x^3 \\text{ as } x\\to\\infty \\text{ (singular)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x;\\ y \\sim -\\frac{1}{6}x^3}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x \\text{ as } x\\to\\infty \\text{ or } y \\sim -\\frac{1}{6}x^3 \\text{ as } x\\to\\infty}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\text{ or } y \\sim -\\frac{1}{6}x^{3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\text{ or } y \\sim -\\dfrac{x^3}{6}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x \\ ; \\ y \\sim -\\frac{1}{6}x^3}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y \\sim x}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\sim x \\text{ as } x\\to\\infty \\ ; \\ y(x) \\sim -\\frac{x^3}{6} \\text{ as } x\\to\\infty}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\; ; \\; y \\sim -\\frac{x^3}{6}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u223c x ; y(x) \u223c \u2212x^3/6"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y \\sim x}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\text{ or } y \\sim -\\frac{1}{6}x^3 \\text{ as } x\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\text{ as } x\\to\\infty ;\\ y \\sim -\\frac{1}{6}x^{3} \\text{ as } x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\ ; \\ y \\sim -\\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\text{ as }x\\to\\infty;\\;y(x)\\sim-\\frac{1}{6}x^3\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim x; \\; y(x) \\sim -\\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y \\sim x"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x\\ ;\\ y \\sim -\\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y \\sim x}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\sim x \\text{ as } x\\to\\infty};\\ \\boxed{y(x) \\sim -\\frac{1}{6}x^3 \\text{ as } x\\to\\infty}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x;\\; y \\sim -\\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\sim x}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\sim x;\\; y(x) \\sim -\\frac{1}{6}x^3}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x;\\; y \\sim -\\dfrac{x^3}{6}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y \\sim x}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\text{ as } x\\to\\infty; \\quad y \\sim -\\frac{x^3}{6} \\text{ as } x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y \\sim x}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim x;\\ y(x) \\sim -\\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x \\text{ as } x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x;\\; y \\sim -\\frac{x^3}{6}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\text{ as } x\\to\\infty;\\; y \\sim -\\frac{1}{6}x^3 \\text{ as } x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x ;\\ y \\sim -\\frac{1}{6}x^3}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x;\\; y \\sim -\\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\text{ or } y \\sim -\\frac{1}{6}x^3 \\text{ as } x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u223c x ; y(x) \u223c -\\frac{1}{6}x^3"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y \\sim x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\sim x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x;\\; y \\sim -\\frac{x^3}{6}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x;\\; y \\sim -\\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y\\sim x\\; ;\\; y\\sim -\\frac{x^{3}}{6}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim x \\text{ as } x\\to \\infty; \\quad y(x) \\sim -\\frac{1}{6} x^{3} \\text{ as } x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x;\\; y \\sim -\\frac{x^3}{6}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x \\text{ as } x \\to \\infty}\\ ;\\ \\boxed{y \\sim -\\frac{x^3}{6} \\text{ as } x \\to \\infty}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x\\ ;\\ y \\sim -\\frac{x^3}{6}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y \\sim x}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y \u223c x; y \u223c -(1/6) x^3"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y \\sim x}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x \\text{ or } y \\sim -\\frac{1}{6}x^3}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x \\quad \\text{or} \\quad y \\sim -\\frac{x^3}{6}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x\\quad\\text{or}\\quad y \\sim -\\dfrac{1}{6}x^3}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x\\text{ as }x\\to\\infty};\\ \\boxed{y \\sim -\\frac{x^3}{6}\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y \\sim x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\text{ as } x \\to \\infty;\\; y \\sim -\\frac{x^3}{6} \\text{ as } x \\to \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\text{; } y \\sim -\\frac{x^3}{6}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x;\\; y \\sim -\\frac{x^3}{6}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x}\\ \\text{and}\\ \\boxed{y \\sim -\\frac{x^3}{6}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x \\; ; \\; y \\sim -\\frac{1}{6}x^3}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x;\\ y(x)\\sim -\\frac{x^3}{6}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x;\\; y \\sim -\\frac{x^3}{6}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y \\sim x \\; ; \\; y \\sim -\\frac{x^3}{6}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\sim x \\text{ as } x\\to\\infty \\ \\text{or}\\ y(x) \\sim -\\frac{1}{6}\\,x^3 \\text{ as } x\\to\\infty}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y \\sim x}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim x;\\ y(x) \\sim -\\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\text{ as } x\\to\\infty;\\; y \\sim -\\frac{1}{6}x^3 \\text{ as } x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\text{ as } x\\to\\infty\\ ;\\ y \\sim -\\frac{x^3}{6} \\text{ as } x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x;\\ y \\sim -\\frac{1}{6}x^3}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x;\\; y \\sim -\\frac{x^3}{6}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\text{ or } y \\sim -\\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\text{ as } x \\to \\infty}; \\boxed{y \\sim -\\frac{x^3}{6} \\text{ as } x \\to \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x; \\; y \\sim -\\frac{x^3}{6}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\sim x}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y\\sim x;\\; y\\sim -\\frac{1}{6}x^{3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x;\\; y \\sim -\\frac{x^3}{6}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y\\sim x};\\ \\boxed{y\\sim -\\frac{1}{6}x^{3}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x \\ ; \\ y \\sim -\\frac{1}{6} x^3}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x; \\; y \\sim -\\frac{x^3}{6}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y\\sim x;\\;y\\sim -\\frac{x^3}{6}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\quad ; \\quad y \\sim -\\frac{1}{6} x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y \\sim x;\\; y \\sim -\\frac{1}{6}x^3}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x \\text{ or } y \\sim -\\frac{x^3}{6}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x}$; $\\boxed{y \\sim -\\frac{1}{6}x^3}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x;\\; y \\sim -\\frac{x^3}{6}\\text{ (with corrections }-9x\\ln x+O(x)\\text{)}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x;\\; y \\sim -\\frac{1}{6}x^3}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x;\\; y \\sim -\\frac{x^3}{6}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x};\\ \\boxed{y(x)\\sim -\\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y\\sim x;\\; y\\sim -\\frac{x^3}{6}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x \\ ;\\ y \\sim -\\frac{1}{6}x^3}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x \\text{ as } x\\rightarrow\\infty;\\; y \\sim -\\frac{x^3}{6} \\text{ as } x\\rightarrow\\infty}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim x\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim x \\text{ as } x \\to \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim x \\text{ as } x\\to\\infty \\; ; \\; y(x) \\sim -\\frac{1}{6}x^{3} \\text{ as } x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\ \\text{or}\\ y \\sim -\\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\text{ as } x \\to \\infty}; \\boxed{y \\sim -\\frac{x^3}{6} \\text{ as } x \\to \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim x \\text{ as } x\\to\\infty; \\; y(x) \\sim -\\frac{1}{6}x^3 \\text{ as } x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x;\\; y \\sim -\\frac{1}{6}x^3}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y \\sim x}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\; ; \\; y \\sim -\\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y \\sim x}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y\\sim x\\ ;\\ y\\sim -\\frac{x^{3}}{6}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x;\\; y \\sim -\\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x;\\; y \\sim -\\dfrac{x^3}{6}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y \\sim x}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\; ; \\; y \\sim -\\frac{1}{6} x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\text{ as } x\\to\\infty \\text{ (generic)}; \\quad y \\sim -\\frac{x^3}{6} \\text{ as } x\\to\\infty \\text{ (special)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\ ;\\ y \\sim -\\dfrac{x^3}{6}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim x;\\; y(x) \\sim -\\frac{x^3}{6}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x \\text{ ; } y \\sim -\\frac{1}{6}x^3}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\;;\\; y \\sim -\\frac{1}{6} x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y\\sim x;\\;y\\sim-\\frac{x^3}{6}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\,;\\, y \\sim -\\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x \\ \\text{as}\\ x\\to\\infty ;\\ y \\sim -\\frac{1}{6}x^3\\ \\text{as}\\ x\\to\\infty}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim x \\text{ as } x\\to\\infty}; \\boxed{y(x) \\sim -\\frac{1}{6}x^3 \\text{ as } x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x;\\; y \\sim -\\frac{x^3}{6}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x;\\; y \\sim -\\frac{x^{3}}{6}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim x}; \\boxed{y(x) \\sim -\\frac{x^3}{6} \\text{ as } x \\to \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x;\\; y \\sim -\\frac{1}{6}x^{3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x;\\; y \\sim -\\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x;\\ y \\sim -\\frac{1}{6}x^3}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x; \\; y \\sim -\\frac{1}{6} x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\text{ or } y \\sim -\\frac{x^3}{6}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x\\ ;\\ y \\sim -\\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x;\\ y \\sim -\\frac{x^3}{6}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x;\\; y \\sim -\\frac{x^3}{6}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y \\sim x}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x}; \\boxed{y \\sim -\\frac{x^3}{6} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\sim x \\text{ as } x\\to\\infty \\quad ; \\quad y(x) \\sim -\\frac{1}{6} x^3 \\text{ as } x\\to\\infty}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x \\text{ or } y \\sim -\\frac{1}{6}x^3}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x;\\ y \\sim -\\frac{x^3}{6}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\; ; \\; y \\sim -\\frac{x^3}{6}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim x \\text{ as } x\\to\\infty;\\; y \\sim -\\frac{1}{6}x^3 \\text{ as } x\\to\\infty\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\text{ or } y \\sim -\\frac{1}{6} x^3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim x\\ \\text{or}\\ y(x)\\sim -\\frac{1}{6}x^3\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y \\sim x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim x\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x}$; $\\boxed{y \\sim -\\frac{1}{6}x^3}$"
+  }
+]

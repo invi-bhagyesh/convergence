@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{x\\ln x}-\\frac{\\gamma}{x(\\ln x)^2}+O\\!\\left(\\frac{1}{x(\\ln x)^3}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}+O\\!\\left(\\frac{1}{x\\ln^2 x}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x} + \\frac{\\gamma}{x (\\ln x)^2} + O\\!\\left(\\frac{1}{x (\\ln x)^3}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}+\\frac{\\gamma}{x(\\ln x)^2}+O\\!\\left(\\frac{1}{x(\\ln x)^3}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\int_{0}^{1/e} \\frac{e^{-x t}}{\\ln t}\\,dt \\;=\\; -\\frac{1}{x\\ln x}\\;+\\;\\frac{\\gamma}{x(\\ln x)^2}\\;-\\;\\frac{\\gamma^2+\\frac{\\pi^2}{6}}{x(\\ln x)^3}\\;+\\;O\\!\\left(\\frac{1}{x(\\ln x)^4}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\int_{0}^{1/e} \\frac{e^{-x t}}{\\ln t}\\,dt=-\\frac{1}{x\\ln x}+\\frac{\\gamma}{x\\ln^{2}x}-\\frac{\\gamma^{2}+\\pi^{2}/6}{x\\ln^{3}x}+O\\!\\left(\\frac{1}{x\\ln^{4}x}\\right),\\ x\\to\\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x} \\;+\\; \\frac{\\gamma}{x\\ln^{2}x} \\;+\\; O\\!\\left(\\frac{1}{x\\ln^{3}x}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$-\\frac{1}{x \\ln x}+O\\!\\left(\\frac{1}{x\\ln^2 x}\\right)$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\int_{0}^{1/e} \\frac{e^{-xt}}{\\ln t}\\,dt=-\\frac{1}{x\\ln x}+\\frac{\\gamma}{x\\ln^{2}x}+O\\!\\left(\\frac{1}{x\\ln^{3}x}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\int_{0}^{1/e} \\frac{e^{-xt}}{\\ln t}\\,dt \\;=\\; -\\frac{1}{x\\ln x} \\;+\\; \\frac{\\gamma}{x\\ln^2 x} \\;-\\; \\frac{\\gamma^2+\\frac{\\pi^2}{6}}{x\\ln^3 x} \\;+\\; O\\!\\left(\\frac{1}{x\\ln^4 x}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}+\\frac{\\gamma}{x(\\ln x)^2}-\\frac{\\gamma^2+\\pi^2/6}{x(\\ln x)^3}+O\\!\\left(\\frac{1}{x(\\ln x)^4}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x} + \\frac{\\gamma}{x\\ln^2 x} - \\frac{\\gamma^2+\\pi^2/6}{x\\ln^3 x} + O\\!\\left(\\frac{1}{x\\ln^4 x}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x} + \\frac{\\gamma}{x(\\ln x)^2} + O\\!\\left(\\frac{1}{x(\\ln x)^3}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}+\\frac{\\gamma}{x(\\ln x)^2}+O\\!\\left(\\frac{1}{x(\\ln x)^3}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}+\\frac{\\gamma}{x(\\ln x)^2}+O\\!\\left(\\frac{1}{x(\\ln x)^3}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}+\\frac{\\gamma}{x \\ln^{2} x}+O\\!\\left(\\frac{1}{x \\ln^{3} x}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}+\\frac{\\gamma}{x(\\ln x)^2}+O\\!\\left(\\frac{1}{x(\\ln x)^3}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}+\\frac{\\gamma}{x\\ln^{2}x}+O\\!\\left(\\frac{1}{x\\ln^{3}x}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}+\\frac{\\gamma}{x \\ln^{2} x}+O\\!\\left(\\frac{1}{x \\ln^{3} x}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}+\\frac{\\gamma}{x\\ln^{2}x}-\\frac{\\pi^{2}/6+\\gamma^{2}}{x\\ln^{3}x}+O\\!\\left(\\frac{1}{x\\ln^{4}x}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\,\\ln x} \\;+\\; \\frac{\\gamma}{x\\,(\\ln x)^2} \\;+\\; O\\!\\left(\\frac{1}{x\\,(\\ln x)^3}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "-\\frac{1}{x\\ln x}+\\frac{\\gamma}{x(\\ln x)^2}-\\frac{\\gamma^2+\\pi^2/6}{x(\\ln x)^3}+O\\!\\left(\\frac{1}{x(\\ln x)^4}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "-\\frac{1}{x\\,\\ln x}\\;+\\;\\frac{\\gamma}{x\\,(\\ln x)^2}\\;-\\;\\frac{\\gamma^2+\\pi^2/6}{x\\,(\\ln x)^3}\\;+\\;O\\!\\left(\\frac{1}{x\\,(\\ln x)^4}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}\\left(1-\\frac{\\gamma}{\\ln x}+O\\left(\\frac{1}{(\\ln x)^2}\\right)\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x} + \\frac{\\gamma}{x (\\ln x)^2} + O\\!\\left(\\frac{1}{x (\\ln x)^3}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}+\\frac{\\gamma}{x\\ln^2 x}+O\\!\\left(\\frac{1}{x\\ln^3 x}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ \\displaystyle \\int_{0}^{1/e} \\frac{e^{-x t}}{\\ln t}\\,dt \\;=\\; -\\frac{1}{x \\ln x} \\;+\\; \\frac{\\gamma}{x (\\ln x)^2} \\;-\\; \\frac{\\gamma^2 + \\pi^2/6}{x (\\ln x)^3} \\;+\\; O\\!\\left(\\frac{1}{x (\\ln x)^4}\\right), \\quad x\\to\\infty. }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x} + \\frac{\\gamma}{x \\ln^{2} x} + O\\!\\left(\\frac{1}{x \\ln^{3} x}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x} + \\frac{\\gamma}{x\\ln^{2}x} - \\frac{\\gamma^{2}+\\pi^{2}/6}{x\\ln^{3}x} + O\\!\\left(\\frac{1}{x\\ln^{4}x}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\,\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x} + \\frac{\\gamma}{x (\\ln x)^2} + O\\!\\left(\\frac{1}{x (\\ln x)^3}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "-\\frac{1}{x\\ln x}+\\frac{\\gamma}{x\\ln^{2}x}-\\frac{\\gamma^{2}+\\pi^{2}/6}{x\\ln^{3}x}+O\\!\\left(\\frac{1}{x\\ln^{4}x}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}+\\frac{\\gamma}{x\\ln^{2}x}-\\frac{\\gamma^{2}+\\pi^{2}/6}{x\\ln^{3}x}+O\\!\\left(\\frac{1}{x\\ln^{4}x}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x} + \\frac{\\gamma}{x\\ln^{2}x} - \\frac{\\gamma^{2}+\\pi^{2}/6}{x\\ln^{3}x} + O\\!\\left(\\frac{1}{x\\ln^{4}x}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle \\int_{0}^{1/e} \\frac{e^{-xt}}{\\ln t}\\,dt \\;=\\; -\\frac{1}{x\\,\\ln x}\\;+\\;\\frac{\\gamma}{x\\,(\\ln x)^2}\\;+\\;O\\!\\left(\\frac{1}{x\\,(\\ln x)^3}\\right)\\quad\\text{as }x\\to+\\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\int_{0}^{1/e} \\frac{e^{-xt}}{\\ln t}\\,dt = -\\frac{1}{x\\ln x}+\\frac{\\gamma}{x\\ln^2 x}+O\\!\\left(\\frac{1}{x\\ln^3 x}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x} + \\frac{\\gamma}{x(\\ln x)^2} - \\frac{\\gamma^2+\\pi^2/6}{x(\\ln x)^3} + O\\!\\left(\\frac{1}{x(\\ln x)^4}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\,\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}+\\frac{\\gamma}{x\\ln^{2}x}-\\frac{\\gamma^{2}+\\frac{\\pi^{2}}{6}}{x\\ln^{3}x}+O\\!\\left(\\frac{1}{x\\ln^{4}x}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\int_{0}^{1/e} \\frac{e^{-x t}}{\\ln t}\\,dt \\;=\\; -\\frac{1}{x\\,\\ln x} \\;+\\; \\frac{\\gamma}{x\\,\\ln^{2} x} \\;-\\; \\frac{\\gamma^{2}+\\frac{\\pi^{2}}{6}}{x\\,\\ln^{3} x} \\;+\\; O\\!\\left(\\frac{1}{x\\,\\ln^{4} x}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x} + \\frac{\\gamma}{x(\\ln x)^2} - \\frac{\\gamma^2+\\pi^2/6}{x(\\ln x)^3} + O\\!\\left(\\frac{1}{x(\\ln x)^4}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x} + \\frac{\\gamma}{x (\\ln x)^2} - \\frac{\\gamma^2 + \\pi^2/6}{x (\\ln x)^3} + o\\!\\left(\\frac{1}{x (\\ln x)^3}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}+\\frac{\\gamma}{x(\\ln x)^2}+O\\!\\left(\\frac{1}{x(\\ln x)^3}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x} + \\frac{\\gamma}{x \\ln^2 x} - \\frac{\\gamma^2 + \\pi^2/6}{x \\ln^3 x} + O\\!\\left(\\frac{1}{x \\ln^4 x}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x} + \\frac{\\gamma}{x \\ln^{2} x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}+\\frac{\\gamma}{x(\\ln x)^2}+O\\!\\left(\\frac{1}{x(\\ln x)^3}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}+\\frac{\\gamma}{x(\\ln x)^2}+O\\!\\left(\\frac{1}{x(\\ln x)^3}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\,\\ln x}\\,(1+o(1))"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "-\\frac{1}{x\\ln x}+\\frac{\\gamma}{x(\\ln x)^2}+O\\!\\left(\\frac{1}{x(\\ln x)^3}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x} + \\frac{\\gamma}{x\\ln^{2}x} + O\\!\\left(\\frac{1}{x\\ln^{3}x}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x} + \\frac{\\gamma}{x\\ln^{2}x} - \\frac{\\gamma^{2}+\\pi^{2}/6}{x\\ln^{3}x} + O\\!\\left(\\frac{1}{x\\ln^{4}x}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x} + \\frac{\\gamma}{x (\\ln x)^2} - \\frac{\\gamma^2 + \\pi^2/6}{x (\\ln x)^3} + O\\!\\left(\\frac{1}{x (\\ln x)^4}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\,\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle \\int_{0}^{1/e} \\frac{e^{-x t}}{\\ln t}\\,dt \\;=\\; -\\frac{1}{x\\,\\ln x}\\;+\\;\\frac{\\gamma}{x\\,(\\ln x)^2}\\;-\\;\\frac{\\frac{\\pi^2}{6}+\\gamma^2}{x\\,(\\ln x)^3}\\;+\\;O\\!\\left(\\frac{1}{x(\\ln x)^4}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "-\\frac{1}{x \\ln x} \\;+\\; \\frac{\\gamma}{x (\\ln x)^2} \\;+\\; O\\!\\left(\\frac{1}{x (\\ln x)^3}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}+\\frac{\\gamma}{x(\\ln x)^2}+O\\!\\left(\\frac{1}{x(\\ln x)^3}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}\\left[1 - \\frac{\\gamma}{\\ln x} + \\frac{\\gamma^2+\\frac{\\pi^2}{6}}{(\\ln x)^2} + \\cdots\\right]"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}+\\frac{\\gamma}{x(\\ln x)^2}+O\\!\\left(\\frac{1}{x(\\ln x)^3}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x} + \\frac{\\gamma}{x(\\ln x)^2} + O\\!\\left(\\frac{1}{x(\\ln x)^3}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle \\int_{0}^{1/e} \\frac{e^{-x t}}{\\ln t}\\,dt \\;=\\; -\\frac{1}{x\\,\\ln x}\\left[\\,1 - \\frac{\\gamma}{\\ln x} + \\frac{\\gamma^{2}+\\frac{\\pi^{2}}{6}}{(\\ln x)^{2}} + O\\!\\left(\\frac{1}{(\\ln x)^{3}}\\right)\\right]\\!, \\quad x\\to\\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}+\\frac{\\gamma}{x\\ln^{2}x}+O\\!\\left(\\frac{1}{x\\ln^{3}x}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\,\\ln x}+\\frac{\\gamma}{x\\,\\ln^{2}x}+O\\!\\left(\\frac{1}{x\\,\\ln^{3}x}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}+\\frac{\\gamma}{x(\\ln x)^2}-\\frac{\\gamma^2+\\pi^2/6}{x(\\ln x)^3}+o\\!\\left(\\frac{1}{x(\\ln x)^3}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\,\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\int_{0}^{1/e} \\frac{e^{-x t}}{\\ln t}\\,dt = -\\frac{1}{x \\ln x}+\\frac{\\gamma}{x (\\ln x)^2}+O\\!\\left(\\frac{1}{x (\\ln x)^3}\\right),\\quad x\\to\\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}+\\frac{\\gamma}{x\\ln^{2}x}-\\frac{\\gamma^{2}+\\pi^{2}/6}{x\\ln^{3}x}+O\\!\\left(\\frac{1}{x\\ln^{4}x}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}+\\frac{\\gamma}{x(\\ln x)^2}-\\frac{\\gamma^2+\\pi^2/6}{x(\\ln x)^3}+O\\!\\left(\\frac{1}{x(\\ln x)^4}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\int_{0}^{1/e} \\frac{e^{-xt}}{\\ln t}\\,dt \\;=\\; -\\frac{1}{x\\ln x}\\;+\\;\\frac{\\gamma}{x(\\ln x)^2}\\;+\\;O\\!\\left(\\frac{1}{x(\\ln x)^3}\\right)\\quad (x\\to\\infty)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\,\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x} + \\frac{\\gamma}{x (\\ln x)^2} + O\\!\\left(\\frac{1}{x (\\ln x)^3}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\,\\ln x}\\left(1 - \\frac{\\gamma}{\\ln x} + O\\!\\left(\\frac{1}{(\\ln x)^2}\\right)\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\,\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}+\\frac{\\gamma}{x\\ln^{2}x}+O\\!\\left(\\frac{1}{x\\ln^{3}x}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$-\\frac{1}{x\\ln x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "-\\frac{1}{\\ln x} + \\frac{\\gamma}{(\\ln x)^2} - \\frac{\\gamma^2 + \\pi^2/6}{(\\ln x)^3} + O\\!\\left(\\frac{1}{(\\ln x)^4}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}+\\frac{\\gamma}{x(\\ln x)^2}-\\frac{\\gamma^2+\\pi^2/6}{x(\\ln x)^3}+O\\!\\left(\\frac{1}{x(\\ln x)^4}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\int_{0}^{1/e} \\frac{e^{-x t}}{\\ln t}\\, dt = -\\frac{1}{x\\ln x}+\\frac{\\gamma}{x(\\ln x)^2}-\\frac{\\gamma^2+\\pi^2/6}{x(\\ln x)^3}+O\\!\\left(\\frac{1}{x(\\ln x)^4}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}\\left(1-\\frac{\\gamma}{\\ln x}+O\\!\\left(\\frac{1}{(\\ln x)^2}\\right)\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\,\\ln x}\\left(1 - \\frac{\\gamma}{\\ln x} + O\\!\\left(\\frac{1}{\\ln^2 x}\\right)\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\,\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\,\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\int_{0}^{1/e}\\frac{e^{-xt}}{\\ln t}\\,dt \\;=\\; -\\frac{1}{x\\ln x} \\;+\\; \\frac{\\gamma}{x\\,\\ln^{2}x} \\;-\\; \\frac{\\frac{\\pi^{2}}{6}+\\gamma^{2}}{x\\,\\ln^{3}x} \\;+\\; O\\!\\left(\\frac{1}{x\\,\\ln^{4}x}\\right)\\quad(x\\to+\\infty)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\,\\ln x}+O\\!\\left(\\frac{1}{x(\\ln x)^2}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\,\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}+\\frac{\\gamma}{x\\ln^{2}x}+O\\!\\left(\\frac{1}{x\\ln^{3}x}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\int_{0}^{1/e} \\frac{e^{-xt}}{\\ln t}\\,dt = -\\,\\frac{1}{x\\,\\ln x} \\;+\\; \\frac{\\gamma}{x\\,\\ln^{2} x} \\;+\\; O\\!\\left(\\frac{1}{x\\,\\ln^{3} x}\\right)\\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}+O\\!\\left(\\frac{1}{x(\\ln x)^2}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\,\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}\\left[1-\\frac{\\gamma}{\\ln x}+O\\left(\\frac{1}{\\ln^2 x}\\right)\\right]"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$-\\frac{1}{x\\ln x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}+\\frac{\\gamma}{x \\ln^2 x}+O\\!\\left(\\frac{1}{x \\ln^3 x}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\,\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\int_{0}^{1/e} \\frac{e^{-x t}}{\\ln t}\\,dt \\;=\\; -\\frac{1}{x\\,\\ln x} \\;+\\; \\frac{\\gamma}{x\\,(\\ln x)^2} \\;+\\; O\\!\\left(\\frac{1}{x\\,(\\ln x)^3}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}\\left[1-\\frac{\\gamma}{\\ln x}+\\frac{\\gamma^{2}+\\frac{\\pi^{2}}{6}}{(\\ln x)^{2}}+O\\!\\left(\\frac{1}{(\\ln x)^{3}}\\right)\\right]"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\int_{0}^{1/e} \\frac{e^{-x t}}{\\ln t} \\, dt \\sim -\\frac{1}{x \\ln x} + \\frac{\\gamma}{x (\\ln x)^2} + O\\!\\left(\\frac{1}{x (\\ln x)^3}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\,\\ln x}+\\frac{\\gamma}{x(\\ln x)^2}+O\\!\\left(\\frac{1}{x(\\ln x)^3}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}+\\frac{\\gamma}{x(\\ln x)^2}+O\\!\\left(\\frac{1}{x(\\ln x)^3}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}+\\frac{\\gamma}{x(\\ln x)^2}+O\\!\\left(\\frac{1}{x(\\ln x)^3}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x} + \\frac{\\gamma}{x\\ln^2 x} - \\frac{\\gamma^2+\\frac{\\pi^2}{6}}{x\\ln^3 x} + O\\!\\left(\\frac{1}{x\\ln^4 x}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\int_{0}^{1/e} \\frac{e^{-x t}}{\\ln t}\\,dt=-\\frac{1}{x \\ln x}+\\frac{\\gamma}{x(\\ln x)^2}+O\\!\\left(\\frac{1}{x(\\ln x)^3}\\right),\\ x\\to\\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}+\\frac{\\gamma}{x(\\ln x)^2}+O\\!\\left(\\frac{1}{x(\\ln x)^3}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}\\left(1 - \\frac{\\gamma}{\\ln x} + O\\!\\left(\\frac{1}{(\\ln x)^2}\\right)\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\int_{0}^{1/e} \\frac{e^{-x t}}{\\ln t}\\,dt = -\\frac{1}{x\\,\\ln x} + \\frac{\\gamma}{x\\,(\\ln x)^2} - \\frac{\\gamma^2+\\frac{\\pi^2}{6}}{x\\,(\\ln x)^3} + o\\!\\left(\\frac{1}{x\\,(\\ln x)^3}\\right),\\ x\\to+\\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{-\\frac{1}{x\\ln x}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x} + \\frac{\\gamma}{x(\\ln x)^2} + O\\!\\left(\\frac{1}{x(\\ln x)^3}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\,\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}+\\frac{\\gamma}{x(\\ln x)^2}+O\\!\\left(\\frac{1}{x(\\ln x)^3}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x \\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\int_{0}^{1/e} \\frac{e^{-x t}}{\\ln t}\\,dt=-\\frac{1}{x \\ln x}+\\frac{\\gamma}{x (\\ln x)^2}-\\frac{\\gamma^2+\\frac{\\pi^2}{6}}{x (\\ln x)^3}+O\\!\\left(\\frac{1}{x (\\ln x)^4}\\right) \\ (x\\to\\infty)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}\\left(1+\\frac{\\gamma}{\\ln x}+\\frac{\\gamma^{2}+\\frac{\\pi^{2}}{6}}{\\ln^{2}x}+O\\!\\left(\\frac{1}{\\ln^{3}x}\\right)\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "-\\frac{1}{x\\ln x}\\left(1+\\frac{\\gamma}{\\ln x}+\\frac{\\gamma^{2}+\\frac{\\pi^{2}}{6}}{(\\ln x)^{2}}+\\cdots\\right)"
+  }
+]

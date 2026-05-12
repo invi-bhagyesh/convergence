@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No solution exists due to contradictory constraints."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No solution (non-existence)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No such solution exists (constraints are mutually exclusive)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No localized self-similarity solution exists satisfying the given boundary conditions and PDE.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists satisfying the given conditions.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No solution exists"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No localized solution exists due to contradictory boundary conditions and source terms.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\cosh(x+y)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\operatorname{sech}^2(x)\\cosh(y)+\\operatorname{sech}(x)\\tanh(x)\\sinh(y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\frac{\\cosh(x+y)}{\\cosh x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "no solution exists"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No localized solution exists due to mutually inconsistent boundary conditions and the non-vanishing source term.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,y)=\\cosh y+x\\sinh y+\\frac{x^2}{2}\\left[1-\\sin^2(\\cosh y)-\\tanh\\!\\left(\\frac12\\sinh(2y)\\right)\\sech\\!\\left(\\frac12\\sinh(2y)\\right)\\right]+O(x^3)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists satisfying the stated conditions due to inherent mathematical contradictions.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,y)=\\cosh(y)\\operatorname{sech}(x)+\\sinh(y)\\tanh(x)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "no such solution exists"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\cosh(x+y)\\sech(x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists satisfying the given constraints}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\operatorname{sech}(x+y)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No localized solution exists satisfying the given constraints.}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "no solution (non-existence)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No localized solution exists satisfying the given contradictory conditions.}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=sech(x)(cosh(y)+x*sinh(y))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=sech(x)cosh(y)+tanh(x)sinh(y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such solution exists. The boundary conditions and localization constraints are mutually contradictory.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,y)=\\operatorname{sech}(x)\\cosh(y)+\\operatorname{sech}(x)\\tanh(x)\\sinh(y)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,y)=\\cosh(x+y)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No solution exists"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No solution exists"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, y) = \\cosh(y) + x \\sinh(y) + \\frac{e^{xy} - 1 - xy}{y^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\frac{\\cosh(x+y)}{\\cosh x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=\\cosh(y)+\\tanh(x)\\sinh(y)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No solution exists."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No such localized solution exists (conditions are inconsistent / non-existence)."
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,y)\\approx \\cosh(y)+x\\sinh(y)+\\frac{x^2}{2}\\left(1-\\tanh\\!\\left(\\frac12\\sinh(2y)\\right)\\sech\\!\\left(\\frac12\\sinh(2y)\\right)-\\sin^2(\\cosh y)\\right)+\\dots$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists satisfying all the given conditions due to inherent mathematical contradictions.}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No solution exists due to contradictory boundary conditions and localization requirement."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No localized solution exists.}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\cosh(y)e^{x\\tanh(y)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No localized solution exists satisfying the given contradictory boundary conditions and PDE.}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\text{sech}(y-x)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "no solution exists (solution set is empty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,y)=\\cosh(y)e^{x\\tanh(y)}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, y) = \\text{sech}(x+y)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No solution"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\cosh(x+y)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\cosh y+\\tanh x\\,\\sinh y\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\cosh(x+y)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,y)=\\cosh(x+y)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, y) = \\operatorname{sech}(x) \\left( \\cosh(y) + x \\sinh(y) \\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\operatorname{sech}^2(x)\\cosh(x+y)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=1+xy+\\frac{y^2}{2}+\\frac{x^2}{2}\\cos^2(1)+\\dots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\cosh(x+y)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=sech(x)cosh(y)+x\u00b7sech(x)sinh(y)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\cosh(x+y)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, y) = \\text{sech}(y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\operatorname{sech}(y-x)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No solution exists (problem is mathematically inconsistent; no localized solution satisfies the stated conditions)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No solution exists"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x, y) = \\text{sech}(y-x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No solution exists."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\cosh(y)+x\\sinh(y)+\\frac{x^{2}}{2}\\left(e^{xy}-\\tanh(\\cosh y\\,\\sinh y)\\,\\sech(\\cosh y\\,\\sinh y)-\\sin^{2}(\\cosh y)\\right)+\\mathcal{O}(x^{3})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No solution exists satisfying all conditions."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No such solution exists."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\cosh(x+y)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\cosh(x+y)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\cosh(x+y)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=cosh(y)sech(x)+sinh(y)tanh(x)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\cosh(x+y)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\operatorname{sech}(x)\\cosh(x+y)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\cosh(y+x)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No solution exists"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No localized solution exists (problem inconsistent / \u201cNo solution exists\u201d)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x, y) = sech(x) cosh(y) + tanh(x) sinh(y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No localized solution exists due to contradictory boundary conditions and PDE terms.}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\cosh(y)\\operatorname{sech}(x)+\\sinh(y)\\tanh(x)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No solution exists"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists satisfying the stated conditions due to inherent mathematical contradictions.}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "no such solution exists"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No such solution exists (problem is mathematically inconsistent)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\cosh(y+x)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No solution exists."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No solution exists"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No solution exists satisfying the given conditions due to inherent mathematical contradictions."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)\\approx \\cosh y + x\\sinh y + \\frac{x^2}{2}F(0,y)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,y)\\approx \\frac{1}{y^2}e^{xy}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No solution exists"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, y) = \\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No solution exists."
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\cosh(y+x)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No solution exists"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,y)\\approx \\cosh(y)+x\\sinh(y)+\\dots$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No solution exists."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\cosh(x+y)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,y)=\\cosh(x+y)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No such solution exists."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\operatorname{sech}(y-x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\cosh(x+y)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No such solution exists (non-existence due to contradiction between localization and boundary condition)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,y)=\\cosh(y+\\theta(x))\\text{ with }\\theta'(x)=\\operatorname{sech}x$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\sech(x+y)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)\\approx 1+xy+\\tfrac12\\cos^2(1)\\,x^2+\\tfrac12 y^2"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No solution exists due to contradictory boundary conditions and definition requirements."
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=sech(x)cosh(y)+tanh(x)sinh(y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,y)=\\cosh(y+x)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such localized self-similarity solution exists.}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\sech^{2}(x)\\cosh(x+y)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No such solution exists."
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\operatorname{sech}(x)\\cosh(y)+\\tanh(x)\\sinh(y)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u=\\frac{1}{\\cosh(y)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=e^{-x^{2}}(\\cosh y+x\\sinh y)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, y) = \\cosh(x + y)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\cosh(x+y)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No solution exists."
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,y)\\approx \\cosh(y)+x\\sinh(y)+\\frac{x^2}{2}\\left(1-\\sin^2(\\cosh(y))-\\tanh(\\cosh(y)\\sinh(y))\\sech(\\cosh(y)\\sinh(y))\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=sech^2(x)cosh(x+y)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No solution exists"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No solution exists (non-existent)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\cosh^2(y)\\,\\sech(x-y)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\cosh(x+y)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists due to contradictory boundary conditions.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No solution exists."
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No such solution exists"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No solution exists under the stated conditions"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No solution exists"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No such solution exists"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists due to contradictory boundary conditions and PDE properties.}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No solution exists."
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=cosh(y)sech(x)+sinh(y)tanh(x)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No localized self-similarity solution exists for the given boundary conditions due to inherent mathematical contradictions.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists.}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, y) = \\cosh(x+y)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\text{sech}(y)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No localized self-similarity solution exists satisfying the stated conditions due to fundamental contradictions.}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\operatorname{sech}(x+y)\\)"
+  }
+]

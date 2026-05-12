@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi - \\sqrt{2\\pi} \\int_0^{x/\\sqrt{\\epsilon}} e^{-s^2/2} \\, ds}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\pi \\operatorname{erfc}\\left( \\frac{x}{\\sqrt{2\\epsilon}} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\sqrt{2\\pi}\\int_{x/\\sqrt{\\epsilon}}^{\\infty}e^{-s^{2}/2}\\,ds}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\sqrt{2\\pi}\\int_{x/\\sqrt{\\epsilon}}^{\\infty}e^{-t^{2}/2}\\,dt}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi-\\sqrt{2\\pi}\\int_{0}^{x/\\sqrt{\\epsilon}}e^{-s^{2}/2}\\,ds}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\pi \\, \\text{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{-2\\sin(x)}\\left(\\pi-\\sqrt{2\\pi}\\int_0^{x/\\sqrt{\\epsilon}}e^{-s^2/2}\\,ds\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\sqrt{2\\pi}\\int_{x/\\sqrt{\\epsilon}}^\\infty e^{-t^2/2}\\,dt}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\pi-\\sqrt{2\\pi}\\int_{0}^{x/\\sqrt{\\epsilon}}e^{-t^{2}/2}\\,dt}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\pi \\left(1 - \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\pi\\,\\text{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim \\pi-\\sqrt{2\\pi}\\int_{0}^{x/\\sqrt{\\epsilon}}e^{-s^{2}/2}\\,ds\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\pi-\\sqrt{2\\pi}\\int_0^{x/\\sqrt{\\epsilon}}e^{-t^2/2}\\,dt}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\pi\\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\pi-\\sqrt{2\\pi}\\int_{0}^{x/\\sqrt{\\epsilon}}e^{-s^{2}/2}\\,ds"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\pi \\left(1 - \\frac{\\int_0^{x/\\sqrt{\\epsilon}} e^{-t^2/2} \\, dt}{\\int_0^{\\infty} e^{-t^2/2} \\, dt}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim \\pi \\left(1 - \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx \\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx \\pi-\\sqrt{2\\pi}\\int_{0}^{x/\\sqrt{\\varepsilon}}e^{-t^{2}/2}\\,dt$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\pi \\left(1 - \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\approx \\pi-\\sqrt{2\\pi}\\int_{0}^{x/\\sqrt{\\epsilon}} e^{-t^{2}/2}\\,dt"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\u03c0 e^{-2\\sin(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_outer(x)=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 \u03c0\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi-\\sqrt{2\\pi}\\int_{0}^{x/\\sqrt{\\epsilon}}e^{-t^{2}/2}\\,dt}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y_{\\text{app}}(x)=\\pi-\\sqrt{2\\pi}\\int_{0}^{x/\\sqrt{\\epsilon}}e^{-s^{2}/2}\\,ds$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pi\\left(1-\\erf\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\pi\\left(1 - \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y = \u03c0 e^{-2 sin(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi-\\sqrt{2\\pi}\\int_{0}^{x/\\sqrt{\\epsilon}}e^{-s^{2}/2}\\,ds}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\pi-\\sqrt{2\\pi}\\int_{0}^{x/\\sqrt{\\epsilon}}e^{-u^{2}/2}\\,du\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\sqrt{2\\pi}\\int_{x/\\sqrt{\\epsilon}}^{\\infty}e^{-t^{2}/2}\\,dt}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\pi - \\sqrt{2\\pi} \\int_0^{x/\\sqrt{\\epsilon}} e^{-t^{2}/2} \\, dt}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi - \\sqrt{2\\pi} \\int_0^{x/\\sqrt{\\epsilon}} e^{-t^{2}/2} dt}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = \\pi - \\sqrt{2\\pi}\\int_0^{x/\\sqrt{\\epsilon}} e^{-t^2/2}\\,dt"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y=\\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\pi-\\sqrt{2\\pi}\\int_{0}^{x/\\sqrt{\\varepsilon}}e^{-t^{2}/2}\\,dt}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)e^{-2\\sin(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\pi-\\sqrt{2\\pi}\\int_{0}^{x/\\sqrt{\\epsilon}}e^{-s^{2}/2}\\,ds}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\pi \\operatorname{erfc}\\left( \\frac{x}{\\sqrt{2\\epsilon}} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim \\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(\\xi)=-2\\sqrt{\\epsilon}\\pi\\,\\xi\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)=\\pi\\,\\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi\\,\\text{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\pi \\,\\text{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\pi \\left(1 - \\frac{\\int_0^{x/\\sqrt{\\epsilon}} e^{-t^2/2} dt}{\\int_0^\\infty e^{-t^2/2} dt}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\pi - \\sqrt{2\\pi} \\int_0^{x/\\sqrt{\\epsilon}} e^{-t^2/2} \\, dt}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y = \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi-\\sqrt{2\\pi}\\int_0^{x/\\sqrt{\\epsilon}} e^{-s^2/2}\\,ds}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\pi}\\int_{x/\\sqrt{\\epsilon}}^{\\infty} e^{-t^2/2}\\,dt}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y \\sim \\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\pi - \\sqrt{2\\pi} \\int_0^{x/\\sqrt{\\varepsilon}} e^{-t^2/2} \\, dt}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\pi-\\sqrt{2\\pi}\\int_{0}^{x/\\sqrt{\\epsilon}}e^{-t^{2}/2}\\,dt\\;(\\text{equivalently } \\pi\\,\\mathrm{erfc}(x/\\sqrt{2\\epsilon}))}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\pi\\,\\text{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi-\\sqrt{2\\pi}\\int_0^{x/\\sqrt{\\epsilon}} e^{-s^2/2}\\,ds}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi-\\sqrt{2\\pi}\\int_{0}^{x/\\sqrt{\\epsilon}}e^{-t^{2}/2}\\,dt}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi\\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\pi\\left[1-\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\pi-2\\sqrt{\\pi}\\int_{0}^{x/\\sqrt{2\\epsilon}}e^{-t^{2}}\\,dt"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi-\\sqrt{2\\pi}\\int_0^{x/\\sqrt{\\epsilon}}e^{-t^2/2}\\,dt}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y=\\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim \\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\pi - \\sqrt{2\\pi} \\int_0^{x/\\sqrt{\\epsilon}} e^{-s^2/2} \\, ds}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\pi - \\sqrt{2\\pi} \\int_0^{x/\\sqrt{\\epsilon}} e^{-t^2/2}\\,dt}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi - \\sqrt{2\\pi}\\int_{0}^{x/\\sqrt{\\epsilon}} e^{-s^{2}/2}\\,ds}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\pi \\left(1 - \\frac{ \\int_0^{x/\\sqrt{\\epsilon}} e^{-t^2/2} \\, dt }{ \\int_0^\\infty e^{-t^2/2} \\, dt } \\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\pi-\\sqrt{2\\pi}\\int_{0}^{x/\\sqrt{\\epsilon}}e^{-t^{2}/2}\\,dt=\\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\pi - \\sqrt{2\\pi} \\int_0^{x/\\sqrt{\\epsilon}} e^{-t^2/2} dt}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi-\\sqrt{2\\pi}\\int_{0}^{x/\\sqrt{\\epsilon}}e^{-s^{2}/2}\\,ds}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\pi \\, \\text{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi-\\sqrt{2\\pi}\\int_{0}^{x/\\sqrt{\\epsilon}}e^{-t^{2}/2}\\,dt}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi\\,\\text{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y = \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\pi - \\sqrt{2\\pi} \\int_0^{x/\\sqrt{\\epsilon}} e^{-t^2/2} \\, dt}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi-\\sqrt{2\\pi}\\int_{0}^{x/\\sqrt{\\epsilon}}e^{-t^{2}/2}\\,dt}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\pi - \\sqrt{2\\pi} \\int_0^{x/\\sqrt{\\epsilon}} e^{-s^2/2} \\, ds}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\pi \\operatorname{erfc}\\left( \\frac{x}{\\sqrt{2\\epsilon}} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\sqrt{2\\pi}\\int_{x/\\sqrt{\\epsilon}}^{\\infty}e^{-s^2/2}\\,ds}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi-\\sqrt{2\\pi}\\int_{0}^{x/\\sqrt{\\epsilon}}e^{-s^{2}/2}\\,ds}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\sqrt{2\\pi}\\int_{x/\\sqrt{\\epsilon}}^{\\infty} e^{-t^2/2}\\,dt}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\pi \\,\\erfc\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\pi\\,\\text{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\pi \\operatorname{erfc}\\left( \\frac{x}{\\sqrt{2\\epsilon}} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\sqrt{2\\pi} \\int_{x/\\sqrt{\\epsilon}}^{\\infty} e^{-t^2/2} \\, dt}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi-\\sqrt{\\frac{2\\pi}{\\epsilon}}\\int_{0}^{x}e^{-s^{2}/(2\\epsilon)}\\,ds}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi-\\sqrt{2\\pi}\\int_{0}^{x/\\sqrt{\\epsilon}}e^{-s^{2}/2}\\,ds}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = \\pi - \\sqrt{2\\pi}\\int_0^{x/\\sqrt{\\epsilon}} e^{-t^2/2}\\,dt"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\sqrt{2\\pi}\\int_{x/\\sqrt{\\epsilon}}^{\\infty}e^{-s^{2}/2}\\,ds}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\pi\\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\pi-\\sqrt{2\\pi}\\int_{0}^{x/\\sqrt{\\epsilon}}e^{-s^{2}/2}\\,ds}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi-\\sqrt{2\\pi}\\int_{0}^{x/\\sqrt{\\epsilon}}e^{-t^{2}/2}\\,dt}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sqrt{2\\pi}\\int_{x/\\sqrt{\\epsilon}}^{\\infty} e^{-t^{2}/2}\\,dt}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\pi-\\sqrt{2\\pi}\\int_{0}^{x/\\sqrt{\\epsilon}}e^{-t^{2}/2}\\,dt\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)=\\pi-\\sqrt{2\\pi}\\displaystyle\\int_{0}^{x/\\sqrt{\\epsilon}}e^{-t^{2}/2}\\,dt$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\pi-\\sqrt{2\\pi}\\int_{0}^{x/\\sqrt{\\epsilon}}e^{-s^{2}/2}\\,ds"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\pi - \\sqrt{2\\pi} \\int_0^{x/\\sqrt{\\varepsilon}} e^{-s^2/2}\\,ds}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi-\\sqrt{2\\pi}\\int_{0}^{x/\\sqrt{\\epsilon}}e^{-t^{2}/2}\\,dt}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\sqrt{2\\pi}\\int_{x/\\sqrt{\\epsilon}}^{\\infty}e^{-t^{2}/2}\\,dt}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\pi\\,\\text{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\sqrt{2\\pi} \\int_{x/\\sqrt{\\epsilon}}^{\\infty} e^{-s^{2}/2} \\, ds}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi\\left(1-\\sqrt{\\frac{2}{\\pi}}\\int_{0}^{x/\\sqrt{\\epsilon}}e^{-s^{2}/2}\\,ds\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\pi - \\sqrt{2\\pi} \\int_0^{x/\\sqrt{\\epsilon}} e^{-t^2/2} \\, dt}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\sqrt{2\\pi}\\int_{x/\\sqrt{\\epsilon}}^{\\infty}e^{-s^{2}/2}\\,ds}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi-\\sqrt{2\\pi}\\int_{0}^{x/\\sqrt{\\epsilon}}e^{-t^{2}/2}\\,dt}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi\\left(1-\\frac{\\int_0^{x/\\sqrt{\\epsilon}} e^{-t^2/2}\\,dt}{\\int_0^{\\infty} e^{-t^2/2}\\,dt}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\approx \\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\pi \\left(1 - \\frac{ \\int_0^{x/\\sqrt{\\epsilon}} e^{-s^2/2} \\, ds }{ \\int_0^\\infty e^{-s^2/2} \\, ds } \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\pi - \\sqrt{2\\pi} \\int_0^{x/\\sqrt{\\epsilon}} e^{-s^2/2} \\, ds}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\pi\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(Y(X)=\\pi\\,\\operatorname{erfc}(X/\\sqrt{2})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 \u03c0\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi\\left(1-\\frac{\\int_{0}^{x/\\sqrt{\\epsilon}}e^{-t^{2}/2}\\,dt}{\\int_{0}^{\\infty}e^{-t^{2}/2}\\,dt}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y=\\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\pi - \\sqrt{2\\pi} \\int_0^{x/\\sqrt{\\epsilon}} e^{-s^2/2} \\, ds}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{2\\pi}\\int_{x/\\sqrt{\\epsilon}}^{\\infty} e^{-s^2/2}\\,ds"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\pi \\left(1 - \\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\pi - \\sqrt{2\\pi} \\int_0^{x/\\sqrt{\\epsilon}} e^{-t^2/2} \\, dt}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi\\,\\text{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\pi \\,\\text{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx \\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\pi \\, \\text{erfc}\\left( \\frac{x}{\\sqrt{2\\epsilon}} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\pi \\,\\text{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\pi - \\sqrt{2\\pi} \\int_0^{x/\\sqrt{\\epsilon}} e^{-s^2/2} \\, ds}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\pi-\\sqrt{2\\pi}\\int_0^{x/\\sqrt{\\epsilon}}e^{-t^2/2}\\,dt}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\pi \\operatorname{erfc}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\pi\\left(1-\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 \u03c0 \u2212 \u221a(2\u03c0) \u222b_0^{x/\u221a\u03b5} e^(\u2212t^2/2) dt"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\pi\\left(1-\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)=\\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\pi\\,\\mathrm{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y = 1 - x - e^{-x/\u03b5}"
+  }
+]

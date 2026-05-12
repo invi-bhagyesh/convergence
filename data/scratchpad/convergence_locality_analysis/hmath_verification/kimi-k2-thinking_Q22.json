@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(x-\u221a5 t)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx \\phi(x-ct),\\ c=2\\sqrt{2\\sqrt5-4},\\ \\phi''+c\\phi'+(2\\phi-\\sqrt5)(1-\\phi^2)=0,\\ \\phi(-\\infty)=-1,\\phi(\\infty)=1\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}t)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = \\tanh\\!\\bigl(x - \\sqrt{5}\\,t\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+\\xi_0\\bigr),\\ \\xi_0\\in\\mathbb{R}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\u03c6(\u03be)=sign(\u03be) with \u03be=x/\u221at (i.e., u\u2192-1 for \u03be<0 and u\u21921 for \u03be>0)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = \\tanh\\!\\bigl(x - \\sqrt{5}\\,t + C\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$u(x,t)=\\tanh(x-\\sqrt{5}t)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = \\tanh(x - \\sqrt{5} t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(x-\u221a5 t)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\tanh\\bigl(x-\\sqrt5\\,t+C\\bigr)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\tanh\\bigl(x-\\sqrt5\\,t\\bigr)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}t)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t+C)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t) = \\tanh\\left(x - \\sqrt{5}\\,t\\right)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+\\xi_0\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t) = \\tanh\\!\\bigl(x - \\sqrt{5}\\,t + C\\bigr)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim f(x-ct)\\) with \\(c=2\\sqrt{2\\sqrt5-4}\\), and \\(f''+cf'+(2f-\\sqrt5)(1-f^2)=0,\\ f(-\\infty)=-1,\\ f(\\infty)=1\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\tanh\\left(x-\\sqrt{5}\\,t\\right)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}t)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = \\tanh\\left(x - \\sqrt{5}\\,t\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t) = \\tanh(x - \\sqrt{5}\\,t + C)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}t)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\bigl(x-\\sqrt5 t +\\xi_0\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\tanh(x-\\sqrt{5}\\,t)$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\left(x-\\sqrt{5}\\,t\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\phi(x-ct)\\ \\text{with}\\ \\phi''+c\\phi'+(2\\phi-\\sqrt5)(1-\\phi^2)=0,\\ \\phi(-\\infty)=-1,\\ \\phi(\\infty)=1\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\bigl(x-\\sqrt{5}\\,t\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t+C)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{u(x,t)\\sim \\tanh\\bigl(x-\\sqrt5\\,t-\\xi_0\\bigr)\\ \\text{as }t\\to\\infty}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(x-\u221a5 t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\tanh\\big(x-\\sqrt{5}\\,t+C\\big)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t+\\xi_0)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = \\tanh\\!\\bigl(x - \\sqrt{5}\\,t\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t+C)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\bigl(x-\\sqrt{5}\\,t+x_0\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\left(x-\\sqrt{5}\\,t+C\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\bigl(x-\\sqrt{5}\\,t\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ u_{\\text{ss}}(x,t) = \\tanh\\!\\bigl( x - \\sqrt{5}\\,t + C \\bigr) }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\left(x-\\sqrt5\\,t+C\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\left(x-\\sqrt{5}\\,t\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\left(x-\\sqrt{5}\\,t\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}t)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\tanh\\bigl(x-\\sqrt{5}\\,t\\bigr)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(x-\u221a5 t + C)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = \\tanh\\!\\bigl(x - \\sqrt{5}\\,t + \\xi_0\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}t+C)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\big(x-\\sqrt{5}\\,t+\\xi_0\\big)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = \\tanh\\bigl(x - \\sqrt{5}\\,t\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\left(x-\\sqrt{5}\\,t\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t\\bigr)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}t)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = \\tanh\\!\\bigl(x - \\sqrt{5}\\,t\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t\\bigr)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+\\xi_0\\bigr)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\left(x-\\sqrt{5}\\,t\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt5\\,t+C\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t+C)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\left(x-\\sqrt{5}\\,t\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\approx\\tanh(x-\\sqrt5\\,t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t+\\xi_0)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\big(x-\\sqrt{5}\\,t\\big)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\left(x-\\sqrt{5}t\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=U(\\xi),\\ \\xi=x-ct,\\ c=2\\sqrt{2\\sqrt5-4},\\ U''+cU'+(2U-\\sqrt5)(1-U^2)=0,\\ U(-\\infty)=-1,\\ U(\\infty)=1\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+\\xi_0\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t+C)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = \\tanh\\left(x - \\sqrt{5}\\, t\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\left(x-\\sqrt{5}\\,t+\\xi_0\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\tanh\\left(x-\\sqrt{5}\\,t\\right)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = \\tanh\\!\\bigl(x - \\sqrt{5}\\,t\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(x-\\sqrt{5}t)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t + C\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\left(x-\\sqrt{5}\\,t+C\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\tanh\\left( x - \\sqrt{5}\\, t + C \\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\tanh\\!\\bigl(x - \\sqrt{5}\\,t + C\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = \\tanh\\!\\bigl(x - \\sqrt{5}\\,t\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\tanh\\left(x-\\sqrt{5}\\,t\\right)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = \\tanh\\left(x - \\sqrt{5}\\, t\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\bigl(x-\\sqrt{5}\\,t + C\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+\\xi_0\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+C\\bigr)$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}t)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\tanh\\bigl(x-\\sqrt{5}\\,t\\bigr)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\left(x-\\sqrt{5}\\,t+C\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+\\xi_0\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t+C)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = \\tanh\\!\\bigl(x - \\sqrt{5}\\,t\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\left(x-\\sqrt{5}\\,t\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\big(x-\\sqrt5\\,t+C\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\;\\longrightarrow\\;\\phi(x-c^{*}t)\\ \\text{with}\\ c^{*}=2\\sqrt{2\\sqrt5-4},\\ \\phi''+c^{*}\\phi'+(2\\phi-\\sqrt5)(1-\\phi^{2})=0,\\ \\phi(-\\infty)=-1,\\ \\phi(\\infty)=1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t+C)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim\\phi(x-ct)\\text{ as }t\\to\\infty,\\ c=2\\sqrt{2\\sqrt5-4},\\ \\phi''+c\\phi'+(2\\phi-\\sqrt5)(1-\\phi^2)=0,\\ \\phi(-\\infty)=-1,\\ \\phi(\\infty)=1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t+C)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}t+C)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t) = \\tanh\\!\\bigl(x - \\sqrt{5}\\,t\\bigr)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\tanh\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt5\\,t)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t\\bigr)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t+C)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}t)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}t)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+C\\bigr)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh\\bigl(x-\\sqrt{5}\\,t\\bigr)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\big(x-\\sqrt{5}\\,t+C\\big)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(\\xi)\\) where \\(\\xi=x-\\sqrt{5}\\,t\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\bigl(x-\\sqrt{5}t+C\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t+C)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t+C)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t+C)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\phi(\\xi)\\ \\text{where}\\ \\xi=x-\\sqrt{5}\\,t\\ \\text{and}\\ \\phi(\\xi)=\\tanh(\\xi)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$u(x,t)=\\tanh\\left(x-\\sqrt{5}\\,t\\right)$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$u(x,t)=\\tanh\\bigl(x-\\sqrt5\\,t+C\\bigr)$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t+\\xi_0)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\big(x-\\sqrt5\\,t+C\\big)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\tanh\\left(x-\\sqrt{5}\\,t+C\\right)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(x-\u221a5 t + x0)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\tanh\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) \\approx \\tanh\\!\\bigl(x - \\sqrt{5}\\,t\\bigr)\\ \\text{as}\\ t\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}t\\bigr)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = \\tanh\\bigl(x - \\sqrt{5}\\,t + C\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+\\xi_0\\bigr)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t+C)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t) \\to \\begin{cases}-1 & x<c\\sqrt{t}\\\\ 1 & x>c\\sqrt{t}\\end{cases}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}t)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\tanh\\bigl(x-\\sqrt{5}\\,t\\bigr)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\phi(x-ct)\\) where \\(\\phi''+c\\phi'+(2\\phi-\\sqrt5)(1-\\phi^2)=0,\\ \\phi(-\\infty)=-1,\\ \\phi(\\infty)=1,\\ c=\\frac{4\\sqrt5}{3\\int_{-\\infty}^{\\infty}(\\phi')^2\\,d\\xi}>0\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt5\\,t+C)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+C\\bigr)$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\left(x-\\sqrt{5}\\,t+C\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t) = \\tanh\\!\\bigl(x - \\sqrt{5}\\,t + C\\bigr)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}t+C)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\tanh\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt5\\,t+C\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$u(x,t)=\\tanh(x-\\sqrt{5}\\,t)$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\tanh\\!\\bigl(x-\\sqrt{5}\\,t+C\\bigr)}$"
+  }
+]

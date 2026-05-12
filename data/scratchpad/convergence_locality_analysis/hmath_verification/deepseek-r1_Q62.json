@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=sech(x)cosh(y)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\operatorname{sech}(x)\\cosh(y)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, y) = \\text{sech}(x) \\cosh(y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=sech(x)cosh(y+x)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(y + x)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=cosh(y+x)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=e^{-x^{2}}\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "cosh(x+y)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sech^{2}(x - y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\text{sech}\\!\\left(k\\,(y-cx)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=e^{-x^{2}}(\\cosh(y)+x\\sinh(y))}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\text{sech}(xy)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[u(x,y)=x^2 f(xy),\\ \\text{where }f(\\eta)\\text{ satisfies }2\\eta^{2} f''+8\\eta f'+4f+1-2e^{\\eta}=0\\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\cosh(y-x)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\operatorname{sech}(xy)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(y-x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, y) = \\cosh(y)\\cdot\\operatorname{sech}\\left(k x\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, y) = \\cosh(x + y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sech(y - x)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\sqrt{\\frac{2}{x}}\\sech\\!\\left(\\frac{y}{\\sqrt{x}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\cosh(x+y)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,y)=\\cosh(y)\\exp(x\\tanh(y))}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=e^{-x^{2}}\\left(\\cosh(t)+x\\sinh(t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\cosh(x+y)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "a localized self-similar solution does not exist"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, y) = \\cosh(x + y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\sech\\left(\\frac{xy}{2}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\frac{1}{\\sqrt{x}}\\sech\\!\\left(\\frac{y}{\\sqrt{x}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, y) = \\sech(x y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u = \\text{sech}(y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, y) = \\cosh(y + x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\cosh(x+y)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sech(y-x)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x + y)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, y) = \\cosh(y) \\left(1 + x \\tanh(y)\\right) e^{-x^{2} \\tanh^{2}(y)} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\sqrt{x}\\,\\mathrm{sech}(xy)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\text{sech}\\left(y-x\\right)\\sqrt{x}\\cos\\text{ or something}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\sech\\left(\\frac{y}{x}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=e^{-x^2}\\big(\\cosh(y)+x\\sinh(y)\\big)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=x^{2}e^{xy}\\left(1-\\frac{4}{xy}+\\frac{6}{(xy)^{2}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=x^{1/2}f\\!\\left(\\frac{y}{x}\\right)\\) where \\(f(\\eta)\\) satisfies \\(\\frac12 f^2-\\eta f\\,\\frac{df}{d\\eta}=e^{\\eta}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(y - x)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, y) = \\cosh(y - x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=2\\,\\text{sech}^2\\left(x-2y\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)\\approx \\cosh(x+y)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\cosh(y+x)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(0,y)=\\cosh(y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sech(xy)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\cosh(y)\\exp\\!\\left(x\\tanh(y)-\\frac{(x\\tanh(y))^2}{2}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(y)e^{-x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(y)+x\\sinh(y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(y+x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\cosh(x + y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(y-x)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=e^{-x}\\cosh(y)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\frac{2}{x}\\sech^{2}\\!\\left(\\frac{y}{\\sqrt{x}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\cosh(y)\\exp\\!\\left(-\\frac{(xy)^2}{4}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No self-similar localized solution exists that satisfies both the PDE and the given initial conditions.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sech^{2}(x-y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(y-x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\sqrt{x}\\,\\operatorname{sech}\\!\\left(\\frac{y}{x}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\cosh(y)e^{-x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\sech(x)\\sech(y)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(y)e^{-x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\cosh(y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, y) = \\cosh(x + y)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, y) = \\sqrt{x}\\, f\\!\\left(\\frac{y}{x}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(y)\\sqrt{1+2x\\tanh(y)}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=cosh(x+y)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\sech\\!\\left(\\frac{y}{\\sqrt{x}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=x^{1/2}f\\!\\left(\\frac{y}{x}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(y-x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,y) = \\sech(\\sqrt{x^2 + y^2}) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\cosh(x+y)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(y)+x\\sinh(y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[u(x,y)=\\sech(y)\\exp\\!\\left(-\\frac{x^2}{2}\\right)\\]"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\text{sech}(y)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, y) = \\cosh(x + y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\cosh(y-x)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sech(xy)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\sech(y)e^{-x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(y)e^{x\\tanh(y)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sech(x-y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, y) = \\sech^{2}\\left( \\frac{\\pi}{\\sqrt{2}} \\left( y - \\frac{x}{\\pi} \\right) \\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\sech(y-x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=sech(x)sech(y)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=e^{-(xy)^2} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\sech(xy)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=e^{-x}\\cosh(y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=e^{-x}\\cosh(y)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(y+x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, y) = \\frac{1}{\\sqrt{4\\pi x}} e^{-\\frac{y^{2}}{4x}}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\cosh(y)\\exp\\!\\left(-\\frac{x^{2}\\sinh^{2}(y)}{2}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\frac{2}{1+e^{-2(x+y)}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\cosh(y-x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=e^{-x}\\sech(y)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\sech(y-x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=cosh(y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\sech(x)\\cosh(y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(y)e^{-x^2/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\cosh(y)\\exp\\!\\big(x\\tanh(y)\\big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=e^{-x^{2}}\\left(\\cosh(y)+x\\sinh(y)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, y) = \\sech\\left( y \\sqrt{x} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x, y) = \\sech\\left( k (y - c x) \\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(y-x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, y) = e^{-x^{2}} \\cosh(y)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh y\\cdot f\\!\\left(x\\tanh y\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\sqrt{x}\\,f(xy)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\sech^{2}\\!\\left(c_{1}(xy-c_{2})\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{\\cosh(y)}{\\sqrt{1 + 4x^2}} e^{-x^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\sech^{2}\\left(\\frac{1}{2}y-\\frac{\\cos^{2}1}{2}x\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sech(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[u(x, y) = \\cosh(y) e^{-x^2}\\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=sech^2(y-x)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(y-x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\cosh(x+y)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(y)\\exp(-x^{2})}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,y)=\\cosh(y)\\exp\\!\\left(-\\frac{x^{2}}{2}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\textrm{sech}\\left(y e^{-x}\\right)\\cosh(x)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ u(x,y) = \\cosh(x + y) \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[u(x,y)=2\\,\\sech^2(y-2x)\\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\sech(xy)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\frac{C x}{\\sqrt{y}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(y+x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\cosh(x+y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\frac{1}{\\sqrt{4\\pi x}}e^{-\\frac{y^2}{4x}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, y) = \\text{sech}(y) e^{i x} \\quad \\text{or something} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=cosh(y)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, y) = \\cosh(x + y)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\sech(xy)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\sech(k(y-vx))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\sech(xy)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cosh(y) + x \\sinh(y)\\sech(x)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,y)=\\cosh(x+y)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(- \\frac{(xt)^2}{4}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,y)=\\sech\\!\\left(\\frac{y}{x}\\right)"
+  }
+]

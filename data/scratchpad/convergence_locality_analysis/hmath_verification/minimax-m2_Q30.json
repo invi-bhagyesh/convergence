@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=U(x-\\tfrac{3}{2}t),\\ \\text{where }U'(z)=\\tfrac{3}{2}U-\\tfrac{2}{3}U^{3/2}+\\tfrac{5}{6}U^3,\\ U(-\\infty)=1,\\ U(\\infty)=0"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\displaystyle u(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\approx \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=t^{-1}f\\!\\left(\\frac{x}{\\sqrt t}\\right)\\), where \\(f\\) satisfies \\(f''+\\tfrac12\\eta f'+f-f^{1/2}f'-\\tfrac52 f^2=0\\) with \\(f(0)=t,\\ f(\\infty)=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim \\frac{4}{\\sqrt{3\\pi}}\\,\\frac{1}{\\sqrt{t}}\\exp\\!\\left(-\\frac{3x^{2}}{16t}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=\\frac{4}{(x+2)^2}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u_\\infty(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{4}{(x+2)^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{4}{x^{2}+4}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "4/(2 + x)^2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{4}{(x+2)^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{16}{25}\\frac{t}{x^{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\approx \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle u(x,t)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim \\frac{(2/3)\\sqrt{\\pi}}{t}\\exp\\!\\left(-\\frac{x^{2}}{4t}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=t^{-1}f(\\eta),\\ \\eta=x/\\sqrt{t},\\ \\text{with }f''+\\tfrac12\\eta f'+f-f^{3/2}-2.5f^2=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to f(x-ct)\\) with \\(c=1\\), \\(f''-(c-\\sqrt f)f'-(5/2)f^2=0\\) and tail \\(f(\\xi)\\sim \\frac{3}{5\\xi^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim t^{-1}f\\!\\left(\\frac{x}{\\sqrt t}\\right)\\) with \\(f''+\\left(\\tfrac12\\eta-f^{1/2}\\right)f'+f+2.5f^2=0\\) and asymptotically \\(u\\sim 4/x^2\\) (also stated \\(u\\sim 4t/x^2\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{t}f\\!\\left(\\frac{x}{\\sqrt{t}}\\right)\\) (with asymptotic \\(u(x,t)\\sim \\frac{Cx}{t^{3/2}}e^{-x^{2}/(8t)}\\) or trivial \\(u=0.4/t\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=t^{-1}f(\\xi),\\ \\xi=x/\\sqrt{t},\\ \\text{where }f''+f^{1/2}f'-\\tfrac12\\xi f'+2.5f^2-f=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\left(\\frac{2}{x+2}\\right)^2=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{36}{25}\\,x^{-2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to\\left(1+\\frac{x}{2}\\right)^{-2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle u(x,t)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{4}{(x+2)^2} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to f(x)=\\left(\\frac{5}{6}x+1\\right)^{-2}=\\frac{36}{(5x+6)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{t}f\\!\\left(\\frac{x}{\\sqrt{t}}\\right)\\) with \\(f''+\\frac{\\eta}{2}f'+f+\\frac{5}{2}f^2=0\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "4/(x+2)^2"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{2}{5t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "The solution approaches a traveling wave with speed 1: \\(u(x,t)\\approx f(x-t)\\) where \\(f\\) satisfies \\(f''+(f^{1/2}-\\eta)f'-2.5f^2=0\\) with \\(f(-\\infty)=1,\\ f(\\infty)=0\\)."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\dfrac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{4}{x^{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim t^{-1}f(x/\\sqrt t)\\) (with ODE for \\(f\\); simplest \\(u\\approx 0.4/t\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{4}{x^{2}}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=t^{-1}f(\\eta),\\ \\eta=x/\\sqrt t,\\ \\text{with }f''+\\left(f^{1/2}-\\eta/2\\right)f'=f+\\tfrac52 f^2,\\ f(\\infty)=0,\\ f(\\eta)\\sim \\tfrac{12}{5}\\eta^{-2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim \\frac{2}{5t}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f(x-ct)\\ \\text{with}\\ f''+(c-f^{1/2})f'-2.5f^2=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\displaystyle u(x,t)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\frac{4}{(x+2)^2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\displaystyle u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\frac{36}{25x^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx t^{-1}f(x/\\sqrt{t})\\) with \\(f''+\\left(\\tfrac12\\eta-f^{1/2}\\right)f'+f+\\tfrac52 f^2=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{36}{25 (x + 6/5)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)\\to \\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 1 - \\erf\\left(\\frac{x}{2\\sqrt{t}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\dfrac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(4/(x+2)^2\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f(x-ct)\\) where \\(f''(\\xi)+\\left(c-\\sqrt{f(\\xi)}\\right)f'(\\xi)-2.5\\,f(\\xi)^2=0\\) with \\(f(-\\infty)=1,\\ f(\\infty)=0\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "As \\(t\\to\\infty\\), \\(u(x,t)\\to u_\\infty(x)\\) where \\(u_\\infty\\) solves \\(u_\\infty''-\\sqrt{u_\\infty}\\,u_\\infty'-2.5\\,u_\\infty^2=0\\) with \\(u_\\infty(0)=1,\\ u_\\infty(\\infty)=0\\), given implicitly (parametrically via \\(\\psi=u'/u^{3/2}\\)), and \\(u_\\infty(x)\\sim 4/x^2\\) as \\(x\\to\\infty\\)."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx \\frac{1}{5t}e^{-x^{2}/(4t)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim\\phi(x-t)\\) where \\(\\phi\\) solves \\(\\phi''+(1-\\sqrt{\\phi})\\phi'-2.5\\phi^2=0\\) with \\(\\phi(-\\infty)=1,\\phi(+\\infty)=0\\) (implicit integral representation given)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\) (i.e., \\(u(x,t)=\\frac{4}{(x+2)^2}\\))"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\frac{4}{(x+2)^2}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{4}{(2+x)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{4}{x^{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{4}{(x+2)^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{1}{\\left(\\frac{x}{2}+1\\right)^2}\\text{ as }t\\to\\infty\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=t^{-1}f\\!\\left(\\frac{x}{\\sqrt t}\\right)\\) where \\(f\\) satisfies \\(f''+\\left(\\frac12\\eta-f^{1/2}\\right)f'+f-\\frac52f^2=0\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{4}{(x+2)^2} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(4/(x+2)^2\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim t^{-1}f(x/\\sqrt{t})\\) where \\(f''+(f^{1/2}-1)f'+f-\\tfrac52 f^2=0,\\ f(0)\\to\\infty,\\ f(\\infty)=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=f(x-ct),\\; f''=(f^{1/2}-c)f'+2.5f^2,\\; f(-\\infty)=1,\\; f(\\infty)=0"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\dfrac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to U(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\displaystyle u(x,t)\\to \\frac{36}{25}\\frac{1}{\\left(x+\\frac{6}{5}\\right)^2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\frac{4}{(x+2)^2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=t^{-1}f(x/\\sqrt{t})\\) with \\(f''+\\left(\\eta/2+f^{1/2}\\right)f'-f-2.5f^2=0,\\ f(\\infty)=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim \\frac{4}{(x+2)^2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "4/(x+2)^2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=U\\!\\left(\\frac{x}{\\sqrt{t}}\\right)\\) where \\(U\\) satisfies \\(-\\frac{\\eta}{2}U' + U^{1/2}U' = U'' - 2.5\\,U^2,\\; U(0)=1,\\; U(\\eta)\\to0\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\left(1 + \\frac{5x^{2}}{2t}\\right)^{-1/2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{t}f\\!\\left(\\frac{x}{\\sqrt{t}}\\right)\\) where \\(f\\) satisfies \\(f''-\\left(f^{1/2}-\\frac12\\xi\\right)f'+f+\\frac52f^2=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim t^{-1}f(\\eta),\\ \\eta=x/\\sqrt{t},\\ \\text{with } f''+\\tfrac12\\eta f'+f-f^{3/2}-\\tfrac52 f^2=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=t^{-1}f(x/\\sqrt{t}),\\; u(x,t)\\approx 1.44\\,t/x^{2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim t^{-1}f\\!\\left(\\frac{x}{\\sqrt{t}}\\right)\\) with \\(f''=\\left(f^{1/2}-\\frac12\\xi\\right)f'-f-\\frac52f^2,\\; f(\\xi)\\to0\\) as \\(\\xi\\to\\infty\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{4}{x^{2}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{4}{(x+2)^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=t^{-1}f(\\eta),\\ \\eta=x/\\sqrt{t},\\ \\text{with }f''=f+\\tfrac12\\eta f'-f^{1/2}f'-2.5f^2,\\ f(\\infty)=0\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{4}{(x+2)^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\left(\\frac{2}{x+2}\\right)^2=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim \\frac{4}{x^{2}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\left(\\frac{5}{4}x+1\\right)^{-2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx \\operatorname{erfc}\\!\\big(x/(2\\sqrt{t})\\big)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}=\\frac{1}{(1+0.5x)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{4}{x^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "4/x^2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim t^{-1}f(x/\\sqrt{t})\\) where \\(f\\) satisfies \\(f''+\\tfrac12\\eta f'+f-\\tfrac52 f^2=f^{1/2}f'\\) (to be solved numerically)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)\\to \\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=t^{-1}f\\!\\left(\\frac{x}{\\sqrt t}\\right)\\) with \\(f''+\\tfrac12\\eta f'+f-f^{1/2}f'-2.5f^2=0\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)\\to \\frac{4}{(x+2)^2} \\text{ as } t\\to\\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to (2/(x+2))^2\\) (i.e. \\(U(x)=(2/(x+2))^2=1/(1+0.5x)^2\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{x}{t}e^{-x^{2}/(4t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=f(x-ct)\\ \\text{where}\\ f''+(c-f^{1/2})f'-2.5f^2=0,\\ f(0)=1,\\ f(\\infty)=0}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim \\frac{1}{t}\\operatorname{erfc}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "implicit solution: \\(x=\\int_f^1 \\frac{dy}{\\sqrt{-2.5\\,y^{3/2}+\\frac{15}{8}}}\\) (with \\(u(x,t)\\to f(x)\\))"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=t^{-1}f(\\eta),\\ \\eta=x/\\sqrt{t},\\ \\text{where }f''+\\tfrac12\\eta f'-f^{1/2}f'-\\tfrac52 f^2=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{36}{25x^{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=t^{-1}F(x/\\sqrt{t}),\\; u(x,t)\\sim \\frac{\\sqrt{2\\pi}}{t}e^{-x^{2}/(4t)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x)=\\left(\\frac{6}{5x+6}\\right)^2=\\frac{36}{(5x+6)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=t^{-1}f(\\eta),\\ \\eta=x/\\sqrt{t},\\ \\text{where }f''+\\tfrac12\\eta f'=f^{1/2}f'-f-2.5f^2\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=1\\text{ for }x\\le t,\\;u(x,t)=0\\text{ for }x>t\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f(x-ct)\\) with \\(c=1\\) and \\(f''+(f^{1/2}-1)f'-2.5f^2=0,\\ f(\\infty)=0,\\ f(-\\infty)=1\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "4/(x+2)^2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{4}{x^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{\\left(1+e^{(x-t)/2}\\right)^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\frac{4}{(x+2)^2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{t}f\\left(\\frac{x}{\\sqrt{t}}\\right)},\\ \\text{with }f''+(\\sqrt f-\\tfrac12\\xi)f'-f-2.5f^2=0,\\ f(0)=1,\\ f(\\infty)=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=t^{-1}\\,\\phi\\!\\left(\\frac{x}{\\sqrt t}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim t^{-1}f(x/\\sqrt{t})\\) where \\(f\\) satisfies \\(f''+f^{1/2}f'-f-\\tfrac{5}{2}f^2=0\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\text{ as }t\\to\\infty\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{36}{25x^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{x^{2}}{t^{2}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}=\\frac{1}{(1+0.5x)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(2+x)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "4/x^2"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, t) = \\frac{1}{t^{1/4}} \\exp\\left( -\\frac{x^2}{4t} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{36}{25}\\left(x+\\frac{6}{5}\\right)^{-2}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim t^{-1}\\phi(\\eta),\\ \\eta=x/\\sqrt t;\\ \\phi(\\eta)\\sim C\\,\\eta^{-2}e^{-\\eta^{2}/4\\ }\\Rightarrow\\ u(x,t)\\sim \\frac{C}{x^{2}}e^{-x^{2}/(4t)}\\approx \\frac{C}{x^{2}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{36}{25\\left(x+\\frac{6}{5}\\right)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\text{ as }t\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=(1+x/2)^{-2}=\\frac{1}{(1+0.5x)^2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "4/(x+2)^2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{4}{x^{2}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{t}f\\!\\left(\\frac{x}{\\sqrt t}\\right)\\ \\text{where}\\ f''-\\left(\\frac12\\eta+\\sqrt f\\right)f'+f+\\frac52 f^2=0,\\ f(0)=1,\\ \\lim_{\\eta\\to\\infty}f(\\eta)=0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim f(x-2t)\\) where \\(f''=(2-f^{1/2})f'-\\tfrac52 f^2,\\ f(-\\infty)=1,\\ f(\\infty)=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\dfrac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=t^{-2}f(x/t)\\) with \\(f''+(\\eta-f^{1/2})f'-2.5f^2=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\displaystyle u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=f(x-ct)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(U''(x)=\\sqrt{U(x)}\\,U'(x)+2.5\\,U(x)^2,\\; U(0)=1,\\; U(\\infty)=0\\) with \\(U(x)\\sim 4/x^2\\) as \\(x\\to\\infty\\) (no closed form given)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\displaystyle u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{4}{(x+2)^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{4}{x^{2}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)\\to \\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{2.873}{x^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\dfrac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x)\\to \\dfrac{8/5}{\\left(x+\\sqrt{8/5}\\right)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=t^{-1}f(\\eta), \\ \\eta=x/\\sqrt{t}, \\text{ with } f''-(\\tfrac12\\eta+f^{1/2})f'+2.5f^2-f=0"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)\\to \\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}=\\frac{1}{(1+0.5x)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  }
+]

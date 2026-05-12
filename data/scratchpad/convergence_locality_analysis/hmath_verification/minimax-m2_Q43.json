@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\big(0.5(x-0.5t-x_0)\\big)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\big(0.5(x-0.5t)\\big)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\frac{1}{1+e^{v(x-vt)}};\\;u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp(0.5\\,x-0.25\\,t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{v(x-vt)}};\\;u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp(0.5(x-0.5t))}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(v(x-vt)\\right)};\\;u(x,t)=\\frac{1}{1+\\exp\\left(\\frac12\\left(x-\\frac12 t\\right)\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+e^{0.5(x-0.5t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+A e^{v(x-vt)}},\\ A>0;\\ u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(\\frac{x}{2}-\\frac{t}{4}\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\frac{1}{1+\\exp(vx-v^2t)};\\;u(x,t)=\\frac{1}{1+\\exp(\\frac{x}{2}-\\frac{t}{4})}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{1}{1+\\exp\\!\\left(\\frac{x}{2}-\\frac{t}{4}\\right)}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(0.5(x-0.5t)\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+\\exp\\!\\left(\\tfrac12(x-\\tfrac12 t)\\right)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(0.5(x-0.5t)\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\!\\big(v\\,(x-vt)\\big)};\\;u(x,t)=\\frac{1}{1+\\exp\\!\\big(\\tfrac12\\,(x-\\tfrac12 t)\\big)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\bigl(0.5\\,(x-0.5t)\\bigr)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\big(v(x-vt)\\big)},\\ v>0;\\ u(x,t)=\\frac{1}{1+\\exp\\big(0.5x-0.25t\\big)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(\\frac{1}{2}x-\\frac{1}{4}t\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{\\frac12(x-\\frac12 t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5x-0.25t}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{2}\\left(1-\\tanh\\left(\\frac{1}{4}\\left(x-\\frac{1}{2}t\\right)\\right)\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{0.5x-0.25t}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{v(x-vt)}};\\;u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f(x-ct)\\) with \\(f\\) given implicitly by \\(\\sqrt{24}\\,v\\int_{f(z)}^{1}\\frac{d\\xi}{(1-\\xi)\\sqrt{3\\xi^{2}+2\\xi+1}}=z+z_{0}\\) (equivalently \\(f(z)=\\frac{1-y}{1+y}\\), \\(y=e^{-(z-z_{0})/(\\sqrt{6}\\,v)}(y-r_{1})^{B}(y-r_{2})^{C}\\), \\(r_{1,2}=\\frac{-\\sqrt{2}\\pm\\sqrt{6}}{2}\\), \\(B=\\frac{1+1/\\sqrt{3}}{2}\\), \\(C=\\frac{1-1/\\sqrt{3}}{2}\\)); for \\(v=0.5\\): \\(2\\sqrt{3}\\int_{f(z)}^{1}\\frac{d\\xi}{(1-\\xi)\\sqrt{3\\xi^{2}+2\\xi+1}}=z+z_{0}\\) with \\(z=x-ct\\)."
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\big(0.5(x-0.5t)\\big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(\\frac{1}{2}x+\\frac{1}{4}t\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(\\frac{1}{2}x-\\frac{1}{4}t\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(\\frac{1}{2}(x-\\frac{1}{2}t)\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\!\\big(0.5(x-0.5t)\\big)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle u(x,t)=\\frac{1-\\tanh\\!\\left(\\frac14\\left(x-\\frac12 t\\right)\\right)}{2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{2}\\left(1-\\tanh\\left(\\frac{1}{4}x-\\frac{1}{8}t\\right)\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+\\exp\\!\\left(0.5(x-0.5t)\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(\\frac{x-0.5t}{2}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{\\frac12(x-\\frac12 t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(0.5(x-0.5t)\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\big(0.5(x-0.5t)\\big)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle u(x,t)=\\frac{1}{1+\\exp\\!\\left(0.5(x-0.5t)\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{1}{1+\\exp\\!\\big(0.5(x-0.5t)\\big)}\\ ;\\ u(x,t)=\\frac{1}{\\left(1+\\exp\\!\\left(\\frac{\\sqrt3}{6}x-\\frac{5}{12}t\\right)\\right)^2}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{\\frac12\\left(x-\\frac12 t\\right)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=0;\\;u(x,t)=1;\\;u(x,t)=\\frac{1}{1+e^{0.5(x-0.25t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\big(0.5(x-0.5t)\\big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(\\frac{\\sqrt6}{6}x-\\frac13 t\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{\\frac12\\left(x-\\frac12 t\\right)}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{\\frac12(x-\\frac12 t)}};\\ \\ u(x,t)=\\frac{1}{1+e^{\\frac12(x+\\frac12 t)}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&u(x,t)=\\Phi(x),\\ \\int_{\\Phi}^{1}\\frac{d\\phi}{\\sqrt{\\phi^4-\\frac{4}{3}\\phi^3+\\frac13}}=-0.5\\,x+C_0;\\ ;\\ &u(x,t)=\\Phi(x-ct),\\ \\Phi''+c\\Phi'+2(0.5)^2\\Phi^2(1-\\Phi)=0,\\ \\Phi(-\\infty)=1,\\ \\Phi(+\\infty)=0,\\ c=\\frac{2}{\\sqrt3}\\approx1.1547.\\end{aligned}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ u(x,t) = \\frac{1}{1 + \\exp\\!\\big(0.5\\,(x - 0.5\\,t)\\big)} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{\\sqrt{2}(x-\\sqrt{2}t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(0.5(x-0.5t)\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=U(x-t)\\ \\text{where }U''+U'+\\tfrac12 U^2(1-U)=0,\\ U(-\\infty)=1,\\ U(\\infty)=0}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{2}\\left(1-\\tanh\\left(\\frac{1}{4}\\left(x-\\frac{1}{2}t\\right)\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{1}{2}\\operatorname{erfc}\\left(\\dfrac{x}{2\\sqrt{t}}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(\\frac12 x-\\frac14 t\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+\\exp\\left(0.5(x-0.5t)\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\!\\big(0.5(x-0.5t)\\big)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+\\exp\\!\\big(0.5\\,(x-0.5\\,t)\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{2}\\left(1-\\tanh\\left(\\frac{1}{4}\\left(x-\\frac{1}{2}t\\right)\\right)\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(\\frac12\\left(x-\\frac12 t\\right)\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(0.5(x-0.5t)\\right)};\\;u(x,t)=\\frac{1}{1+\\exp\\left(0.5(x+0.5t)\\right)}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{2}\\left(1-\\tanh\\left(\\frac{x}{4\\sqrt{2}}-\\frac{t}{16}\\right)\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{\\frac12\\left(x-\\frac12 t\\right)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp(0.5(x-0.5t))}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\big(0.5(x-0.5t)\\big)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}} ; u(x,t)=\\frac{1}{1+e^{0.5(-x-0.5t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+Be^{\\frac12\\left(x-\\frac12 t\\right)}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{1 + e^{(x - t/12)/\\sqrt{6}}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp(0.5x-0.25t)};\\;u(x,t)=\\frac{1}{1+\\exp(0.5x+0.25t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+\\exp\\big(0.5 (x - 0.5 t)\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(\\frac12\\left(x-\\frac12 t-x_0\\right)\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}u(x,t)&=\\frac{1}{1+\\exp\\big(v\\,(x-vt)\\big)};\\;u(x,t)=\\frac{1}{1+\\exp\\big(v\\,(x+vt)\\big)};\\\\ \\text{For }v=0.5:&\\;u(x,t)=\\frac{1}{1+\\exp\\big(0.5\\,(x-0.5t)\\big)};\\;u(x,t)=\\frac{1}{1+\\exp\\big(0.5\\,(x+0.5t)\\big)}.\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{\\sqrt{2}(x-\\sqrt{2}t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(\\frac{1}{2}\\left(x-\\frac{1}{2}t\\right)\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac12\\left(1-\\tanh\\left(\\frac14\\left(x-\\frac12 t\\right)\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{0.5(x+0.5t)}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\big(0.5(x-0.5t)\\big)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}};\\quad u(x,t)=\\frac{1}{1+e^{-0.5(x+0.5t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\{v(x-vt)\\}};\\ \\text{for }v=0.5:\\ u(x,t)=\\frac{1}{1+\\exp\\{0.5(x-0.5t)\\}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{\\left(1+e^{0.5(x-C)}\\right)^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\big(0.5(x-0.5t)\\big)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}};\\;u(x,t)=\\frac12\\bigl(1-\\tanh(0.25(x-0.5t))\\bigr)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\big(0.5(x-0.5t)\\big)}\\ \\text{with}\\ v=0.5}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp(0.5(x-0.5t))}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{2}\\left(1-\\tanh\\left(\\frac{x-0.5t}{4}\\right)\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(\\frac{1}{2}\\left(x-\\frac{1}{2}t\\right)\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(\\frac{1}{2}x-\\frac{1}{4}t\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(\\frac{x}{2}-\\frac{t}{4}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+A\\exp\\left(\\frac12(x-\\frac12t)\\right)},\\ A>0}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\{0.5(x-0.5t)\\}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\big(0.5\\,(x-0.5\\,t)\\big)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\bigl(0.5(x-0.5t)\\bigr)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{\\frac12 x-\\frac14 t}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(0.5(x-0.5t)\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{1}{1 + \\exp\\big(0.5 (x - 0.5 t)\\big)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+\\exp\\!\\big(0.5(x-0.5t)\\big)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{1+ e^{0.5(x - 0.25 t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+e^{0.5(x-0.5t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp(0.5x-0.25t)};\\;u(x,t)=\\frac{1}{1+\\exp(-0.5x-0.25t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(0.5(x-0.5t)\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(\\frac{1}{2}x-\\frac{1}{4}t\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp(0.5(x-0.5t))};\\quad u(x,t)=\\frac{1}{1+\\exp(0.5(x+0.5t))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(\\frac{x}{\\sqrt6}-\\frac{t}{3}\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5\\,x-0.25\\,t}};\\; u(x,t)=\\frac{1}{1+e^{-0.5\\,x-0.25\\,t}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac12\\left(1-\\tanh\\left(\\frac{\\sqrt2}{8}x-\\frac{\\sqrt2}{4}t\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\approx \\frac{1}{1 + e^{\\frac{1}{\\sqrt{2}}(x - 0.25t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(\\frac12\\left(x-\\frac12 t\\right)\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(0.5(x-0.5t)\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(\\frac{1}{2}\\left(x-\\frac{1}{2}t\\right)\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{\\frac{1}{2}(x-\\frac{1}{2}t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5\\,(x-0.5t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{\\frac12(x-\\frac12 t)}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(\\frac{x-\\sqrt{2}t}{\\sqrt{2}}\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=1/(1+exp(0.5 x-0.25 t))"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp(0.5(x-0.5t))};\\;u(x,t)=\\frac{1}{1+\\exp(0.5(x+0.5t))}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{1}{1+\\exp\\big(v(x-vt)\\big)};\\quad u(x,t)=\\frac{1}{1+\\exp\\big(0.5(x-0.5t)\\big)}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(0.5(x-0.5t)\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp(0.5(x-0.5t))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\left[1+\\exp\\!\\left(\\frac{\\sqrt3}{6}x-\\frac{5}{12}t\\right)\\right]^{-2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+\\exp\\!\\left(0.5(x-0.5t)\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(\\frac{1}{2}\\left(x-\\frac{1}{2}t\\right)\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\!\\left(\\frac{x}{\\sqrt2}-v^2t\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac12\\left(1-\\tanh\\left(\\frac14\\left(x-\\frac12 t\\right)\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac12[1-\\tanh(\\frac{v}{2}(x-vt))]};\\ \\boxed{u(x,t)=\\frac12[1-\\tanh(0.25(x-0.5t))]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, t) = \\frac{1}{\\left(1 + e^{\\frac{1}{2\\sqrt{3}} \\left(x - \\frac{5}{2\\sqrt{3}} t \\right) \\right)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{0.5(x+0.5t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}};\\ u(x,t)=\\frac12\\big[1-\\tanh\\big(0.25(x-0.5t)\\big)\\big]}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(\\frac{x}{2}-\\frac{t}{4}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{\\frac12(x-\\frac12 t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\big(0.5(x-0.5t)\\big)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\big(0.5(x-0.5t)\\big)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1+\\exp\\left(\\frac{x}{2}-\\frac{t}{4}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=f(x-vt)\\text{ with }v=0.5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x+0.5t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\dfrac{1}{1+\\exp\\left(\\dfrac{1}{2}\\left(x-\\dfrac{t}{2}\\right)\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\big(v(x-vt)\\big)}\\bigg|_{v=0.5}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\bigl(0.5\\,(x-0.5t-x_0)\\bigr)}\\;(x_0\\in\\mathbb{R})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{e^{0.5x-0.25t}+1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(0.5(x-0.5t)\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t-x_0)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{2x-t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5x-0.25t}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{2}\\Bigl[1-\\tanh\\!\\Bigl(\\frac{1}{4}\\bigl(x-\\tfrac{1}{2}t\\bigr)\\Bigr)\\Bigr]"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+\\exp\\left(0.5(x-0.5t)\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{1}{1+\\exp\\big(0.5(x-0.5t+C)\\big)}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(\\frac{1}{2}x-\\frac{1}{4}t\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(x+0.25t\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{1+e^{0.5x-0.25t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\big(0.5(x-0.5t)\\big)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{\\frac{1}{2}\\left(x-\\frac{1}{2}t\\right)}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{1}{1+\\exp(0.5x-0.25t)};\\quad u(x,t)=\\frac12\\big(1-\\tanh\\big(0.25(x-0.5t)\\big)\\big)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(0.5(x-0.5t)\\right)}=\\frac{1}{1+e^{\\frac12 x-\\frac14 t}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\big(0.5\\,x-0.25\\,t\\big)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\frac{1}{1+\\exp(0.5(x-0.5t))}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{\\frac{1}{2\\sqrt{6}}\\left(x-\\frac{\\sqrt{6}}{12}t\\right)}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\big(0.5(x-0.5t)\\big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{2}\\left(1-\\tanh\\left(\\frac{1}{4}\\left(x-\\frac{1}{2}t\\right)\\right)\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(\\frac{1}{2}\\left(x-\\frac{1}{2}t\\right)\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(\\frac12\\left(x-\\frac12 t\\right)\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\ln \\left( \\frac{1 - u}{u} \\right) + \\frac{1}{u} = \\frac{1}{2} (x - t) + 2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\[u(x,t)=\\frac{1}{1+B\\exp\\left(0.5(x-0.5t)\\right)}\\]"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{\\frac{x}{2}-\\frac{t}{4}}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp(0.5(x-0.5t))}\\;;\\;u(x,t)=\\frac{1}{1+\\exp(0.5(x+0.5t))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t)=\\dfrac{1}{1+\\exp\\!\\left(2^{-1/3}\\left(x-2^{-5/3}t\\right)\\right)} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\bigl(0.5(x-0.5t)\\bigr)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(0.5(x-0.5t)\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\!\\big(0.5(x-0.5t)\\big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=f(x)\\ \\text{with}\\ f''(x)+\\tfrac12 f^2(x)(1-f(x))=0\\ \\text{and}\\ \\lim_{x\\to-\\infty}f(x)=1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{\\frac{x}{2}-\\frac{t}{4}}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(\\frac{x-0.5t}{2}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{\\frac{1}{2}\\left(x-\\frac{1}{2}t\\right)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp(0.5(x-0.5t))}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(\\frac{1}{2}\\left(x-\\frac{1}{2}t\\right)\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\big(0.5\\,(x-0.5\\,t)\\big)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{(x-0.5t)/2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(\\frac{1}{2}\\left(x-\\frac{1}{2}t\\right)\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\ln\\left(\\frac{u}{1-u}\\right)-\\frac{1}{u}=-\\frac{\\sqrt{2}}{4}\\frac{x-\\sqrt{2}t}{t^{1/2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{\\left(1+\\exp\\left(\\frac{x-\\frac{2}{\\sqrt3}t}{\\sqrt6}\\right)\\right)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t-x_0)}}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{2}\\left(1-\\tanh\\left(\\frac{x-0.5t}{4}\\right)\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{\\frac{x}{2}-\\frac{t}{4}}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(\\frac{1}{2}x-\\frac{1}{4}t\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{\\frac12\\left(x-\\frac12 t\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\bigl(v(x-vt)\\bigr)}\\text{ (and for }v=0.5:\\ u(x,t)=\\frac{1}{1+\\exp(0.5(x-0.5t))})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=W\\!\\left(\\frac{x-\\sqrt2\\,t}{\\sqrt t}\\right)\\) where \\(W''(\\xi)+\\sqrt2\\,W'(\\xi)+0.5\\,W(\\xi)^2(1-W(\\xi))=0,\\ \\lim_{\\xi\\to-\\infty}W=1,\\ \\lim_{\\xi\\to\\infty}W=0\\)."
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{(x-0.2t)/0.707}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=f\\left(x-\\sqrt{2}\\,t\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{1+e^{0.5x-0.25t}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{\\frac{1}{2}\\left(x-\\frac{1}{2}t\\right)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(0.5(x-0.5t-x_0)\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\frac{1}{1+\\exp(0.5x-0.25t)}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(\\frac{1}{2}\\left(x-\\frac{1}{2}t\\right)\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+e^{0.5(x-0.5t)}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+\\exp(0.5(x-0.5t))}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+A e^{0.5(x-0.5t)}} (A>0)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp(v(x-vt))};\\;u(x,t)=\\frac{1}{1+\\exp(0.5(x-0.5t))}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{1}{1+\\exp\\!\\big(v(x-vt)\\big)};\\ \\ u(x,t)=\\frac{1}{1+\\exp\\!\\big(0.5(x-0.5t)\\big)}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{1}{1+\\exp\\left(\\left(\\frac12\\right)^{2/3}\\left(x-\\left(\\frac12\\right)^{4/3}t\\right)\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\displaystyle u(x,t)=\\frac{1}{1+\\exp\\!\\left(\\frac12\\left(x-\\frac12 t\\right)\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(0.5(x-0.5t)\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(\\frac{1}{2}x-\\frac{1}{4}t\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\left(\\frac{x-\\sqrt{2}t}{\\sqrt{2}}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{1+\\exp\\big(0.5(x-0.5t)\\big)}}"
+  }
+]

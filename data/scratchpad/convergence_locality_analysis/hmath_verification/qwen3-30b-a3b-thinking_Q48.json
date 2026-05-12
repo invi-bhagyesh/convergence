@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}-3\\ln(-x)-x,&-1\\le x<0\\\\-3\\ln x-x+2,&0<x\\le1\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-x-3\\ln(-x),&-1\\le x<0\\\\-x-3\\ln x+2,&0<x\\le 1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=-3\\ln|x|-x+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x,&-1\\le x<0\\\\-3\\ln x-x+2,&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -3 \\ln|x| - x + 2 e^{-(1 - x)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}-3\\ln(-x)-x,&x<0\\\\-3\\ln x-x+2,&x>0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-x - 3 \\ln|x| + 2 H(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=-3\\ln x-x+2\\ \\text{for}\\ x>0;\\ \\ y(x)=-3\\ln(-x)-x\\ \\text{for}\\ x<0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[y(x)=\\begin{cases}-3\\ln(-x)-x&-1\\le x<0\\\\-3\\ln x-x+2&0<x\\le 1\\end{cases}\\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x,&-1\\le x<0\\\\-3\\ln x-x+2,&0<x\\le 1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\;y(x)=\\begin{cases}-3\\ln(-x)-x,&x<0\\\\-3\\ln x-x+2,&x>0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x,&-1\\le x<0\\\\-3\\ln x-x+2,&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}-3\\ln(-x)-x,&-1\\le x<0\\\\-3\\ln x-x+2,&0<x\\le1\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=-3\\ln|x|-x+1+\\operatorname{sign}(x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "For \\(x<0\\), \\(y(x)=-x-3\\ln(-x)\\); for \\(x>0\\), \\(y(x)=2-x-3\\ln x\\)."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\text{For }x<0,\\ y=-3\\ln(-x)-x;\\ \\text{for }x>0,\\ y=-3\\ln x-x+2\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\( y(x)=\\begin{cases}-3\\ln(-x)-x & x<0\\\\-3\\ln(x)-x+2 & x>0\\end{cases} \\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=-3\\ln(-x)-x\\ (x<0),\\ y(x)=-3\\ln x-x+2\\ (x>0)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=-x-3\\ln(-x)\\text{ for }x<0,\\;\\;y(x)=-x-3\\ln x+2\\text{ for }x>0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln(-x) - x + 2 e^{-(1 - x)/\\epsilon} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x,&-1\\le x<0\\\\-3\\ln x-x+2,&0<x\\le 1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x,&-1\\le x<0\\\\-3\\ln x-x+2,&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x} for x < 0 and \\boxed{-3 \\ln x - x + 2} for x > 0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 2 \\cdot \\frac{1 + \\text{sign}(x)}{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x,&-1\\le x<0\\\\-3\\ln x-x+2,&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-x-3\\ln(-x),&-1\\le x<0\\\\-x-3\\ln x+2,&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x,&-1\\le x<0\\\\-3\\ln x-x+2,&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x,&-1\\le x<0\\\\-3\\ln x-x+2,&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln|x| - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x}\\ \\text{for }x<0,\\ \\boxed{-3\\ln x - x + 2}\\ \\text{for }x>0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=-x-3\\ln|x|+1+\\operatorname{sign}(x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3\\ln|x|-x+1+\\operatorname{sign}(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x&x<0\\\\-3\\ln x-x+2&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -3 ln|x| - x + 2 e^{(x - 1)/\u03b5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\begin{cases} -3 \\ln(-x) - x & \\text{if } x < 0, \\\\ -3 \\ln(x) - x + 2 & \\text{if } x > 0. \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -3 \\ln |x| - x + 1 + \\frac{x}{|x|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 1 + \\frac{x}{|x|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[y(x)=\\begin{cases}-3\\ln(-x)-x&-1\\le x<0\\\\-3\\ln x-x+2&0<x\\le1\\end{cases}\\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln|x| - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}-3\\ln(-x)-x,&-1\\le x<0\\\\-3\\ln x-x+2,&0<x\\le1\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -3 \\ln |x| - x + 1 + \\frac{x}{|x|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-x-3\\ln|x|+2\\cdot\\begin{cases}0&x<0\\\\1&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "-3\\ln|x| - x + 2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "-3\\ln\\left|x\\right| - x + 2 \\cdot H(x)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=-3\\ln|x|-x+\\begin{cases}0&x<0\\\\2&x>0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x&-1\\le x<0\\\\2-3\\ln(x)-x&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x,&x<0\\\\-3\\ln x-x+2,&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "For \\(x<0\\), \\(y(x)=3\\ln(-x)-x\\); for \\(x>0\\), \\(y(x)=-3\\ln x-x+2\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-x - 3 \\ln |x| + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-x - 3\\ln|x| + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -3 \\ln|x| - x + 2 e^{-(1 - x)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-x - 3 \\ln|x| + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{2 - x - 3\\ln x} for x > 0 and \\boxed{-x - 3\\ln(-x)} for x < 0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -3 \\ln|x| - x + 2 e^{-(1 - x)/\\epsilon}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{2 - 3 \\ln x - x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{Y\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right) - x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-3\\ln(-x)-x&(-1\\le x<0)\\\\-3\\ln x-x+2&(0<x\\le1)\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-x - 3 \\ln|x| + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=3\\ln(-x)+x+2\\text{ for }x\\in[-1,0),\\;\\;y(x)=-3\\ln x-x+2\\text{ for }x\\in(0,1]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\;y(x)=\\begin{cases}-3\\ln(-x)-x,&-1\\le x<0\\\\-3\\ln x-x+2,&0<x\\le 1\\end{cases}\\;\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=-3\\ln|x|-x+1+\\frac{x}{|x|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3\\ln|x| - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}-3\\ln(-x)-x,&-1\\le x<0\\\\-3\\ln x-x+2,&0<x\\le1\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 1 + \\operatorname{sign}(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)= -3\\ln|x|-x+\\begin{cases}2,&x>0\\\\0,&x<0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\begin{cases}-3\\ln(-x)-x&-1\\le x<0\\\\-3\\ln x-x+2&0<x\\le1\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}-3\\ln(-x)-x&-1\\le x<0\\\\-3\\ln x-x+2&0<x\\le 1\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln x - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln|x| - x + 2 \\cdot H(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=-3\\ln|x|-x+2e^{-(1-x)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=-3\\ln|x|-x+2\\cdot\\theta(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x,&-1\\le x<0\\\\-3\\ln(x)-x+2,&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x&x<0\\\\2-3\\ln x-x&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-x - 3 \\ln |x| + 2 \\text{ for } x > 0,\\; -x - 3 \\ln |x| \\text{ for } x < 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ -x - 3 \\ln |x| + \\frac{x + |x|}{x} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}-3\\ln(-x)-x,&-1\\le x<0\\\\-3\\ln x-x+2,&0<x\\le1\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)= -3\\ln|x| - x + 2H(x)\\) (equivalently, \\(y=-3\\ln(-x)-x\\) for \\(x<0\\), \\(y=-3\\ln x - x +2\\) for \\(x>0\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}-3\\ln(-x)-x&-1\\le x<0\\\\2-3\\ln x-x&0<x\\le1\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-x-3\\ln(-x)&-1\\le x<0\\\\-x-3\\ln x+2&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3\\ln|x|-x+1+\\operatorname{sign}(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{2 - x - 3 \\ln |x|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=-x+2-3\\ln|x|\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-x-3\\ln(-x)&x<0\\\\2-x-3\\ln x&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -3 \\ln|x| - x + 2 e^{-(1 - x)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}2-x-3\\ln x&x>0\\\\-x-3\\ln(-x)&x<0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -3 \\ln |x| - x + 1 + \\erf\\left( \\frac{x}{\\sqrt{\\epsilon}} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\begin{cases} -x - 3 \\ln(-x) & \\text{for } -1 \\leq x < 0, \\\\ -x - 3 \\ln(x) + 2 & \\text{for } 0 < x \\leq 1. \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{2 - x - 3 \\ln x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "-3 \\ln |x| - x + 2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "-3 \\ln |x| - x + 1"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x,&-1\\le x<0\\\\-3\\ln(x)-x+2,&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-x-3\\ln(-x),&-1\\le x<0\\\\2-x-3\\ln x,&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "-3\\ln|x| - x + 2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -3 \\ln |x| - x + 1 + \\operatorname{sign}(x)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -3 \\ln |x| - x + 1 + \\text{sign}(x)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y=-3\\ln(-x)-x\\) for \\(x<0\\), and \\(y=-3\\ln x-x+2\\) for \\(x>0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=-x-3\\ln(-x)\\text{ for }x<0,\\;\\;y(x)=-x-3\\ln x+2\\text{ for }x>0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 1 + \\operatorname{sign}(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-3\\ln(-x)-x&-1\\le x<0,\\\\-3\\ln(x)-x+2&0<x\\le1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -3 ln|x| - x + 2 e^{-(1 - x)/\u03b5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ y(x)=\\begin{cases}-3\\ln(-x)-x & x<0\\\\-3\\ln(x)-x+2 & x>0\\end{cases} \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=-3\\ln|x|-x+2\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=-3\\ln|x|-x+2e^{(x-1)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=-3\\ln|x|-x+\\begin{cases}0&x<0\\\\2&x>0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=-3\\ln|x|-x+1+\\frac{x}{|x|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=-3\\ln|x|-x+2\\) for \\(x>0\\), \\(y(x)=-3\\ln(-x)-x\\) for \\(x<0\\) (piecewise outer solution; also stated as \\(y(x)=-3\\ln|x|-x+2H(x)\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=-x\\text{ for }x\\in[-1,0),\\; y(x)=-x+2\\text{ for }x\\in(0,1]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{2 - x - 3 \\ln x}\\text{ for }x>0\\text{ and }\\boxed{-x - 3 \\ln(-x)}\\text{ for }x<0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 -3 ln |x| - x + 1 + erf(x/\u221a\u03b5)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -x - 3\\ln|x| + 2 - 2e^{-(x+1)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 2 \\text{ for } x > 0 \\text{ and } -3 \\ln(-x) - x \\text{ for } x < 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-x - 3 \\ln |x| + 1 + \\operatorname{sgn}(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "Piecewise: y(x)=-3 ln(-x)-x for x\u2208[-1,0); y(x)=-3 ln x - x +2 for x\u2208(0,1]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=-3\\ln|x|-x+1+\\frac{x}{|x|}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x,&x<0\\\\-3\\ln x-x+2,&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=-x-3\\ln|x|+1+\\frac{|x|}{x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln|x| - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = -3 \\ln(-x) - x \\text{ for } x \\in [-1, 0), \\quad y(x) = -3 \\ln x - x + 2 \\text{ for } x \\in (0, 1]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=-3\\ln|x|-x+1+\\operatorname{sign}(x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=-3\\ln|x|-x+2\\text{ for }x>0,\\quad y(x)=-3\\ln|x|-x\\text{ for }x<0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ -\\frac{3}{2} \\ln(x^{2} + \\epsilon) - x + 1 + \\operatorname{sign}(x) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=-3\\ln|x|-x+1+\\frac{x}{|x|}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "For x\u2208(-1,0), y(x)=-3\\ln(-x)-x; for x\u2208(0,1), y(x)=-3\\ln x-x+2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) = -3 \\ln |x| - x + 2 - 2 e^{-(x + 1)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -3 \\ln|x| - x + 1 + x/|x|"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 1 + \\text{erf}\\left( \\frac{x}{\\sqrt{2 \\epsilon}} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=-3\\ln(-x)-x\\text{ for }x\\in(-1,0),\\quad y(x)=2-3\\ln x-x\\text{ for }x\\in(0,1)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}-3\\ln(-x)-x,&x\\in[-1,0)\\\\-3\\ln x-x+2,&x\\in(0,1]\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x,&-1\\le x<0\\\\-3\\ln x-x+2,&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=-x-3\\ln|x|+1+\\frac{x}{|x|}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{2 - x - 3 \\ln |x|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-x - 3 \\ln(-x)\\text{ for }x<0,\\quad -x - 3 \\ln x + 2\\text{ for }x>0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ y(x) = \\begin{cases} 3 \\ln(-x) + x + 2 & -1 \\le x < 0, \\\\ -3 \\ln x - x + 2 & 0 < x \\le 1. \\end{cases} \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln x - x + 2,\\ -3 \\ln (-x) - x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -\\frac{3}{2} \\ln(x^2 + \\epsilon) - x + 1 + \\frac{x}{\\sqrt{x^2 + \\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}-3\\ln(-x)-x,&-1\\le x<0\\\\-3\\ln x-x+2,&0<x\\le 1\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "For x>0: 2-3\\ln x-x; For x<0: -3\\ln(-x)-x"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=-x \\text{ for } x<0,\\; y(x)=-x+2 \\text{ for } x>0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=-3\\ln(-x)-x\\ \\text{for }-1\\le x<0,\\quad y(x)=-3\\ln x-x+2\\ \\text{for }0<x\\le 1\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 1 + \\text{sign}(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ -x - 3 \\ln|x| + 2 }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln|x| - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x&-1\\le x<1\\\\1&x=1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)= -3\\ln(-x)-x\\) for \\(x<0\\), \\(y(x)= -3\\ln x - x + 2\\) for \\(x>0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x,&x<0\\\\2-3\\ln(x)-x,&x\\ge0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln|x| - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "For \\(x<0\\), \\(y(x)=-3\\ln(-x)-x\\); for \\(x>0\\), \\(y(x)=-3\\ln x-x+2\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x,&-1<x<0\\\\-3\\ln x-x+2,&0<x<1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln x-x+2,&x>0\\\\-3\\ln(-x)-x,&x<0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=-3\\ln|x|-x+1+\\operatorname{sign}(x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "For x > 0, y = 2 - x - 3 \\ln x; For x < 0, y = 2 + x + 3 \\ln(-x)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x,&-1\\le x<0\\\\-3\\ln x-x+2,&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-x-3\\ln(-x)&-1\\le x<0\\\\-x-3\\ln x+2&0<x\\le1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=-3\\ln|x|-x+1+\\frac{x}{|x|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}3\\ln(-x)+x+2&-1\\le x<0\\\\-3\\ln x-x+2&0<x\\le1\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x,&x<0\\\\-3\\ln x-x+2,&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)= -x-3\\ln|x|+1+\\operatorname{sign}(x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{2 - x - 3\\ln|x|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=-x-3\\ln|x|+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x \\text{ for } x < 0, \\quad -3 \\ln x - x + 2 \\text{ for } x > 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -3 \\ln |x| - x + 2 e^{-(1 - x)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=-3\\ln|x|-x+2-2e^{-(x+1)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}-3\\ln(-x)-x,&x<0\\\\-3\\ln x-x+2,&x>0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x,&-1\\le x<0\\\\2-3\\ln x-x,&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{2 - 3 \\ln x - x} \\text{ for } x>0 \\text{ and } \\boxed{-3 \\ln(-x) - x} \\text{ for } x<0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}3\\ln(-x)+x+2&-1\\le x<0\\\\-3\\ln x-x+2&0<x\\le1\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y=-3\\ln|x|-x+1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=-3\\ln|x|-x+2-2e^{-(x+1)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "For \\(x<0\\), \\(y=-3\\ln(-x)-x\\); for \\(x>0\\), \\(y=-3\\ln x - x + 2\\)."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 1 + \\frac{x}{|x|} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x&x<0\\\\-3\\ln x-x+2&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x,&x<0\\\\-3\\ln x-x+2,&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)= -3\\ln|x|-x\\) for \\(x<0\\), and \\(y(x)= -3\\ln|x|-x+2\\) for \\(x>0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\text{For }x<0:\\ y=-3\\ln(-x)-x;\\ \\text{for }x>0:\\ y=2-3\\ln x-x"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x,&-1\\le x<0\\\\-3\\ln x-x+2,&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}-x-3\\ln(-x)&x<0\\\\2-x-3\\ln x&x>0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1 + \\frac{x}{|x|} - 3 \\ln |x| - x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x,&-1\\le x<0\\\\-3\\ln x-x+2,&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=-3\\ln|x|-x+1+\\operatorname{sign}(x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x,&x\\in[-1,0)\\\\-3\\ln x-x+2,&x\\in(0,1]\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y=-3\\ln|x|+1\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -3\\ln(-x) - x \\text{ for } x<0;\\; y(x) = -3\\ln x - x + 2 \\text{ for } x>0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x,&-1\\le x<0\\\\-3\\ln x-x+2,&0<x\\le 1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{2 - 3 \\ln |x| - x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x&x<0\\\\-3\\ln x-x+2&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=-3\\ln|x|-x+\\begin{cases}0&x<0\\\\2&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{2 - 3 \\ln x - x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}-3\\ln(-x)-x&-1\\le x<0\\\\-3\\ln x-x+2&0<x\\le1\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -3 \\ln |x| - 2x + 2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=-3\\ln|x|-x+2\\ \\text{for}\\ 0<x\\le1,\\quad y(x)=-3\\ln(-x)-x\\ \\text{for}\\ -1\\le x<0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=-3\\ln|x|-x+\\frac{x+|x|}{|x|}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\;y(x)=\\begin{cases}-3\\ln(-x)-x,&x\\in[-1,0)\\\\-3\\ln(x)-x+2,&x\\in(0,1]\\end{cases}\\;\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-3\\ln(-x)-x&-1\\le x<0\\\\-3\\ln(x)-x+2&0<x\\le 1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\( y(x)=\\begin{cases}-3\\ln(-x)-x,&-1\\le x<0\\\\-3\\ln x-x+2,&0<x\\le1\\end{cases} \\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{cases}-3\\ln(-x)-x&-1\\le x<0\\\\-3\\ln(x)-x+2&0<x\\le 1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -3 \\ln |x| - x + 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{\\varepsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-x-3\\ln(-x),&-1\\le x<0\\\\-x-3\\ln(x)+2,&0<x\\le 1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x,&-1\\le x<0\\\\-3\\ln x-x+2,&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x&-1\\le x<0\\\\-3\\ln x-x+2&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=-3\\ln|x|-x+2\\ \\text{if }x>0,\\ \\ y(x)=-3\\ln|x|-x\\ \\text{if }x<0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}-3\\ln(-x)-x,&-1\\le x<0\\\\-3\\ln x-x+2,&0<x\\le1\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-x-3\\ln(-x),&-1\\le x<0\\\\-x-3\\ln x+2,&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x,&-1\\le x<0\\\\-3\\ln x-x+2,&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-x-3\\ln(-x),&-1\\le x<0\\\\-x-3\\ln x+2,&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}-3\\ln(-x)-x&(-1\\le x<0)\\\\-3\\ln(x)-x+2&(0<x\\le 1)\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3\\ln|x|-x+\\begin{cases}0&x<0\\\\2&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln|x| - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x&-1\\le x<0\\\\-3\\ln(x)-x+2&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-x - 3 \\ln |x| + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -3 \\ln|x| - x + 1 + \\text{sign}(x)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=-3\\ln|x|-x+2-2e^{-(x+1)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=-3\\ln|x|-x+1+\\operatorname{sign}(x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-x-3\\ln(-x),&-1\\le x<0\\\\-x-3\\ln x+2,&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln|x| - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln|x| - x + 2 \\text{ for } x > 0,\\; -3 \\ln|x| - x \\text{ for } x < 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln|x| - x + 1 + \\frac{x}{|x|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-3\\ln(-x)-x&-1\\le x<0\\\\-3\\ln x-x+2&0<x\\le1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-x-3\\ln(-x),&x\\in[-1,0)\\\\-3\\ln x-x+2,&x\\in(0,1]\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x \\text{ for } x < 0,\\; -3 \\ln |x| - x + 2 \\text{ for } x > 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\text{For }x\\in[-1,0):\\,y(x)=-3\\ln(-x)-x;\\ \\text{for }x\\in(0,1]:\\,y(x)=-3\\ln x-x+2.\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}-3\\ln(-x)-x,&-1\\le x<0\\\\2-3\\ln x-x,&0<x\\le 1\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}-3\\ln(-x)-x,&x<0\\\\-3\\ln x-x+2,&x>0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}-3\\ln(-x)-x,&x<0\\\\-3\\ln x-x+2,&x>0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -3 \\ln |x| - x + 1 + \\operatorname{erf}\\left( \\frac{x}{\\sqrt{\\epsilon}} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -3 \\ln |x| - x + 2 - 2 e^{-(x+1)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x&x<0\\\\-3\\ln x-x+2&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-3\\ln(-x)-x,&-1\\le x<0\\\\-3\\ln x-x+2,&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}-3\\ln(-x)-x,&-1\\le x<0\\\\-3\\ln x-x+2,&0<x\\le 1\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) ~ -x - 3 \\ln |x| + 2 e^{-(1 - x)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-3 \\ln |x| - x + 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -3 \\ln |x| - x + 1 + \\frac{x}{|x|}"
+  }
+]

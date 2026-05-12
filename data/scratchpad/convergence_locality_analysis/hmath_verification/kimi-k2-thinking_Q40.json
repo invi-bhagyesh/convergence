@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x)\\approx 8(1+x)^{-3}-7e^{-x/\\epsilon}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\frac{8}{(1 + x)^3} - 7 e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7\\,e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u2248 8/(1+x)^3 - 7 e^{-x/\u03b5}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\approx\\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7\\exp\\!\\left(-\\frac{x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y_{\\text{unif}}(x)=8(1+x)^{-3}-7e^{-x/\\epsilon}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x)\\approx 8(1+x)^{-3}-7e^{-x/\\epsilon}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\dfrac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\sim \\frac{8}{(1+x)^3} - 7 \\exp\\left(-\\frac{x}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y_unif(x)=8/(1+x)^3-7e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x)\\approx 8(1+x)^{-3}-7e^{-x/\\epsilon}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1 + x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)\u22488/(1+x)^3\u22127e^(\u2212x/\u03b5)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\varepsilon}}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{ y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon} }$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1 + x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x)=\\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 8 (1 + x)^{-3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7\\,e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y_c(x)=8(1+x)^{-3}-7e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x)=\\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx\\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y_{unif}(x)=8(1+x)^{-3}-7e^{-x/\\epsilon}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1 + x)^3} - 7 \\, e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y_{uniform}=8(1+x)^{-3}-7e^{-x/\\epsilon}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)=\\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\approx \\frac{8}{(1+x)^3} - 7e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1 + x)^3} - 7 e^{-x / \\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y_{\\text{unif}}(x)=8(1+x)^{-3}-7e^{-x/\\epsilon}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) \\simeq \\frac{8}{(1+x)^3} - 7\\,e^{-x/\\epsilon} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{ y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon} }\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{8}{(1 + x)^3} - 7 \\exp\\left(-\\frac{x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{8}{(1+x)^3} - 7\\, e^{-x/\\epsilon} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\approx 8(1+x)^{-3}-7e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\approx \\frac{8}{(1 + x)^3} - 7 e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\dfrac{8}{(1+x)^3} - 7\\,e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{\\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1 + x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\varepsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\sim \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1 + x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{ y(x) \\approx \\frac{8}{(1+x)^3} - 7 \\exp\\left(-\\frac{x}{\\epsilon}\\right) }$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}\\qquad (\\epsilon\\to0).}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y_{\\text{approx}}(x)=\\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\sim \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=8(1+x)^{-3}-7e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 \\exp\\!\\bigl(-x/\\varepsilon\\bigr)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{8(1+x)^{-3} - 7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\simeq \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7\\,e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1 + x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1 + x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{\\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y=8/(1+x)^3-7e^{-x/\u03b5}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7\\,e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7\\,e^{-x/\\varepsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)\u22488/(1+x)^3\u22127e^(\u2212x/\u03b5)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1 + x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x)=\\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x)=8(1+x)^{-3}-7e^{-x/\\epsilon}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\varepsilon} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx 8(1+x)^{-3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\varepsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u2248 8/(1+x)^3 - 7 e^{-x/\u03b5}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7\\,e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\varepsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1 + x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7\\exp\\left(-\\frac{x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\approx \\frac{8}{(1+x)^3} - 7e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{ y(x) \\approx \\frac{8}{(1+x)^3} - 7\\,e^{-x/\\varepsilon} }\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{\\displaystyle y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 8(1+x)^{-3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{8}{(1+x)^3} - 7\\, e^{-x/\\epsilon}\\quad (0\\le x\\le1,\\;\\epsilon\\to0). }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\frac{8}{(1 + x)^3} - 7 e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)=\\frac{8}{(1+x)^3}-7e^{-x/\\varepsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=8/(1+x)^3-7e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 \\exp\\left(-\\frac{x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=\\frac{8}{(1+x)^3}-7e^{-x/\\varepsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\varepsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\varepsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1 + x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y_{\\text{approx}}(x)=\\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx\\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\varepsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "8/(1+x)^3 - 7 e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7\\exp\\left(-\\frac{x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{8}{(1+x)^3} - 7\\,e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\varepsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=\\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u2248 8/(1+x)^3 - 7 e^{-x/\u03b5}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx 8(1+x)^{-3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{8(1+x)^{-3} - 7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\dfrac{8}{(1+x)^3}-7e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1 + x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1 + x)^3} - 7 e^{-x / \\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\varepsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1 + x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u2248 8/(1+x)^3 - 7 e^{-x/\u03b5}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1 + x)^3} - 7 e^{-x / \\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{8(1+x)^{-3}-7e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx 8(1+x)^{-3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u2248 \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{8}{(1+x)^3}-7e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{8}{(1+x)^3} - 7 e^{-x/\\epsilon}}"
+  }
+]

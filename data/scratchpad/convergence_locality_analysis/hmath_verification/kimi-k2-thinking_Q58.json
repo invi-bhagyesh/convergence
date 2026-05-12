@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct-x_0)\\big)}\\,,\\qquad c>0,\\;x_0\\in\\mathbb{R}.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6v}{5+\\sqrt{5(5+3v)}\\cosh(\\sqrt{2v}(x-vt))},\\ v>0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{6}{1+2\\cosh(\\sqrt{10}(x-5t))}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=A(A+4)/[2+(A+2)\\cosh(\\sqrt{5/6\\,A(A+4)}\\,(x-(\\frac{5}{3}A+\\frac{5}{12}A^{2})t))],\\ A>0 (or u(x,t)=A/(1+\\frac{2(A+2)}{A+4}\\sinh^{2}(\\sqrt{5/24\\,A(A+4)}(x-(\\frac{5}{3}A+\\frac{5}{12}A^{2})t))))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{12c}{10+\\sqrt{100+60c}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)+\\phi\\big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6v}{5+\\sqrt{5(3v+5)}\\cosh(\\sqrt{2v}(x-vt))}} or \\boxed{u(x,t)=\\frac{2}{1+\\sqrt{2}\\cosh(\\sqrt{10/3}(x-\\frac{5}{3}t))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{a\\,(a+4)}{2+(a+2)\\cosh\\!\\Bigl(\\sqrt{\\frac{5a(a+4)}{6}}\\bigl(x-\\frac{5a(a+4)}{12}t\\bigr)\\Bigr)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{A}{1+\\sqrt{1+\\frac{A}{2}}\\cosh\\!\\Big(\\sqrt{\\frac{5A}{3}}\\big(x-\\frac{5A}{6}t\\big)\\Big)}\\ (A>0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{A(A+4)}{2+(A+2)\\cosh\\!\\left(\\sqrt{\\frac{5A(A+4)}{6}}\\left(x-\\frac{5A(A+4)}{12}t\\right)\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{3\\kappa^{2}/5}{1+\\sqrt{1+\\frac{3\\kappa^{2}}{10}}\\cosh\\!\\big(\\kappa(x-\\frac{\\kappa^{2}}{2}t)\\big)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{\\frac{6}{5}v}{1+\\sqrt{1+\\frac{3}{5}v}\\,\\cosh(\\sqrt{2v}(x-vt))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)},\\quad c>0}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\,\\cosh(\\sqrt{2c}(x-ct))}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t) = \\frac{6c/5}{1 + \\sqrt{1 + \\frac{3c}{5}} \\cosh\\!\\big(\\sqrt{2c}\\,(x - c t)\\big)} \\quad (c>0). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{6c}{5+\\sqrt{25+15c}\\cosh(\\sqrt{2c}(x-ct))}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6}{1+2\\cosh(\\sqrt{10}(x-5t))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t) = \\frac{6c}{5}\\,\\frac{1}{\\,1 + \\sqrt{\\frac{3c+5}{5}}\\;\\cosh\\!\\big(\\sqrt{2c}\\,(x - c t)\\big)} }, \\qquad c>0."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6v}{5}\\,\\frac{1}{1+\\sqrt{1+\\frac{3v}{5}}\\,\\cosh\\!\\big(\\sqrt{2v}\\,(x-vt)\\big)}\\ (v>0)\\ \\text{(e.g. }u(x,t)=\\frac{2}{1+\\sqrt{2}\\cosh(\\sqrt{10/3}(x-\\frac{5}{3}t))}\\text{)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\frac{12c}{10+\\sqrt{100+60c}\\cosh(\\sqrt{2c}(x-ct))}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)},\\ c>0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c/5}{1+\\sqrt{1+\\frac{3c}{5}}\\cosh(\\sqrt{2c}(x-ct))}}\\;(\\text{equivalently }u(x,t)=\\frac{a}{1+\\sqrt{1+\\frac{a}{2}}\\cosh(\\sqrt{\\frac{5a}{3}}(x-\\frac{5a}{6}t))})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t) = \\frac{A(A+4)}{2 + (A+2)\\cosh\\!\\big(\\sqrt{\\frac{5}{6}A(A+4)}\\,(x - \\frac{5}{12}A(A+4)\\,t)\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{15c+25}\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)},\\ c>0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{2\\lambda}{1+\\sqrt{1+\\lambda}\\cosh\\!\\left(\\sqrt{\\frac{10\\lambda}{3}}\\left(x-\\frac{5\\lambda}{3}t\\right)\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{12k^2}{5}\\operatorname{sech}^2\\!\\left(k\\left(x-2k^2t\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{6c/5}{1+\\sqrt{1+3c/5}\\,\\cosh(\\sqrt{2c}(x-ct))}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6}{2\\cosh(\\sqrt{10}\\,(x-5t))+1}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct-x_0)\\big)},\\qquad c>0,\\;x_0\\in\\mathbb{R}.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{5(3c+5)}\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)},\\;c>0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c/5}{1+\\sqrt{1+3c/5}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)}},\\quad c>0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{12c}{10+\\sqrt{100+60c}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)},\\ c>0\\ \\ (\\text{or }u(x,t)=\\frac{A(A+4)}{2+(A+2)\\cosh(\\sqrt{\\frac{5}{6}A(A+4)}(x-\\frac{5}{12}A(A+4)t))},\\ A>0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\frac{A(A+4)}{2+(A+2)\\cosh\\!\\big(\\sqrt{\\frac{5}{6}A(A+4)}\\,(x-\\frac{5}{12}A(A+4)t\\big)}}\\) (also stated as \\(\\boxed{u(x,t)=\\frac{6v}{5}\\frac{1}{1+\\sqrt{1+\\frac{3v}{5}}\\cosh(\\sqrt{2v}(x-vt))}}\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\frac{12v}{10+\\sqrt{100+60v}\\,\\cosh\\!\\big(\\sqrt{2v}\\,(x-vt)\\big)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{12\\,v}{10+\\sqrt{100+60\\,v}\\,\\cosh(\\sqrt{2v}(x-vt))},\\ v>0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\displaystyle u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{6}{1+2\\cosh\\!\\big(\\sqrt{10}\\,(x-5t)\\big)}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t) = \\frac{6 \\lambda}{5 + \\sqrt{25 + 15 \\lambda}\\,\\cosh\\big(\\sqrt{2\\lambda}\\,(x - \\lambda t + \\phi)\\big)} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\frac{12\\,v}{10+\\sqrt{100+60\\,v}\\,\\cosh(\\sqrt{2v}\\,(x-vt))}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\,\\cosh(\\sqrt{2c}\\,(x-ct))}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)},\\ c>0}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\cosh(\\sqrt{2c}(x-ct))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\cosh\\big(\\sqrt{2c}\\,(x-ct-\\xi_0)\\big)}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\,\\cosh(\\sqrt{2c}\\,(x-ct))}\\,,\\qquad c>0.}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t) = \\frac{6 v}{5 + \\sqrt{25 + 15 v} \\cosh\\!\\big(\\sqrt{2 v}\\,(x - v t) + \\phi\\big) } }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6v}{5+\\sqrt{25+15v}\\cosh(\\sqrt{2v}(x-vt))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\cosh(\\sqrt{2c}(x-ct))}\\ (c>0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{12}{2+4\\cosh(\\sqrt{10}(x-5t))}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{6v}{5+\\sqrt{5(5+3v)}\\,\\cosh\\!\\big(\\sqrt{2v}\\,(x-vt-x_0)\\big)}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{5(3c+5)}\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct-x_0)\\big)},\\;c>0,\\;x_0\\in\\mathbb{R}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\cosh(\\sqrt{2c}(x-ct-x_0))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\frac{6c/5}{1+\\sqrt{1+3c/5}\\cosh(\\sqrt{2c}(x-ct))}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\,\\cosh(\\sqrt{2c}(x-ct))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\frac{12v}{10+\\sqrt{100+60v}\\cosh(\\sqrt{2v}(x-vt-x_0))}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{6c}{5\\left(1+\\sqrt{1+\\frac{3c}{5}}\\cosh\\left(\\sqrt{2c}\\,(x-ct)\\right)\\right)}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{6c}{5+\\sqrt{25+15c}\\,\\cosh\\!\\big(\\sqrt{2c}(x-ct)\\big)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{12c}{10+\\sqrt{100+60c}\\,\\cosh(\\sqrt{2c}\\,(x-ct))}\\quad(c>0).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{6v}{5}\\frac{\\sqrt{5/(5+3v)}}{\\sqrt{5/(5+3v)}+\\cosh(\\sqrt{2v}(x-vt))}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\cosh(\\sqrt{2c}(x-ct)+\\phi)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6}{1+2\\cosh(\\sqrt{10}(x-5t))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{6V}{5+\\sqrt{25+15V}\\cosh\\!\\big(\\sqrt{2V}\\,(x-Vt)\\big)}\\quad (V>0).}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{\\frac{6}{5}v}{1+\\sqrt{1+\\frac{3}{5}v}\\cosh\\!\\big(\\sqrt{2v}\\,(x-vt)\\big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{A(A+4)}{(A+2)\\cosh\\!\\Big(\\sqrt{\\frac{5}{6}}\\sqrt{A(A+4)}\\big(x-\\frac{5}{12}A(A+4)t\\big)\\Big)+2}\\ \\text{(or }u(x,t)=\\frac{6}{1+2\\cosh(\\sqrt{10}(x-5t))}\\text{)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\,\\cosh(\\sqrt{2c}(x-ct))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)}\\ (c>0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{12c}{10+\\sqrt{100+60c}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)}\\,,\\quad c>0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\cosh(\\sqrt{2c}(x-ct))}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{A(A+4)}{(A+2)\\cosh\\!\\Big(\\sqrt{\\frac{5}{6}A(A+4)}\\,\\big(x-\\frac{5}{48}A(A+4)(A+2)^{2}\\,t\\big)\\Big)+2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\,\\cosh(\\sqrt{2c}(x-ct))}\\ (c>0)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{A\\,\\operatorname{sech}^2(\\sqrt{v/2}(x-vt))}{1+\\frac{A}{A+4}\\tanh^2(\\sqrt{v/2}(x-vt))},\\ v=\\frac{5}{12}A(A+4),\\ A>0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t) = \\frac{6 v}{5 + \\sqrt{25 + 15 v}\\,\\cosh\\!\\big(\\sqrt{2 v}\\,(x - v t)\\big)} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\cosh\\!\\big(\\sqrt{2c}(x-ct)\\big)}\\ (c>0)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\cosh(\\sqrt{2c}(x-ct))}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5\\left(1+\\sqrt{1+\\frac{3c}{5}}\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5}\\,\\frac{\\sqrt{\\frac{10}{10+6c}}}{\\sqrt{\\frac{10}{10+6c}}+\\cosh(\\sqrt{2c}(x-ct))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{A(A+4)}{2+(A+2)\\cosh\\!\\big(\\sqrt{\\frac{5}{6}A(A+4)}\\,(x-\\frac{5}{12}A(A+4)t)\\big)}\\quad(A>-2).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\dfrac{12v}{10+\\sqrt{100+60v}\\,\\cosh\\!\\big(\\sqrt{2v}\\,(x-vt)\\big)}\\ (v>0)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)},\\ c>0}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{6v}{5+\\sqrt{5(5+3v)}\\,\\cosh(\\sqrt{2v}(x-vt))}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\cosh\\!\\bigl(\\sqrt{2c}\\,(x-ct-x_0)\\bigr)},\\ c>0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\cosh\\!\\big(\\sqrt{2c}(x-ct)\\big)}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c/5}{1+\\sqrt{1+\\frac{3c}{5}}\\cosh(\\sqrt{2c}(x-ct))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{6\\,v}{5+\\sqrt{5(5+3v)}\\,\\cosh(\\sqrt{2v}(x-vt))}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\dfrac{6c/5}{1+\\sqrt{1+\\frac{3c}{5}}\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)},\\ c>0}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{2}{1+\\sqrt{2}\\cosh\\!\\left(\\sqrt{\\frac{10}{3}}\\left(x-\\frac{5}{3}t\\right)\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6}{1+2\\cosh(\\sqrt{10}(x-5t))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\frac{6v}{5\\left[1+\\sqrt{1+\\frac{3v}{5}}\\cosh\\!\\big(\\sqrt{2v}(x-vt-x_0)\\big)\\right]}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{6c}{5+\\sqrt{15c+25}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct-\\xi_0)\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\,\\cosh(\\sqrt{2c}(x-ct))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{ u(x,t) = \\frac{6c}{5 + \\sqrt{25 + 15c} \\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)} }\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5\\left[1+\\sqrt{1+\\frac{3c}{5}}\\cosh\\!\\left(\\sqrt{2c}\\,(x-ct)\\right)\\right]}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{6 v/5}{1+\\sqrt{1+\\frac{3v}{5}}\\cosh\\!\\big(\\sqrt{2v}(x-vt)\\big)}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\cosh(\\sqrt{2c}(x-ct))}\\,,\\qquad c>0}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\,\\cosh(\\sqrt{2c}\\,(x-ct))}\\ (c>0)\\ \\text{or}\\ u(x,t)=\\frac{6}{1+2\\cosh(\\sqrt{10}\\,(x-5t))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{2}{1+\\sqrt2\\,\\cosh\\!\\big(\\sqrt{\\tfrac{10}{3}}(x-\\tfrac53 t)\\big)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t) = \\frac{a(a+4)}{2+(a+2)\\cosh\\!\\Big(\\sqrt{\\frac{5a(a+4)}{6}}\\,\\big(x-\\frac{5a(a+4)}{12}t\\big)\\Big)} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{2\\lambda}{1+\\sqrt{1+\\lambda}\\cosh\\!\\left(\\sqrt{\\tfrac{10\\lambda}{3}}\\left(x-\\tfrac{5\\lambda}{3}t+x_{0}\\right)\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{6c}{5\\left(1+\\sqrt{1+\\frac{3c}{5}}\\cosh(\\sqrt{2c}(x-ct))\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)}\\,,\\quad c>0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\,\\cosh(\\sqrt{2c}(x-ct))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6v}{5+\\sqrt{25+15v}\\cosh(\\sqrt{2v}(x-vt))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{6c}{5+\\sqrt{25+15c}\\cosh(\\sqrt{2c}(x-ct))}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\cosh(\\sqrt{2c}(x-ct-\\xi_0))}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=6/(1+2\\cosh(\\sqrt{10}(x-5t)))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\,\\cosh(\\sqrt{2c}(x-ct))}}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{\\frac{6}{5}c}{1+\\sqrt{1+\\frac{3}{5}c}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6\\lambda}{5+\\sqrt{25+15\\lambda}\\,\\cosh\\!\\big(\\sqrt{2\\lambda}\\,(x-\\lambda t-x_0)\\big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{6v}{5+\\sqrt{25+15v}\\cosh(\\sqrt{2v}(x-vt-\\xi_0))}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\cosh(\\sqrt{2c}(x-ct))}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6v}{5\\left(\\sqrt{1+\\frac{3v}{5}}\\cosh\\!\\big(\\sqrt{2v}(x-vt)\\big)+1\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{6}{1+2\\cosh(\\sqrt{10}(x-5t))}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6v}{5+\\sqrt{5(5+3v)}\\cosh\\!\\big(\\sqrt{2v}\\,(x-vt)\\big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c/5}{1+\\sqrt{1+3c/5}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)}\\ (c>0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\frac{3\\lambda^2/5}{1+\\sqrt{1+\\frac{3}{10}\\lambda^2}\\cosh\\!\\big(\\lambda(x-\\frac{\\lambda^2}{2}t)\\big)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t) = \\frac{\\frac{6}{5}v}{\\sqrt{1 + \\frac{3}{5}v}\\,\\cosh\\!\\big(\\sqrt{2v}\\,(x - v t)\\big) + 1} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c/5}{1+\\sqrt{\\frac{5+3c}{5}}\\,\\cosh\\!\\bigl(\\sqrt{2c}\\,(x-ct-x_0)\\bigr)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5}\\Big[1+\\sqrt{1+\\frac{3c}{5}}\\cosh(\\sqrt{2c}(x-ct))\\Big]^{-1}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\cosh\\!\\left(\\sqrt{2c}(x-ct)\\right)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\,\\cosh(\\sqrt{2c}(x-ct))}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\cosh(\\sqrt{2c}(x-ct))}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{2}{1+\\sqrt{2}\\cosh\\!\\left(\\sqrt{\\frac{10}{3}}\\left(x-\\frac{5}{3}t\\right)\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=\\dfrac{6c}{5+\\sqrt{25+15c}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{6\\lambda}{5+\\sqrt{5(5+3\\lambda)}\\cosh(\\sqrt{2\\lambda}(x-\\lambda t))}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\,\\cosh(\\sqrt{2c}(x-ct))}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)}\\ (c>0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t) = \\frac{5}{3 \\cosh\\!\\big(\\frac{5}{\\sqrt{6}} (x - \\frac{25}{12} t)\\big) + 2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{6c/5}{1+\\sqrt{1+3c/5}\\,\\cosh(\\sqrt{2c}(x-ct))}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{\\frac{12}{5}v}{2+\\sqrt{4+\\frac{12}{5}v}\\,\\cosh\\!\\big(\\sqrt{2v}\\,(x-vt)\\big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{12c}{5+\\sqrt{25+60c}\\,\\cosh\\!\\big(\\sqrt{2c}(x-ct)\\big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6}{1+2\\cosh\\big(\\sqrt{10}(x-5t)\\big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{6\\sqrt{5}\\,v}{5\\left(\\sqrt{5}+\\sqrt{5+3v}\\,\\cosh\\!\\left(\\sqrt{2v}(x-vt)\\right)\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{12c}{10+\\sqrt{100+60c}\\,\\cosh(\\sqrt{2c}\\,(x-ct))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\,\\cosh(\\sqrt{2c}\\,(x-ct))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t) = \\frac{6\\,v}{5 + \\sqrt{25 + 15\\,v}\\,\\cosh\\!\\big(\\sqrt{2\\,v}\\,(x - v t - x_0)\\big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\cosh(\\sqrt{2c}(x-ct))}\\ (c>0)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{15c+25}\\,\\cosh(\\sqrt{2c}\\,(x-ct))},\\ c>0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\frac{a(a+4)}{2+(a+2)\\cosh\\!\\Big(\\sqrt{\\frac{5}{6}a(a+4)}\\,(x-\\frac{5}{12}a(a+4)t)\\Big)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{6c/5}{1+\\sqrt{1+\\frac{3c}{5}}\\cosh\\!\\big(\\sqrt{2c}(x-ct)\\big)}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\displaystyle u(x,t)=\\frac{6c/5}{1+\\sqrt{1+\\frac{3c}{5}}\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\,\\cosh(\\sqrt{2c}(x-ct))}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\,\\cosh(\\sqrt{2c}(x-ct))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5}\\,\\frac{1}{1+\\sqrt{1+\\frac{3c}{5}}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-c t)\\big)}\\qquad(c>0).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{12c}{10+\\sqrt{100+60c}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct-x_0)\\big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{\\sqrt{25+15c}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct-x_0)\\big)+5}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5\\Bigl[1+\\sqrt{1+\\frac{3c}{5}}\\cosh\\bigl(\\sqrt{2c}\\,(x-ct)\\bigr)\\Bigr]}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{(S^2-4)\\,\\operatorname{sech}^2\\!\\big(\\sqrt{v/2}(x-vt)\\big)}{2S-(S-2)\\,\\operatorname{sech}^2\\!\\big(\\sqrt{v/2}(x-vt)\\big)},\\ S=\\frac{2}{\\sqrt5}\\sqrt{5+3v},\\ v>0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\cosh(\\sqrt{2c}\\,(x-ct))}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\,\\cosh\\!\\big(\\sqrt{2c}(x-ct)\\big)} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\,\\cosh(\\sqrt{2c}\\,(x-ct))},\\quad c>0}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\,\\cosh(\\sqrt{2c}(x-ct))}\\ (c>0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{2\\kappa^{2}}{1+\\sqrt{1+\\kappa^{2}}\\,\\cosh\\!\\Bigl(\\kappa\\sqrt{\\frac{10}{3}}\\,x-\\frac{5}{3}\\kappa^{3}\\sqrt{\\frac{10}{3}}\\,t\\Bigr)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)}\\ (c>0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{A}{1+\\sqrt{1+\\frac{A}{2}}\\cosh\\!\\big(\\sqrt{\\frac{5A}{3}}(x-\\frac{5}{6}At)\\big)}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{6v}{5+\\sqrt{5(3v+5)}\\cosh(\\sqrt{2v}(x-vt))}\\ (v>0)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6}{1+2\\cosh(\\sqrt{10}(x-5t))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6}{4\\cosh^2\\!\\big(\\frac{\\sqrt{10}}2(x-5t)\\big)-1}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\dfrac{6v}{5+\\sqrt{5(5+3v)}\\cosh(\\sqrt{2v}(x-vt))}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{\\frac{6}{5}v}{1+\\sqrt{\\frac{5+3v}{5}}\\cosh\\!\\big(\\sqrt{2v}\\,(x-vt)\\big)}\\,,\\qquad v>0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\,\\cosh(\\sqrt{2c}(x-ct+\\xi_0))}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6}{1+2\\cosh(\\sqrt{10}\\,(x-5t))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{12\\,c}{\\sqrt{100+60\\,c}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-c t)\\big)+10}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\,\\cosh(\\sqrt{2c}\\,(x-c t))}},\\qquad c>0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5}\\,\\frac{1}{1+\\sqrt{\\frac{3c+5}{5}}\\cosh(\\sqrt{2c}(x-ct))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{12}{2+4\\cosh(\\sqrt{10}(x-5t))}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{A(A+4)}{(A+2)\\cosh(\\sqrt{2v}(x-vt))+2},\\ v=\\frac{5}{12}A^2+\\frac{5}{3}A,\\ A>0}\\ \\text{(also: }\\boxed{u(x,t)=\\frac{6}{2\\cosh(\\sqrt{10}(x-5t))+1}}\\text{)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\,\\cosh(\\sqrt{2c}\\,(x-ct-x_0))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\,\\cosh(\\sqrt{2c}\\,(x-ct))}\\ (c>0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)}\\ (c>0)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{6c}{5\\left(1+\\sqrt{1+\\frac{3c}{5}}\\cosh\\!\\left(\\sqrt{2c}(x-ct)\\right)\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{a}{1+\\sqrt{1+\\frac{a}{2}}\\,\\cosh\\!\\Big(\\sqrt{\\frac{5a}{3}}\\Big(x-\\frac{5a}{6}t\\Big)\\Big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t)=\\frac{6c}{5}\\frac{1}{1+\\sqrt{1+\\frac{3c}{5}}\\cosh\\big(\\sqrt{2c}(x-ct)\\big)} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=-\\frac{12}{3+10x^2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{12c}{10+\\sqrt{100+60c}\\,\\cosh(\\sqrt{2c}\\,(x-ct))}\\ (c>0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t) = \\frac{6c}{5+\\sqrt{25+15c}\\cosh(\\sqrt{2c}(x-ct))} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\cosh(\\sqrt{2c}(x-ct))}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{12c}{10+\\sqrt{100+60c}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct-x_0)\\big)},\\;c>0,\\;x_0\\in\\mathbb{R}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6}{1+2\\cosh(\\sqrt{10}(x-5t))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\,\\cosh(\\sqrt{2c}\\,(x-ct))}\\ (c>0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{12c}{10+\\sqrt{100+60c}\\,\\cosh(\\sqrt{2c}\\,(x-ct-x_0))}\\ (c>0)\\ \\text{or}\\ \\boxed{u(x,t)=\\frac{a(a+4)}{2+(a+2)\\cosh(\\sqrt{\\frac{5a(a+4)}{6}}(x-\\frac{5a(a+4)}{12}t-x_0))}\\ (a>0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6}{1+2\\cosh(\\sqrt{10}(x-5t))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t) = \\frac{6c}{5 + \\sqrt{25 + 15c}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x - ct - x_0)\\big) },\\qquad c>0, \\; x_0\\in\\mathbb{R}. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\frac{a(a+4)}{2+(a+2)\\cosh\\!\\Bigl(\\sqrt{\\frac{5}{6}a(a+4)}\\,\\bigl(x-\\frac{5}{12}a(a+4)t\\bigr)\\Bigr)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t) = \\frac{12 v / 5}{2 + \\sqrt{4 + \\frac{12}{5} v}\\,\\cosh\\!\\big(\\sqrt{v/2}\\,(x - v t)\\big)} ,\\qquad v>0. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t) = \\frac{M (M+4)}{2 + (M+2) \\cosh\\!\\Big(\\sqrt{\\frac{5}{6}\\,M (M+4)}\\,\\big(x - \\frac{5}{12} M (M+4) t\\big)\\Big) } }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6}{1+2\\cosh(\\sqrt{10}(x-5t))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\cosh(\\sqrt{2c}(x-ct))}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{12c}{10+\\sqrt{100+60c}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct-x_0)\\big)},\\quad c>0,\\ x_0\\in\\mathbb{R}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{12c/5}{\\sqrt{4+\\frac{12c}{5}}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)+2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)}\\ (c>0)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6v}{5+\\sqrt{5(5+3v)}\\,\\cosh(\\sqrt{2v}\\,(x-vt-\\xi_0))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{12\\,v}{10+\\sqrt{100+60\\,v}\\,\\cosh\\!\\big(\\sqrt{2v}\\,(x-vt-\\xi_0)\\big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{6v}{5+\\sqrt{5(5+3v)}\\,\\cosh\\!\\bigl(\\sqrt{2v}\\,(x-vt)\\bigr)}\\ \\text{(also gives a particular case }u(x,t)=\\frac{5}{2+3\\cosh(\\frac{5}{\\sqrt6}(x-\\frac{25}{12}t))}\\text{)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6v}{5+\\sqrt{5(5+3v)}\\,\\cosh(\\sqrt{2v}(x-vt))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6\\,v}{5+\\sqrt{5(5+3v)}\\,\\cosh(\\sqrt{2v}(x-vt))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\cosh(\\sqrt{2c}(x-ct))}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{6}{2\\cosh(\\sqrt{10}(x-5t))+1}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{12c}{10+\\sqrt{100+60c}\\cosh(\\sqrt{2c}(x-ct))}\\ (c>0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{3k^2}{5\\Big(1+\\sqrt{1+\\frac{3}{10}k^2}\\,\\cosh\\!\\big(k(x-\\tfrac12 k^2 t)\\big)\\Big)}\\ (k>0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\,\\cosh(\\sqrt{2c}(x-ct))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{A(A+4)\\operatorname{sech}^2(\\kappa(x-ct))}{2(A+2)-A\\operatorname{sech}^2(\\kappa(x-ct))},\\ \\ c=\\frac{5A(A+4)}{12},\\ \\kappa=\\sqrt{\\frac{c}{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{12c}{10+\\sqrt{100+60c}\\cosh\\!\\big(\\sqrt{2c}(x-ct-x_0)\\big)}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{A(A+4)}{2+(A+2)\\cosh\\!\\left(\\sqrt{\\frac{5A(A+4)}{6}}\\left(x-\\frac{5A(A+4)}{12}t\\right)\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\,\\cosh\\!\\bigl(\\sqrt{2c}\\,(x-ct-x_0)\\bigr)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{12 v}{10+\\sqrt{100+60v}\\,\\cosh\\!\\left(\\sqrt{2v}\\,(x-vt)\\right)}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6\\,v}{5+\\sqrt{25+15\\,v}\\,\\cosh(\\sqrt{2\\,v}\\,(x-vt))},\\ v>0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t) = -\\frac{a}{1 + \\sqrt{1 - a/2}\\,\\cosh\\!\\Big(\\sqrt{\\frac{5a}{3}}\\big(x + \\frac{5a}{6}t\\big)\\Big)},\\qquad 0<a<2 }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\cosh(\\sqrt{2c}(x-ct))}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt5\\sqrt{5+3c}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct-x_0)\\big)}\\,,\\qquad c>0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\cosh(\\sqrt{2c}(x-ct))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{a}{1+\\sqrt{1+\\frac{a}{2}}\\cosh\\!\\Big(\\sqrt{\\frac{5a}{3}}\\,\\big(x-\\frac{5a}{6}t\\big)\\Big)}\\qquad (a>0).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5\\left(1+\\sqrt{1+\\frac{3c}{5}}\\,\\cosh\\!\\left(\\sqrt{2c}\\,(x-ct)\\right)\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{12c}{10+\\sqrt{100+60c}\\,\\cosh(\\sqrt{2c}\\,(x-ct))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6}{1+2\\cosh(\\sqrt{10}(x-5t))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{15c+25}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct+\\xi_0)\\big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\frac{6c}{5}\\,\\frac{1}{1+\\sqrt{1+\\frac{3c}{5}}\\cosh(\\sqrt{2c}(x-ct))}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\cosh(\\sqrt{2c}(x-ct))}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{12c}{10+\\sqrt{100+60c}\\,\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{3\\kappa^2/5}{1+\\sqrt{1+\\frac{3}{10}\\kappa^2}\\cosh\\!\\big(\\kappa(x-\\frac{\\kappa^2}{2}t)\\big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\,\\cosh\\!\\bigl(\\sqrt{2c}\\,(x-ct)\\bigr)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6 v}{5\\left[1+\\sqrt{1+\\frac{3}{5}v}\\cosh\\!\\left(\\sqrt{2v}(x-vt)\\right)\\right]}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{6v}{5+\\sqrt{25+15v}\\,\\cosh(\\sqrt{2v}\\,(x-vt-x_0))}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6v}{5+\\sqrt{25+15v}\\cosh(\\sqrt{2v}(x-vt))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\,\\cosh(\\sqrt{2c}\\,(x-ct))}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{3 k^2 \\sqrt{\\frac{10}{10+3 k^2}}}{5\\left(\\sqrt{\\frac{10}{10+3 k^2}}+\\cosh\\big(k(x-\\frac{k^2}{2}t)\\big)\\right)}\\,,\\qquad k>0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{6 v}{\\sqrt{5}+\\sqrt{5+3 v}\\,\\cosh(\\sqrt{2 v}\\,(x-v t))}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6\\,v}{5+\\sqrt{25+15\\,v}\\,\\cosh\\!\\big(\\sqrt{2\\,v}\\,(x-v\\,t)\\big)}\\qquad(v>0).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\,\\cosh(\\sqrt{2c}(x-ct))}\\ (c>0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t)=\\frac{3 a}{5}\\,\\frac{1}{1+\\sqrt{1+\\frac{3 a}{10}}\\;\\cosh\\!\\Big(\\sqrt{a}\\big(x-\\frac{a}{2}t\\big)\\Big)} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\cosh(\\sqrt{2c}(x-ct))}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{2c}{1+\\sqrt{c+1}\\cosh\\!\\big(\\sqrt{\\frac{10c}{3}}(x-\\frac{5c}{3}t)\\big)}\\ (c>0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{2k^2}{1+\\sqrt{1+k^2}\\,\\cosh\\!\\Big(\\sqrt{\\frac{10}{3}}\\,k\\big(x-\\frac{5}{3}k^2 t\\big)\\Big)}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{5(5+3c)}\\,\\cosh(\\sqrt{2c}(x-ct))}\\quad(c>0)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{6c}{5+\\sqrt{25+15c}\\cosh\\!\\big(\\sqrt{2c}(x-ct)\\big)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\,\\cosh\\!\\bigl(\\sqrt{2c}\\,(x-ct-\\xi_0)\\bigr)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,u(x,t)=\\frac{a\\,(a+4)}{2+(a+2)\\,\\cosh\\!\\Big(\\sqrt{\\frac{5}{6}\\,a(a+4)}\\,\\big(x-\\frac{5}{12}a(a+4)t-x_0\\big)\\Big)}\\,}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\frac{2}{1+\\sqrt{2}\\cosh\\!\\left(\\sqrt{\\frac{10}{3}}\\left(x-\\frac{5}{3}t\\right)\\right)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=\\frac{A(A+4)}{(A+2)\\cosh\\!\\big(\\sqrt{5A(A+4)/6}\\,(x-vt)\\big)+2},\\ v=\\frac{5}{12}A(A+4)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{a(a+4)}{2+(a+2)\\cosh\\!\\Big(\\sqrt{\\frac{5a(a+4)}{6}}\\,(x-ct)\\Big)},\\quad c=\\frac{5}{3}a+\\frac{5}{12}a^2,\\ a>0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\frac{6c}{5\\left[1+\\sqrt{1+\\frac{3c}{5}}\\cosh\\!\\big(\\sqrt{2c}\\,(x-ct)\\big)\\right]}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6V}{5+\\sqrt{5(5+3V)}\\,\\cosh(\\sqrt{2V}(x-Vt-x_0))} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{A(A+4)}{2+(A+2)\\cosh\\!\\Big(\\sqrt{\\frac{5A(A+4)}{6}}\\big(x-\\frac{5A(A+4)}{12}t\\big)\\Big)}}"
+  }
+]

@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y=0 for x<0, y=\\sqrt{\\sin x/\\sin 1} for x>0 (with y(0)=0)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y_outer(x) = (sin(x)/sin(1))^{1/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} 0 & \\text{if } x \\leq 0 \\\\ \\sqrt{\\frac{\\sin x}{\\sin 1} } & \\text{if } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\sqrt{\\dfrac{|\\sin x|}{\\sin 1}}-\\exp\\left(-\\dfrac{2\\tan 1\\,(x+1)}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}-\\exp\\!\\left(-\\frac{2\\tan(1)(x+1)}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\epsilon^{1/4}}{2^{1/4}\\sqrt{\\sin 1}}\\exp\\left(\\frac{x^{2}}{2\\epsilon}\\right)D_{1/2}\\!\\left(\\sqrt{\\frac{2}{\\epsilon}}\\,x\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx \\sqrt{ \\frac{ | \\sin x | }{ \\sin 1 } } \\left( 1 - \\exp\\left( -2 \\tan(1) \\frac{x+1}{\\epsilon} \\right) \\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\sqrt{\\frac{|\\sin x|}{\\sin 1}}-\\exp\\!\\left(-2\\tan(1)\\frac{x+1}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ y(x) = \\frac{ \\sqrt{ | \\sin x | } }{ \\sqrt{ \\sin 1 } } - \\exp\\left( - \\frac{ 2 \\tan(1) (x + 1) }{ \\epsilon } \\right) \\]"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y_{\\text{outer}}=\\dfrac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}}\\text{ for }x>0,\\; y_{\\text{outer}}=0\\text{ for }x<0$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y=\\dfrac{|\\sin(x)|^{1/2}}{\\sin^{1/2}(1)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{out}}(x)=\\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}-\\exp\\!\\left(2\\tan(1)\\frac{x+1}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}-\\exp\\!\\left(-\\frac{2\\tan(1)(x+1)}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\sqrt{\\frac{\\sin|x|}{\\sin 1}}-\\exp\\!\\left(-\\frac{2\\tan(1)(x+1)}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{outer}}=\\left[\\frac{|\\sin x|}{\\sin(1)}\\right]^{1/2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y_r(x)=\\sqrt{\\frac{\\sin x}{\\sin 1}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y=\\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}}$ for $x>0$ and $y=0$ for $x<0$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}0&\\text{for }x\\le0\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}}&\\text{for }x>0\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}} - \\exp\\left(-\\frac{2 \\tan(1) (x+1)}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}} - \\exp\\left( -2 \\tan 1 \\cdot \\frac{x + 1}{\\epsilon} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}}-\\exp\\!\\left(-2\\tan(1)\\frac{x+1}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\sqrt{\\frac{|\\sin x|}{\\sin 1}} - \\exp\\left(-\\frac{2 \\tan(1) (x+1)}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sqrt{|\\sin(x)|}}{\\sqrt{\\sin(1)}}-\\exp\\left(-2\\tan(1)\\frac{x+1}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\exp\\left(2\\tan(1)\\frac{x-1}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx \\frac{\\operatorname{sgn}(x)\\sqrt{|\\sin(x)|}}{\\sqrt{\\sin(1)}}+\\exp\\!\\left(-2\\tan(1)\\frac{x+1}{\\epsilon}\\right)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\sqrt{ \\dfrac{ |\\sin(x)| }{ \\sin(1) } } - \\exp\\left( -2 \\tan(1) \\dfrac{x + 1}{\\epsilon} \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x)=\\begin{cases}0&x\\le0\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&x\\le0\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}}&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} 0 & \\text{if } x < 0 \\\\ \\dfrac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}} & \\text{if } x \\geq 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}0&-1\\le x\\le 0\\\\ \\dfrac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}}&0<x\\le 1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}-\\exp\\!\\left(-2\\tan(1)\\frac{x+1}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0,&-1\\le x\\le 0\\\\ \\dfrac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}},&0<x\\le 1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} 0 & \\text{if } x < 0 \\\\ \\dfrac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}} & \\text{if } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\sqrt{\\frac{|\\sin(x)|}{\\sin(1)}}-\\exp\\!\\left(-2\\tan(1)\\frac{x+1}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0,&x<0\\\\ \\dfrac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}},&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}-\\exp\\!\\left(-\\frac{2\\tan 1\\,(x+1)}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx \\exp\\left[ 2 \\tan(1) \\frac{x-1}{\\epsilon} \\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sqrt{|\\sin(x)|}}{\\sqrt{\\sin(1)}}-\\exp\\!\\left(-2\\tan(1)\\frac{x+1}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\sqrt{  \\frac{ \\left| \\sin(x) \\right| }{ \\sin(1) }  } }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x)=\\begin{cases}\\dfrac{\\sqrt{-\\sin x}}{\\sqrt{\\sin 1}}-\\exp\\!\\left(-2\\tan(1)\\dfrac{x+1}{\\epsilon}\\right)&x\\le-\\sqrt{\\epsilon}\\\\[4pt]\\dfrac{\\varepsilon^{1/4}}{\\sqrt{\\sin 1}}\\,P\\!\\left(\\dfrac{x}{\\sqrt{\\varepsilon}}\\right)&|x|\\le\\sqrt{\\epsilon}\\\\[4pt]\\dfrac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}}&x\\ge\\sqrt{\\epsilon}\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0,&x\\le0\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}},&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} 0 & \\text{if } x \\leq 0 \\\\ \\sqrt{\\dfrac{\\sin(x)}{\\sin(1)}} & \\text{if } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sqrt{ \\frac{| \\sin x |}{\\sin 1} } - \\exp\\left( -2 \\tan 1 \\frac{x+1}{\\epsilon} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}} - \\exp\\left( -2 \\tan 1 \\cdot \\frac{x+1}{\\epsilon} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}0&x<0\\\\ \\dfrac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}}&x>0\\end{cases}\\text{ (and }y(0)=0\\text{)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)=\\begin{cases}0&-1\\le x\\le 0\\\\ \\sqrt{\\frac{\\sin(x)}{\\sin(1)}}&0<x\\le 1\\end{cases}\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\exp\\left(2\\tan(1)\\frac{x-1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\frac{\\sqrt{|\\sin(x)|}}{\\sqrt{\\sin(1)}}-\\exp\\!\\left(-\\frac{2\\tan(1)(x+1)}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ y(x) \\approx \\frac{\\sqrt{|\\sin(x)|}}{\\sqrt{\\sin(1)}} - \\exp\\left(-\\frac{2 \\tan(1) (x + 1)}{\\epsilon}\\right) \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} Y\\!\\left( \\frac{x}{\\sqrt{\\epsilon}} \\right) & \\text{for } x \\leq 0 \\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}} + Y\\!\\left( \\frac{x}{\\sqrt{\\epsilon}} \\right) - \\dfrac{1}{\\sqrt{\\sin 1}}  x^{1/2} & \\text{for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}} - e^{-2 \\tan(1) \\frac{x+1}{\\epsilon}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} 0 & \\text{if } x \\leq 0 \\\\ \\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}} & \\text{if } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}Y\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)&x\\le0\\\\\\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin1}}+Y\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)-\\frac{x^{1/2}}{\\sqrt{\\sin1}}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}0&\\text{for }x<0\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}}&\\text{for }x\\ge 0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\exp\\!\\left(2\\tan(1)\\frac{x-1}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(2 \\tan(1)\\frac{x-1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&x\\le0\\\\ \\sqrt{\\dfrac{\\sin(x)}{\\sin(1)}}&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\sqrt{\\frac{|\\sin x|}{\\sin 1}}-\\exp\\!\\left(-2\\tan(1)\\frac{x+1}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}\\dfrac{\\sqrt{-\\sin x}}{\\sqrt{\\sin 1}}&x<0\\\\[4pt]\\dfrac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}}&x>0\\end{cases}-e^{-2\\tan(1)\\frac{x+1}{\\epsilon}}+Y\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)-\\dfrac{|x|^{1/2}}{\\sqrt{\\sin 1}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}-\\exp\\!\\left(-2\\tan(1)\\frac{x+1}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\;y(x)=0\\text{ for }x<0,\\;\\;y(x)=\\dfrac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}}\\text{ for }x>0$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&x<-\\sqrt{\\epsilon}\\\\ \\epsilon^{1/4}\\frac{1}{\\sqrt{\\sin(1)}}\\,w\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)&|x|\\le\\sqrt{\\epsilon}\\\\ \\frac{\\sqrt{\\sin(x)}}{\\sqrt{\\sin(1)}}&x>\\sqrt{\\epsilon}\\end{cases}\\), where \\(w''-2\\xi w'+w=0,\\ w(-1)=0,\\ w(1)=1\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}\\dfrac{\\sqrt{-\\sin x}}{\\sqrt{\\sin 1}}-\\exp\\!\\left(-2\\tan(1)\\dfrac{x+1}{\\epsilon}\\right)&-1\\le x<0\\\\[4pt]\\dfrac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}}&0\\le x\\le 1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\sqrt{\\frac{|\\sin(x)|}{\\sin(1)}}-\\exp\\!\\left(-2\\tan(1)\\frac{x+1}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} 0 & \\text{if } x < 0 \\\\ \\sqrt{\\frac{\\sin(x)}{\\sin(1)}} & \\text{if } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{|\\sin(x)|^{1/2}}{\\sqrt{\\sin(1)}}-\\exp\\!\\left(-2\\tan(1)\\frac{x+1}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} 0 & \\text{ if } x < 0 \\\\ \\dfrac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}} & \\text{ if } x \\geq 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=0 for x\\le 0,\\; y(x)=\\sqrt{\\sin x/\\sin 1}\\text{ for }x>0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}-\\exp\\!\\left(-2\\tan 1\\cdot\\frac{x+1}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sqrt{|\\sin(x)|}}{\\sqrt{\\sin(1)}}-\\exp\\left(-2\\tan(1)\\frac{x+1}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)=\\begin{cases}0&x<0\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}}&x\\ge 0\\end{cases}\\,}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}\\dfrac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}}\\,Y_0\\!\\left(\\dfrac{x}{\\sqrt{\\epsilon}}\\right),&x\\le 0\\\\[4pt]\\sqrt{\\dfrac{\\sin x}{\\sin 1}}+\\dfrac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}}\\,Y_0\\!\\left(\\dfrac{x}{\\sqrt{\\epsilon}}\\right)-\\dfrac{x^{1/2}}{\\sqrt{\\sin 1}},&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}0&x<0\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ y(x) = \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}} - \\exp\\left( -\\frac{2 \\tan 1}{\\epsilon} (x + 1) \\right) \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\frac{\\epsilon^{1/4}}{2^{1/4}\\sqrt{\\sin 1}}\\,D_{1/2}\\!\\left(\\sqrt{2}\\frac{x}{\\epsilon^{1/2}}\\right)\\exp\\!\\left(\\frac{x^2}{2\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ y(x) \\approx \\frac{\\sqrt{|\\sin(x)|}}{\\sqrt{\\sin(1)}} - \\exp\\left( -2 \\tan(1) \\frac{x+1}{\\epsilon} \\right) \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}0&x<0\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}}&x\\ge 0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=1-e^{-2\\tan(1)\\frac{x+1}{\\epsilon}}+\\sqrt{\\frac{|\\sin x|}{\\sin 1}}-1\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{-2\\tan(1)\\frac{1-x}{\\epsilon}}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}} \\cdot \\frac{1}{2} \\left( 1 + \\erf\\left( \\frac{x}{\\sqrt{2\\epsilon}} \\right) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ y(x)=\\begin{cases}0 & x<0\\\\ \\dfrac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}} & x>0\\end{cases},\\ y(0)=0 \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\frac{ \\sqrt{ |\\sin x| } }{ \\sqrt{ \\sin 1 } } - e^{-2 \\tan 1 \\cdot \\frac{x+1}{\\epsilon}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "For |x|>\\epsilon^{1/2}, \\(y(x)=\\frac{\\sqrt{|\\sin(x)|}}{\\sqrt{\\sin(1)}}-\\exp\\!\\left(-2\\tan(1)\\frac{x+1}{\\epsilon}\\right)\\); for |x|<\\epsilon^{1/2}, \\(y(x)=\\frac{|x|^{1/2}}{\\sqrt{\\sin(1)}}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} 0 & \\text{if } -1 \\leq x \\leq 0 \\\\ \\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}} & \\text{if } 0 < x \\leq 1 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}}\\phi\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\begin{cases}0,&-1\\le x\\le 0\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}},&0<x\\le 1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} 0 & \\text{ if } x \\le 0 \\\\ \\dfrac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}} & \\text{ if } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0,&x\\in[-1,0]\\\\ \\sqrt{\\sin x}/\\sqrt{\\sin 1},&x\\in(0,1]\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{\\sqrt{\\left| \\sin x \\right|}}{\\sqrt{\\sin 1}} - \\exp\\left(-2 \\tan 1 \\cdot \\frac{x + 1}{\\varepsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\sqrt{\\frac{|\\sin x|}{\\sin 1}} \\left( 1 - \\exp\\left(-2 \\tan 1 \\cdot \\frac{x+1}{\\epsilon}\\right) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}-\\exp\\!\\left(-\\frac{2\\tan(1)(x+1)}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\exp\\!\\left(2\\tan(1)\\frac{x-1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}0&x<0\\\\ \\dfrac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}}&x\\ge 0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}0&-1\\le x<0\\\\ \\dfrac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}}&0<x\\le 1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}} (with a boundary layer near x=-1: y(x)=1-e^{-2\\tan(1)(x+1)/\\epsilon})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} 0 & \\text{ for } x \\leq 0 \\\\ \\dfrac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}} & \\text{ for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}0&x<0\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}}&x\\ge 0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ y(x) \\approx \\frac{ \\sqrt{ | \\sin(x) | } }{ \\sqrt{ \\sin(1) } } - \\exp\\left(  - \\frac{ 2 \\tan(1) (x + 1) }{\\epsilon} \\right) \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{\\sqrt{|\\sin(x)|}}{\\sqrt{\\sin(1)}} - \\exp\\left( -2 \\tan(1) \\frac{x+1}{\\epsilon} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}0&-1\\le x\\le0\\\\ \\dfrac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}}&0<x\\le1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}-\\exp\\!\\left(-2\\tan 1\\cdot\\frac{x+1}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}} - \\exp\\left( -\\dfrac{2 \\tan 1}{\\epsilon} (x+1) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{\\left| \\sin x \\right|^{1/2}}{\\sqrt{\\sin 1}} - \\exp\\left( -2 \\tan(1) \\frac{x+1}{\\epsilon} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} 0 & \\text{ for } -1 \\leq x \\leq 0 \\\\ \\sqrt{ \\frac{\\sin x}{\\sin 1} } & \\text{ for } 0 < x \\leq 1 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}0&x<0\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} 0 & \\text{ for } -1 \\leq x < 0 \\\\ \\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}} & \\text{ for } 0 \\leq x \\leq 1 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}0&-1\\le x<0\\\\ \\left(\\frac{\\sin x}{\\sin 1}\\right)^{1/2}&0<x\\le 1\\end{cases}\\text{ (and }y(0)=0\\text{)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}-\\exp\\!\\left(-2\\tan(1)\\frac{x+1}{\\epsilon}\\right)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\epsilon^{1/4}}{2^{1/4}\\sqrt{\\sin 1}}e^{\\frac{x^2}{2\\epsilon}}D_{1/2}\\!\\left(\\frac{\\sqrt{2}x}{\\epsilon^{1/2}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\sqrt{\\frac{|\\sin x|}{\\sin 1}}-\\exp\\!\\left(-2\\tan(1)\\frac{x+1}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)=\\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}}\\,H(x)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\sqrt{\\frac{|\\sin x|}{\\sin 1}}-\\exp\\!\\left(-\\frac{2\\tan 1}{\\epsilon}(x+1)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\epsilon^{-1/4}\\sqrt{|\\sin(x)|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}0&-1\\le x<0\\\\ \\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}}&0\\le x\\le1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sqrt{| \\sin(x) | }}{\\sqrt{\\sin(1)}} - \\exp\\left( - \\frac{2 \\tan(1) (x+1)}{\\epsilon} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\epsilon^{-1/4} \\sqrt{ |\\sin x| } - \\epsilon^{-1/4} \\sqrt{\\sin 1} e^{-2 \\tan(1) (x+1)/\\epsilon} - \\left( \\epsilon^{-1/4} \\sqrt{\\sin 1} - 1 \\right) e^{-2 \\tan(1) (1-x)/\\epsilon}}"
+  }
+]

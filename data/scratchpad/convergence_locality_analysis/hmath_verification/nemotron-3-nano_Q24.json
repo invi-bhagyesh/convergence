@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(e^{-x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{comp}=e^{-x^{2}/2}-e^{-1/2}e^{(x-1)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim e^{-x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{-x^2/2} - e^{-1/2}\\exp(-(1-x)/\\epsilon)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(e^{-x^{2}/2} - e^{-1/2}\\,e^{-(1-x)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{uni}}(x)\\approx e^{-x^{2}/2}-e^{-1/2}\\exp\\!\\big(-(1-x)/\\epsilon\\big)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{\\exp(-x^{2}/2)-\\exp(-1/2)\\exp(-(1-x)/\\epsilon)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\left(-\\frac{x^2}{2}\\right)-\\exp\\!\\left(-\\frac{1}{2}\\right)\\exp\\!\\left(-\\frac{1-x}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\left(-\\frac{x^2}{2}\\right)\\left(1-\\exp\\!\\left(-\\frac{1-x}{\\epsilon}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{e^{-x^{2}/2} - e^{-1/2}\\exp\\!\\big(-\\frac{1-x}{\\epsilon}\\big)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{\\,y(x)\\approx \\exp(-x^{2}/2)\\left(1-\\exp\\left(-(1-x)/\\epsilon\\right)\\right)\\,}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx e^{-x^2/2}\\left(1-e^{-(1-x)/\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{e^{-x^{2}/2}-e^{-1/2}\\exp\\!\\big(-(1-x)/\\epsilon\\big)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{e^{-x^2/2} - e^{-1/2}\\exp\\!\\big(-(1-x)/\\epsilon\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx e^{-x^2/2} - e^{-1/2} e^{-(1-x)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\( \\boxed{ y(x) \\sim \\exp\\!\\big(-\\frac{x^2}{2}\\big) - \\exp\\!\\big(-\\frac{1}{2}\\big)\\exp\\!\\big( -\\frac{1-x}{\\epsilon} \\big) } \\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx \\exp\\!\\left(-\\frac{x^{2}}{2}\\right)-\\exp\\!\\left(-\\frac12\\right)\\exp\\!\\left(\\frac{x-1}{\\epsilon}\\right)\\,}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\mathrm{uniform}}(x)\\sim e^{-x^{2}/2}-e^{-1/2}\\exp\\!\\left(-\\frac{1-x}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{uniform}}(x)\\approx e^{-x^{2}/2}\\left(1-\\exp\\left(-\\frac{1-x}{\\epsilon}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim \\exp\\!\\bigl(-x^2/2\\bigr) + \\frac{1 - \\exp\\bigl(-(1-x)/\\epsilon\\bigr)}{1 - \\exp(-1/\\epsilon)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx e^{-x^2/2} - e^{-1/2} e^{-(1-x)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{e^{-\\frac{x^2}{2}}-e^{-1/2}\\exp\\!\\left(-\\frac{1-x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = e^{-x^2/2} - e^{-1/2}\\exp\\!\\bigl(-(1-x)/\\epsilon\\bigr) }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{comp}}(x)=\\exp\\!\\left(-\\frac{x^{2}}{2}\\right)-\\exp\\!\\left(-\\frac{1}{2}\\right)\\exp\\!\\left(-\\frac{1-x}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)=e^{-x^2/2}-e^{-1/2}e^{-(1-x)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\exp\\!\\Big( -\\frac{x^{2}}{2} \\Big) \\Big( 1 - \\exp\\!\\big( -\\frac{1 - x}{\\epsilon} \\big) \\Big), \\qquad 0\\le x \\le 1. }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^2/2}-e^{-1/2}\\exp\\!\\big(-(1-x)/\\epsilon\\big)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx \\exp\\!\\left(-\\frac{x^{2}}{2}\\right)-\\exp\\!\\left(-\\frac12\\right)\\exp\\!\\left(-\\frac{1-x}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx e^{-x^2/2}\\dfrac{1-\\exp\\!\\big(-(1-x)/\\epsilon\\big)}{1-\\exp\\!\\big(-1/\\epsilon\\big)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{comp}}(x)=e^{-x^{2}/2}-e^{-1/2}\\exp\\!\\left(-(1-x)/\\epsilon\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx e^{-x^2/2} - e^{-1/2}\\exp\\!\\left(-\\frac{1-x}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y_{\\rm unif}(x)=e^{-x^2/2}\\left(1-e^{-(1-x)/\\epsilon}\\right)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\exp\\!\\left(-\\frac{x}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\big(-\\frac{x^2}{2}\\big) - \\exp\\!\\big(-\\frac12\\big)\\exp\\!\\big(-\\frac{1-x}{\\epsilon}\\big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{e^{-x^2/2}-e^{-(1-x)/\\epsilon}}{1-\\exp(-1/\\epsilon)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(-\\frac{x^2}{2}\\right)\\left(1-\\exp\\left(-\\frac{1-x}{\\epsilon}\\right)\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y_{inner}(\\xi)=e^{-1/2}\\left(1-e^{-\\xi}\\right)+O(\\epsilon)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{approx}}(x) = e^{-x^2/2} - e^{-1/2}\\exp\\!\\big(-\\frac{1-x}{\\epsilon}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{e^{-x^2/2} - e^{-1/2}\\exp\\!\\big(-(1-x)/\\epsilon\\big)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\big(-\\tfrac{x^2}{2}\\big) - \\exp\\!\\big(-\\tfrac{1}{2}\\big)\\exp\\!\\big(\\tfrac{x-1}{\\epsilon}\\big)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\big(-\\frac{x^{2}}{2}\\big)-\\exp\\!\\big(-\\frac12\\big)\\exp\\!\\big(-\\frac{1-x}{\\epsilon}\\big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp(-x^2/2)-e^{-1/2}e^{-(1-x)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(-\\frac{x^2}{2}\\right)-e^{-1/2}e^{-(1-x)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{e^{-x^2/2} - e^{-1/2} e^{(x-1)/\\varepsilon}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\left(-\\frac{x^2}{2}\\right)-\\exp\\!\\left(-\\frac{1}{2}\\right)\\exp\\!\\left(-\\frac{1-x}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ e^{-x^2/2} - e^{-1/2} \\exp\\left( \\frac{x-1}{\\epsilon} \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{e^{-\\frac{x^2}{2}} - e^{-\\frac{1}{2}}\\exp\\left(-\\frac{1-x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y_{\\text{unif}}(x)=e^{-x^2/2}-e^{-1/2}e^{-(1-x)/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\sim e^{-x^{2}/2} - e^{-1/2}\\exp\\!\\big(-(1-x)/\\epsilon\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{ e^{-\\frac{x^2}{2}} - e^{-1/2} \\exp\\left[ -\\frac{1-x}{\\epsilon}\\right] }\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x) \\approx e^{-x^2/2}\\left(1-\\exp\\left(-\\frac{1-x}{\\epsilon}\\right)\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp(-x^{2}/2) - e^{-1/2}\\exp(-(1-x)/\\epsilon)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{comp}}(x)=e^{-x^{2}/2}-e^{-1/2}\\exp\\!\\big(-(1-x)/\\epsilon\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim e^{-x^{2}/2}+e^{-1/2}\\left[\\exp\\!\\left(-\\frac{1-x}{\\epsilon}\\right)-1\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(-\\frac{x^2}{2}\\right)-\\exp\\left(-\\frac{1}{2}\\right)\\exp\\left(-\\frac{1-x}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx e^{-x^2/2} - e^{-1/2} e^{-(1-x)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx e^{-x^2/2}-e^{-1/2}\\exp\\!\\left(-\\frac{1-x}{\\epsilon}\\right)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\exp\\left(-\\frac{x^2}{2}\\right)-e^{-1/2}\\exp\\left(-\\frac{1-x}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^{2}/2}\\left(1-e^{-(1-x)/\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(\\xi)=C(e^{\\xi}-1),\\ \\xi=(1-x)/\\epsilon\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim e^{-x^{2}/2}-e^{-1/2}\\exp\\!\\big[-(1-x)/\\epsilon\\big]\\,}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y = e^{-x^2/2} - e^{-1/2} e^{-(1-x)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=e^{-x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{comp}(x)=e^{-x^2/2}+e^{-1/2}(1-e^{-(1-x)/\\epsilon})-e^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{\\displaystyle y(x)\\approx\\frac{e^{-x^2/2}-e^{-1/2}\\exp\\!\\left[-\\frac{1-x}{\\epsilon}\\right]}{1-e^{-1/\\epsilon}}}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\exp(-x^2/2) - \\exp(-1/2)\\exp(-(1-x)/\\epsilon) }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx e^{-x^2/2}-e^{-1/2}e^{-(1-x)/\\epsilon}$ (also suggests $y(x)\\approx e^{-x^2/2}(1-e^{-(1-x)/\\epsilon})$)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 e^{-x^2/2} - e^{-1/2} exp((x-1)/\u03b5)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\big(-\\frac{x^2}{2}\\big)\\Bigl[1-\\exp\\!\\big(-\\frac{1-x}{\\varepsilon}\\big)\\Bigr]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx \\exp\\left(-\\frac{x^2}{2}\\right) - \\exp\\left(-\\frac{1}{2} - \\frac{1-x}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{ y_{\\text{uni}}(x) = e^{-x^2/2} - e^{-1/2} \\exp\\!\\left(-\\frac{1-x}{\\epsilon}\\right) }\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^2/2}-e^{-1/2}e^{-(1-x)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{e^{-x^2/2} - e^{-1/2} e^{-(1-x)/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\exp(-x^2/2) - \\exp(-1/2)\\exp(-(1-x)/\\epsilon)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{e^{-x^2/2} - e^{-1/2}\\exp\\!\\left(-\\frac{1-x}{\\epsilon}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^{2}/2}-e^{-1/2}e^{-(1-x)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\left(-\\frac{x^{2}}{2}\\right)\\Bigl[1-\\exp\\!\\bigl(-\\frac{1-x}{\\epsilon}\\bigr)\\Bigr]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\big(-\\tfrac{x^{2}}{2}\\big) - \\exp\\!\\big(-\\tfrac{1}{2}\\big)\\exp\\!\\big(-\\tfrac{1-x}{\\epsilon}\\big)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^2/2}-e^{-1/2}\\exp\\!\\left(-\\frac{1-x}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^{2}/2}-e^{-1/2}e^{-(1-x)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^{2}/2}\\left[1-\\exp\\!\\left(-\\frac{1-x}{\\epsilon}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim e^{-x^{2}/2}-e^{-1/2}\\exp\\!\\bigl(-(1-x)/\\epsilon\\bigr)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx \\exp(-x^{2}/2)-\\exp(-1/2)\\exp\\!\\big((x-1)/\\epsilon\\big)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim e^{-x^2/2}-e^{-1/2}\\exp\\!\\big((x-1)/\\epsilon\\big)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp(-x^2/2)-\\exp(-1/2)\\exp(-(1-x)/\\epsilon)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{e^{-x^2/2} - e^{-1/2}\\exp\\big(-(1-x)/\\epsilon\\big)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle e^{-x^2/2} - e^{-1/2}\\exp\\!\\left(-\\frac{1-x}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\approx e^{-x^2/2}-e^{-1/2}\\exp\\!\\left(-\\frac{1-x}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{uniform}}(x)=e^{-x^{2}/2}-e^{-1/2}\\exp\\!\\left(-(1-x)/\\epsilon\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^{2}/2}-e^{-1/2}e^{(x-1)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp(-x^2/2)-\\exp(-1/2)\\exp(-(1-x)/\\varepsilon)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{comp}}(x)=e^{-x^2/2}-e^{-1/2}e^{-(1-x)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx e^{-x^2/2}-e^{-1/2}e^{-(1-x)/\\epsilon}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp(-x^2/2)-\\exp(-1/2-(1-x)/\\epsilon)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^{2}/2}\\left(1-e^{-(1-x)/\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx e^{-x^2/2}\\left(1 - e^{-(1-x)/\\epsilon}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{unif}(x)=e^{-x^{2}/2}-e^{-1/2}\\exp\\!\\big(-(1-x)/\\epsilon\\big)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{comp}}(x)=e^{-x^2/2}-e^{-1/2}\\exp\\!\\left(-\\frac{1-x}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim e^{-x^2/2} - e^{-1/2}\\exp\\!\\big(-(1-x)/\\epsilon\\big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_U(x)=e^{-x^2/2}-e^{-1/2}\\exp\\!\\left(-\\frac{1-x}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\big(-\\frac{x^2}{2}\\big) - \\exp\\!\\big(-\\tfrac{1}{2} - \\frac{1-x}{\\epsilon}\\big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{comp}}(x)=e^{-x^{2}/2}-e^{-1/2}\\exp\\!\\left(-\\frac{1-x}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim e^{-x^{2}/2}\\left[1-\\exp\\left(-(1-x)/\\epsilon\\right)\\right]\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\approx e^{-x^2/2} - e^{-1/2} e^{-(1-x)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{\\,y(x)\\approx e^{-x^{2}/2}-e^{-1/2}e^{-(1-x)/\\epsilon}\\,}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{uni}(x)\\approx e^{-x^{2}/2}-e^{-1/2}\\exp\\!\\bigl(-(1-x)/\\epsilon\\bigr)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\approx e^{-x^{2}/2}-e^{-1/2}e^{-(1-x)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{\\,e^{-x^2/2}-e^{-1/2}\\exp\\!\\bigl(-\\tfrac{1-x}{\\epsilon}\\bigr)\\,}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ e^{-x^2/2} - e^{-1/2} \\exp\\left( -\\frac{1-x}{\\epsilon} \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx \\exp\\!\\left(-\\frac{x^{2}}{2}\\right)-\\exp\\!\\left(-\\frac{1}{2}\\right)\\exp\\!\\left(-\\frac{1-x}{\\epsilon}\\right)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\exp(-x^{2}/2)-e^{-1/2}\\exp((x-1)/\\epsilon)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{ e^{-x^2/2} - e^{-1/2}\\,e^{-(1-x)/\\epsilon} }\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx e^{-x^2/2}-e^{-1/2}e^{-(1-x)/\\epsilon}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\approx e^{-x^{2}/2}-e^{-1/2}e^{-(1-x)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\exp\\!\\big(-x^{2}/2\\big)\\Big(1-\\exp\\big(-(1-x)/\\epsilon\\big)\\Big)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{e^{-x^{2}/2}\\left(1-\\exp\\!\\left(-\\frac{1-x}{\\epsilon}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx e^{-x^{2}/2}-e^{-1/2}e^{-(1-x)/\\epsilon}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{e^{-x^2/2} - e^{-1/2}e^{-(1-x)/\\epsilon}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{e^{-x^2/2} - e^{-1/2}\\exp\\!\\left(-\\frac{1-x}{\\epsilon}\\right)}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\exp(-\\tfrac{x^2}{2}) - \\exp(-\\tfrac12)\\exp(-\\tfrac{1-x}{\\epsilon})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^2/2}-e^{-1/2}\\exp\\!\\big(-(1-x)/\\epsilon\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)\\approx e^{-x^{2}/2}-e^{-1/2}e^{-(1-x)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx e^{-x^2/2} - e^{-1/2} \\exp\\!\\left( -\\frac{1 - x}{\\epsilon} \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{-x^2/2}\\left(1-\\exp\\left(-\\frac{1-x}{\\epsilon}\\right)\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\approx e^{-x^2/2}-e^{-1/2}e^{-(1-x)/\\epsilon}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx e^{-x^2/2}-e^{-1/2}\\exp(-(1-x)/\\epsilon)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx e^{-x^2/2} - e^{-1/2} e^{-(1-x)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^{2}/2}-e^{-1/2}\\exp\\!\\left(-(1-x)/\\epsilon\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^{2}/2}-e^{-1/2}\\exp\\!\\left(-\\frac{1-x}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\exp(-x^2/2)\\bigl(1-\\exp(-(1-x)/\\epsilon)\\bigr)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim e^{-x^{2}/2}-e^{-1/2}\\exp\\!\\bigl(-\\tfrac{1-x}{\\epsilon}\\bigr)\\,}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\exp\\!\\big(-\\frac{x^2}{2}\\big) \\left(1 - \\exp\\!\\big(-\\frac{1-x}{\\epsilon}\\big) \\right), \\quad \\epsilon \\to 0^+ }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)=e^{-x^{2}/2}-e^{-1/2}\\exp\\!\\big(-(1-x)/\\epsilon\\big)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx \\exp(-x^2/2)\\left(1-\\exp\\left(-(1-x)/\\epsilon\\right)\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  }
+]

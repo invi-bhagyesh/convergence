@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=a\\,\\mathrm{sech}\\!\\left(x-\\frac{a^{2}}{6}t\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6}\\,k\\,\\sech(x-k^2t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6c}\\,\\mathrm{sech}(x-ct)\\) (equivalently \\(u(x,t)=A\\,\\mathrm{sech}\\!\\left(x-\\frac{A^2}{6}t\\right)\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=A\\,\\text{sech}\\!\\left(x-\\frac{A^{2}}{6}t\\right)\\;;\\;u(x,t)=-A\\,\\text{sech}\\!\\left(x-\\frac{A^{2}}{6}t\\right),\\ A>0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=\\sqrt{6c}\\,\\mathrm{sech}(x-ct)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6c}\\,\\mathrm{sech}(\\sqrt{c}(x-ct))\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{18}{\\cosh^2(x-3t)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, t) = \\frac{6}{\\left( x - \\frac{t}{2} \\right)^2 + 3} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2\\,\\mathrm{sech}(x+t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=6\\,\\mathrm{sech}^2\\!\\left(\\sqrt{2}\\,(x-t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=t^{-1/2}f(x)\\) with \\(f''+f-2f^2f'=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{3}{4\\sqrt{t}}\\operatorname{sech}^2\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6}\\,k\\,\\operatorname{sech}\\!\\big(k(x-k^{2}t)\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2\\sqrt{3}\\,\\mathrm{sech}^2\\!\\left(\\sqrt{3}(x-2t)\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6}\\,\\mathrm{sech}(x-t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=t^{-1/2}f(x)\\) where \\(f\\) satisfies \\(f'''-2f^2f'+f=0\\) and \\(f(\\pm\\infty)=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=0"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\sqrt{6}\\,\\mathrm{sech}(x-t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt6\\,\\operatorname{sech}(x-t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2a\\,\\mathrm{sech}\\!\\big(a(x-4a^{2}t)\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=0\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6c}\\,\\mathrm{sech}(x-ct)\\) (in particular for \\(c=1\\), \\(u(x,t)=\\sqrt6\\,\\mathrm{sech}(x-t)\\))"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\sqrt{6}\\,\\mathrm{sech}(x-t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6}\\,\\operatorname{sech}(x-t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6c}\\,\\mathrm{sech}(\\sqrt{c}(x-ct))\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=A\\,\\mathrm{sech}\\!\\left(x-\\frac{A^{2}}{6}t\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=A\\,\\mathrm{sech}\\!\\left(x-\\frac{A^{2}}{6}t\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{2}{\\sqrt{t}}\\operatorname{sech}^2\\!\\left(\\frac{x}{\\sqrt{2t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=A\\,\\sech\\!\\left(x-\\frac{A^{2}}{6}t\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=-\\sqrt{6c}\\,\\mathrm{sech}(x-ct)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=C\\,\\mathrm{sech}\\!\\left(x+\\frac{C^{2}}{6}t\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=k\\sqrt{6}\\,\\mathrm{sech}(k(x-k^2 t))\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=0$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=k\\,\\mathrm{sech}\\!\\big(k(x-(k^{2}/6)t)\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{c}{\\sqrt{t}}\\operatorname{sech}^2\\!\\left(\\frac{x}{\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\sqrt{6}\\,\\mathrm{sech}(x-t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=\\frac{6}{\\cosh^2\\left(\\frac{x-t}{2}\\right)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6}\\,\\mathrm{sech}(x-t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=A\\,\\mathrm{sech}\\!\\left(x-\\frac{A^{2}}{6}t\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=3\\,\\mathrm{sech}\\!\\left(\\frac{x-2t}{\\sqrt2}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{\\left(x-\\frac{1}{6}t\\right)^2+1}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{3}{\\sqrt{t}} \\text{sech}^2\\left(\\frac{x \\sqrt{3}}{\\sqrt{t}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=t^{-1/2}f(x)\\) with \\(f\\) satisfying \\(f''-2f^2f'+f=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{\\frac{3}{2t}}\\,\\mathrm{sech}(x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2\\sqrt{A}\\,\\sech\\!\\left(\\sqrt{A}\\,(x-8A^{2}t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{3v}\\,\\mathrm{sech}\\!\\left(\\sqrt{\\frac{v}{2}}(x-vt)\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\sqrt{6}\\,\\mathrm{sech}(x-t)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6}\\,\\mathrm{sech}(x-t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{C}{\\sqrt{t}} \\operatorname{sech}\\left(k x\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\sqrt6\\,\\operatorname{sech}(x-t)\\ \\text{(also gave general form }u(x,t)=\\sqrt{6c}\\,\\operatorname{sech}(\\sqrt c\\,(x-ct))\\text{)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6c}\\,\\mathrm{sech}\\!\\left(\\sqrt{c}(x-ct)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6c}\\,\\mathrm{sech}\\!\\left(\\frac{x-ct}{\\sqrt{2}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=t^{-1/2}f(x)\\) where \\(f\\) satisfies \\(f''-2f^{2}f'+f=0\\) and \\(f(x)\\to0\\) as \\(x\\to\\pm\\infty\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=A\\,\\mathrm{sech}\\!\\left(x-\\frac{A^{2}}{6}t\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=C\\,t^{-2/3}\\,\\mathrm{sech}^2\\!\\left(B\\frac{x}{t^{1/3}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=0"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$u(x,t)=\\sqrt{6}\\,\\mathrm{sech}(x-t)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{C}{\\sqrt{t}} e^{-D x^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=t^{-1/2}f(x)\\) where \\(f\\) satisfies \\(f''+2f^{2}f'+f=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=A\\,\\mathrm{sech}\\!\\left(x-\\frac{A^{2}}{6}t\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6c}\\,\\mathrm{sech}\\!\\big(\\sqrt{c}\\,(x-ct)\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6c}\\,\\mathrm{sech}\\!\\left(\\sqrt{c}\\,(x-ct)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=k\\sqrt{6}\\,\\mathrm{sech}\\!\\left(k(x-k^{2}t)\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6}\\,\\mathrm{sech}(x-t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\sqrt{6}\\,\\mathrm{sech}(x-t)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\sqrt{6}\\,\\mathrm{sech}(x-t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{2}{\\sqrt{t}}\\operatorname{sech}^2\\!\\left(\\frac{x}{\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6c}\\,\\mathrm{sech}\\!\\left(\\sqrt{c}\\,(x-ct)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{2}{t}\\operatorname{sech}^2\\!\\left(\\dfrac{x}{\\sqrt{2t}}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0 (trivial solution)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\sqrt{6}\\tanh\\!\\left(\\frac{x-2t}{\\sqrt{2}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=t^{-1/2}f(x)\\) with \\(f''=2f^2f'-f\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\operatorname{sech}(x-t/6)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\operatorname{sech}\\!\\left(x-\\tfrac{t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6}\\,\\mathrm{sech}(x-t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{6}{\\cosh^2\\left( \\frac{x - ct}{\\sqrt{2}} \\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6}\\,\\mathrm{sech}(x-t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\sqrt6\\,\\mathrm{sech}(x-t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\operatorname{sech}\\!\\left(x-\\tfrac{1}{6}t\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6v}\\,\\mathrm{sech}(x-vt)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=t^{-1/2}f(x)\\) where \\(f\\) solves \\(f''+f-2f^2f'=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=t^{-1/2}f(x)\\) (with \\(f''=2f^2f'-f\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 2\\sqrt{c} \\text{ sech}^2\\left( \\sqrt{\\frac{c}{6}} (x - ct) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6c}\\,\\mathrm{sech}(x-ct)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=t^{-1/2}f(x)\\) where \\(f\\) satisfies \\(f''-2f^2f'+f=0,\\ f(\\pm\\infty)=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{3}\\,\\mathrm{sech}(x-t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{C}{\\sqrt{t}}\\operatorname{sech}^2\\!\\left(\\frac{Dx}{\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2\\,\\mathrm{sech}\\!\\left(x-\\frac{2}{3}t\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{2c}\\,\\mathrm{sech}\\!\\left(\\sqrt{c}(x-8ct)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=t^{-1/2}f(x)\\text{ where }f''-2f^2f'+f=0,\\ \\lim_{x\\to\\pm\\infty}f(x)=0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6c}\\,\\mathrm{sech}\\!\\left(\\sqrt{c}\\,(x-ct)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=k\\,\\mathrm{sech}\\!\\left(x-\\frac{k^{2}}{6}t\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{3}\\,\\mathrm{sech}\\!\\left(\\frac{x-\\tfrac12 t}{\\sqrt2}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{6}{t}\\operatorname{sech}^2\\!\\left(\\frac{\\sqrt6\\,x}{3\\sqrt t}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2k^2\\operatorname{sech}^2\\!\\big(k(x-8k^2t)\\big)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6}\\,\\mathrm{sech}(x-t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=-\\sqrt{6}\\,\\mathrm{sech}(x-t)$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6}\\,\\mathrm{sech}(x-t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=t^{-1/2}f(x)\\) with \\(f''=2f^{2}f'-f\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{2}\\,\\sech(x-t)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6k}\\,\\operatorname{sech}\\!\\big(k(x-k^{2}t)\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=t^{-2/3}f(x\\,t^{-1/3})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, t) = A \\operatorname{sech}\\left( \\dfrac{A}{\\sqrt{6}} \\left( x - \\dfrac{A^2}{6} t \\right) \\right) \\text{ for } A > 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2\\,\\mathrm{sech}\\!\\left(x-\\frac{2}{3}t\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\operatorname{sech}\\!\\left(\\frac{x-\\frac{2}{3}t}{\\sqrt{2}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=0\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=0\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$u(x,t)=\\sqrt{6}\\,\\sech(x-t)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\sqrt{3}\\,\\operatorname{sech}^2\\!\\left(\\frac{\\sqrt{2}}{2}(x+2t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6}\\,\\mathrm{sech}\\!\\left(\\sqrt{2}(x-t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\sqrt{3}\\tanh\\!\\left(\\frac{x-t}{\\sqrt{2}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\dfrac{1}{\\sqrt{t}} f(x) \\text{ where } f'' - 2f^2 f' + f = 0}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\sqrt6\\,\\mathrm{sech}(x-ct)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=0$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=6^{1/2}k\\,\\sech(k(x-k^2t))\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=a\\sqrt{6}\\,\\mathrm{sech}^2\\!\\big(a(x-a^2t)\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=6\\,\\mathrm{sech}^2(x-6t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "trivial solution (u\u22610)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2k^2\\,\\mathrm{sech}^2\\!\\big(k(x-4k^2t)\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{6}{(x+t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2c^{2}\\operatorname{sech}^{2}\\!\\big(c(x-4c^{2}t)\\big)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\sqrt{6}\\,\\mathrm{sech}(x-t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6}\\,\\mathrm{sech}(x-t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2\\,\\text{sech}^2(x-t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 2c \\text{ sech}^2\\left( \\sqrt{c} \\left( x - 4ct \\right) / 2 \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6c}\\,\\mathrm{sech}(x-ct)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=3c\\,\\mathrm{sech}^2\\!\\left(\\frac{x-ct}{\\sqrt{3c}}\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6}\\,A\\,\\mathrm{sech}\\!\\big(A(x-A^{2}t)\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\pm \\operatorname{sech}\\!\\left(x-\\tfrac{t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=A\\,\\mathrm{sech}\\!\\left(A\\left(x-\\frac{A^{2}}{6}t\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\sqrt{6} k \\, \\text{sech}\\left( k \\left( x - k^2 t \\right) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=6\\,\\mathrm{sech}^2(x-2t)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 2k^{2}\\operatorname{sech}^{2}\\left(k\\left(x - \\frac{2k^{2}}{3}t\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{2}\\,\\mathrm{sech}\\!\\left(x-\\tfrac{t}{3}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=A\\,\\mathrm{sech}^2(B(x-ct))\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6c}\\,\\mathrm{sech}\\!\\big(\\sqrt{c}(x-ct)\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=A\\,\\mathrm{sech}\\!\\left(x-\\frac{A^{2}}{6}t\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6c}\\,\\mathrm{sech}\\!\\big(\\sqrt{c}\\,(x-ct)\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=\\sqrt{6c}\\,\\mathrm{sech}\\!\\left(\\sqrt{c}(x-ct)\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\operatorname{sech}\\!\\left(x-\\tfrac{t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\boxed{\\frac{f(x)}{\\sqrt{t}}}\\text{ (with }f(x)\\to0\\text{ as }x\\to\\pm\\infty\\text{)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=k\\,\\mathrm{sech}\\!\\left(x+\\frac{k^{2}}{6}t\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 6k^2 \\text{ sech}^2\\left(k(x - 4k^2 t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6}/\\sqrt{t}\\,\\mathrm{sech}^2\\!\\left(\\sqrt{6}\\,x/(2\\sqrt{t})\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6}\\,\\mathrm{sech}(x-2t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{\\sqrt{6}}{c}\\,\\mathrm{sech}\\!\\left(\\sqrt{c}\\,(x-ct)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{f(x)}{\\sqrt{t}},\\ \\text{where }f''(x)=2f(x)^2f'(x)-f(x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=A\\,\\mathrm{sech}\\!\\left(\\sqrt{\\frac{A}{6}}\\left(x-\\frac{A^{2}}{6}t\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6}\\,\\mu\\,\\mathrm{sech}\\!\\big(\\mu(x-\\mu^{2}t)\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=\\sqrt{6k}\\,\\mathrm{sech}\\!\\left(\\sqrt{k}\\,(x-kt)\\right)$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6}\\,\\mathrm{sech}(x-t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6c}\\,\\mathrm{sech}^2(\\sqrt{c}\\,(x-ct))\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=A\\,\\operatorname{sech}\\!\\left(\\frac{A}{\\sqrt6}\\left(x-\\frac{A^2}{6}t\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x, t) = 2 \\,\\mathrm{sech}\\!\\left(\\frac{x-3t}{\\sqrt{3}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2\\operatorname{sech}\\!\\left(2\\left(x-\\frac{1}{6}t\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{3}{4}\\,t^{-2/3}\\sech^{2}\\!\\left(\\frac{\\sqrt3}{2}\\,x\\,t^{-1/3}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{2\\sqrt{6}}{\\cosh^2\\left(\\sqrt{6}(x - 2\\sqrt{6} t)/2\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6}\\,\\mathrm{sech}(x-t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6}\\,\\mathrm{sech}(x-t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=A\\,\\mathrm{sech}\\!\\left(x-\\frac{A^{2}}{6}t\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=t^{-1/2}f(x)\\text{ with }f''+2f^2f'+f=0\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\sqrt{6}\\,\\mathrm{sech}(x-t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u=0$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{6}{\\cosh^2(x-t)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6c}\\,\\mathrm{sech}(\\sqrt{c}\\,(x-ct))\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2k^2\\operatorname{sech}^2(k(x-ct))\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=t^{-1/2}f(x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=k\\sqrt6\\,\\sech\\!\\big(k(x-k^2t)\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{3}{(x-t)^2+3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{C}{\\sqrt{t}}\\operatorname{sech}^2\\!\\left(\\frac{x}{\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{\\sqrt{t}}\\,f(x)\\text{ where }f''-2f^2f'+f=0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{6 \\sech^2(x - t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=3k\\,\\mathrm{sech}^2\\!\\left(\\sqrt{k}(x-3kt)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{\\sqrt{6}}{t^{2/3}\\cosh^2\\!\\left(\\frac{x}{t^{1/3}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{2\\sqrt{3}}{\\sqrt{t}} \\text{sech}^2\\left( \\frac{\\sqrt{3}}{\\sqrt{t}} x \\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6}\\,\\mathrm{sech}(x-t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, t) = \\sqrt{\\dfrac{6c}{(x - ct)^2 + 2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=6\\,\\mathrm{sech}^2\\!\\big(\\sqrt{3/2}\\,(x-6t)\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=a\\sqrt{6}\\,\\mathrm{sech}\\!\\left(a(x-a^{2}t)\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=\\sqrt{6c}\\,\\mathrm{sech}(x-ct)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6c}\\,\\mathrm{sech}\\!\\big(\\sqrt{c}\\,(x-ct)\\big)=a\\sqrt{6}\\,\\mathrm{sech}\\!\\big(a(x-a^{2}t)\\big)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\sqrt{6}\\,\\mathrm{sech}(x-t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = \\sqrt{6}\\,\\text{sech}(x-t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u=0"
+  }
+]

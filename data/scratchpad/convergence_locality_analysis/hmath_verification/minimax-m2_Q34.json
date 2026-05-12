@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(\\epsilon)=10\\epsilon^{-13/7}-\\frac{13}{7}\\epsilon^{-13/7-1}\\left(\\frac{3}{2}10^6+\\frac{10^{12}}{12}\\right)+O(\\epsilon^{-13/7-2})}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10 \u03b5^{-13/7}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon) = 10\\,\\epsilon^{-13/7} + O(\\epsilon^{-20/7})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim 10\\,\\epsilon^{-13/7}\\quad(\\epsilon\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(\\epsilon)=\\frac{10}{\\epsilon^{13/7}}-\\frac{13}{84}\\left(10^{12}+18\\cdot10^{6}\\right)\\frac{1}{\\epsilon^{20/7}}+\\mathcal O(\\epsilon^{-27/7})}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10 \\epsilon^{-\\frac{13}{7}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(\\epsilon) = 10\\,\\epsilon^{-13/7} - 1.5476\\times10^{11}\\,\\epsilon^{-20/7} + O(\\epsilon^{-27/7}) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(\\varepsilon)=\\frac{10}{\\varepsilon^{13/7}}-\\frac{13}{7}\\Big(\\frac{3}{2}10^6+\\frac{10^{12}}{12}\\Big)\\varepsilon^{-20/7}+O(\\varepsilon^{-27/7}),\\qquad \\varepsilon\\to\\infty. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) = 10\\,\\epsilon^{-13/7} - \\frac{13}{7}\\Big(\\frac{3}{2}10^6 + \\frac{1}{12}10^{12}\\Big)\\,\\epsilon^{-13/7-1} + O\\!\\big(\\epsilon^{-13/7-2}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{10 \\epsilon^{-\\frac{13}{7}} - \\frac{13}{7} \\epsilon^{-\\frac{20}{7}} \\int_0^{10} (9x^5 + x^{11}) \\, dx}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(\\epsilon)=\\epsilon^{-13/7}\\left[10-\\frac{13}{7}\\epsilon^{-1}\\int_0^{10}(9x^5+x^{11})\\,dx+\\frac{130}{49}\\epsilon^{-2}\\int_0^{10}(9x^5+x^{11})^2\\,dx+\\cdots\\right]\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10\\epsilon^{-13/7}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "76469 \\times 10^{11} \\epsilon^{-20/7} + O(\\epsilon^{-27/7})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10 \\epsilon^{-\\frac{13}{7}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(\\epsilon)=10\\epsilon^{-13/7}-\\frac{13}{84}\\cdot10^{6}(10^{6}+18)\\epsilon^{-20/7}+O(\\epsilon^{-27/7})}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{I(\\epsilon)\\sim 10\\,\\epsilon^{-13/7}\\text{ as }\\epsilon\\to\\infty}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10 \\epsilon^{-\\frac{13}{7}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\epsilon^{-13/7}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(\\varepsilon)=10\\,\\varepsilon^{-13/7}-\\frac{13(10^{12}+18\\cdot10^{6})}{84}\\,\\varepsilon^{-20/7}+O(\\varepsilon^{-27/7})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\epsilon^{-13/7}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\varepsilon) \\sim 10\\,\\varepsilon^{-13/7}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(\\epsilon)\\approx 10\\,\\epsilon^{-13/7}-\\frac{13}{7}\\Bigl(\\frac{10^{12}}{12}+\\frac{3}{2}10^{6}\\Bigr)\\epsilon^{-20/7}+O(\\epsilon^{-27/7})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim \\frac{10}{\\epsilon^{13/7}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)=10\\epsilon^{-\\frac{13}{7}}-\\frac{13}{7}\\left(\\frac{10^{12}}{12}+\\frac{3}{2}\\cdot10^6\\right)\\epsilon^{-\\frac{20}{7}}+O\\left(\\epsilon^{-\\frac{27}{7}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(\\epsilon)=10\\epsilon^{-13/7}-\\frac{13}{7}\\epsilon^{-13/7-1}\\left(\\frac{3}{2}10^6+\\frac{10^{12}}{12}\\right)+O(\\epsilon^{-13/7-2})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(\\epsilon)=10\\,\\epsilon^{-13/7}-\\frac{13}{7}\\Big(\\frac{3}{2}\\,10^6+\\frac{10^{12}}{12}\\Big)\\epsilon^{-20/7}+O(\\epsilon^{-27/7})}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\approx \\frac{10}{\\epsilon^{13/7}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(\\epsilon)=10\\epsilon^{-13/7}-\\frac{13}{7}\\left(\\frac{3}{2}\\cdot10^{6}+\\frac{10^{12}}{12}\\right)\\epsilon^{-20/7}+O(\\epsilon^{-27/7})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\epsilon^{-\\frac{13}{7}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim \\frac{10}{\\epsilon^{13/7}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(\\epsilon)=10\\,\\epsilon^{-13/7}-\\frac{13\\big(10^{12}+18\\cdot10^{6}\\big)}{84}\\,\\epsilon^{-20/7}+O(\\epsilon^{-27/7})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(\\epsilon)=10\\epsilon^{-13/7}-1.5476469\\times10^{11}\\epsilon^{-20/7}+O(\\epsilon^{-27/7})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim \\frac{10}{\\epsilon^{13/7}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\sim 10\\,\\epsilon^{-13/7}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{I(\\epsilon)=10\\epsilon^{-13/7}+O(\\epsilon^{-20/7})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)=10\\,\\epsilon^{-13/7}-\\frac{13(10^{12}+18\\cdot10^{6})}{84}\\epsilon^{-20/7}+O(\\epsilon^{-27/7})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\epsilon^{-\\frac{13}{7}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{I(\\epsilon)=10\\,\\epsilon^{-13/7}-\\frac{13}{84}\\bigl(10^{12}+18\\cdot10^{6}\\bigr)\\epsilon^{-20/7}+O(\\epsilon^{-27/7})}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10\\epsilon^{-\\frac{13}{7}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{10\\epsilon^{-13/7}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\varepsilon)=10\\,\\varepsilon^{-13/7}-\\frac{13\\big(5\\cdot10^{11}+9\\cdot10^{6}\\big)}{42}\\,\\varepsilon^{-20/7}+O\\big(\\varepsilon^{-27/7}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(\\epsilon)\\sim 10\\epsilon^{-13/7}-\\frac{13}{84}\\left(10^{12}+9\\cdot10^6\\right)\\epsilon^{-20/7}+O(\\epsilon^{-27/7})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(\\epsilon)=10\\epsilon^{-13/7}-\\frac{13}{7}\\left(\\frac{10^{12}}{12}+\\frac{3}{2}\\cdot10^{6}\\right)\\epsilon^{-20/7}+O(\\epsilon^{-27/7})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\sim 10\\,\\epsilon^{-13/7}-\\frac{13}{7}\\Big(\\frac{3}{2}10^{6}+\\frac{10^{12}}{12}\\Big)\\epsilon^{-20/7}+O(\\epsilon^{-27/7})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\epsilon^{-13/7}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10 \\epsilon^{-\\frac{13}{7}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$I(\\epsilon)\\sim 10\\,\\epsilon^{-13/7}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10\\epsilon^{-\\frac{13}{7}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10\\epsilon^{-13/7}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10\\epsilon^{-13/7}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{10}{\\epsilon^{13/7}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(10\\epsilon^{-13/7}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(\\epsilon)=10\\,\\epsilon^{-13/7}-\\frac{13\\cdot250004500000}{21}\\,\\epsilon^{-20/7}+O(\\epsilon^{-27/7})}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\epsilon^{-13/7}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(\\epsilon)=10\\,\\epsilon^{-13/7}-\\frac{13}{7}\\left(\\frac{10^{12}}{12}+\\frac{3}{2}10^6\\right)\\epsilon^{-20/7}+O(\\epsilon^{-27/7})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim 10\\,\\epsilon^{-13/7} - \\frac{13}{84}\\bigl(10^{12}+18\\cdot10^{6}\\bigr)\\,\\epsilon^{-20/7} + \\mathcal{O}\\bigl(\\epsilon^{-27/7}\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\epsilon^{-13/7}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{10\\epsilon^{-13/7}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon)=10\\,\\epsilon^{-13/7}-\\frac{13}{7}\\Big(\\frac{3}{2}\\,10^6+\\frac{1}{12}\\,10^{12}\\Big)\\epsilon^{-20/7}+O(\\epsilon^{-27/7})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(\\epsilon)\\sim 10\\,\\epsilon^{-13/7}-\\frac{13}{7}\\left(\\frac{3}{2}\\cdot10^{6}+\\frac{10^{12}}{12}\\right)\\epsilon^{-20/7}+O(\\epsilon^{-27/7})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) = 10\\,\\epsilon^{-13/7} - \\frac{13}{7}\\,\\frac{250\\,004\\,500\\,000}{3}\\,\\epsilon^{-13/7-1} + O\\!\\big(\\epsilon^{-13/7-2}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) = 10 \\epsilon^{-13/7} - \\frac{13}{7} \\left( \\frac{10^{12}}{12} + \\frac{3}{2} \\cdot 10^6 \\right) \\epsilon^{-20/7} + O(\\epsilon^{-27/7})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim 10\\,\\epsilon^{-13/7}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) = 10\\,\\epsilon^{-13/7} + O(\\epsilon^{-20/7})\\;\\;(\\epsilon\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(\\epsilon) \\approx 10 \\epsilon^{-13/7} - \\frac{13}{84} 10^6 (10^6 + 18) \\epsilon^{-20/7} + \\mathcal{O}(\\epsilon^{-27/7})}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(10\\epsilon^{-13/7}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(\\epsilon)\\sim 10\\,\\epsilon^{-13/7}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)=10\\,\\epsilon^{-13/7}-\\frac{13}{84}10^6(10^6+18)\\,\\epsilon^{-20/7}+O(\\epsilon^{-27/7})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(\\epsilon) \\approx 10\\,\\epsilon^{-13/7}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(\\epsilon)=10\\,\\epsilon^{-13/7}-\\frac{13(10^{12}+18\\cdot10^{6})}{84}\\,\\epsilon^{-20/7}+O(\\epsilon^{-27/7})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(\\epsilon)\\sim \\frac{10}{\\epsilon^{13/7}}-\\frac{13\\cdot 500009}{42}\\,10^6\\,\\epsilon^{-20/7}+O(\\epsilon^{-27/7})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{10}{\\epsilon^{13/7}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(\\epsilon)=10\\,\\epsilon^{-13/7}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10\\epsilon^{-13/7}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) = 10\\,\\epsilon^{-13/7} - \\frac{13}{7}\\Big(\\frac{10^{12}}{12} + \\frac{3}{2}10^{6}\\Big)\\,\\epsilon^{-20/7} + O(\\epsilon^{-27/7})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) = 10 \\epsilon^{-13/7} - \\frac{13}{84}\\cdot 10^6(10^6+18)\\,\\epsilon^{-20/7} + O(\\epsilon^{-27/7})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim 10\\,\\epsilon^{-13/7} \\quad (\\epsilon\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\epsilon^{-13/7}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10 \\epsilon^{-\\frac{13}{7}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)=10\\,\\epsilon^{-13/7}-\\frac{13}{84}\\big(10^{12}+18\\cdot10^{6}\\big)\\,\\epsilon^{-20/7}+O(\\epsilon^{-27/7})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\u202f\u03b5^{-13/7}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(\\epsilon) \\sim 10\\,\\epsilon^{-13/7}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)=10\\epsilon^{-13/7}-\\frac{13}{7}\\epsilon^{-20/7}\\Big(\\frac{9\\cdot10^6}{6}+\\frac{10^{12}}{12}\\Big)+\\mathcal{O}(\\epsilon^{-27/7})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10\\epsilon^{-13/7}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\approx 10\\epsilon^{-13/7} - \\frac{13}{7}\\cdot\\frac{500009\\cdot10^{6}}{6}\\,\\epsilon^{-20/7} + O(\\epsilon^{-27/7}) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim 10\\,\\epsilon^{-13/7} - \\frac{13}{84}\\big(10^{12}+18\\cdot10^{6}\\big)\\,\\epsilon^{-20/7} + O\\big(\\epsilon^{-27/7}\\big)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10\\epsilon^{-\\frac{13}{7}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{I(\\epsilon)\\sim 10\\,\\epsilon^{-13/7}\\ (\\epsilon\\to\\infty)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon)=\\frac{10}{\\epsilon^{13/7}}+O(\\epsilon^{-20/7})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{10\\epsilon^{-13/7}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\epsilon^{-13/7}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(\\epsilon) \\approx 10\\,\\epsilon^{-13/7}-\\frac{13\\cdot 10^6(10^6+18)}{84}\\,\\epsilon^{-20/7}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)=10\\epsilon^{-\\frac{13}{7}}-\\frac{13}{7}\\epsilon^{-\\frac{20}{7}}\\left(\\frac{9\\cdot10^6}{6}+\\frac{10^{12}}{12}\\right)+O\\left(\\epsilon^{-\\frac{27}{7}}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\sim 10\\epsilon^{-13/7}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10\\epsilon^{-13/7}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{10 \\epsilon^{-13/7} + \\mathcal{O}(\\epsilon^{-20/7})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(\\epsilon)=10\\,\\epsilon^{-13/7}-\\frac{13}{7}\\left(\\frac{10^{12}}{12}+\\frac{3}{2}10^6\\right)\\epsilon^{-20/7}+O(\\epsilon^{-27/7})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim \\frac{10}{\\epsilon^{13/7}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(\\epsilon)=10\\,\\epsilon^{-13/7}+O(\\epsilon^{-20/7})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\varepsilon)\\sim 10\\,\\varepsilon^{-13/7}\\ (\\varepsilon\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10\\epsilon^{-\\frac{13}{7}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim 10 \\epsilon^{-13/7} - \\frac{13}{84} \\left(10^{12} + 18 \\cdot 10^{6}\\right) \\epsilon^{-20/7}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{I(\\epsilon)=10\\,\\epsilon^{-13/7}+O\\!\\big(\\epsilon^{-20/7}\\big)\\ \\ (\\epsilon\\to\\infty)}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10 \\epsilon^{-\\frac{13}{7}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim 10 \\epsilon^{-\\frac{13}{7}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\approx 10\\,\\epsilon^{-13/7}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$10\\epsilon^{-13/7}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{10\\epsilon^{-13/7}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$10\\epsilon^{-13/7}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim 10\\,\\epsilon^{-\\frac{13}{7}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\epsilon^{-13/7}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim \\frac{10}{\\epsilon^{13/7}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(\\epsilon)=\\frac{10}{\\epsilon^{13/7}}-\\frac{13\\cdot10^6(10^6+18)}{84\\,\\epsilon^{20/7}}+O(\\epsilon^{-27/7})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim 10 \\epsilon^{-13/7}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\epsilon^{-13/7}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\varepsilon) = 10 \\varepsilon^{-13/7} - \\frac{13\\cdot 10^6 (10^6+18)}{84} \\varepsilon^{-20/7} + O(\\varepsilon^{-27/7})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim 10 \\epsilon^{-13/7}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)=10\\epsilon^{-13/7}-\\frac{13}{7}\\left(\\frac{9\\cdot10^6}{6}+\\frac{10^{12}}{12}\\right)\\epsilon^{-20/7}+O(\\epsilon^{-27/7})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$I(\\epsilon)=10\\,\\epsilon^{-13/7}+O\\!\\left(\\epsilon^{-20/7}\\right)$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(10\\,\\epsilon^{-13/7}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$10\\,\\epsilon^{-13/7}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10 \\epsilon^{-\\frac{13}{7}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(\\epsilon) = 10 \\epsilon^{-13/7} + O(\\epsilon^{-20/7})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(\\epsilon)=10\\epsilon^{-13/7}-\\frac{13\\cdot1,000,018,000,000}{84}\\epsilon^{-20/7}+O(\\epsilon^{-27/7})}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\epsilon^{-13/7}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) = 10 \\epsilon^{-13/7} - \\frac{13\\,(10^{12}+18\\cdot10^{6})}{84}\\,\\epsilon^{-20/7} + O(\\epsilon^{-27/7}) }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\epsilon^{-13/7}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\epsilon^{-\\frac{13}{7}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(\\epsilon) = 10\\,\\epsilon^{-13/7} - \\frac{13}{84}\\,10^6 (10^6 + 18)\\,\\epsilon^{-20/7} + O(\\epsilon^{-27/7})}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{10}{\\epsilon^{13/7}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(\\epsilon) = 10\\,\\epsilon^{-13/7} - \\frac{13}{84}\\bigl(10^{12}+18\\times10^{6}\\bigr)\\,\\epsilon^{-20/7} + O(\\epsilon^{-27/7})}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\sim 10\\,\\epsilon^{-13/7}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\,\\epsilon^{-13/7}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10\\epsilon^{-\\frac{13}{7}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10\\epsilon^{-13/7}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) = \\epsilon^{-13/7}\\left[10 - \\frac{13}{7}\\frac{10^{12}+18\\cdot10^6}{12}\\epsilon^{-1}+O(\\epsilon^{-2})\\right]=10\\epsilon^{-13/7}-\\frac{13}{7}\\frac{10^{12}+18\\cdot10^6}{12}\\epsilon^{-20/7}+O(\\epsilon^{-27/7})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon)=10\\epsilon^{-13/7} - \\frac{13}{84}\\bigl(10^{12}+18\\cdot10^{6}\\bigr)\\epsilon^{-20/7}+O\\!\\bigl(\\epsilon^{-27/7}\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim 10 \\epsilon^{-\\frac{13}{7}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) = 10 \\,\\epsilon^{-13/7} - \\frac{13}{84}\\,10^{12}\\,\\epsilon^{-20/7} + \\mathcal{O}(\\epsilon^{-27/7})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim \\dfrac{10}{\\epsilon^{13/7}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(\\epsilon)=10\\,\\epsilon^{-13/7}-1.5468611905\\times10^{11}\\,\\epsilon^{-20/7}+O(\\epsilon^{-27/7})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\epsilon^{-13/7}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\,10\\,\\epsilon^{-13/7}-1.5476\\times10^{11}\\,\\epsilon^{-20/7}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10 \\epsilon^{-\\frac{13}{7}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(\\epsilon) = 10\\,\\epsilon^{-13/7} + O(\\epsilon^{-20/7})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)=10\\,\\epsilon^{-13/7}-\\frac{13}{7}\\left(\\frac{10^{12}}{12}+\\frac{3}{2}\\cdot10^{6}\\right)\\epsilon^{-20/7}+O(\\epsilon^{-27/7})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)=10\\,\\epsilon^{-13/7}-\\frac{13}{7}\\left(\\frac{9\\cdot10^{6}}{6}+\\frac{10^{12}}{12}\\right)\\epsilon^{-20/7}+O(\\epsilon^{-27/7})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)=10\\epsilon^{-13/7}-\\frac{13}{84}\\left(10^{12}+18\\cdot10^{6}\\right)\\epsilon^{-20/7}+O\\left(\\epsilon^{-27/7}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\epsilon^{-\\frac{136}{77}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim \\frac{10}{\\epsilon^{13/7}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)=10\\,\\epsilon^{-13/7}-\\frac{13\\,(10^{12}+18\\cdot10^{6})}{84}\\,\\epsilon^{-20/7}+O(\\epsilon^{-27/7})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) = 10\\,\\epsilon^{-13/7} - \\frac{13\\bigl(10^{12} + 18\\cdot10^{6}\\bigr)}{84}\\,\\epsilon^{-20/7} + \\mathcal{O}\\!\\bigl(\\epsilon^{-27/7}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) = 10\\,\\epsilon^{-13/7} - \\frac{13}{7}\\Big(\\frac{10^{12}}{12} + \\frac{3}{2}\\,10^{6}\\Big)\\,\\epsilon^{-20/7} + O\\!\\big(\\epsilon^{-27/7}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) = \\frac{10}{\\epsilon^{13/7}} - \\frac{13 \\cdot 500009 \\cdot 10^6}{42 \\epsilon^{20/7}} + O\\left(\\frac{1}{\\epsilon^{27/7}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(\\epsilon)=10\\,\\epsilon^{-13/7}-\\frac{13(10^{12}+18\\cdot10^{6})}{84}\\,\\epsilon^{-20/7}+O(\\epsilon^{-27/7})}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\approx 10\\,\\epsilon^{-13/7}\\ (\\epsilon\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(10\\,\\epsilon^{-13/7} + \\mathcal O(\\epsilon^{-20/7})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10\\epsilon^{-13/7}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$I(\\epsilon)\\approx 10\\,\\epsilon^{-13/7}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10\\epsilon^{-13/7}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10\\epsilon^{-\\frac{13}{7}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\epsilon^{-13/7}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\sim 10\\,\\epsilon^{-13/7}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(\u03b5)=10\u03b5^{-13/7}-(13/7)[(3/2)10^6+(1/12)10^{12}]\u03b5^{-20/7}+O(\u03b5^{-27/7})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\epsilon^{-13/7}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) = 10\\epsilon^{-13/7} - \\frac{13}{7}\\left(\\frac{9\\cdot 10^6}{6}+\\frac{10^{12}}{12}\\right)\\epsilon^{-20/7} + O(\\epsilon^{-27/7})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(\\epsilon)=\\frac{10}{\\epsilon^{13/7}}-\\frac{13\\cdot500009\\cdot10^{6}}{42\\,\\epsilon^{20/7}}+O\\!\\left(\\epsilon^{-27/7}\\right)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(\\epsilon)\\sim 10\\,\\epsilon^{-13/7}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10\\epsilon^{-13/7}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) = \\frac{10}{\\epsilon^{13/7}} - \\frac{13}{7\\epsilon^{20/7}} \\left( \\frac{3}{2} \\cdot 10^6 + \\frac{1}{12} \\cdot 10^{12} \\right) + O\\left(\\epsilon^{-\\frac{27}{7}}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\epsilon^{-13/7}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10\\,\\epsilon^{-13/7}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10\\epsilon^{-13/7}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(\\epsilon) = 10\\,\\epsilon^{-13/7} - \\frac{13}{84}\\,10^6\\bigl(10^6+18\\bigr)\\,\\epsilon^{-13/7-1} + O\\!\\bigl(\\epsilon^{-13/7-2}\\bigr) }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\sim 10\\,\\epsilon^{-13/7}\\ (\\epsilon\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) = 10\\,\\epsilon^{-13/7} - \\frac{13\\,(10^{12}+18\\cdot10^{6})}{84}\\,\\epsilon^{-20/7} + \\mathcal{O}(\\epsilon^{-27/7})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)=10\\epsilon^{-13/7}-\\frac{13}{7}\\left(\\frac{10^{12}}{12}+\\frac{3}{2}10^6\\right)\\epsilon^{-20/7}+O(\\epsilon^{-27/7})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10\\epsilon^{-13/7}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(\\epsilon) \\approx 10\\,\\epsilon^{-13/7} - \\frac{13(18\\cdot 10^6 + 10^{12})}{84}\\,\\epsilon^{-20/7}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{ I(\\varepsilon) = 10\\,\\varepsilon^{-13/7} - \\frac{13}{42}\\bigl(5\\times10^{11}+9\\times10^{6}\\bigr)\\varepsilon^{-20/7} + O\\!\\bigl(\\varepsilon^{-27/7}\\bigr) }$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(\\epsilon)=10\\,\\epsilon^{-13/7}+O(\\epsilon^{-20/7})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\epsilon^{-13/7}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(10\\epsilon^{-13/7}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim 10 \\epsilon^{-\\frac{13}{7}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10 \\epsilon^{-\\frac{13}{7}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{10\\,\\varepsilon^{-13/7}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(\\epsilon)\\sim 10\\epsilon^{-13/7}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon)=10\\,\\epsilon^{-13/7}+O(\\epsilon^{-20/7})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim 10\\,\\epsilon^{-13/7} - \\frac{13\\bigl(10^{12} + 18\\cdot10^{6}\\bigr)}{84}\\,\\epsilon^{-20/7} + \\mathcal{O}(\\epsilon^{-27/7})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(\\epsilon)=10\\,\\epsilon^{-13/7}-\\frac{13}{84}\\,10^6(10^6+18)\\,\\epsilon^{-20/7}+O(\\epsilon^{-27/7})}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\approx 10\\,\\epsilon^{-13/7}\\quad(\\epsilon\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(\\epsilon)=10\\epsilon^{-13/7}+O(\\epsilon^{-20/7})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(\\epsilon)\\sim 10\\,\\epsilon^{-13/7}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) = 10\\,\\epsilon^{-13/7} - \\frac{13}{7}\\Bigl(\\frac{3}{2}10^6 + \\frac{10^{12}}{12}\\Bigr)\\epsilon^{-20/7} + O(\\epsilon^{-27/7})\\quad (\\epsilon\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10\\epsilon^{-13/7}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)=10\\epsilon^{-13/7} - \\frac{13\\bigl(10^{12}+18\\cdot10^{6}\\bigr)}{84}\\,\\epsilon^{-20/7} + O\\!\\bigl(\\epsilon^{-27/7}\\bigr),\\qquad \\epsilon\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) = 10\\,\\epsilon^{-13/7} - \\frac{13}{84}\\big(10^{12}+1.8\\times10^{7}\\big)\\,\\epsilon^{-20/7} + O(\\epsilon^{-27/7})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) = 10\\,\\epsilon^{-13/7} - \\frac{13\\bigl(10^{12}+18\\cdot10^{6}\\bigr)}{84}\\,\\epsilon^{-20/7} + O\\!\\left(\\epsilon^{-27/7}\\right)\\qquad (\\epsilon\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim \\frac{10}{\\epsilon^{13/7}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(\\epsilon)\\sim 10\\,\\epsilon^{-13/7}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim 10 \\epsilon^{-\\frac{13}{7}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{I(\\epsilon)\\sim 10\\,\\epsilon^{-13/7}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(\\epsilon)\\sim 10\\epsilon^{-13/7}-\\frac{13(10^{12}+18\\cdot10^{6})}{84}\\epsilon^{-20/7}+O(\\epsilon^{-27/7})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\approx 10\\,\\epsilon^{-13/7} - \\frac{13\\,(10^{12}+18\\cdot10^{6})}{84}\\,\\epsilon^{-20/7} + \\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10 \\epsilon^{-\\frac{13}{7}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\epsilon^{-13/7}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(10\\epsilon^{-13/7}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{I(\\epsilon)\\sim 10\\epsilon^{-13/7}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(\u03b5) ~ 10 \u03b5^{-13/7}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\epsilon^{-13/7}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$I(\\epsilon)\\sim 10\\,\\epsilon^{-13/7}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)=\\frac{10}{\\epsilon^{13/7}}-\\frac{13}{7}\\left(\\frac{10^{12}}{12}+\\frac{3}{2}10^6\\right)\\frac{1}{\\epsilon^{20/7}}+O(\\epsilon^{-27/7})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{10\\epsilon^{-13/7}-\\frac{13}{7}\\left(\\frac{10^{12}}{12}+\\frac{3}{2}10^6\\right)\\epsilon^{-20/7}+O(\\epsilon^{-27/7})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) = 10\\epsilon^{-\\frac{13}{7}} - \\frac{13}{84}\\left(10^{12}+18\\cdot 10^{6}\\right)\\epsilon^{-\\frac{20}{7}} + O\\left(\\epsilon^{-\\frac{27}{7}}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10\\epsilon^{-13/7}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(\\epsilon)\\approx 10\\,\\epsilon^{-13/7}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(\\epsilon)\\sim 10\\epsilon^{-13/7}-\\frac{13}{7}\\left(\\frac{9\\cdot10^6}{6}+\\frac{10^{12}}{12}\\right)\\epsilon^{-20/7}+\\mathcal{O}(\\epsilon^{-27/7})}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\sim \\frac{10}{\\epsilon^{13/7}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\epsilon^{-13/7}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(\\epsilon)=10\\epsilon^{-13/7}-\\frac{13}{7}\\left(\\frac{10^{12}}{12}+\\frac{3}{2}10^{6}\\right)\\epsilon^{-20/7}+O(\\epsilon^{-27/7})}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{I(\\epsilon)\\sim 10\\,\\epsilon^{-13/7}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(\\epsilon)=\\frac{10}{\\epsilon^{13/7}}-\\frac{13(10^{12}+18\\cdot10^6)}{84\\epsilon^{20/7}}+O(\\epsilon^{-27/7})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\epsilon^{-13/7}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\approx \\frac{10}{\\epsilon^{13/7}} \\text{ as } \\epsilon\\to\\infty.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{10}{\\epsilon^{13/7}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(\\epsilon)\\sim 10\\,\\epsilon^{-13/7}+O(\\epsilon^{-20/7})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(\\epsilon)=10\\epsilon^{-13/7}-\\frac{13\\cdot 10^6(10^6+18)}{84}\\epsilon^{-20/7}+O(\\epsilon^{-27/7})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\varepsilon)=\\frac{10}{\\varepsilon^{13/7}}-\\frac{13}{7\\,\\varepsilon^{20/7}}\\Big(\\frac{9\\cdot10^{6}}6+\\frac{10^{12}}{12}\\Big)+O(\\varepsilon^{-27/7})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{10\\,\\epsilon^{-13/7}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(\\epsilon)=10\\epsilon^{-13/7}-\\frac{13(10^{12}+18\\cdot10^{6})}{84}\\epsilon^{-20/7}+O(\\epsilon^{-27/7})}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim 10 \\epsilon^{-\\frac{13}{7}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10 \\epsilon^{-\\frac{13}{7}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim 10\\,\\epsilon^{-13/7}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$10\\,\\epsilon^{-13/7}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\sim 10\\epsilon^{-13/7}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{10}{\\epsilon^{13/7}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(\\epsilon)\\sim 10\\,\\epsilon^{-13/7}-\\frac{13}{7}\\Big(\\frac{10^{12}}{12}+\\frac{3}{2}10^{6}\\Big)\\epsilon^{-20/7}+\\mathcal O(\\epsilon^{-27/7})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(\\epsilon)\\approx 10\\,\\epsilon^{-13/7}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(\\epsilon)\\approx 10\\epsilon^{-13/7}-\\frac{3,250,058,500,000}{21}\\epsilon^{-20/7}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) = 10\\epsilon^{-\\frac{13}{7}} - \\frac{13}{7}\\left(\\frac{9\\cdot 10^{6}}{6}+\\frac{10^{12}}{12}\\right)\\epsilon^{-\\frac{20}{7}} + O\\left(\\epsilon^{-\\frac{27}{7}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) = 10\\,\\epsilon^{-13/7} - \\frac{13\\big(10^{12} + 18\\cdot10^6\\big)}{84}\\,\\epsilon^{-20/7} + O(\\epsilon^{-27/7})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{10}{\\epsilon^{13/7}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\epsilon^{-13/7}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\,\\varepsilon^{-13/7}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10 \\epsilon^{-\\frac{13}{7}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(\\epsilon)=10\\epsilon^{-13/7}-\\frac{13(10^{12}+18\\cdot10^{6})}{84}\\epsilon^{-20/7}+O(\\epsilon^{-27/7})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)=10\\epsilon^{-\\frac{13}{7}}-\\frac{13\\cdot250004500000}{21}\\epsilon^{-\\frac{20}{7}}+O\\left(\\epsilon^{-\\frac{27}{7}}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{10}{\\epsilon^{13/7}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim 10\\,\\epsilon^{-13/7} - \\frac{13}{7}\\Big(\\frac{3}{2}\\,10^{6} + \\frac{10^{12}}{12}\\Big)\\,\\epsilon^{-20/7} + O(\\epsilon^{-27/7})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(\\epsilon) \\sim 10\\,\\epsilon^{-13/7} \\;-\\; \\frac{13\\bigl(10^{12}+1.8\\times10^{7}\\bigr)}{84}\\,\\epsilon^{-20/7} \\;+\\; \\mathcal{O}(\\epsilon^{-27/7}) }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{10}{\\epsilon^{13/7}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim 10\\epsilon^{-13/7} - \\frac{13}{84}10^6(10^6+18)\\epsilon^{-20/7} + \\mathcal{O}(\\epsilon^{-27/7})}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim 10\\,\\epsilon^{-13/7} - \\frac{13}{84} \\,10^6\\,(10^6+18)\\,\\epsilon^{-20/7} + O\\!\\left(\\epsilon^{-27/7}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\epsilon^{-13/7}"
+  }
+]

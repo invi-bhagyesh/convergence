@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{\\exp(-x + \\text{sign}(x))}{|x|^3}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ \\boxed{ y(x) = \\begin{cases} (-x)^{-3} e^{-x - 1} & \\text{if } x < 0 \\\\ x^{-3} e^{1 - x} & \\text{if } x > 0 \\end{cases} } \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} e^{-1} (-x)^{-3} e^{-x} & \\text{for } x < 0 \\\\ e  x^{-3} e^{-x} & \\text{for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\frac{e^{-x}}{2e x^{3}} \\left[ (e^{2} - 1) + (e^{2} + 1) \\erf\\left( \\frac{x}{\\sqrt{\\epsilon}} \\right) \\right]}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ e \\epsilon^{-3/2} Y\\left(\\frac{x}{\\epsilon^{1/2}}\\right) }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y \\approx -\\frac{e^{-x-1}}{x^3}\\ (x<0),\\quad y \\approx \\frac{e^{1-x}}{x^3}\\ (x>0)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-\\dfrac{1}{e}\\,x^{-3}e^{-x}&x<0\\\\[4pt]e\\,x^{-3}e^{-x}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-\\dfrac{e^{-x-1}}{x^{3}}&x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^{3}}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\;y(x)= -\\frac{1}{e}\\frac{e^{-x}}{x^{3}}\\ \\text{for}\\ x\\in[-1,0),\\ \\ y(x)=\\frac{e^{1-x}}{x^{3}}\\ \\text{for}\\ x\\in(0,1]\\;\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x)\\ =\\ \\epsilon^{-3/2} z\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right) + \\begin{cases} \\frac{1 - e^{-x}}{e x^{3}} & x < 0 \\\\ e \\frac{ e^{-x} - 1}{x^{3}} & x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ y(x) \\approx \\begin{cases} y_L(x) + \\epsilon^{-3/2} F\\!\\left( \\frac{x}{\\epsilon^{1/2}}\\right) - e^{-1} (-x)^{-3} & x<0\\\\[4pt] y_R(x) + \\epsilon^{-3/2} F\\!\\left( \\frac{x}{\\epsilon^{1/2}}\\right) - e\\,x^{-3} & x>0\\end{cases}\\ \\text{with } y_L(x)=-e^{-1}x^{-3}e^{-x},\\ y_R(x)=e\\,x^{-3}e^{-x} \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} - \\frac{1}{e} x^{-3} e^{-x} & \\text{ for } x < 0 \\\\ e^{1-x} x^{-3} & \\text{ for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-(x+1)}|x|^{-3}+(1-e^{-2})e^{(x-1)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y=\\begin{cases}-e^{-1}x^{-3}e^{-x}&x<0\\\\ e^{1-x}x^{-3}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{app}}(x) = \\begin{cases} e^{-1 (-x)^{-3} e^{-x} + \\epsilon^{-3/2} z\\left( \\frac{x}{\\epsilon^{1/2}} \\right) - e^{-1} (-x)^{-3} & \\text{ if } x < 0 \\\\ e^{1-x} x^{-3} + \\epsilon^{-3/2} z\\left( \\frac{x}{\\epsilon^{1/2}} \\right) - e x^{-3} & \\text{ if } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-\\dfrac{1}{e}x^{-3}e^{-x}&x<0\\\\ e^{1-x}x^{-3}&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x)=\\begin{cases}U\\!\\left(\\frac{x}{\\epsilon^{1/2}}\\right)\\epsilon^{-3/2}+\\frac{1}{e}x^{-3}(1-e^{-x})&x<0\\\\[2pt]U\\!\\left(\\frac{x}{\\epsilon^{1/2}}\\right)\\epsilon^{-3/2}+ex^{-3}(e^{-x}-1)&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned} &\\text{For } |x| \\gg \\epsilon^{1/2}: \\ y(x) \\sim \\begin{cases} -\\dfrac{1}{e} x^{-3} e^{-x} & x < 0 \\\\ e^{1-x} x^{-3} & x > 0 \\end{cases} \\ ;\\ \\text{For } |x| = O(\\epsilon^{1/2}):\\ y(x)=\\epsilon^{-3/2}\\eta\\!\\left(\\frac{x}{\\epsilon^{1/2}}\\right),\\ \\eta''-\\zeta\\eta'-3\\eta=0,\\ \\eta(\\zeta)\\sim e\\zeta^{-3}(\\zeta\\to+\\infty),\\ \\eta(\\zeta)\\sim -e^{-1}\\zeta^{-3}(\\zeta\\to-\\infty)\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\approx -\\dfrac{1}{e}\\dfrac{e^{-x}}{x^3}=-\\dfrac{e^{-x-1}}{x^3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} \\dfrac{e^{-x-1}}{ (-x)^{3} } & x < 0, \\\\ \\dfrac{e^{1-x}}{ x^{3} } & x > 0. \\end{cases} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\epsilon^{-3/2} F\\left(\\frac{x}{\\epsilon^{1/2}}\\right) \\quad \\text{where} \\quad F^{\\prime\\prime} - \\xi F^{\\prime} - 3F = 0, \\quad F(\\xi) \\sim e \\text{ as } \\xi \\to \\infty, \\quad F(\\xi) \\sim -\\frac{1}{e} \\text{ as } \\xi \\to -\\infty.}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx -\\frac{1}{e}x^{-3}e^{-x}\\ \\text{for}\\ x<0$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\frac{e^{1 - |x|}}{|x|^{3}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ e \\epsilon^{-3/2} e^{x^2/(4\\epsilon)} D_{-3}\\left(\\frac{x}{\\epsilon^{1/2}}\\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=|x|^{-3}e^{-x}e^{x/|x|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)=y_{\\text{outer}}(x)+\\epsilon^{-3/2}\\phi\\!\\left(\\frac{x}{\\epsilon^{1/2}}\\right)-y_{\\text{match}}(x)\\,}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{-1}e^{-x}(-x)^{-3}\\text{ for }x<0,\\;\\;y(x)=e^{1-x}x^{-3}\\text{ for }x>0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[y(x)=\\frac{e^{1-x}}{x^{3}}+\\left(1+e^{2}\\right)\\exp\\left(-\\frac{x+1}{\\epsilon}\\right)\\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\begin{cases} e^{1-x} x^{-3} & \\text{if } x > 0 \\\\ -e^{-1-x} x^{-3} & \\text{if } x < 0 \\end{cases} + \\epsilon^{-3/2} \\left[ e  D_{-3}\\left( \\frac{x}{\\epsilon^{1/2}} \\right) + \\left(e + \\frac{1}{e}\\right) D_{-3}\\left( -\\frac{x}{\\epsilon^{1/2}} \\right) \\right] - \\begin{cases} e  x^{-3} & \\text{if } x > 0 \\\\ -\\frac{1}{e} x^{-3} & \\text{if } x < 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\begin{cases} \\dfrac{1 - e^{-x}}{e  x^{3}} + \\epsilon^{-3/2} F\\left( \\frac{x}{\\sqrt{\\epsilon}} \\right) & \\text{for } x < 0 \\\\[2mm] e \\dfrac{e^{-x} - 1}{ x^{3} } + \\epsilon^{-3/2} F\\left( \\frac{x}{\\sqrt{\\epsilon}} \\right) & \\text{for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} - \\frac{1}{e} x^{-3} e^{-x} & \\text{for } x < 0 \\\\ e x^{-3} e^{-x} & \\text{ for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)=\\begin{cases}-\\dfrac{e^{-x-1}}{x^{3}}&x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^{3}}&x>0\\end{cases}\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=Y\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)+\\begin{cases}e^{-1}x^{-3}(1-e^{-x}),&x<0\\\\ e^{1}x^{-3}(e^{-x}-1),&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ y(x)=\\begin{cases}-\\frac{1}{e}x^{-3}e^{-x}&x<0\\\\ \\frac{1}{e}x^{-3}e^{-x}+(1-e^{-2})e^{(x-1)/\\epsilon}&x\\ge0\\end{cases}\\]"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=e^{1-|x|}\\,|x|^{-3}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\( y(x) = \\begin{cases} - e^{-x-1} x^{-3} & x \\le -\\epsilon^{1/2} \\\\ Y_{\\text{inner}}\\!\\left(\\frac{x}{\\epsilon^{1/2}}\\right) & |x| < \\epsilon^{1/2} \\\\ e^{1-x} x^{-3} & x \\ge \\epsilon^{1/2}\\end{cases} \\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = e^{-x} |x|^{-3} \\times \\begin{cases} e & \\text{if } x > 0 \\\\ \\frac{1}{e} & \\text{if } x < 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-e^{-1}x^{-3}e^{-x}&x<0\\\\ e\\,x^{-3}e^{-x}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} Y\\left( \\frac{x}{\\epsilon^{1/2}} \\right) - \\frac{e^{-x} - 1}{e  x^{3}} & \\text{for } x < 0 \\\\ Y\\left( \\frac{x}{\\epsilon^{1/2}} \\right) + \\frac{e^{-x} - 1}{ e^{-1} x^{3}} & \\text{for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{app}}(x)=\\dfrac{e^{1-|x|}}{|x|^{3}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{e^{1-|x|}}{|x|^3} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} -\\frac{1}{e} x^{-3} e^{-x} & \\text{for } x < 0, \\\\ e^{1-x} x^{-3} & \\text{for } x > 0. \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = Y\\left( \\frac{x}{\\sqrt{\\epsilon}} \\right) + \\frac{ \\exp\\left( \\mathrm{sgn}(x)\\right) }{|x|^3} \\left( e^{-x} - 1 \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\begin{cases} \\dfrac{1}{e} (-x)^{-3} e^{-x} & \\text{if } x \\leqslant - \\epsilon^{1/2} \\\\[2mm] \\epsilon^{-3/2} \\left[ \\cosh(1) \\, \\hat{Y}_{\\text{e}}\\left( \\frac{x}{\\epsilon^{1/2}} \\right) + \\sinh(1) \\, \\hat{Y}_{\\text{o}}\\left( \\frac{x}{\\epsilon^{1/2}} \\right) \\right] & \\text{if } |x| < \\epsilon^{1/2} \\\\[2mm] e x^{-3} e^{-x} & \\text{if } x \\geqslant \\epsilon^{1/2} \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}\\dfrac{e^{-x-1}}{(-x)^3}&x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^3}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-\\dfrac{1}{e}\\,x^{-3}e^{-x}&x<0\\\\[2mm]e\\,x^{-3}e^{-x}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx\\begin{cases}e^{1-x}x^{-3}&x>0\\\\-e^{-1-x}x^{-3}&x<0\\end{cases}\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\epsilon^{-3/2}Y\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)+\\begin{cases}\\frac{1}{e}x^{-3}(1-e^{-x})&x<0\\\\ e\\,x^{-3}(e^{-x}-1)&x>0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\frac{e^{-x + \\operatorname{sign}(x)}}{|x|^3} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx\\begin{cases}-\\frac{1}{e}x^{-3}e^{-x},&-1\\le x<0\\\\ e\\,x^{-3}e^{-x},&0<x\\le 1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\epsilon^{-3/2} z\\left( \\frac{x}{\\sqrt{\\epsilon}} \\right) + \\begin{cases} e  x^{-3} (e^{-x} - 1) & \\text{if } x > 0 \\\\ \\frac{1}{e} x^{-3} (1 - e^{-x}) & \\text{if } x < 0 \\end{cases} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} - \\dfrac{e^{-x-1}}{x^{3}} & x < 0 \\\\ \\dfrac{e^{1-x}}{x^{3}} & x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{1}{|x|^3 e^{x - \\text{sign}(x)}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\begin{cases}e^{-1}|x|^{-3}e^{-x}&x<0\\\\ e\\,x^{-3}e^{-x}&x>0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} - \\frac{1}{e} x^{-3} e^{-x} & \\text{for } x < 0 \\\\ e x^{-3} e^{-x} & \\text{for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\begin{cases}\\frac{1}{e}e^{-x}(-x)^{-3}&x<0\\\\e^{1-x}x^{-3}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-\\dfrac{e^{-x-1}}{x^{3}}&x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^{3}}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{-x}\\left(\\cosh(1)\\frac{x}{|x|}+\\sinh(1)\\right)x^{-3} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{1-|x|}\\,|x|^{-3\\operatorname{sign}(x)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} -e^{-1} x^{-3} e^{-x} & \\text{ if } x < 0 \\\\ e^{1} x^{-3} e^{-x} & \\text{ if } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-\\frac{1}{e}x^{-3}e^{-x-1}&x<0\\\\ e\\,x^{-3}e^{-x}&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ y(x) \\approx \\begin{cases} e^{-1 - x} (-x)^{-3} + \\left[ \\epsilon^{-3/2} Z\\left( \\frac{x}{\\epsilon^{1/2}} \\right) - \\frac{1}{e} (-x)^{-3} \\right] & x < 0 \\\\ e^{1 - x} x^{-3} + \\left[ \\epsilon^{-3/2} Z\\left( \\frac{x}{\\epsilon^{1/2}} \\right) - e x^{-3} \\right] & x > 0 \\end{cases} \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ \\boxed{y(x)=\\begin{cases}-\\frac{1}{e}x^{-3}e^{-x}&(x<0)\\\\ x^{-3}e^{1-x}&(x>0)\\end{cases}} \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-\\frac{1}{e}x^{-3}e^{-x},&x<0\\\\ e\\,x^{-3}e^{-x},&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-\\dfrac{e^{-x-1}}{x^{3}}&x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^{3}}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ \\boxed{y(x)=\\begin{cases}-\\frac{1}{e}x^{-3}e^{-x}&x<0\\\\ e^{1-x}x^{-3}&x>0\\end{cases}} \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "For x<0, y(x)=-e^{-x-1}x^{-3}; for x>0, y(x)=e^{1-x}x^{-3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} - \\frac{1}{e} x^{-3} e^{-x} & x \\leq -\\epsilon^{1/2} \\\\ e \\epsilon^{-3/2} Y_d\\!\\left(\\frac{x}{\\epsilon^{1/2}}\\right) & |x| < \\epsilon^{1/2} \\\\ e x^{-3} e^{-x} & x \\geq \\epsilon^{1/2} \\end{cases} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x)=\\begin{cases}\\frac{1}{e}(-x)^{-3}e^{-x}+\\epsilon^{-3/2}F\\!\\left(\\frac{x}{\\epsilon^{1/2}}\\right)-\\frac{1}{e}(-x)^{-3}&x<0\\\\ e\\,x^{-3}e^{-x}+\\epsilon^{-3/2}F\\!\\left(\\frac{x}{\\epsilon^{1/2}}\\right)-e\\,x^{-3}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx x^{-3} e^{1-x} + (1 + e^{2}) e^{-\\frac{x+1}{\\epsilon}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx\\begin{cases}x^{-3}e^{1-x}+\\eta\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)-e\\,x^{-3},&x>0\\\\(-x)^{-3}e^{-1-x}+\\eta\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)-e^{-1}(-x)^{-3},&x<0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} -\\dfrac{1}{e}  x^{-3} e^{-x} & \\text{for } x < 0 \\\\ e^{1-x} x^{-3} & \\text{for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{e^{-1-x}}{|x|^3}+\\left(1-e^{-2}\\right)\\exp\\left(-\\frac{1-x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\begin{cases} \\dfrac{e^{1-x}}{x^3} & \\text{for } x > 0 \\\\ - \\dfrac{e^{-x-1}}{x^3} & \\text{for } x < 0 \\end{cases} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{-x}x^{-3}\\left(\\frac{e^{2}-1}{2e\\cos 1}\\cos x+\\frac{e^{2}+1}{2e}x\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x)=\\left(\\begin{cases}\\frac{e^{-1}e^{-x}}{|x|^{3}}&x<0\\\\\\frac{e^{1-x}}{|x|^{3}}&x>0\\end{cases}\\right)+Y\\!\\left(\\frac{x}{\\epsilon^{1/2}}\\right)-\\frac{e^{\\sign(x)}}{|x|^{3}},\\ \\text{where }Y''-\\xi Y'-3Y=0 }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{app}}(x)=\\epsilon^{-3/2}Y\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)+r(x),\\; r(x)=\\begin{cases}-e^{-1}x^{-3}(e^{-x}-1),&x<0\\\\ e^{1}x^{-3}(e^{-x}-1),&x>0\\end{cases},\\; Y''-\\xi Y'-3Y=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-\\frac{e^{-x-1}}{x^{3}}&\\text{if }x<0\\\\\\frac{e^{1-x}}{x^{3}}&\\text{if }x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\frac{e^{1 - |x|}}{|x|^3} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\begin{cases}-\\dfrac{1}{e}x^{-3}e^{-x}&-1\\le x<0\\\\ e^{1-x}x^{-3}&0<x\\le1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{ y(x)=\\begin{cases} e^{1-x}x^{-3} & x>0\\\\ -\\frac{1}{e}x^{-3}e^{-x} & x<0\\end{cases}}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-e^{-x-1}x^{-3},&x<0\\\\ e^{1-x}x^{-3},&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} -\\frac{e^{-x-1}}{x^3} & \\text{ for } -1 \\leq x < 0 \\\\ \\frac{e^{1-x}}{x^3} & \\text{ for } 0 < x \\leq 1 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\begin{cases}-\\frac{1}{e} x^{-3} e^{-x} & x < 0 \\\\ e^{1-x} x^{-3} & x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{1}\\,\\epsilon^{-3/2}\\,\\psi\\!\\left(\\frac{x}{\\epsilon^{1/2}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{Y\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-\\frac{1}{e}x^{-3}e^{-x}&-1\\le x<0\\\\ e\\,x^{-3}e^{-x}&0<x\\le1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x)=\\begin{cases}-\\frac{1}{e}x^{-3}e^{-x}+\\epsilon^{-3/2}f\\!\\left(\\frac{x}{\\epsilon^{1/2}}\\right)-e^{-1}(-x)^{-3} & x<0\\\\ e^{1-x}x^{-3}+\\epsilon^{-3/2}f\\!\\left(\\frac{x}{\\epsilon^{1/2}}\\right)-ex^{-3} & x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=|x|^{-3}e^{\\operatorname{sign}(x)-x}\\text{ for }x\\neq0}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\simeq \\begin{cases} -\\dfrac{1}{e} x^{-3} e^{-x} + \\left[ y_{\\text{inner}}\\left( \\dfrac{x}{\\epsilon^{1/2}} \\right) - \\left( -\\dfrac{1}{e}\\epsilon^{-3/2}\\left(\\dfrac{x}{\\epsilon^{1/2}}\\right)^{-3}\\right)\\right] & x\\le 0\\\\ e^{1-x}x^{-3} + \\left[ y_{\\text{inner}}\\left( \\dfrac{x}{\\epsilon^{1/2}} \\right) - \\left( e\\epsilon^{-3/2}\\left(\\dfrac{x}{\\epsilon^{1/2}}\\right)^{-3}\\right)\\right] & x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx (1 + e^{2}) \\exp\\left( - \\frac{x+1}{\\epsilon} \\right) + e^{2} + e^{1-x} x^{-3} + e \\epsilon^{-3/2} D_{-3}\\left( \\frac{x}{\\epsilon^{1/2}} \\right) - e x^{-3} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} -\\frac{1}{e} x^{-3} e^{-x} & \\text{if } x < 0 \\\\ e^{1-x} x^{-3} & \\text{if } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\frac{e^{1-x}}{x^3}\\text{ for }x>0,\\; y(x)=-x^{-3}e^{-x-1}\\text{ for }x<0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\begin{cases} -\\dfrac{1}{e} x^{-3} e^{-x} & x \\leq 0 \\\\ e^{1-x} x^{-3} & x \\geq 0 \\end{cases} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)=\\begin{cases}e^{1-x}x^{-3}&x>0\\\\-\\dfrac{1}{e}x^{-3}e^{-x}&x<0\\end{cases}\\,}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} - \\frac{e^{-x-1}}{x^{3}} & \\text{ for } x < 0 \\\\ \\frac{e^{1-x}}{x^{3}} & \\text{ for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ \\boxed{ y(x) \\approx \\begin{cases} - x^{-3} e^{-x - 1} & \\text{if } x < 0 \\\\ x^{-3} e^{1 - x} & \\text{if } x > 0 \\end{cases} } \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = e^{-x} |x|^{-3} e^{\\sign(x)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-\\frac{1}{e}x^{-3}e^{-x}&x<0\\\\ e^{1-x}x^{-3}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\frac{e^{\\sign(x) - x}}{|x|^3} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = |x|^{-3} e^{1 - |x|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = |x|^{-3} e^{-x + \\sign(x)}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\exp\\left(-\\frac{x+1}{\\epsilon}\\right)+\\exp\\left(-\\frac{1-x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{cases} \\dfrac{- e^{-x}}{e  x^{3}} & x<0 \\\\ \\dfrac{e^{1-x}}{x^{3}} & x>0 \\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-\\dfrac{1}{e}\\dfrac{e^{-x}}{x^{3}}&x<0,\\ |x|\\gg\\epsilon^{1/2}\\\\[4pt]\\dfrac{e^{1-x}}{x^{3}}&x>0,\\ |x|\\gg\\epsilon^{1/2}\\end{cases},\\ \\ y(x)=\\epsilon^{-3/2}S\\!\\left(\\dfrac{x}{\\epsilon^{1/2}}\\right)\\ \\text{for }|x|=O(\\epsilon^{1/2}),\\ \\text{with composite }y_{\\text{app}}(x)=y_{\\text{outer}}(x)+\\epsilon^{-3/2}S\\!\\left(\\dfrac{x}{\\epsilon^{1/2}}\\right)-e^{\\operatorname{sign}(x)}|x|^{-3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} e^{-1} x^{-3} e^{-x} & \\text{if } x < 0 \\\\ e^{1-x} x^{-3} & \\text{if } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\approx e^{1-x}\\epsilon^{-3/2}S\\!\\left(\\frac{x}{\\epsilon^{1/2}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\frac{ e^{\\mathrm{sgn}(x) - x} }{ |x|^3 }}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}\\dfrac{1}{e}(-x)^{-3}e^{-x}&-1\\le x<0\\\\ e\\,x^{-3}e^{-x}&0<x\\le1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} -\\frac{1}{e} x^{-3} e^{-x} & \\text{for } x < 0 \\\\ e x^{-3} e^{-x} & \\text{for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[\\boxed{y(x)=\\begin{cases}e\\,x^{-3}e^{-x}&x>0\\\\-\\frac1e\\,x^{-3}e^{-x}&x<0\\end{cases}}\\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\frac{e^{\\operatorname{sign}(x) - x}}{|x|^3} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\epsilon^{-3/2} Z\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)} where Z''-\\eta Z'-3Z=0 with specified asymptotics"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} - e^{-x - 1} x^{-3} & x < 0 \\\\ e^{1 - x} x^{-3} & x > 0 \\end{cases} + \\frac{1}{\\epsilon} \\left( \\frac{e^{2} + 1}{2 e} U\\left(\\frac{x}{\\epsilon^{1/3}}\\right) + \\frac{e^{2} - 1}{2 e} V\\left(\\frac{x}{\\epsilon^{1/3}}\\right) \\right) - \\begin{cases} - e^{-1} x^{-3} & x < 0 \\\\ e x^{-3} & x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-\\frac{1}{e}x^{-3}e^{-x}&\\text{if }x<0\\\\x^{-3}e^{1-x}&\\text{if }x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\begin{cases} - \\frac{1}{e} x^{-3} e^{-x} & x<0 \\\\ e^{1-x} x^{-3} & x>0 \\end{cases} \\text{ as } \\epsilon \\to 0^{+} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\begin{cases} - \\frac{1}{e} x^{-3} e^{-x} + \\epsilon^{-3/2} \\left( Z\\left(\\frac{x}{\\epsilon^{1/2}}\\right) - \\frac{1}{e} |x|^{-3} \\right) & \\text{for } x < 0 \\\\ e^{1-x} x^{-3} + \\epsilon^{-3/2} \\left( Z\\left(\\frac{x}{\\epsilon^{1/2}}\\right) - e |x|^{-3} \\right) & \\text{ for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx\\begin{cases}e^{-1}(-x)^{-3}e^{-x}&x<0\\\\x^{-3}e^{1-x}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\epsilon^{-3/2}e\\,D_{-3}\\!\\left(\\frac{x}{\\epsilon^{1/2}}\\right)e^{\\frac{x^2}{4\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx e\\,\\epsilon^{-3/2}\\exp\\!\\left(\\frac{x^{2}}{4\\epsilon}\\right)D_{-3}\\!\\left(\\frac{x}{\\epsilon^{1/2}}\\right)+e|x|^{-3}\\left(e^{-|x|}-1\\right)\\,}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\epsilon^{-3/2}Y\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)+\\begin{cases}-\\frac{1}{e}x^{-3}(e^{-x}-1),&x<0\\\\ e\\,x^{-3}(e^{-x}-1),&x>0\\end{cases}\\) where \\(Y\\) solves \\(Y''-\\xi Y'-3Y=0\\) with specified asymptotics"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y = e^{-(x+1)/\\epsilon} + e^{(x-1)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}-\\frac{1}{e}\\frac{e^{-x}}{x^3},&x<0\\\\ \\frac{e^{1-x}}{x^3},&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-\\frac{1}{e}x^{-3}e^{-x}&-1\\le x<0\\\\ e^{1-x}x^{-3}&0<x\\le 1\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\epsilon^{-3/2} f\\left(\\frac{x}{\\epsilon^{1/2}}\\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} e^{2x+2} & \\text{for } x < 0 \\\\ e^{1-x} x^{-3} & \\text{ for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ y(x) = y_{\\text{outer}}(x) + (1 - e^2) e^{- (x+1)/\\varepsilon} + \\frac{e \\varepsilon^{-3/2}}{B} y_2\\left( \\frac{x}{\\varepsilon^{1/2}} \\right) - e |x|^{-3} \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}\\left(-\\frac{1}{e}\\right)\\frac{e^{-x}}{x^{3}}&x<0\\\\[4pt]\\frac{e^{1-x}}{x^{3}}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} \\dfrac{1}{e}  |x|^{-3} e^{-x} & \\text{if } x < 0 \\\\ e^{1-x} x^{-3} & \\text{if } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} - \\frac{1}{e} e^{-x} x^{-3} & \\text{ for } x < 0 \\\\ e^{1-x} x^{-3} & \\text{ for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)=\\begin{cases}e^{-1}(-x)^{-3}(e^{-x}-1)+\\epsilon^{-3/2}f(x/\\epsilon^{1/2}),&x<0\\\\ e\\,x^{-3}(e^{-x}-1)+\\epsilon^{-3/2}f(x/\\epsilon^{1/2}),&x>0\\end{cases}\\) where \\(f''-\\xi f'-3f=0\\) with specified asymptotics"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}\\dfrac{e^{1-x}}{x^3}&x>0\\\\[4pt]-\\dfrac{e^{-x-1}}{x^3}&x<0\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y_app = e^{(x-1)/\\epsilon} + e^{-(x+1)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{cases}-e^{-x-1}x^{-3}&x<0\\\\e^{1-x}x^{-3}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-\\dfrac{1}{e}\\dfrac{e^{-x}}{x^{3}}&x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^{3}}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[y(x)=\\begin{cases}-x^{-3}e^{-x-1}&x<0\\\\x^{-3}e^{1-x}&x>0\\end{cases}\\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx\\begin{cases}-\\frac{1}{e}x^{-3}e^{-x}&x<0\\\\e^{1-x}x^{-3}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}e^{-1}(-x)^{-3}e^{-x}&x<0\\\\ e^{1-x}x^{-3}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-\\frac{1}{e}x^{-3}e^{-x}&x<0\\\\ e\\,x^{-3}e^{-x}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases} e^{2} + \\left(1 - e^{2}\\right) e^{-\\frac{x+1}{\\epsilon}} & \\text{for } |x + 1| = O(\\epsilon) \\\\ - e x^{-3} e^{-x} & \\text{for } -1 < x < 0 \\text{ and } |x| \\gg \\epsilon^{1/2} \\\\ e\\epsilon^{-3/2}\\ \\Phi\\!\\left(\\frac{x}{\\epsilon^{1/2}}\\right) & \\text{for } |x| = O(\\epsilon^{1/2}) \\\\ e^{1-x} / x^{3} & \\text{for } 0 < x \\leq 1 \\text{ and } |x| \\gg \\epsilon^{1/2} \\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\exp(\\sign(x)(1-|x|))}{|x|^3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=e^{\\sign(x)}|x|^{-3}e^{-x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-\\frac{1}{e}e^{-x}x^{-3}&x<0\\\\e^{1-x}x^{-3}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}\\frac{e^{1-x}}{x^3}&x>0\\\\-\\frac{1}{e}\\frac{e^{-x}}{x^3}&x<0\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\approx -e^{-1}x^{-3}e^{-x} (with an attempted boundary layer correction near x=1)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx - e^{-1} x^{-3} e^{-x} + \\left(1 + e^{-2}\\right) e^{-\\frac{1 - x}{\\epsilon}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=e^{-(x+1)/\\epsilon}+e^{-(1-x)/\\epsilon}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-\\dfrac{e^{-x}}{e x^{3}}&x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^{3}}&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\frac{e^{1-x}}{x^{3}} + \\left(1 + e^{2}\\right) \\exp\\left(-\\frac{x+1}{\\epsilon}\\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = - \\frac{e^{-x-1}}{x^3} + \\left(1 + e^{-2}\\right) e^{- (1 - x) / \\epsilon} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\exp\\left(-\\frac{x+1}{\\varepsilon}\\right) + \\exp\\left(-\\frac{1-x}{\\varepsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{e^{1-|x|}}{|x|^3} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "For x < 0, y(x) = e^{-1} (-x)^{-3} e^{-x}; For x > 0, y(x) = e x^{-3} e^{-x}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} - \\frac{1}{e} e^{-x} x^{-3} & \\text{for } x < 0 \\\\ e^{1-x} x^{-3} & \\text{for } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} - \\frac{1}{e} x^{-3} e^{-x} & for x < 0 \\\\ e^{1} x^{-3} e^{-x} & for x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} \\dfrac{e^{-1 - x}}{(-x)^3} & \\text{for } -1 \\leq x < 0 \\\\ \\dfrac{e^{1 - x}}{x^3} & \\text{ for } 0 < x \\leq 1 \\end{cases} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ y(x) = \\begin{cases} - \\frac{1}{e} x^{-3} e^{-x} & \\text{for } x < 0 \\\\ x^{-3} e^{1-x} & \\text{for } x > 0 \\end{cases} \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = - \\frac{1}{e} x^{-3} e^{-x} + \\left(1 + \\frac{1}{e^{2}}\\right) e^{(x-1)/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\epsilon^{-3/2} Z\\left(\\frac{x}{\\epsilon^{1/2}}\\right)\\ \\text{where } Z(\\xi)\\ \\text{solves } Z'' - \\xi Z' - 3Z = 0\\ \\text{with } \\lim_{\\xi\\to\\infty}\\xi^{3}Z(\\xi)=e,\\ \\lim_{\\xi\\to-\\infty}\\xi^{3}Z(\\xi)=-e^{-1}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} \\dfrac{e^{-x}}{e (-x)^3} & x < 0 \\\\ e \\dfrac{e^{-x}}{x^3} & x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx\\begin{cases}-\\dfrac{e^{-x-1}}{x^{3}}&x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^{3}}&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx y_{\\text{inner}}\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\text{ for }|x|\\lesssim\\sqrt{\\epsilon},\\ \\text{where }y_{\\text{inner}}(\\xi)\\text{ solves } \\frac{d^2 y}{d\\xi^2}-\\xi\\frac{dy}{d\\xi}-3y=0\\text{ with matching};\\ \\text{for }|x|\\gg\\sqrt{\\epsilon},\\ y(x)\\approx \\begin{cases} e^{1-x}x^{-3} & x>0\\\\ e^{-1}(-x)^{-3}e^{-x} & x<0\\end{cases} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=-e^{2}+(e^{2}+1)e^{-(x+1)/\\epsilon}},\\ \\boxed{y(x)=e\\,\\epsilon^{-3/2}\\phi(x/\\epsilon^{1/2})\\ \\text{with }\\phi''-\\zeta\\phi'-3\\phi=0},\\ \\boxed{y(x)=-e|x|^{-3}e^{-x}\\ (-1<x<0)},\\ \\boxed{y(x)=e x^{-3}e^{-x}\\ (0<x\\le1)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = -\\sqrt{\\frac{2}{\\pi}}\\,\\epsilon\\,\\exp\\!\\left(-\\frac{x^{2}}{4\\epsilon}\\right)\\left[ D_{-3}\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right) + D_{-3}\\!\\left(-\\frac{x}{\\sqrt{\\epsilon}}\\right) \\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\begin{cases} e^{-1} \\left( e^{-x} - 1 \\right) |x|^{-3} + e \\epsilon^{-3/2} \\hat{Y}\\left( \\frac{x}{\\epsilon^{1/2}} \\right) & \\text{ if } x < 0 \\\\ \\left( e^{1-x} - e \\right) |x|^{-3} + e \\epsilon^{-3/2} \\hat{Y}\\left( \\frac{x}{\\epsilon^{1/2}} \\right) & \\text{ if } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)=\\begin{cases}-\\dfrac{1}{e}x^{-3}e^{-x}&x<0\\\\ e^{1-x}x^{-3}&x>0\\end{cases}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\begin{cases}-\\dfrac{1}{e}x^{-3}e^{-x}&\\text{for }x<0\\\\e^{1-x}x^{-3}&\\text{for }x>0\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{app}}(x)=x^{-3}e^{1-x}+(1+e^{2})e^{-(x+1)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  }
+]

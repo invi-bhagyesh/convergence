@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "0.9558\\,\\epsilon^{-1/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{2}\\sqrt{\\frac{\\pi}{\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1+\\pi^4}} {1+\\pi^2} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(\\varepsilon)\\sim \\sqrt{\\frac{\\pi}{\\varepsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ I \\sim \\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{\\pi^2 e^{-\\pi}}{1 + \\pi^2} \\right) \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{ \\sqrt{\\pi} }{ \\sqrt{\\varepsilon} } \\left( \\dfrac{1}{2} + \\dfrac{ e^{-\\pi} \\, \\sqrt{1 + \\pi^{4} } }{ 1 + \\pi^{2} } \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\varepsilon}} \\left( \\frac{1}{2} + e^{-\\pi} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^{4}} }{1 + \\pi^{2}} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\dfrac{ \\sqrt{\\pi} }{ \\sqrt{\\epsilon} } \\left( \\dfrac{1}{2} + \\dfrac{ e^{-\\pi}  \\sqrt{1 + \\pi^{4}} }{1 + \\pi^{2}} \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\pi}\\epsilon^{-1/2}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^{2}} \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4} }{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{ \\sqrt{\\pi} }{ \\sqrt{ \\varepsilon } } \\left( \\frac{1}{2} + \\frac{ e^{-\\pi} \\sqrt{ 1 + \\pi^{4} } }{ 1 + \\pi^{2} } \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\dfrac{\\pi}{\\epsilon}} \\left( \\dfrac{1}{2} + \\dfrac{e^{-\\pi} \\sqrt{1 + \\pi^{4}}}{1 + \\pi^{2}} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{\\sqrt{\\epsilon}} \\left( \\frac{\\sqrt{\\pi}}{2} + \\frac{e^{-\\pi} \\sqrt{\\pi (1 + \\pi^4)} }{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^{4}} }{1 + \\pi^{2}} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\varepsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left(\\dfrac{1}{2}+\\dfrac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[\\;I(\\epsilon)\\sim \\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left(\\frac12+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)\\;\\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\varepsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4} }{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}} \\left( \\dfrac{1}{2} + \\dfrac{e^{-\\pi} \\sqrt{1 + \\pi^{4}}}{1 + \\pi^{2}} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^{4}} {1 + \\pi^{2}} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}} \\left( \\frac{1}{2} + e^{-\\pi} \\frac{ \\sqrt{1 + \\pi^4} }{1 + \\pi^2} \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac12+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left(\\dfrac{1}{2}+\\dfrac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + e^{-\\pi} \\frac{\\sqrt{1 + \\pi^4}}{1 + \\pi^{2}} \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\varepsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt\\epsilon}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{\\sqrt{\\pi}}{\\sqrt{\\varepsilon}}\\left(\\dfrac{1}{2}+\\dfrac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{2} \\sqrt{\\frac{\\pi}{\\epsilon}} + \\frac{e^{-\\pi}}{1 + \\pi^2} \\sqrt{\\frac{\\pi (1 + \\pi^4)}{\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^{4}}}{1 + \\pi^{2}} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^{4}}}{1 + \\pi^{2}} \\right) \\sqrt{\\frac{\\pi}{\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4} }{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{\\sqrt{\\pi}}{\\sqrt{\\varepsilon}}\\left(\\frac12+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{ \\sqrt{\\pi} }{ \\sqrt{\\epsilon} } \\left( \\frac{1}{2} + \\frac{ e^{-\\pi} \\sqrt{1 + \\pi^{4}} }{ 1 + \\pi^{2} } \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left(\\frac{1}{2}+e^{-\\pi}\\frac{\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^{4}}}{1 + \\pi^{2}} \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+e^{-\\pi}\\frac{\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\dfrac{ \\sqrt{\\pi} }{ \\sqrt{\\epsilon} } \\left( \\dfrac{1}{2} + \\dfrac{ e^{-\\pi} \\sqrt{1 + \\pi^{4}} }{ 1 + \\pi^{2} } \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\left( \\frac{\\sqrt{\\pi}}{2} + \\frac{\\pi^{5/2} e^{-\\pi}}{1 + \\pi^2} \\right)\\epsilon^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{ \\sqrt{\\pi} }{ \\sqrt{\\epsilon} } \\left( \\dfrac{1}{2} + \\dfrac{ e^{-\\pi} \\sqrt{1 + \\pi^{4}} }{ 1 + \\pi^{2} } \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{\\frac{\\pi}{\\varepsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{1}{2} \\sqrt{\\dfrac{\\pi}{\\epsilon}} + \\dfrac{e^{-\\pi}}{1 + \\pi^{2}} \\sqrt{\\dfrac{\\pi (1 + \\pi^{4})}{\\epsilon}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}} \\left( \\dfrac{1}{2} + \\dfrac{e^{-\\pi} \\sqrt{1 + \\pi^{4}}}{1 + \\pi^{2}} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{ e^{-\\pi} \\sqrt{1 + \\pi^{4}} }{ 1 + \\pi^{2} } \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{ \\sqrt{\\pi} }{ \\sqrt{\\epsilon} } \\left( \\dfrac{ 1 }{ 2 } + \\dfrac{ e^{-\\pi} \\, \\sqrt{ 1 + \\pi^{4} } }{ 1 + \\pi^{2} } \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\varepsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left(\\dfrac{1}{2}+\\dfrac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left(\\dfrac{1}{2}+\\dfrac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\varepsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}} \\left( \\frac{1}{2} + \\frac{ e^{-\\pi} \\sqrt{1 + \\pi^4} }{1 + \\pi^2} \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\varepsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+\\frac{\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}e^{-\\pi}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{ \\sqrt{\\pi} }{ \\sqrt{\\epsilon} } \\left( \\dfrac{1}{2} + e^{-\\pi} \\sqrt{ \\dfrac{1 + \\pi^{4} }{ (1 + \\pi^{2})^{2} } } \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{ \\sqrt{\\pi} }{ \\sqrt{\\epsilon} } \\left( \\frac{1}{2} + \\frac{ e^{-\\pi} \\sqrt{1 + \\pi^{4}} }{1 + \\pi^{2}} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\pi}\\,\\epsilon^{-1/2}\\left(\\frac{1}{2}+\\frac{\\pi^{2}e^{-\\pi}}{1+\\pi^{2}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^{4}}}{1 + \\pi^{2}} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+e^{-\\pi}\\frac{\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\varepsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{4\\epsilon}}+\\frac{e^{-\\pi}}{1+\\pi^2}\\sqrt{\\frac{\\pi}{\\epsilon}(1+\\pi^4)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+e^{-\\pi}\\frac{\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left(\\dfrac{1}{2}+\\dfrac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left(\\frac12+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{1}{2}\\sqrt{\\dfrac{\\pi}{\\epsilon}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{1}{2} \\sqrt{\\frac{\\pi}{\\epsilon}} + \\frac{e^{-\\pi}}{1 + \\pi^{2}} \\sqrt{ \\frac{\\pi (1 + \\pi^{4}) }{\\epsilon} } }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left(\\frac{1}{2}+e^{-\\pi}\\frac{\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{2\\sqrt{\\epsilon}}+\\frac{\\pi^{5/2}e^{-\\pi}}{(1+\\pi^2)\\sqrt{\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^{4}}}{1 + \\pi^{2}} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{1}{2} \\sqrt{\\frac{\\pi}{\\epsilon}} + \\frac{e^{-\\pi}}{1 + \\pi^{2}} \\sqrt{\\frac{\\pi (1 + \\pi^{4})}{\\epsilon}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\varepsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\left(\\frac{\\sqrt{\\pi}}{2}+\\frac{e^{-\\pi}\\sqrt{\\pi(1+\\pi^4)}}{1+\\pi^2}\\right)\\frac{1}{\\sqrt{\\epsilon}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{ \\sqrt{\\pi} }{ \\sqrt{\\epsilon} } \\left( \\dfrac{1}{2} + \\dfrac{ e^{-\\pi} \\sqrt{1 + \\pi^{4}} }{1 + \\pi^{2}} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\pi}\\,\\varepsilon^{-1/2}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left(\\frac{1}{2}+\\frac{\\pi^{2}e^{-\\pi}}{1+\\pi^{2}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{1}{2}\\sqrt{\\dfrac{\\pi}{\\epsilon}}+\\dfrac{e^{-\\pi}\\sqrt{\\pi(1+\\pi^4)}}{(1+\\pi^2)\\sqrt{\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\varepsilon}}\\left(\\frac{1}{2}+e^{-\\pi}\\frac{\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{1}{2}\\sqrt{\\dfrac{\\pi}{\\varepsilon}}+\\dfrac{e^{-\\pi}}{1+\\pi^2}\\sqrt{\\dfrac{\\pi(1+\\pi^4)}{\\varepsilon}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+e^{-\\pi}\\frac{\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\pi}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)\\epsilon^{-1/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left(\\frac12+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac12+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left(\\frac{1}{2}+e^{-\\pi}\\frac{\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^{4}}}{1 + \\pi^{2}} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left(\\dfrac{1}{2}+\\dfrac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\int_{0}^{5} \\frac{e^{-x}}{1 + x^{2}} \\exp\\left( -\\epsilon \\frac{\\sin^{2} x}{1 + x^{4}} \\right) dx \\sim \\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + e^{-\\pi} \\frac{\\sqrt{1 + \\pi^{4}}}{1 + \\pi^{2}} \\right) \\text{ as } \\epsilon \\rightarrow \\infty }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\sqrt{\\frac{\\pi}{\\varepsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^{4}}}{1 + \\pi^{2}} \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left(\\frac{1}{2}+e^{-\\pi}\\frac{\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+e^{-\\pi}\\frac{\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}} \\left( \\frac{1}{2} + \\frac{\\pi^{2} e^{-\\pi}}{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^{4}}}{1 + \\pi^{2}} \\right) \\sqrt{\\frac{\\pi}{\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left(\\frac12+e^{-\\pi}\\frac{\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{2}\\sqrt{\\frac{\\pi}{\\epsilon}}+\\frac{e^{-\\pi}}{1+\\pi^2}\\sqrt{\\frac{\\pi(1+\\pi^4)}{\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\varepsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}} \\left( \\frac{1}{2} + \\frac{ e^{-\\pi} \\sqrt{1 + \\pi^{4}} }{ 1 + \\pi^{2}} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + e^{-\\pi} \\frac{\\sqrt{1 + \\pi^{4}}}{1 + \\pi^{2}} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{ \\frac{\\pi}{\\epsilon} } \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4} }{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\epsilon^{-1/2}\\left[\\frac{\\sqrt{\\pi}}{2}+\\frac{e^{-\\pi}\\sqrt{\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{2}\\sqrt{\\frac{\\pi}{\\epsilon}}+\\frac{e^{-\\pi}}{1+\\pi^2}\\sqrt{\\frac{\\pi(1+\\pi^4)}{\\epsilon}}\\approx\\frac{1}{2}\\sqrt{\\frac{\\pi}{\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{ \\sqrt{\\pi} }{ \\sqrt{\\varepsilon} } \\left( \\frac{1}{2} + \\frac{ e^{-\\pi} \\sqrt{1+\\pi^4} }{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "K\\epsilon^{-1/2}\\approx0.95615\\,\\epsilon^{-1/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\varepsilon}}\\left(\\frac12+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\sqrt{\\pi}\\,\\epsilon^{-1/2}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left(\\frac{1}{2}+e^{-\\pi}\\frac{\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{2}\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(1+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\displaystyle I(\\epsilon)\\sim \\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac12+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I \\sim \\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{ e^{-\\pi} \\sqrt{1 + \\pi^4} }{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\left[ \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right] \\sqrt{\\frac{\\pi}{\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}} \\left( \\frac{1}{2} + e^{-\\pi} \\frac{\\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{1}{2}\\sqrt{\\frac{\\pi}{\\epsilon}}+\\frac{e^{-\\pi}}{1+\\pi^2}\\sqrt{\\frac{\\pi(1+\\pi^4)}{\\epsilon}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\frac{0.956}{\\sqrt{\\epsilon}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(\\epsilon) \\sim \\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\( I \\sim \\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{\\sqrt{1 + \\pi^4} e^{-\\pi}}{1 + \\pi^2} \\right) \\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4} }{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\epsilon^{-1/2}\\sqrt{\\pi}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}}{1+\\pi^2}\\sqrt{1+\\pi^4}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\displaystyle I\\sim \\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left(\\frac12+e^{-\\pi}\\frac{\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\pi}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)\\varepsilon^{-1/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + e^{-\\pi} \\frac{ \\sqrt{1+\\pi^4} }{1+\\pi^2} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\varepsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1+\\pi^4} }{1+\\pi^2} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{2}\\sqrt{\\frac{2\\pi}{2\\epsilon}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{2}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{2}\\sqrt{\\frac{\\pi}{\\epsilon}}+\\frac{e^{-\\pi}}{1+\\pi^2}\\sqrt{\\frac{\\pi(1+\\pi^4)}{\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\varepsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + e^{-\\pi} \\frac{ \\sqrt{1 + \\pi^4} }{1 + \\pi^2} \\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(\u03b5) \u223c \\frac{ \\sqrt{\\pi} }{ \\sqrt{\\epsilon} } \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1+\\pi^4}}{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left[\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I \u223c \\sqrt{\\frac{\\pi}{\\epsilon}}\\left[\\frac{1}{2}+e^{-\\pi}\\frac{\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right]"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\displaystyle I(\\epsilon)\\sim \\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac12+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{\\sqrt{\\epsilon}} \\sqrt{\\pi} \\left( \\frac{1}{2} + \\sqrt{1 + \\pi^4}\\frac{e^{-\\pi}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{\\sqrt{\\pi}}{2\\sqrt{\\epsilon}}\\left(1+\\sqrt{2}\\,e^{-\\pi}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+e^{-\\pi}\\frac{\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)+o(\\epsilon^{-1/2})"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ I(\\epsilon) \\sim \\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right) \\]"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{2}\\epsilon^{-1/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "1.84237 / \\sqrt{\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{ e^{-\\pi} \\sqrt{1 + \\pi^4} }{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{2 \\sqrt{\\epsilon}} + \\frac{e^{-\\pi} \\sqrt{\\pi} \\sqrt{1 + \\pi^4} }{(1 + \\pi^2) \\sqrt{\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\varepsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{2}\\sqrt{\\frac{\\pi}{\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\varepsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\varepsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\sqrt{\\frac{\\pi}{\\varepsilon}} \\left( \\frac{1}{2} + e^{-\\pi} \\sqrt{ \\frac{1 + \\pi^4}{(1 + \\pi^2)^2} } \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\dfrac{ \\sqrt{\\pi} }{ \\sqrt{\\epsilon} } \\left( \\frac{1}{2} + e^{-\\pi} \\frac{ \\sqrt{1 + \\pi^{4} }{ 1 + \\pi^{2} } \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\varepsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\displaystyle I \\sim \\frac{\\sqrt{\\pi}}{2\\sqrt{\\epsilon}}+\\frac{e^{-\\pi}\\sqrt{\\pi}\\sqrt{1+\\pi^{4}}}{\\sqrt{\\epsilon}(1+\\pi^{2})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\left( \\frac{\\sqrt{\\pi}}{2} + \\frac{e^{-\\pi}\\sqrt{\\pi(1+\\pi^4)}}{1+\\pi^2} \\right)\\epsilon^{-1/2}+\\mathcal{O}(\\epsilon^{-1})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I \\sim \\frac{1}{2}\\sqrt{\\frac{\\pi}{\\epsilon}}+e^{-\\pi}\\sqrt{\\frac{\\pi(1+\\pi^4)}{\\epsilon(1+\\pi^2)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^{4}}}{1 + \\pi^{2}} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{\\sqrt{\\pi}}{\\sqrt{\\varepsilon}}\\left(\\frac{1}{2}+\\frac{e^{-\\pi}\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}} \\left( \\frac{1}{2} + \\frac{\\sqrt{1 + \\pi^{4}}  e^{-\\pi}}{1 + \\pi^{2}} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}} \\left(\\dfrac{1}{2\\sqrt{2}}+\\dfrac{\\sqrt{1+\\pi^{4}}\\,e^{-\\pi}}{1+\\pi^{2}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\left( \\dfrac{1}{2} + \\dfrac{ e^{-\\pi} \\sqrt{1 + \\pi^{4}} }{1 + \\pi^{2}} \\right) \\sqrt{ \\dfrac{\\pi}{\\epsilon} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^{4}}}{1 + \\pi^{2}} \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left(\\frac{1}{2}+e^{-\\pi}\\frac{\\sqrt{1+\\pi^{4}}}{1+\\pi^{2}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{2}\\sqrt{\\frac{\\pi}{\\varepsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^{4}}}{1 + \\pi^{2}} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\dfrac{\\pi}{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^4}}{1 + \\pi^2} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}}\\left(\\frac{1}{2}+e^{-\\pi}\\frac{\\sqrt{1+\\pi^4}}{1+\\pi^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{\\dfrac{\\pi}{\\varepsilon}} \\left( \\dfrac{1}{2} + \\dfrac{e^{-\\pi} \\sqrt{1 + \\pi^{4}}}{1 + \\pi^{2}} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{\\pi}}{\\sqrt{\\epsilon}} \\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^{4}} }{1 + \\pi^{2}} \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\left( \\frac{1}{2} + \\frac{e^{-\\pi} \\sqrt{1 + \\pi^{4}}}{1 + \\pi^{2}} \\right) \\sqrt{\\frac{\\pi}{\\epsilon}}"
+  }
+]

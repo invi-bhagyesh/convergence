@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{unif}(x)=\\frac{\\sqrt{|\\sin(x)|}}{\\sqrt{\\sin(1)}}-\\exp\\left(-\\frac{2\\tan(1)(x+1)}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases}0 & -1 \\le x < 0 \\\\[6pt]\\sqrt{\\dfrac{\\sin(x)}{\\sin(1)}} & 0 < x \\le 1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y_{unif}(x) = \\frac{\\sqrt{\\sin x} - \\sqrt{x}}{\\sqrt{\\sin(1)}} H(x) + \\frac{\\epsilon^{1/4}}{\\sqrt{2\\sin(1)}} e^{\\frac{x^2}{2\\epsilon}} D_{1/2}\\left(\\sqrt{\\frac{2}{\\epsilon}} x\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\epsilon^{1/4}\\,\\frac{2^{-1/4}}{\\sqrt{\\sin(1)}}\\exp\\!\\Bigl(\\frac{x^{2}}{2\\epsilon}\\Bigr)D_{1/2}\\!\\Bigl(\\sqrt{\\frac{2}{\\epsilon}}\\,x\\Bigr)+\\Theta(x)\\Bigl[\\sqrt{\\frac{\\sin(x)}{\\sin(1)}}-\\sqrt{\\frac{x}{\\sin(1)}}\\Bigr]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\sqrt{\\frac{\\sin(x)}{\\sin(1)}}\\cdot \\frac12\\left(1+\\tanh\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases}0 & \\text{if } x < 0 \\\\ \\frac{\\sqrt{\\sin(x)}}{\\sqrt{\\sin(1)}} & \\text{if } x > 0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_out(x)=sqrt(sin x/sin 1) for x>0 and sqrt(-sin x/sin 1) for x<0; composite y(x)=y_out(x)-exp(-2 tan(1)(x+1)/epsilon)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}} - \\exp\\!\\Big(-\\frac{2\\,\\tan(1)\\,(x+1)}{\\varepsilon}\\Big) }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 \u221a(|sin(x)|/sin(1)) - e^{-2 tan(1)(x+1)/\u03b5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{comp}}(x)=\\dfrac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}}\\cdot \\dfrac12\\left[1+\\operatorname{erf}\\!\\left(\\dfrac{x}{\\sqrt{2\\epsilon}}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases} 0, & -1 \\le x \\le 0 \\\\ \\sqrt{\\frac{\\sin(x)}{\\sin(1)}}, & 0 < x \\le 1 \\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\displaystyle y(x)\\approx\\begin{cases}0,&-1\\le x\\le0,\\\\ \\sqrt{\\frac{\\sin x}{\\sin1}},&0\\le x\\le1.\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx \\sqrt{\\frac{\\sin(x)}{\\sin(1)}}\\cdot \\frac12\\left(1+\\operatorname{erf}\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx \\epsilon^{1/4} W_0\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right) + C_0 \\sqrt{\\sin(x)} H(x) + \\left[1 - C_0 \\sqrt{\\sin(1)}\\right] e^{-2 \\tan(1) \\frac{1-x}{\\epsilon}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{comp}}(x)=\\sqrt{\\frac{|\\sin x|}{\\sin 1}}-e^{-2\\tan(1)\\,(x+1)/\\varepsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x) = \\sqrt{\\frac{|\\sin x|}{\\sin 1}} \\left[ 1 - \\exp\\left( -\\frac{2 \\tan 1\\,(x+1)}{\\varepsilon} \\right) \\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{1}{\\sqrt{\\sin 1}}\\big(\\sqrt{\\sin x}\\,H(x)-\\sqrt{x}\\,H(x)\\big)+\\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}}\\,H_{1/2}\\!\\big(\\frac{x}{\\sqrt{\\epsilon}}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sqrt{\\frac{\\sin(x) + \\sqrt{\\sin^2(x)}}{2\\sin(1)}} \\left(1 - e^{-2\\tan(1)(x+1)/\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x) = \\frac{\\sqrt{\\sin(x)}}{\\sqrt{\\sin(1)}} H(x) + \\frac{\\epsilon^{1/4}}{\\sqrt{2\\pi\\sin(1)}}\\,\\Gamma\\!\\left(\\frac{3}{4}\\right) D_{-1/2}\\!\\left(-\\sqrt{\\frac{2}{\\epsilon}}\\,x\\right) - \\frac{\\sqrt{x}}{\\sqrt{\\sin(1)}} H(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}} - \\exp\\!\\Big[-\\,\\frac{2\\,\\tan(1)}{\\epsilon}\\,(x+1)\\Big] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\begin{cases} 0, & -1 \\le x \\le 0,\\\\[6pt] \\sqrt{\\frac{\\sin x}{\\sin 1}}, & 0 \\le x \\le 1. \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{1}{2}\\left(1 + \\operatorname{erf}\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\right) \\frac{\\sqrt{\\sin(x)}}{\\sqrt{\\sin(1)}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\sqrt{\\frac{\\sin x + |\\sin x|}{2\\sin 1}} \\; \\frac{1 + \\operatorname{erf}\\!\\bigl( \\frac{x}{\\sqrt{2\\epsilon}} \\bigr)}{2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim \\begin{cases}\\varepsilon^{1/4}2^{-1/4}(\\sin 1)^{-1/2}e^{x^{2}/(2\\varepsilon)}\\left[D_{1/2}\\!\\left(\\frac{\\sqrt{2}x}{\\sqrt{\\varepsilon}}\\right)-\\frac12D_{-1/2}\\!\\left(\\frac{\\sqrt{2}x}{\\sqrt{\\varepsilon}}\\right)\\right],&-1\\le x\\le 0,\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}}+\\varepsilon^{1/4}2^{-1/4}(\\sin 1)^{-1/2}e^{x^{2}/(2\\varepsilon)}\\left[D_{1/2}\\!\\left(\\frac{\\sqrt{2}x}{\\sqrt{\\varepsilon}}\\right)-\\frac12D_{-1/2}\\!\\left(\\frac{\\sqrt{2}x}{\\sqrt{\\varepsilon}}\\right)\\right]-\\sqrt{\\frac{x}{\\sin 1}},&0<x\\le 1.\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\sqrt{\\frac{\\sin x}{\\sin 1}}\\, \\Theta(x) + \\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}} \\Big[ 2^{-1/4} e^{x^{2}/(2\\epsilon)} D_{1/2}\\!\\Big(\\frac{\\sqrt{2}\\,x}{\\epsilon^{1/2}}\\Big) - \\sqrt{\\frac{x}{\\epsilon^{1/2}}}\\, \\Theta(x) \\Big] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\sqrt{\\frac{\\sin x}{\\sin 1}}\\,\\frac{1+\\operatorname{erf}\\!\\bigl(x/\\sqrt{2\\epsilon}\\bigr)}{2}\\ (\\epsilon\\to0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{unif}(x)=\\frac{e^{2\\tan(1)(x+1)/\\epsilon}-1}{e^{4\\tan(1)/\\epsilon}-1}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_{\\text{unif}}(x)\\sim \\exp\\!\\left(-\\frac{2\\tan(1)(1-x)}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_outer(x)=0 (x<0), y_outer(x)=sqrt(sin x/sin 1) (x>0); y_unif(x)=sqrt(sin x/sin 1)H(x)+[2\u0393(1/4)/sqrt(\u03c0 sin 1)]|x| 1F1(1/4;3/2;x^2/\u03b5) - sqrt(x/sin 1)H(x)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)\\approx \\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}}H(x)+\\epsilon^{1/4}\\frac{1}{\\sqrt{2\\sin 1}}V\\!\\left(-\\frac14,\\frac{x}{\\sqrt{\\epsilon}}\\right)-\\frac{\\sqrt{x}}{\\sqrt{\\sin 1}}H(x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}} - \\exp\\!\\Big(-\\frac{2 \\tan(1) (x+1)}{\\varepsilon}\\Big)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\displaystyle y_{\\text{unif}}(x)\\approx \\frac12\\sqrt{\\frac{\\sin x}{\\sin 1}}\\left[1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sqrt{\\frac{|\\,\\sin x\\,|}{\\sin 1}} - \\exp\\!\\Big( -\\frac{2\\,\\tan 1}{\\epsilon}\\,(x+1) \\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_unif(x) ~ \\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}} + \\frac{\\varepsilon^{1/4}}{\\sqrt{2}\\sqrt{\\sin 1}} H_{1/2}\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right) - \\frac{\\sqrt{x}}{\\sqrt{\\sin 1}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{unif}(x) \\approx \\frac{\\sqrt{|\\sin(x)|}}{\\sqrt{\\sin(1)}} \\cdot \\frac{1}{1 + e^{-x/\\sqrt{\\epsilon}}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx \\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}} \\cdot \\frac{1}{2}\\left[1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx\\begin{cases}0,&-1\\le x\\le0\\\\ \\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}},&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x) \\approx \\begin{cases}\\epsilon^{1/4}\\frac{1}{\\sqrt{\\sin 1}}\\,U\\!\\left(-\\frac14,\\frac12,\\frac{x^{2}}{\\epsilon}\\right), & -1\\le x\\le 0,\\\\ \\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}} + \\epsilon^{1/4}\\frac{1}{\\sqrt{\\sin 1}}\\left[U\\!\\left(-\\frac14,\\frac12,\\frac{x^{2}}{\\epsilon}\\right)-\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)^{1/2}\\right], & 0\\le x\\le 1,\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sqrt{\\frac{\\sin x}{\\sin 1}}\\,\\Theta(x) + \\epsilon^{1/4}\\,\\frac{e^{x^2/(2\\epsilon)}}{\\sqrt{\\sin 1}} D_{1/2}\\!\\Bigl(\\sqrt{2}\\,\\frac{x}{\\sqrt{\\epsilon}}\\Bigr) - \\epsilon^{1/4}\\,\\frac{1}{\\sqrt{\\sin 1}}\\Bigl(\\frac{x}{\\sqrt{\\epsilon}}\\Bigr)^{1/2}\\Theta(x).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{1}{2}\\left[1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{\\varepsilon}}\\right)\\right]\\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x) \\approx \\begin{cases}\\frac{\\epsilon^{1/4}}{\\sqrt{2\\sin 1}} \\, H_{1/2}\\!\\big(\\frac{x}{\\sqrt{\\epsilon}}\\big), & -1 \\le x < 0,\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}} + \\frac{\\epsilon^{1/4}}{\\sqrt{2\\sin 1}} \\, H_{1/2}\\!\\big(\\frac{x}{\\sqrt{\\epsilon}}\\big) - \\sqrt{\\frac{x}{\\sin 1}}, & 0 \\le x \\le 1,\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases} 0 & \\text{for } -1 \\le x < 0 \\\\ \\frac{\\sqrt{\\sin(x)}}{\\sqrt{\\sin(1)}} & \\text{for } 0 < x \\le 1 \\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}}\\;\\Theta(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\begin{cases}\\displaystyle \\frac{\\epsilon^{1/4}}{2\\sqrt{\\sin 1}} \\Big[U\\!\\Big(-\\frac14,\\frac12,\\frac{x^2}{\\epsilon}\\Big) + \\frac{x}{\\sqrt{\\epsilon}}\\,U\\!\\Big(\\frac14,\\frac32,\\frac{x^2}{\\epsilon}\\Big)\\Big], & x<0,\\\\[2ex]\\displaystyle \\sqrt{\\frac{\\sin x}{\\sin 1}} + \\frac{\\epsilon^{1/4}}{2\\sqrt{\\sin 1}} \\Big[U\\!\\Big(-\\frac14,\\frac12,\\frac{x^2}{\\epsilon}\\Big) + \\frac{x}{\\sqrt{\\epsilon}}\\,U\\!\\Big(\\frac14,\\frac32,\\frac{x^2}{\\epsilon}\\Big)\\Big] - \\sqrt{\\frac{x}{\\sin 1}}, & x>0,\\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\sqrt{\\frac{\\sin x}{\\sin 1}}\\; \\frac{1}{2}\\Bigl[1+\\operatorname{erf}\\!\\Bigl(\\frac{x}{\\sqrt{2\\epsilon}}\\Bigr)\\Bigr]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\exp\\left(-\\frac{2\\,\\tan(1)\\,(1-x)}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\dfrac{\\sqrt{|\\sin(x)|}}{\\sqrt{\\sin(1)}}\\left(1-\\exp\\!\\left(\\dfrac{2\\tan(-1)(x+1)}{\\epsilon}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\sqrt{\\frac{\\sin x}{\\sin 1}}\\, H(x) + \\frac{\\epsilon^{1/4}}{2^{1/4}\\sqrt{\\sin 1}}\\,\\exp\\!\\Big(\\frac{x^2}{2\\epsilon}\\Big)\\,D_{1/2}\\!\\Big(\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Big) - \\sqrt{\\frac{x}{\\sin 1}}\\, H(x) }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}} - \\exp\\!\\Big(-\\frac{2\\,\\tan 1}{\\varepsilon}\\,(x+1)\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_{\\text{unif}}(x)=\\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}}\\,H(x)+\\epsilon^{1/4}\\frac{1}{\\sqrt{2\\sin 1}}\\exp\\!\\left(\\frac{x^2}{2\\epsilon}\\right)D_{1/2}\\!\\left(\\sqrt{2}\\frac{x}{\\sqrt{\\epsilon}}\\right)-\\frac{\\sqrt{x}}{\\sqrt{\\sin 1}}\\,H(x)\\ (\\epsilon\\to0)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sqrt{\\frac{|\\sin(x)|}{\\sin(1)}} - \\exp\\left(-\\frac{2\\tan(1)(x+1)}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}} - \\exp\\!\\Big[-\\frac{2\\tan 1}{\\epsilon}(x+1)\\Big] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\begin{cases} 0, & -1 \\le x \\le 0, \\\\ \\displaystyle\\sqrt{\\frac{\\sin x}{\\sin 1}}, & 0 < x \\le 1. \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x) \\approx \\frac{1}{\\sqrt{\\sin 1}} \\sqrt{\\sin x}\\,H(x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\exp\\!\\Big(-\\frac{2\\,(1-x)\\,\\tan(1)}{\\epsilon}\\Big)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{1}{\\sqrt{\\sin(1)}}\\left(\\sqrt{\\max(\\sin x,0)}-\\sqrt{\\max(x,0)}+\\epsilon^{1/4}Y_0\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{1}{2\\sqrt{\\sin 1}} \\sqrt{\\sin x}\\left[1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx \\exp\\!\\left(-\\frac{2\\tan(1)(1-x)}{\\epsilon}\\right)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx \\frac{\\sqrt{|\\sin(x)|}}{\\sqrt{\\sin(1)}} \\cdot \\frac{1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)}{2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_unif(x)=sqrt(sin x/sin 1) H(x)+\u03b5^(1/4)/sqrt(sin 1) [ e^{x^2/(2\u03b5)}/2^(1/4) D_{1/2}(sqrt(2)x/sqrt(\u03b5))-(x/sqrt(\u03b5))^{1/2} H(x) ]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}} - \\exp\\!\\Big(-\\frac{2\\tan 1}{\\varepsilon}(x+1)\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\displaystyle y(x)\\sim\\frac{1}{\\sqrt{\\sin 1}}\\,\\sqrt{\\sin x}\\;\\frac{1+\\operatorname{erf}\\!\\bigl(x/\\sqrt{2\\epsilon}\\bigr)}{2}\\qquad (\\epsilon\\to0). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\frac{\\sqrt{\\sin(x)}}{\\sqrt{\\sin(1)}}H(x)+\\epsilon^{1/4}\\frac{e^{x^2/(2\\epsilon)}}{\\sqrt{\\sin(1)}}D_{1/2}\\!\\left(\\sqrt{\\frac{2}{\\epsilon}}\\,x\\right)-\\frac{\\sqrt{x}}{\\sqrt{\\sin(1)}}H(x)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x) = \\sqrt{\\frac{\\sin x}{\\sin 1}}\\, H(x) + \\epsilon^{1/4}\\,\\frac{e^{x^{2}/(2\\epsilon)}}{\\sqrt{2\\sin 1}}\\, D_{1/2}\\!\\Bigl(\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Bigr) - \\sqrt{\\frac{x}{\\sin 1}}\\,H(x)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim \\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}}\\Theta(x)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx\\begin{cases}\\left(\\frac{\\epsilon}{2}\\right)^{1/4}\\frac{e^{x^2/(2\\epsilon)}}{\\sqrt{\\sin 1}}D_{1/2}\\!\\left(\\sqrt{\\frac{2}{\\epsilon}}\\,x\\right),&-1\\le x<0,\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}}+\\left(\\frac{\\epsilon}{2}\\right)^{1/4}\\frac{e^{x^2/(2\\epsilon)}}{\\sqrt{\\sin 1}}D_{1/2}\\!\\left(\\sqrt{\\frac{2}{\\epsilon}}\\,x\\right)-\\sqrt{\\frac{x}{\\sin 1}},&0\\le x\\le 1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)=H(x)\\sqrt{\\frac{\\sin x}{\\sin 1}}+\\epsilon^{1/4}\\frac{2^{-1/4}}{\\sqrt{\\sin 1}}e^{x^2/(2\\epsilon)}D_{1/2}\\!\\left(\\sqrt{\\frac{2}{\\epsilon}}x\\right)-H(x)\\sqrt{\\frac{x}{\\sin 1}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y_{\\text{comp}}(x)=\\sqrt{\\frac{\\sin(x)}{\\sin(1)}}\\,H(x)+\\frac{\\epsilon^{1/4}}{\\sqrt{\\sin(1)}}\\left[ Y_{\\text{recessive}}\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)-H(x)\\sqrt{\\frac{x}{\\sqrt{\\epsilon}}}\\right]$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases}0, & -1 \\le x \\le 0,\\\\[6pt] \\displaystyle\\sqrt{\\frac{\\sin x}{\\sin 1}}, & 0 \\le x \\le 1.\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx \\frac{1}{2\\sqrt{\\sin 1}}\\,\\sqrt{\\sin x}\\,\\Theta(x)\\left[1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}} - \\exp\\!\\Big(-\\frac{2\\tan 1}{\\epsilon}\\,(x+1)\\Big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sqrt{\\frac{|\\sin(x)|}{\\sin(1)}} - \\exp\\left(-\\frac{2 \\tan(1) (x+1)}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_right(x) = sqrt(sin x) / sqrt(sin 1) (with y_left(x)=0 for -1\u2264x\u22640)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}} - \\exp\\!\\Big[-\\frac{2\\tan(1)}{\\epsilon}(x+1)\\Big]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 (sqrt(sin x)/sqrt(sin 1))\u00b7(1/2)[1+erf(x/sqrt(2\u03b5))]"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases} 0, & -1 \\le x \\le 0, \\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}}, & 0 \\le x \\le 1. \\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sqrt{\\frac{\\sin|x|}{\\sin(1)}} \\Bigl[1 - \\exp\\!\\Big(-\\frac{2\\tan(1)(x+1)}{\\varepsilon}\\Bigr)\\Bigr]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}} - \\exp\\!\\Big[-\\frac{2\\,\\tan 1}{\\varepsilon}\\,(x+1)\\Big]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}}-\\exp\\!\\left(-\\frac{2\\tan(1)(x+1)}{\\epsilon}\\right)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{\\sqrt{|\\sin(x)|}}{\\sqrt{\\sin(1)}} - \\exp\\!\\Big(-\\frac{2\\tan(1)(x+1)}{\\epsilon}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x)=\\sqrt{\\frac{|\\sin x|}{\\sin 1}}\\,\\frac12\\left[1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}} - \\exp\\!\\Big[-\\frac{2\\tan 1}{\\epsilon}(x+1)\\Big]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sqrt{\\frac{|\\sin(x)|}{\\sin(1)}} - \\exp\\!\\Bigl(-\\frac{2\\tan(1)\\,(x+1)}{\\varepsilon}\\Bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx\\begin{cases}0,&-1\\le x\\le 0,\\\\ \\sqrt{\\frac{\\sin(x)}{\\sin(1)}}+\\frac{\\epsilon^{1/4}}{2^{1/4}\\sqrt{\\sin(1)}}\\exp\\!\\left(\\frac{x^2}{2\\epsilon}\\right)D_{1/2}\\!\\left(\\sqrt{\\frac{2}{\\epsilon}}\\,x\\right)-\\sqrt{\\frac{x}{\\sin(1)}},&0<x\\le 1.\\end{cases}\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sqrt{\\frac{\\sin(|x|)}{\\sin(1)}} - \\exp\\!\\big(-\\frac{2\\tan(1)(x+1)}{\\epsilon}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y \u2248 y_outer - e^{-2 tan(1) (x+1)/\u03b5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\frac{\\sqrt{|\\sin(x)|}}{\\sqrt{\\sin(1)}}+\\left(1-\\frac{\\sqrt{|\\sin(x)|}}{\\sqrt{\\sin(1)}}\\right)e^{-2\\tan(1)(1-x)/\\epsilon}-\\frac{\\sqrt{|\\sin(x)|}}{\\sqrt{\\sin(1)}}e^{-2\\tan(1)(x+1)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x)=\\sqrt{\\frac{\\sin x}{\\sin 1}}\\,H(x)+\\epsilon^{1/4}\\frac{2^{-1/4}}{\\sqrt{\\sin 1}}e^{x^{2}/(2\\epsilon)}D_{1/2}\\!\\Bigl(\\sqrt{2}\\,\\frac{x}{\\sqrt{\\epsilon}}\\Bigr)-\\sqrt{\\frac{x}{\\sin 1}}\\,H(x)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 sqrt{ sin|x| / sin 1 } - e^{-2 tan(1) (x+1)/\u03b5}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y_{\\text{comp}}(x)=y_{\\text{out}}(x)+y_{\\text{inner\\_left}}(x)+y_{\\text{internal}}(x)-\\sqrt{\\frac{|x|}{\\sin(1)}}-1$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{comp}(x)=C\\sqrt{|\\sin(x)|}-C\\sqrt{\\sin(1)}\\,e^{-2\\tan(1)(x+1)/\\epsilon}+\\left(1-C\\sqrt{\\sin(1)}\\right)e^{-2\\tan(1)(1-x)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\begin{cases}0,&-1\\le x\\le 0\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}},&0\\le x\\le 1\\end{cases}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx\\begin{cases}0&x\\in[-1,0]\\\\ \\sqrt{\\frac{\\sin x}{\\sin1}}&x\\in[0,1]\\end{cases}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx\\{0\\text{ for }x\\le0;\\ \\sqrt{\\sin x/\\sin 1}+(\\varepsilon)^{1/4}F(x/\\sqrt{\\varepsilon})-\\sqrt{x/\\sin 1}\\text{ for }x\\ge0\\}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_unif(x) \u2248 sqrt(|sin(x)|/sin(1)) - exp(-2 tan(1) (x+1)/\u03b5)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\begin{cases} 0, & -1 \\le x < 0, \\\\ \\displaystyle \\frac{\\sqrt{\\sin(x)}}{\\sqrt{\\sin(1)}}, & 0 < x \\le 1. \\end{cases} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y_R(x)=\\sqrt{\\sin x/\\sin 1}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x) = \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}} - \\exp\\!\\left[-\\frac{2\\tan 1\\,(x+1)}{\\epsilon}\\right] + \\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}} \\left[2^{-1/4} e^{x^2/(2\\epsilon)} D_{1/2}\\!\\left(\\sqrt{\\frac{2}{\\epsilon}}\\,x\\right) - \\sqrt{\\left|\\frac{x}{\\sqrt{\\epsilon}}\\right|}\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\frac{1}{2}\\sqrt{\\frac{\\sin(x)}{\\sin(1)}}\\left[1+\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases} 0, & -1 \\le x < 0,\\\\ \\displaystyle \\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}}, & 0 < x \\le 1, \\end{cases} \\qquad (\\epsilon \\to 0). }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}} - \\exp\\!\\Bigl(-\\frac{2\\tan(1)(x+1)}{\\varepsilon}\\Bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\sqrt{\\frac{\\sin x}{\\sin 1}}\\,\\frac{1+\\operatorname{erf}\\!\\big(x/\\sqrt{2\\varepsilon}\\big)}{2}\\, }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx\\begin{cases}0,&-1\\le x<0,\\\\ \\frac{\\sqrt{\\sin(x)}}{\\sqrt{\\sin(1)}},&0\\le x\\le 1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}} - \\exp\\!\\Big(-\\frac{2\\tan(1)(x+1)}{\\varepsilon}\\Big) \\, . }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x)=\\begin{cases}\\displaystyle \\varepsilon^{1/4}\\,\\frac{1}{\\sqrt{\\sin 1}}\\,U\\!\\Big(-\\frac14,\\frac12,\\frac{x^{2}}{\\varepsilon}\\Big), & -1\\le x\\le 0,\\\\[10pt]\\displaystyle \\sqrt{\\frac{\\sin x}{\\sin 1}}+\\varepsilon^{1/4}\\,\\frac{1}{\\sqrt{\\sin 1}}\\,\\Big[U\\!\\Big(-\\frac14,\\frac12,\\frac{x^{2}}{\\varepsilon}\\Big)-\\Big(\\frac{x^{2}}{\\varepsilon}\\Big)^{1/4}\\Big], & 0\\le x\\le 1,\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\exp\\left(-\\frac{2 \\tan(1)}{\\epsilon} (1 - x) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x) \\approx \\sqrt{\\frac{\\sin x}{\\sin 1}}\\,H(x) + \\epsilon^{1/4}\\,\\frac{2^{-1/4}}{\\sqrt{\\sin 1}}\\,e^{x^{2}/(2\\epsilon)}\\,D_{1/2}\\!\\Bigl(\\sqrt{\\tfrac{2}{\\epsilon}}\\,x\\Bigr) - \\sqrt{\\frac{x}{\\sin 1}}\\,H(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)=\\frac{1+\\operatorname{erf}(x/\\sqrt{\\varepsilon})}{2}\\,\\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}}\\) for \\(0<x\\le1\\), and \\(y_{\\text{unif}}(x)=0\\) for \\(-1\\le x\\le0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x)\\approx\\begin{cases}0,&-1\\le x\\le0,\\\\[4pt]\\displaystyle\\sqrt{\\frac{\\sin x}{\\sin 1}},&0\\le x\\le1.\\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y_R(x)=\\sqrt{\\sin(x)/\\sin(1)}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx \\sqrt{\\frac{\\sin x}{\\sin(1)}}\\,H(x)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)\\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}}-\\exp\\!\\left(-\\frac{2\\tan(1)(x+1)}{\\varepsilon}\\right)+\\frac{\\varepsilon^{1/4}}{\\sqrt{\\sin 1}}\\left[Y_0\\!\\left(\\frac{x}{\\sqrt{\\varepsilon}}\\right)-\\sqrt{\\frac{|x|}{\\sqrt{\\varepsilon}}}\\right]\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx \\sqrt{\\frac{\\sin(x)}{\\sin(1)}} \\cdot H(x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{unif}(x)=K\\sqrt{|\\sin(x)|}+(1-K\\sqrt{\\sin(1)})e^{-2\\tan(1)\\frac{1-x}{\\epsilon}}-K\\sqrt{\\sin(1)}e^{-2\\tan(1)\\frac{x+1}{\\epsilon}}+K\\epsilon^{1/4}\\tilde{Y}_p\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)-K\\sqrt{|x|}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y_{\\text{unif}}(x)\\approx \\frac{\\sqrt{|\\sin x|}}{2\\sqrt{\\sin 1}}\\left(1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)\\,}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx \\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}}\\,H(x)+\\epsilon^{1/4}\\frac{1}{2^{1/4}\\sqrt{\\sin 1}}e^{x^2/(2\\epsilon)}D_{1/2}\\!\\left(\\sqrt{2}\\frac{x}{\\sqrt{\\epsilon}}\\right)-\\frac{\\sqrt{x}}{\\sqrt{\\sin 1}}\\,H(x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{1}{\\sqrt{\\sin 1}} \\biggl[ \\sqrt{\\sin x} \\, H(x) + \\Bigl(\\frac{\\varepsilon}{2}\\Bigr)^{1/4} e^{x^2/(2\\varepsilon)} D_{1/2}\\!\\Bigl(\\frac{\\sqrt{2}\\,x}{\\sqrt{\\varepsilon}}\\Bigr) - \\sqrt{x}\\,H(x) \\biggr] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)=\\frac{1}{\\sqrt{\\sin 1}}\\Big[(\\sqrt{\\sin x}-\\sqrt{x})H(x)+\\epsilon^{1/4}2^{-1/4}e^{x^2/(2\\epsilon)}D_{1/2}\\!\\big(\\sqrt{2}\\,x/\\sqrt{\\epsilon}\\big)\\Big]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx \\frac{\\sqrt{|\\sin x|} - \\sqrt{|x|}}{\\sqrt{\\sin 1}} + \\sqrt{\\frac{\\varepsilon}{2\\sin 1}}\\,e^{x^{2}/(2\\varepsilon)} D_{1/2}\\!\\Big(\\frac{\\sqrt{2}\\,x}{\\sqrt{\\varepsilon}}\\Big) - \\exp\\!\\Big(-\\frac{2\\tan 1}{\\varepsilon}(x+1)\\Big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases}0, & -1 \\le x < 0,\\\\[4pt]\\sqrt{\\frac{\\sin(x)}{\\sin(1)}}, & 0 < x \\le 1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\displaystyle y(x)\\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}}-\\exp\\!\\left(-\\frac{2\\tan(1)}{\\varepsilon}(x+1)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{1}{2}\\sqrt{\\frac{\\sin x}{\\sin 1}}\\left(1 + \\operatorname{erf}\\left(\\frac{x}{\\sqrt{\\varepsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases}0, & -1\\le x\\le 0,\\\\ \\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}}, & 0\\le x\\le 1.\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\begin{cases}0, & -1 \\le x < 0, \\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}}, & 0 < x \\le 1.\\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases}0, & -1 \\le x < 0,\\\\[6pt]\\displaystyle \\sqrt{\\frac{\\sin x}{\\sin 1}} \\, \\frac{1 + \\operatorname{erf}\\!\\bigl(\\frac{x}{\\sqrt{2\\,\\epsilon}}\\bigr)}{2}, & 0 \\le x \\le 1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{2}\\sqrt{\\frac{|\\sin x|}{\\sin 1}}\\left[1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{1}{2}\\left[1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right] \\sqrt{\\frac{|\\sin x|}{\\sin 1}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x)\\approx \\sqrt{\\frac{\\sin x}{\\sin 1}}\\,\\frac{1}{2}\\Bigl[1+\\operatorname{erf}\\Bigl(\\frac{x}{\\sqrt{2\\epsilon}}\\Bigr)\\Bigr]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_{\\text{unif}}(x)=\\sqrt{\\frac{\\sin x}{\\sin 1}}\\,\\Theta(x)+\\frac{2^{-1/4}\\varepsilon^{1/4}}{\\sqrt{\\sin 1}}\\Bigl[\\exp\\!\\Big(\\frac{x^{2}}{2\\varepsilon}\\Big)D_{1/2}\\!\\Big(\\sqrt{2}\\frac{x}{\\sqrt{\\varepsilon}}\\Big)-\\sqrt{\\frac{x}{\\sqrt{\\varepsilon}}}\\,\\Theta(x)\\Bigr]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx\\begin{cases}0,&-1\\le x<0,\\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}},&0<x\\le 1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)\\approx\\begin{cases}\\epsilon^{1/4}\\,\\dfrac{2^{-1/4}}{\\sqrt{\\sin 1}}\\,\\exp\\!\\big(\\dfrac{x^{2}}{2\\epsilon}\\big)\\,D_{1/2}\\!\\big(\\dfrac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\big),&-1\\le x<0,\\\\[1ex]\\dfrac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}}+\\epsilon^{1/4}\\,\\dfrac{2^{-1/4}}{\\sqrt{\\sin 1}}\\,\\exp\\!\\big(\\dfrac{x^{2}}{2\\epsilon}\\big)\\,D_{1/2}\\!\\big(\\dfrac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\big)-\\dfrac{\\sqrt{x}}{\\sqrt{\\sin 1}},&0\\le x\\le1.\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx\\begin{cases}0,&-1\\le x\\le0,\\\\ \\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}},&0\\le x\\le1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sqrt{\\frac{\\sin x}{\\sin 1}} \\, \\frac{1}{2}\\left[1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\sqrt{\\frac{\\sin x}{\\sin 1}} \\; \\frac{1 + \\operatorname{erf}\\!\\bigl(\\frac{x}{\\sqrt{2\\epsilon}}\\bigr)}{2} \\; \\Theta(x) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\sqrt{\\frac{\\sin(x)}{\\sin(1)}}\\cdot \\frac{1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)}{2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases}0, & -1 \\le x \\le 0,\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}}, & 0 \\le x \\le 1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x)=\\begin{cases}0,&-1\\le x\\le 0,\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}},&0\\le x\\le 1,\\end{cases}\\ \\text{with a corner layer of width }O(\\sqrt{\\epsilon})\\text{ at }x=0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{\\sqrt{\\sin x}}{2\\sqrt{\\sin 1}} \\left[ 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right) \\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx C \\sqrt{|\\sin(x)|}\\left[1 - \\exp\\left(-2\\tan(1)\\frac{x+1}{\\epsilon}\\right)\\right] + \\left[1 - C\\sqrt{\\sin(1)}\\right]\\exp\\left(-2\\tan(1)\\frac{1-x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\sqrt{\\frac{\\sin x}{\\sin 1}}\\frac12\\left[1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\;\\approx\\;\\sqrt{\\frac{\\sin x}{\\sin 1}}\\,\\Theta(x)\\;+\\;\\frac{\\varepsilon^{1/4}}{2^{1/4}\\sqrt{\\sin 1}}\\exp\\!\\Bigl(\\frac{x^{2}}{2\\varepsilon}\\Bigr)D_{1/2}\\!\\Bigl(\\sqrt{2}\\frac{x}{\\sqrt{\\varepsilon}}\\Bigr)\\;-\\;\\sqrt{\\frac{x}{\\sin 1}}\\,\\Theta(x)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}} \\cdot \\frac{1}{2}\\Big[1 + \\operatorname{erf}\\Big(\\frac{x}{\\sqrt{\\epsilon}}\\Big)\\Big]}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}}\\,\\Bigl(1 - \\exp\\!\\bigl(-\\frac{2\\tan(1)(x+1)}{\\epsilon}\\bigr)\\Bigr)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{1}{2} \\Bigl(1 + \\operatorname{erf}\\!\\bigl(\\frac{x}{\\sqrt{2\\epsilon}}\\bigr)\\Bigr) \\sqrt{\\frac{|\\,\\sin x\\,|}{\\sin 1}} \\qquad (-1 \\le x \\le 1). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\dfrac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}}\\cdot \\tfrac12\\Bigl[1+\\operatorname{erf}\\bigl(\\tfrac{x}{\\sqrt{2\\epsilon}}\\bigr)\\Bigr]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_{\\text{unif}}(x) = \\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}}\\,\\Theta(x) + \\frac{\\epsilon^{1/4}}{2^{1/4}\\sqrt{\\sin 1}} \\Bigg[ e^{x^{2}/(2\\epsilon)} D_{1/2}\\!\\Big(\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Big) - 2^{1/4}\\sqrt{\\frac{x}{\\sqrt{\\epsilon}}}\\,\\Theta(x) \\Bigg]"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x)\\approx\\sqrt{\\frac{\\sin x}{\\sin1}}\\,\\Theta(x)+\\varepsilon^{1/4}\\frac{2^{-1/4}}{\\sqrt{\\sin1}}\\exp\\!\\Big(\\frac{x^{2}}{2\\varepsilon}\\Big)D_{1/2}\\!\\Big(\\sqrt{2}\\,\\frac{x}{\\sqrt{\\varepsilon}}\\Big)-\\sqrt{\\frac{x}{\\sin1}}\\,\\Theta(x). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac12\\left[1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)\\right]\\sqrt{\\frac{\\sin x}{\\sin 1}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\sqrt{\\frac{\\sin x}{\\sin 1}} \\; \\Phi\\!\\Big(\\frac{x}{\\sqrt{\\epsilon}}\\Big), \\qquad \\Phi(\\zeta)=\\frac{1}{2^{1/4}} e^{\\zeta^{2}/2} D_{1/2}\\!\\big(\\sqrt{2}\\,\\zeta\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases}0, & -1 \\le x \\le 0, \\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}}, & 0 < x \\le 1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_unif(x)\u2248{ \u03b5^(1/4)/\u221a(2 sin1) |x/\u221a\u03b5|^(1/2)[D_{-1/2}(x/\u221a\u03b5)+D_{-1/2}(-x/\u221a\u03b5)], x<0;  \u221a(sin x/sin1)+\u03b5^(1/4)/\u221a(2 sin1)(x/\u221a\u03b5)^(1/2)[D_{-1/2}(x/\u221a\u03b5)+D_{-1/2}(-x/\u221a\u03b5)-2(x/\u221a\u03b5)^(1/2)], x>0 }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\frac{1}{2}\\sqrt{\\frac{|\\sin x|}{\\sin 1}}\\left(1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x)=\\sqrt{\\frac{\\sin x}{\\sin 1}}\\,H(x)+\\frac{(\u03b5/2)^{1/4}}{\\sqrt{\\sin 1}}\\,e^{x^{2}/(2\u03b5)}\\,D_{1/2}\\!\\Bigl(\\frac{\\sqrt{2}\\,x}{\\sqrt{\u03b5}}\\Bigr)-\\sqrt{\\frac{x}{\\sin 1}}\\,H(x) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{\\,y_{\\text{unif}}(x)\\sim \\sqrt{\\frac{\\sin x}{\\sin 1}}\\,\\Theta(x)+\\frac{\\epsilon^{1/4}}{\\sqrt{2}\\sqrt{\\sin 1}}\\,H_{1/2}\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)-\\sqrt{\\frac{x}{\\sin 1}}\\,\\Theta(x)\\,}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle \\sqrt{\\frac{\\sin x}{\\sin 1}} + \\frac{1}{\\sqrt{\\sin 1}} \\left(\\frac{\\varepsilon}{2}\\right)^{1/4} \\exp\\left(\\frac{x^2}{2\\varepsilon}\\right) D_{1/2}\\!\\left(\\sqrt{\\frac{2}{\\varepsilon}} x\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\sqrt{\\frac{\\sin x}{\\sin 1}}\\,\\Theta(x) + \\epsilon^{1/4}\\,\\frac{ e^{x^{2}/(2\\epsilon)} }{2\\,D_{1/2}(0)}\\,\\Big[ D_{1/2}\\!\\Big(\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Big) - D_{1/2}\\!\\Big(-\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Big) \\Big] - \\sqrt{\\frac{x}{\\sin 1}}\\,\\Theta(x).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}} \\cdot \\frac{1}{2} \\operatorname{erfc}\\!\\left(-\\frac{x}{\\sqrt{2\\epsilon}}\\right) \\qquad (\\epsilon\\to0). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x)=\\begin{cases}0,&-1\\le x<0,\\\\[4pt]\\sqrt{\\dfrac{\\sin x}{\\sin 1}}\\,\\dfrac{1+\\operatorname{erf}\\!\\bigl(x/\\sqrt{2\\varepsilon}\\bigr)}{2},&0\\le x\\le 1,\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}} \\, \\frac{1 + \\operatorname{erf}\\!\\bigl(\\frac{x}{\\sqrt{2\\epsilon}}\\bigr)}{2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\displaystyle y_{\\text{unif}}(x) \\approx \\frac12 \\sqrt{\\frac{\\sin x}{\\sin 1}} \\left[ 1 + \\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right) \\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)\\approx \\sqrt{\\frac{\\sin x}{\\sin 1}}\\,\\Theta(x)+\\epsilon^{1/4}\\sqrt{\\frac{2}{\\pi}}\\Gamma\\!\\big(\\frac34\\big)e^{x^2/(2\\epsilon)}D_{-1/2}\\!\\big(\\sqrt{2/\\epsilon}\\,x\\big)-\\sqrt{\\frac{x}{\\sin 1}}\\,\\Theta(x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{1}{\\sqrt{\\sin 1}} \\Biggl[ \\sqrt{|\\sin x|}\\,\\Bigl(1 - \\exp\\!\\bigl[-\\tfrac{2\\tan(1)}{\\epsilon}(x+1)\\bigr]\\Bigr) + \\epsilon^{1/4}\\,U\\!\\Bigl(-\\frac{1}{4},\\frac{1}{2},\\frac{x^2}{\\epsilon}\\Bigr) - \\sqrt{|x|}\\Biggr] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 sqrt{sin(x)/sin(1)} H(x) + \u03b5^{1/4} \\frac{1}{2^{1/4} \\sqrt{sin(1)}} e^{x^2/(2\u03b5)} D_{1/2}(\u221a2 x/\u221a\u03b5) - sqrt{x/ sin(1)} H(x)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x)=\\sqrt{\\frac{\\sin x}{\\sin 1}}\\,H(x)+\\epsilon^{1/4}\\Big[\\frac{2^{1/4}}{\\sqrt{\\sin 1}}e^{x^{2}/(2\\epsilon)}D_{1/2}\\!\\big(\\frac{\\sqrt{2}x}{\\sqrt{\\epsilon}}\\big)-\\sqrt{\\frac{x}{\\sqrt{\\epsilon}\\sin 1}}\\,H(x)\\Big]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{\\,y(x)\\approx \\sqrt{\\frac{\\sin x}{\\sin 1}}\\;\\frac12\\left[1+\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)\\right]\\,}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\sqrt{\\frac{\\sin x}{\\sin 1}}\\; \\Theta(x) + \\frac{\\varepsilon^{1/4}}{\\sqrt{\\sin 1}} \\Biggl[ \\frac{x}{\\sqrt{\\varepsilon}}\\,U\\!\\Big(\\frac14,\\frac32,\\frac{x^{2}}{\\varepsilon}\\Big) - \\sqrt{\\frac{x}{\\sqrt{\\varepsilon}}}\\;\\Theta(x) \\Biggr] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases}0,&-1\\le x\\le0,\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}}+\\frac{\\varepsilon^{1/4}}{\\sqrt{\\sin1}}\\left[U\\!\\left(-\\frac14,\\frac12,\\frac{x^2}{\\varepsilon}\\right)-\\left(\\frac{x^2}{\\varepsilon}\\right)^{1/4}\\right],&0<x\\le1,\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}} - \\exp\\!\\Big(-\\frac{2\\tan 1\\,(x+1)}{\\varepsilon}\\Big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}}\\Bigl[1-\\exp\\!\\bigl(-\\frac{2\\tan(1)(x+1)}{\\varepsilon}\\bigr)\\Bigr]\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\begin{cases}0,&-1\\le x<0,\\\\ \\sqrt{\\frac{\\sin(x)}{\\sin(1)}},&0\\le x\\le1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\varepsilon^{1/4}Y(x/\\sqrt{\\varepsilon})+\\frac{\\big(\\sqrt{\\sin x}-\\sqrt{x}\\big)H(x)}{\\sqrt{\\sin(1)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\sqrt{\\frac{\\sin|x|}{\\sin 1}} - \\exp\\!\\Big(-\\frac{2\\tan(1)}{\\epsilon}(x+1)\\Big) + \\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}}\\,e^{x^2/(2\\epsilon)}\\,D_{1/2}\\!\\Big(\\sqrt{2}\\,\\frac{x}{\\sqrt{\\epsilon}}\\Big) - \\sqrt{\\frac{|x|}{\\sin 1}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\sqrt{\\frac{\\sin x}{\\sin 1}}\\,\\Theta(x) + \\epsilon^{1/4}\\,\\frac{2^{-1/4}}{\\sqrt{\\sin 1}}\\exp\\!\\Big(\\frac{x^{2}}{2\\epsilon}\\Big)D_{1/2}\\!\\Big(\\sqrt{\\frac{2}{\\epsilon}}\\,x\\Big) - \\sqrt{\\frac{x}{\\sin 1}}\\,\\Theta(x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\begin{cases} 0, & -1\\le x\\le 0,\\\\[6pt] \\sqrt{\\dfrac{\\sin x}{\\sin 1}}\\,\\dfrac{\\gamma\\!\\big(\\tfrac14,\\,\\tfrac{x^{2}}{2\\epsilon}\\big)}{\\Gamma\\!\\big(\\tfrac14\\big)}, & 0\\le x\\le 1, \\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)=\\sqrt{\\frac{|\\sin x|}{\\sin 1}}-\\exp\\!\\left(-\\frac{2\\tan 1}{\\epsilon}(x+1)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x)\\approx\\begin{cases}0,&-1\\le x<0,\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}}+\\epsilon^{1/4}\\frac{1}{2^{1/4}\\sqrt{\\sin 1}}e^{x^2/(2\\epsilon)}D_{1/2}\\!\\big(\\sqrt{\\tfrac{2}{\\epsilon}}x\\big)-\\frac{1}{\\sqrt{\\sin 1}}\\sqrt{x},&0\\le x\\le 1,\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x) \\approx \\frac{\\sqrt{|\\sin x|} - \\sqrt{|x|}}{\\sqrt{\\sin 1}} - \\exp\\!\\Big(-\\frac{2\\tan(1)(x+1)}{\\epsilon}\\Big) + \\frac{(\\epsilon/2)^{1/4}}{\\sqrt{\\sin 1}} \\exp\\!\\Big(\\frac{x^2}{2\\epsilon}\\Big) D_{1/2}\\!\\Big(\\sqrt{2}\\,\\frac{x}{\\sqrt{\\epsilon}}\\Big)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\begin{cases} 0, & -1 \\le x < 0,\\\\[6pt] \\displaystyle \\sqrt{\\frac{\\sin x}{\\sin 1}}, & 0 < x \\le 1, \\end{cases} \\qquad\\text{as }\\epsilon\\to0.}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\Theta(x)\\left[\\sqrt{\\frac{\\sin x}{\\sin 1}}-\\sqrt{\\frac{x}{\\sin 1}}+\\epsilon^{1/4}\\frac{2^{-1/4}}{\\sqrt{\\sin 1}}e^{x^2/(2\\epsilon)}D_{1/2}\\!\\left(\\frac{\\sqrt2\\,x}{\\sqrt\\epsilon}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x)=\\begin{cases}\\sqrt{\\frac{\\sin x}{\\sin 1}}-\\sqrt{\\frac{x}{\\sin 1}}+\\Big(\\frac{\\epsilon}{2}\\Big)^{1/4}\\frac{1}{\\sqrt{\\sin 1}}e^{x^{2}/(2\\epsilon)}D_{1/2}\\!\\big(\\sqrt{2}\\,x/\\sqrt{\\epsilon}\\big), & x>0,\\\\ \\Big(\\frac{\\epsilon}{2}\\Big)^{1/4}\\frac{1}{\\sqrt{\\sin 1}}e^{x^{2}/(2\\epsilon)}D_{1/2}\\!\\big(\\sqrt{2}\\,x/\\sqrt{\\epsilon}\\big), & x<0.\\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\begin{cases} 0, & -1 \\le x < 0, \\\\ \\sqrt{\\dfrac{\\sin x}{\\sin 1}}, & 0 < x \\le 1. \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{1+\\operatorname{erf}\\!\\bigl(\\frac{x}{\\sqrt{2\\varepsilon}}\\bigr)}{2}\\sqrt{\\frac{\\sin x+|\\sin x|}{2\\sin 1}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_{\\text{unif}}(x)=\\sqrt{\\frac{|\\sin x|}{\\sin 1}}-\\exp\\!\\Big(-\\frac{2\\,\\tan(1)}{\\epsilon}(x+1)\\Big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) \\approx \\begin{cases}0, & -1\\le x\\le 0,\\\\[4pt] \\displaystyle\\sqrt{\\frac{\\sin x}{\\sin 1}}, & 0<x\\le 1.\\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) \\approx \\begin{cases} 0, & x \\le 0,\\\\[4pt] \\displaystyle \\sqrt{\\frac{\\sin x}{\\sin 1}}\\;\\frac{1 + \\operatorname{erf}\\!\\bigl(x/\\sqrt{2\\epsilon}\\bigr)}{2}, & x > 0. \\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x) \\approx \\begin{cases}0,&-1\\le x<0,\\\\[4pt]\\displaystyle \\sqrt{\\frac{\\sin x}{\\sin 1}}\\;\\frac{1+\\operatorname{erf}\\!\\bigl(x/\\sqrt{2\\epsilon}\\bigr)}{2},&0\\le x\\le 1.\\end{cases}\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\begin{cases} 0, & -1 \\le x < 0, \\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}}, & 0 < x \\le 1. \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\sqrt{\\frac{\\sin(x)}{\\sin(1)}}\\cdot\\frac12\\left[1+\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\begin{cases} 0, & -1 \\le x < 0, \\\\ \\dfrac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}}, & 0 < x \\le 1. \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) \\approx \\frac{1}{2}\\,\\sqrt{\\frac{|\\sin x|}{\\sin 1}}\\;\\Bigl[\\,1+\\operatorname{erf}\\!\\Bigl(\\frac{x}{\\sqrt{2\\epsilon}}\\Bigr)\\Bigr] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "piecewise: \\(y(x)\\approx 0\\) for \\([-1,0]\\); for \\([0,1]\\), \\(y\\approx \\sqrt{\\frac{\\sin x}{\\sin 1}}+\\epsilon^{1/4}\\frac{2^{-1/4}}{\\sqrt{\\sin 1}}e^{x^2/(2\\epsilon)}D_{1/2}\\!\\left(\\frac{\\sqrt2\\,x}{\\sqrt\\epsilon}\\right)-\\sqrt{\\frac{x}{\\sin 1}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases}0,&-1\\le x<0,\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}},&0\\le x\\le 1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{\\sqrt{\\sin x}}{2\\sqrt{\\sin 1}} \\left[ 1 + \\operatorname{erf}\\!\\left( \\frac{x}{\\sqrt{2\\epsilon}} \\right) \\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases}0, & -1 \\le x \\le 0,\\\\ \\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin 1}}, & 0 \\le x \\le 1.\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x)=\\begin{cases}\\epsilon^{1/4}\\,\\frac{2^{-1/4}}{\\sqrt{\\sin 1}}\\,\\exp\\!\\big(\\frac{x^{2}}{2\\epsilon}\\big)\\,D_{1/2}\\!\\big(\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\big), & -1\\le x<0,\\\\ \\sqrt{\\frac{\\sin x}{\\sin 1}}+\\epsilon^{1/4}\\,\\frac{2^{-1/4}}{\\sqrt{\\sin 1}}\\,\\exp\\!\\big(\\frac{x^{2}}{2\\epsilon}\\big)\\,D_{1/2}\\!\\big(\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\big)-\\frac{x^{1/2}}{\\sqrt{\\sin 1}}, & 0<x\\le 1.\\end{cases}}"
+  }
+]

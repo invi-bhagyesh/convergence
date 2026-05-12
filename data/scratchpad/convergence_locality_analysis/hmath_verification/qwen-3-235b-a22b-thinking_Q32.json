@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "no such traveling wave exists"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "There is no such travelling wave solution."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "There are no such traveling wave solutions."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "no such traveling wave solution exists"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "no traveling wave solution exists connecting u=1 to u=3"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "There is no traveling wave solution that connects u=1 and u=3 as specified."
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{3+e^{3(x-9t)}}{1+e^{3(x-9t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "Therefore, there are no traveling wave solutions connecting u=1 to u=3."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No traveling wave solution exists connecting u=1 to u=3 (concludes c=0 only)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "no such traveling wave solution exists"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "no traveling wave solution exists connecting u=1 and u=3"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\tfrac{3}{2}(x+9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=1+\\frac{2}{1+e^{3(x-9t)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "Therefore, there are no such solutions."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "There are no traveling wave solutions satisfying the given conditions."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\tanh\\!\\big(\\tfrac{3}{2}(x+9t)\\big)+2\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "There is no traveling wave solution connecting u=1 and u=3."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\tfrac{3}{2}(x+9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\tfrac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "There are no traveling wave solutions connecting u=1 to u=3."
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(9t-x)\\right)=2+\\tanh\\!\\left(\\frac{27t-3x}{2}\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\tfrac{3}{2}(x+9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "no traveling wave solution exists connecting u=1 and u=3"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t) = 2 + \\tanh\\left(\\frac{3}{2}(x - 9t)\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\tfrac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\tfrac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\tfrac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{3+e^{3(x-9t)}}{1+e^{3(x-9t)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\big(2(x-8t)\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "There is no travelling wave solution connecting the two constant states."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\tfrac{3}{2}(x+9t)\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(9t-x)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\tfrac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\tanh\\!\\left(\\frac{3}{2}(9t-x)\\right)+2\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\tfrac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\tfrac{3}{2}(9t-x)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\big(\\tfrac{3}{2}(9t-x)\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\tfrac{3}{2}(x+9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "no traveling wave solution exists connecting u=1 and u=3"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{2 - \\tanh\\left(\\frac{3}{2}(x - 9t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\!\\left(\\tfrac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\tfrac{3}{2}(x+9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{2 + \\tanh\\left(\\frac{3(9t - x)}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\tfrac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\tfrac{3}{2}(9t-x)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "There are no traveling wave solutions connecting u=1 and u=3."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\big(\\tfrac{3}{2}(x+9t)\\big)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((3/2)(x-9t))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(9t-x)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\tfrac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "no such traveling wave solution exists"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(9t-x)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\tanh\\!\\left(\\tfrac{3}{2}(x+9t)\\right)+2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(9t-x)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(U(z)=2-\\tanh\\!\\left(\\frac{3}{2}z\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\!\\left(\\tfrac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2+\\tanh((3/2)(x+9t))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(9t-x)\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No such traveling wave solution exists."
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 2 + \\tanh\\left( \\frac{3}{2}(9t - x) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "There are no such traveling wave solutions."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\coth\\!\\left(\\tfrac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=1+\\frac{2}{1+e^{-3(x+9t)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\tfrac{3}{2}(x+9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t) = 2 - \\tanh\\left(\\frac{3}{2}(x - 9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "There are no traveling wave solutions connecting u=1 and u=3."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\tfrac{3}{2}(9t-x)\\right)\\) (equivalently \\(2-\\tanh\\!\\left(\\tfrac{3}{2}(x-9t)\\right)\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\tfrac32(9t-x)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No such traveling wave solution exists."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\tfrac{3}{2}(x+9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "There is no traveling wave solution connecting u = 1 to u = 3 for the given PDE."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\left(\\frac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "There is no traveling wave solution connecting u=1 (t\u2192\u2212\u221e) to u=3 (t\u2192+\u221e)."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\!\\left(\\tfrac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)+2\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\tfrac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No such non-constant traveling wave solution exists (connecting two different constants); only c=0 gives constant solution."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "no travelling wave solution (concludes no such solution exists)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=1+\\frac{2}{1+e^{3(x-9t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(9t-x)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No non-constant traveling wave solution exists (only c=0 trivial constant solution)."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\tfrac{3}{2}(9t-x)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "There is no such travelling wave solution."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No smooth traveling wave solution exists connecting u = 1 to u = 3."
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(9t-x)\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\!\\left(\\tfrac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh((3/2)(x-9t))"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No such traveling wave solution exists connecting u=1 and u=3"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh((3/2)(x-9t))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=3-\\dfrac{2}{e^{3(x-9t)}+1}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "no such travelling wave solution exists (concludes c=0 only, hence no non-constant solution connecting 1 and 3)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\tfrac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\tfrac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=3-\\dfrac{2}{1+e^{3(x-9t)}}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(9t-x)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "There is no traveling wave solution of the form \u03be = x - ct connecting u=1 to u=3."
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\big(\\tfrac{3}{2}(x-9t)\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No traveling wave solutions exist connecting \\(u=1\\) and \\(u=3\\); only the trivial constant solution (forcing \\(c=0\\))."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No traveling wave solution exists (no \\(u(x,t)=U(x-ct)\\) connecting \\(u=1\\) to \\(u=3\\); forces \\(c=0\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\tfrac{3}{2}(x+9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{2 + \\tanh\\left( \\dfrac{3}{2}(9t - x)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh(3(x-9t)/2)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\!\\left(\\tfrac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "no such solution exists"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t) = 2 - tanh((3/2)(x - 9t))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No traveling wave solution exists (concludes c=0 implies only constant solution; \u201cNo solution.\u201d)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "no such traveling wave solution exists"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(9t-x)\\right)=2+\\tanh\\!\\left(\\frac{27t-3x}{2}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\tfrac{3}{2}(9t-x)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(9t-x)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\tfrac{3}{2}(x+9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=1+\\frac{2}{1+e^{3(x-9t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "There is no such traveling wave solution."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\big(\\tfrac{3}{2}(9t-x)\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "There is no traveling wave solution connecting the given steady states."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=1+\\frac{2}{1+e^{3(x-9t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=1+\\frac{2}{1+e^{3(x-9t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "Therefore, there are no traveling wave solutions (with c \u2260 0) that connect the constant steady states u=1 and u=3."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2+\\tanh(3(x+9t)/2)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such traveling wave solution exists}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(U(\\xi)=\\frac{3}{\\sqrt c}\\tanh\\!\\left(\\frac{\\sqrt c\\,\\xi}{2}\\right)+C,\\ c=9,\\ C=2\\Rightarrow u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(9t-x)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No traveling wave solution exists (connecting u=1 to u=3)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh((3/2)(x-9t))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\coth\\!\\left(\\frac{x+t}{2}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=1+\\frac{2}{1+e^{3(x-9t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\!\\left(\\tfrac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(9t-x)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\tfrac{3}{2}(x+9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "There is no such traveling wave solution connecting the two steady states."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "no traveling wave solution exists"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\tfrac{3}{2}(x+9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=1+\\frac{2}{1+e^{3(x-9t)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "no such traveling wave solution exists (no solution)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "no non-constant traveling wave solution exists (c=0 only)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "There is no such traveling wave solution."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=1+\\dfrac{2}{1+e^{3(x-9t)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=1+\\frac{2}{1+e^{3(x-9t)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2+\\tanh((3/2)(x+9t))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\coth\\!\\left(\\frac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "no traveling wave solution exists connecting u=1 and u=3"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(9t-x)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh((3/2)(x-9t))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(9t-x)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\tfrac{3}{2}(x+9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, t) = 2 + \\tanh\\left( \\frac{3}{2} (9t - x) \\right )}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "no such traveling wave solution exists"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh(2(8t+x))=2+\\tanh(2x+16t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(9t-x)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No travelling wave solution exists (cannot connect \\(u=1\\) and \\(u=3\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(9t-x)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No non-trivial traveling wave solution exists connecting \\(u=1\\) to \\(u=3\\) (must have \\(c=0\\), hence only constant solution)."
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{2 + \\tanh\\left( \\frac{3}{2} (x - 9t) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\tfrac{3}{2}(x+9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "2 + \\tanh\\left(\\frac{3}{2}(9t - x)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "There is no traveling wave solution that satisfies the problem's conditions."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(9t-x)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x, t) = 2 - \\tanh\\left( \\frac{3}{2} (x - 9t) \\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{2 - \\tanh\\left(\\frac{3}{2}(x - 9t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh((3/2)(x-9t))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\coth\\!\\left(\\tfrac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=1+\\frac{2}{1+e^{-3(x+9t)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "There are no non-constant traveling wave solutions connecting u=1 and u=3."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "There is no such traveling wave solution exists."
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(9t-x)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No such traveling wave solution exists"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(9t-x)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+6t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2+\\tanh(3(x+9t)/2)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\left(\\frac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\coth\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2+\\tanh((3/2)(x+9t))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{2+\\tanh\\left(\\dfrac{3}{2}(x-9t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(9t-x)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh(3(x-9t)/2)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\coth\\!\\left(\\tfrac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\big(2(x+8t)\\big)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x-9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{3}{2}(x+9t)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\tfrac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\coth\\!\\left(\\frac{3}{2}(x-9t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2+\\tanh((3/2)(9t-x))"
+  }
+]

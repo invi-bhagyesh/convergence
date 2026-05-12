@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "1 + 1/\u221at + 2/t"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{t}{t+1} + \\frac{3}{t} + \\left(1 + \\frac{1}{t}\\right) \\sin\\left(t^{-1/2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t] = 1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t} + \\frac{5}{6 t^{3/2}} + O\\!\\bigl(t^{-2}\\bigr) \\qquad (t \\to \\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t]\\approx 1+\\frac{1}{\\sqrt{t}}+\\frac{2}{t}+O(t^{-3/2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{t}{t+1} + \\frac{3}{t} + \\left(1 + \\frac{1}{t}\\right) \\sin\\left(\\frac{1}{\\sqrt{t}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t} + \\frac{5}{6 t^{3/2}} + O\\!\\bigl(t^{-2}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{(1 + \\frac{1}{t})\\sin\\!\\bigl(\\frac{1}{\\sqrt{t}}\\bigr) + \\frac{t}{t+1} + \\frac{3}{t} \\text{ (assuming }X_0=0\\text{)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t}{t+1} + \\frac{3}{t} + \\left(1 + \\frac{1}{t}\\right) \\sin\\left(t^{-1/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "1"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t]=\\frac{t}{t+1}+\\frac{3}{t}+\\left(1+\\frac{1}{t}\\right)\\sin\\!\\left(t^{-1/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\mathbb{E}[X_t] \\approx 1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t} + O\\!\\bigl(t^{-3/2}\\bigr) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{t}{t+1} + \\frac{3}{t} + \\left(1 + \\frac{1}{t}\\right)\\sin\\left(\\frac{1}{\\sqrt{t}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t}{t+1}+\\frac{3}{t}+\\sin\\!\\bigl(t^{-1/2}\\bigr)\\Bigl(1+\\frac{1}{t}\\Bigr)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t] = \\frac{t}{t+1} + \\frac{3}{t} + \\left(1 + \\frac{1}{t}\\right)\\sin\\left(\\frac{1}{\\sqrt{t}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t}{t+1} + \\frac{3}{t} + \\left(1 + \\frac{1}{t}\\right)\\sin\\left(t^{-1/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t]=\\frac{t}{t+1}+\\frac{3}{t}+\\left(1+\\frac{1}{t}\\right)\\sin\\!\\left(t^{-1/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t}{t+1} + \\frac{3}{t} + \\left(1 + \\frac{1}{t}\\right)\\sin\\left(t^{-1/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{E[X_t]=\\frac{t}{t+1}+\\frac{3}{t}+\\left(1+\\frac{1}{t}\\right)\\sin\\!\\left(t^{-1/2}\\right)=1+\\frac{1}{\\sqrt{t}}+\\frac{2}{t}+\\frac{1}{t^2}+\\frac{5}{6t^{3/2}}+O(t^{-5/2})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "1"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{\\left(1+\\frac{1}{t}\\right)\\sin\\left(t^{-1/2}\\right)+\\frac{t}{t+1}+\\frac{3}{t}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{(1 + \\frac{1}{t})\\sin\\!\\bigl(t^{-1/2}\\bigr) + \\frac{t}{t+1} + \\frac{3}{t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\mathbb{E}[X_t] = 1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t} + \\frac{5}{6\\,t^{3/2}} + O\\!\\bigl(t^{-2}\\bigr) \\qquad\\text{as }t\\to\\infty. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{t}{t+1} + \\frac{3}{t} + \\left(1 + \\frac{1}{t}\\right)\\sin\\left(\\frac{1}{\\sqrt{t}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\mathbb{E}[X_t] = 1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t} + \\frac{5}{6 t^{3/2}} + O\\!\\bigl(t^{-2}\\bigr) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "1"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t}{t+1}+\\frac{3}{t}+\\left(1+\\frac{1}{t}\\right)\\sin\\left(\\frac{1}{\\sqrt{t}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t]=\\left(1+\\frac{1}{t}\\right)\\sin\\left(t^{-1/2}\\right)+\\frac{t}{t+1}+\\frac{3}{t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t}{t+1}+\\frac{3}{t}+\\left(1+\\frac{1}{t}\\right)\\sin\\left(t^{-1/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t]=\\frac{t}{t+1}+\\frac{3}{t}+\\left(1+\\frac{1}{t}\\right)\\sin\\!\\left(t^{-1/2}\\right)=1+\\frac{1}{\\sqrt t}+\\frac{2}{t}+\\frac{5}{6t^{3/2}}+O(t^{-2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t] = \\frac{t}{t+1} + \\frac{3}{t} + \\bigl(1+\\frac{1}{t}\\bigr)\\sin\\!\\bigl(t^{-1/2}\\bigr)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\mathbb{E}[X_t] = 1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t} + \\frac{5}{6 t^{3/2}} + \\frac{1}{t^2} - \\frac{19}{120 t^{5/2}} + O(t^{-3}) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t}{t+1}+\\frac{3}{t}+\\left(1+\\frac{1}{t}\\right)\\sin\\left(t^{-1/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle \\mathbb{E}[X_t]=\\frac{t}{t+1}+\\frac{3}{t}+\\Bigl(1+\\frac{1}{t}\\Bigr)\\sin\\!\\bigl(\\tfrac{1}{\\sqrt{t}}\\bigr)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t}{t+1} + \\frac{3}{t} + \\left(1 + \\frac{1}{t}\\right) \\sin\\!\\bigl(t^{-1/2}\\bigr)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\mathbb{E}[X_t] = \\frac{t}{t+1} + \\frac{3}{t} + \\Bigl(1 + \\frac{1}{t}\\Bigr) \\sin\\!\\bigl(t^{-1/2}\\bigr) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1 + \\left(1 + \\frac{1}{t}\\right) \\sin\\left(\\frac{1}{\\sqrt{t}}\\right) + \\frac{2t+3}{t(t+1)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\left(1 + \\frac{1}{t}\\right)\\sin\\left(t^{-1/2}\\right) + \\frac{t}{t+1} + \\frac{3}{t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\mathbb{E}[X_t] = -\\frac{5}{2} - 2\\sin(1) + \\frac{1}{\\sqrt{t}} + \\frac{2}{t} + \\frac{5}{6\\,t^{3/2}} + O(t^{-2}) \\ (t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{t}{t+1} + \\frac{3}{t} + \\left(1 + \\frac{1}{t}\\right)\\sin\\!\\left(t^{-1/2}\\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1/(1+\\sqrt{t})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t] = 1 + \\frac{\\sin(t^{-1/2})}{t} + \\frac{\\cos(t^{-1/2})}{\\sqrt{t}} - \\frac{1}{t+1} + \\frac{3}{t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{\\mathbb{E}[X_t]=\\left(1+\\frac{1}{t}\\right)\\sin\\left(\\frac{1}{\\sqrt{t}}\\right)+\\frac{t}{t+1}+\\frac{3}{t}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{(1 + \\frac{1}{t}) \\sin\\!\\bigl(t^{-1/2}\\bigr) + \\frac{t}{t+1} + \\frac{3}{t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\left(1+\\frac1t\\right)\\sin\\!\\bigl(t^{-1/2}\\bigr)+\\frac{t}{t+1}+\\frac{3}{t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1 + \\frac{1}{\\sqrt{t}} + \\frac{5}{6 t^{3/2}} + \\frac{2}{t} + O\\left(\\frac{1}{t^{5/2}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "1"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t}{t+1} + \\frac{3}{t} + \\left(1 + \\frac{1}{t}\\right)\\sin\\left(t^{-1/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t} + \\frac{5}{6 t^{3/2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t}{t+1}+\\frac{3}{t}+\\left(1+\\frac{1}{t}\\right)\\sin\\!\\left(t^{-1/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t] = -2\\sin(1) - \\frac{5}{2} + \\frac{1}{\\sqrt{t}} + \\frac{2}{t} + \\frac{5}{6t^{3/2}} + \\frac{1}{t^2} - \\frac{19}{120t^{5/2}} + O\\!\\left(t^{-3}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\Bigl(1+\\frac{1}{t}\\Bigr)\\sin\\!\\bigl(t^{-1/2}\\bigr)+\\frac{t}{t+1}+\\frac{3}{t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t}{t+1}+\\frac{3}{t}+\\left(1+\\frac{1}{t}\\right)\\sin\\left(\\frac{1}{\\sqrt{t}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\displaystyle \\mathbb{E}[X_t] = \\frac{t}{t+1} + \\frac{3}{t} + \\sin\\!\\bigl(t^{-1/2}\\bigr)\\Bigl(1 + \\frac{1}{t}\\Bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{1}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sin(t^{-1/2})\\left(1+\\frac{1}{t}\\right)+\\frac{t}{t+1}+\\frac{3}{t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "1"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{1}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t] = \\sin(t^{-1/2})\\left(1 + \\frac{1}{t}\\right) + \\frac{t}{t+1} + \\frac{3}{t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sin\\!\\bigl(t^{-1/2}\\bigr)\\Bigl(1+\\frac{1}{t}\\Bigr)+\\frac{t}{t+1}+\\frac{3}{t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\mathbb{E}[X_t]=(1+t^{-1})\\sin(t^{-1/2})-\\frac{1}{t+1}+\\frac{3}{t}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t}{t+1}+\\frac{3}{t}+\\left(1+\\frac{1}{t}\\right)\\sin\\left(\\frac{1}{\\sqrt{t}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t] = \\Bigl(1 + \\frac{1}{t}\\Bigr)\\sin\\!\\bigl(t^{-1/2}\\bigr) + \\frac{t}{t+1} + \\frac{3}{t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t] = \\frac{t}{t+1} + \\frac{3}{t} + \\left(1 + \\frac{1}{t}\\right) \\sin\\!\\left(t^{-1/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-2\\sin(1) - \\frac{5}{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "1"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t]=1+\\frac{1}{\\sqrt{t}}+\\frac{2}{t}+o(t^{-1})\\ (t\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t}{t+1} + \\frac{3}{t} + \\frac{t+1}{t}\\sin\\!\\bigl(t^{-1/2}\\bigr)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-2\\sin(1) - \\frac52}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\displaystyle \\mathbb{E}[X_t] = \\frac{t}{t+1} + \\frac{3}{t} + \\left(1 + \\frac{1}{t}\\right) \\sin\\!\\bigl(t^{-1/2}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t}{t+1} + \\frac{3}{t} + \\left(1 + \\frac{1}{t}\\right) \\sin\\!\\left(\\frac{1}{\\sqrt{t}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{t}{t+1} + \\frac{3}{t} + \\left(1 + \\frac{1}{t}\\right) \\sin\\left(\\frac{1}{\\sqrt{t}}\\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{t^{-1/2} + 2 t^{-1} + \\frac{5}{6} t^{-3/2} + t^{-2} - \\frac{19}{120} t^{-5/2} + O(t^{-3})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t]=\\frac{t}{t+1}+\\frac{3}{t}+\\left(1+\\frac{1}{t}\\right)\\sin\\!\\left(t^{-1/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t] = \\Bigl(1+\\frac{1}{t}\\Bigr)\\sin\\!\\bigl(t^{-1/2}\\bigr) - \\frac{1}{t+1} + \\frac{3}{t} - 2\\sin(1) - \\frac52"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t]=\\frac{t}{t+1}+\\frac{3}{t}+\\left(1+\\frac{1}{t}\\right)\\sin\\left(t^{-1/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1 - \\frac{1}{t+1} + \\frac{3}{t} + \\left(1 + \\frac{1}{t}\\right) \\sin\\left(t^{-1/2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(E[X_t]=(1+\\frac{1}{t})\\sin(t^{-1/2})-\\frac{1}{t+1}+\\frac{3}{t}+C,\\ \\text{so }E[X_t]\\approx t^{-1/2}\\text{ as }t\\to\\infty\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "1"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "4\\cos(1) - 2\\sin(1) - \\frac52"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "1"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\lim_{t\\to\\infty}\\mathbb{E}[X_t]=X_{t_0}-\\left(1+\\frac{1}{t_0}\\right)\\sin(t_0^{-1/2})+\\frac{1}{t_0+1}-\\frac{3}{t_0}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t}{t+1}+\\frac{3}{t}+\\sin\\!\\bigl(t^{-1/2}\\bigr)\\Bigl(1+\\frac{1}{t}\\Bigr)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{\\mathbb{E}[X_t] = \\frac{t}{t+1} + \\frac{3}{t} + \\sin\\!\\bigl(t^{-1/2}\\bigr)\\Bigl(1 + \\frac{1}{t}\\Bigr)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "1"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t}{t+1}+\\frac{3}{t}+\\left(1+\\frac{1}{t}\\right)\\sin\\left(t^{-1/2}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t]=\\frac{t}{t+1}+\\frac{3}{t}+\\left(1+\\frac{1}{t}\\right)\\sin\\left(\\frac{1}{\\sqrt{t}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t] = 1 + \\sin\\!\\bigl(t^{-1/2}\\bigr)\\Bigl(1+\\frac{1}{t}\\Bigr) + \\frac{3}{t} - \\frac{1}{t+1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t]\\approx L+\\frac{1}{\\sqrt{t}}+\\frac{2}{t}+\\frac{5}{6t^{3/2}}+\\frac{1}{t^{2}}\\ (t\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t] = 1 + \\frac{1}{\\sqrt{t}} + \\frac{4}{t} + O\\!\\bigl(t^{-3/2}\\bigr)\\quad (t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1 - \\frac{1}{t+1} + \\frac{3}{t} + \\Bigl(1 + \\frac{1}{t}\\Bigr) \\sin\\!\\bigl(t^{-1/2}\\bigr)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t] = \\frac{t}{t+1} + \\frac{3}{t} + \\left(1 + \\frac{1}{t}\\right)\\sin\\!\\left(t^{-1/2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle \\Bigl(1+\\frac{1}{t}\\Bigr)\\sin\\bigl(t^{-1/2}\\bigr) + \\frac{t}{t+1} + \\frac{3}{t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{(1+\\frac{1}{t})\\sin(t^{-1/2})+\\frac{t}{t+1}+\\frac{3}{t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sin\\!\\bigl(t^{-1/2}\\bigr)\\left(1+\\frac{1}{t}\\right)+\\frac{t}{t+1}+\\frac{3}{t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t}{t+1} + \\frac{3}{t} + \\left(1 + \\frac{1}{t}\\right)\\sin\\!\\bigl(t^{-1/2}\\bigr)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t}{t+1}+\\frac{3}{t}+\\left(1+\\frac{1}{t}\\right)\\sin\\!\\left(t^{-1/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t}{t+1}+\\frac{3}{t}+\\left(1+\\frac{1}{t}\\right)\\sin\\left(\\frac{1}{\\sqrt{t}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$-\\frac{1}{\\sqrt{t}}+\\frac{2}{t}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{t}{t+1} + \\frac{3}{t} + \\Bigl(1 + \\frac{1}{t}\\Bigr)\\sin\\!\\bigl(t^{-1/2}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "1"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t] = \\frac{t}{t+1} + \\frac{3}{t} + \\left(1 + \\frac{1}{t}\\right)\\sin\\left(t^{-1/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t] \\approx 1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t]=\\left(1+\\frac1t\\right)\\sin\\!\\left(t^{-1/2}\\right)+\\frac{t}{t+1}+\\frac{3}{t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sin\\left(\\frac{1}{\\sqrt{t}}\\right)\\left(1+\\frac{1}{t}\\right)+\\frac{t}{t+1}+\\frac{3}{t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t}{t+1}+\\frac{3}{t}+\\left(1+\\frac{1}{t}\\right)\\sin\\left(t^{-1/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t]=1+\\frac{1}{\\sqrt{t}}+\\frac{2}{t}+\\frac{5}{6t^{3/2}}+O(t^{-2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{ \\mathbb{E}[X_t] = \\sin(t^{-1/2})\\left(1 + \\frac{1}{t}\\right) + \\frac{t}{t+1} + \\frac{3}{t} = 1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t} + O(t^{-3/2}) }\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sin(t^{-1/2}) + \\frac{\\sin(t^{-1/2})}{t} + \\frac{t}{t+1} + \\frac{3}{t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\mathbb{E}[X_t] = \\sin(t^{-1/2})\\left(1+\\frac{1}{t}\\right) + \\frac{t}{t+1} + \\frac{3}{t}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\((1+t^{-1})\\sin(t^{-1/2})-\\frac{1}{t+1}+\\frac{3}{t}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t}{t+1} + \\frac{3}{t} + \\left(1 + \\frac{1}{t}\\right)\\sin\\left(\\frac{1}{\\sqrt{t}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle \\mathbb{E}[X_t] = \\frac{t}{t+1} + \\frac{3}{t} + \\Bigl(1+\\frac{1}{t}\\Bigr)\\sin\\!\\bigl(t^{-1/2}\\bigr) \\approx 1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t} \\text{ as } t\\to\\infty."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t} + \\frac{5}{6\\,t^{3/2}} + O\\!\\bigl(t^{-2}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\mathbb{E}[X_t]\\approx 1+\\frac{1}{\\sqrt{t}}+\\frac{2}{t}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t]=\\frac{t}{t+1}+\\frac{3}{t}-\\frac{4}{\\sqrt{t}}\\cos\\!\\bigl(t^{-1/2}\\bigr)+3\\sin\\!\\bigl(t^{-1/2}\\bigr)-\\frac{1}{t}\\sin\\!\\bigl(t^{-1/2}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{\\mathbb{E}[X_t] = 1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t} + O(t^{-3/2}) \\text{ as } t\\to\\infty}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t] = 1 + \\Bigl(1+\\frac{1}{t}\\Bigr)\\sin\\!\\Bigl(\\frac{1}{\\sqrt{t}}\\Bigr) + \\frac{2t+3}{t(t+1)},\\ \\lim_{t\\to\\infty}E[X_t]=1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t] = 1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t} + \\frac{5}{6t^{3/2}} + O\\!\\left(\\frac{1}{t^2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1+\\frac{1}{\\sqrt{t}}+\\frac{2}{t}+\\frac{5}{6t^{3/2}}+\\frac{1}{t^{2}}+O\\!\\bigl(t^{-5/2}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t}{t+1}+\\frac{3}{t}+\\left(1+\\frac{1}{t}\\right)\\sin\\left(t^{-1/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t]=\\frac{t}{t+1}+\\frac{3}{t}+\\left(1+\\frac{1}{t}\\right)\\sin\\!\\left(t^{-1/2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t]=\\left(1+\\frac{1}{t}\\right)\\sin\\!\\left(\\frac{1}{\\sqrt{t}}\\right)+\\frac{t}{t+1}+\\frac{3}{t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{ \\mathbb{E}[X_t] = \\Bigl(1+\\frac{1}{t}\\Bigr)\\sin(t^{-1/2}) + \\frac{t}{t+1} + \\frac{3}{t} = 1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t} + O(t^{-3/2}) \\ (t\\to\\infty)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t} + \\frac{5}{6 t^{3/2}} + O\\!\\bigl(t^{-2}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t] \\approx 1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t} \\text{ as } t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t}{t+1}+\\frac{3}{t}+\\left(1+\\frac{1}{t}\\right)\\sin\\!\\left(t^{-1/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t]=\\bigl(1+\\tfrac{1}{t}\\bigr)\\sin(t^{-1/2})+\\tfrac{t}{t+1}+\\tfrac{3}{t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sin(t^{-1/2})\\left(1+\\frac{1}{t}\\right)-\\frac{1}{t+1}+\\frac{3}{t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "1"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t] \\sim 1 + t^{-1/2} + 2\\,t^{-1} + \\frac{5}{6}\\,t^{-3/2} + O(t^{-2}) \\quad (t\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\sin\\!\\bigl(t^{-1/2}\\bigr)\\Bigl(1 + \\frac{1}{t}\\Bigr) + \\frac{t}{t+1} + \\frac{3}{t}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t] = \\frac{t}{t+1} + \\frac{3}{t} + \\Bigl(1 + \\frac{1}{t}\\Bigr)\\sin\\!\\bigl(t^{-1/2}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{ \\displaystyle \\mathbb{E}[X_t] = \\Bigl(1+\\frac{1}{t}\\Bigr)\\sin\\!\\bigl(t^{-1/2}\\bigr) + \\frac{t}{t+1} + \\frac{3}{t} }\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\Bigl(1+\\frac{1}{t}\\Bigr)\\sin\\!\\Bigl(\\frac{1}{\\sqrt{t}}\\Bigr)+\\frac{t}{t+1}+\\frac{3}{t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t] = \\frac{t}{t+1} + \\frac{3}{t} + \\Bigl(1 + \\frac{1}{t}\\Bigr) \\sin\\!\\bigl(t^{-1/2}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\displaystyle \\mathbb{E}[X_t] = \\frac{t}{t+1} + \\frac{3}{t} + \\bigl(1 + \\frac{1}{t}\\bigr) \\sin\\!\\bigl(t^{-1/2}\\bigr) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle \\mathbb{E}[X_t] = \\Bigl(1 + \\frac{1}{t}\\Bigr) \\sin\\!\\bigl(t^{-1/2}\\bigr) + \\frac{t}{t+1} + \\frac{3}{t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t] = \\frac{t}{t+1} + \\frac{3}{t} + \\Bigl(1+\\frac{1}{t}\\Bigr)\\sin\\!\\bigl(t^{-1/2}\\bigr)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1+\\frac{1}{\\sqrt{t}}+\\frac{2}{t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t}{t+1}+\\frac{3}{t}+\\left(1+\\frac{1}{t}\\right)\\sin\\left(t^{-1/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t] = \\left(1+\\frac{1}{t}\\right)\\sin\\!\\left(t^{-1/2}\\right) + \\frac{t}{t+1} + \\frac{3}{t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{E[X_t] \\approx 1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t} + \\frac{5}{6t^{3/2}} + O(t^{-2})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t]=\\frac{t}{t+1}+\\frac{3}{t}+\\left(1+\\frac{1}{t}\\right)\\sin\\!\\left(\\frac{1}{\\sqrt{t}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "1"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1+\\frac{1}{\\sqrt{t}}+\\frac{2}{t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "1"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t]\\approx-2\\sin(1)-\\frac52+\\frac1{\\sqrt t}+\\frac2t\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t}{t+1}+\\frac{3}{t}+\\frac{t+1}{t}\\sin\\!\\bigl(t^{-1/2}\\bigr)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t]=\\left(1+\\frac{1}{t}\\right)\\sin\\!\\left(t^{-1/2}\\right)+\\frac{t}{t+1}+\\frac{3}{t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t] \\approx 1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t} + \\frac{5}{6\\,t^{3/2}} + O(t^{-2})\\quad\\text{as }t\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\mathbb{E}[X_t] = 1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t} + O\\!\\bigl(t^{-3/2}\\bigr) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "1 + 1/sqrt(t) + 2/t + 5/(6 t^(3/2)) + 1/t^2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t}{t+1}+\\frac{3}{t}+\\left(1+\\frac{1}{t}\\right)\\sin\\!\\left(t^{-1/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle \\mathbb{E}[X_t] = \\frac{t}{t+1} + \\frac{3}{t} + \\Bigl(1+\\frac{1}{t}\\Bigr)\\sin\\!\\bigl(t^{-1/2}\\bigr)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{t}{t+1} + \\frac{3}{t} + \\left(1 + \\frac{1}{t}\\right)\\sin\\!\\bigl(t^{-1/2}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{t}{t+1} + \\frac{3}{t} + \\Bigl(1 + \\frac{1}{t}\\Bigr) \\sin\\!\\bigl(t^{-1/2}\\bigr) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{t^{-1/2} + 2\\,t^{-1} + \\frac{5}{6}\\,t^{-3/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t}{t+1}+\\frac{3}{t}+\\left(1+\\frac{1}{t}\\right)\\sin\\left(t^{-1/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{\\mathbb{E}[X_t] = \\sin\\!\\bigl(t^{-1/2}\\bigr)\\Bigl(1+\\frac1t\\Bigr) + \\frac{t}{t+1} + \\frac{3}{t}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\mathbb{E}[X_t]=1+\\sin(t^{-1/2})+\\sin(t^{-1/2})/t-1/(t+1)+3/t\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t]=1+\\frac{1}{\\sqrt{t}}+\\frac{2}{t}+\\frac{5}{6t^{3/2}}+\\frac{1}{t^2}+O\\!\\bigl(t^{-5/2}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t]=\\left(1+\\frac{1}{t}\\right)\\sin\\left(\\frac{1}{\\sqrt{t}}\\right)+\\frac{t}{t+1}+\\frac{3}{t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t]=1-\\frac{1}{t+1}+\\frac{3}{t}+\\left(1+\\frac{1}{t}\\right)\\sin\\!\\left(t^{-1/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{t^{-1/2} + 2t^{-1} + \\frac{5}{6}t^{-3/2} + t^{-2} - \\frac{19}{120}t^{-5/2} - t^{-3}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{(1+\\frac{1}{t})\\sin(t^{-1/2})+\\frac{t}{t+1}+\\frac{3}{t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{\\frac{t}{t+1} + \\frac{3}{t} + \\left(1 + \\frac{1}{t}\\right)\\sin\\!\\left(\\frac{1}{\\sqrt{t}}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "1"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t]=\\sin\\!\\bigl(t^{-1/2}\\bigr)\\Bigl(1+\\frac{1}{t}\\Bigr)+\\frac{t}{t+1}+\\frac{3}{t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t]=\\frac{3}{t}-\\frac{1}{t+1}+\\left(1+\\frac{1}{t}\\right)\\sin\\left(t^{-1/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t}{t+1}+\\frac{3}{t}+\\left(1+\\frac{1}{t}\\right)\\sin\\left(t^{-1/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t] = \\frac{t}{t+1} + \\frac{3}{t} + \\left(1 + \\frac{1}{t}\\right) \\sin\\left(t^{-1/2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t] \\approx 1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t}\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t]\\approx 1+\\frac{1}{\\sqrt{t}}+\\frac{2}{t}+\\frac{5}{6t^{3/2}}+O(t^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t]=\\frac{t}{t+1}+\\frac{3}{t}+\\left(3-\\frac{1}{t}\\right)\\sin\\left(\\frac{1}{\\sqrt{t}}\\right)-\\frac{4}{\\sqrt{t}}\\cos\\left(\\frac{1}{\\sqrt{t}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t] = \\frac{t}{t+1} + \\frac{3}{t} + \\sin(t^{-1/2}) + \\frac{\\sin(t^{-1/2})}{t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t]=\\sin\\!\\bigl(t^{-1/2}\\bigr)\\Bigl(1+\\frac{1}{t}\\Bigr)+\\frac{t}{t+1}+\\frac{3}{t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t] = \\frac{t}{t+1} + \\frac{3}{t} + \\sin\\!\\bigl(t^{-1/2}\\bigr) + \\frac{\\sin\\!\\bigl(t^{-1/2}\\bigr)}{t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t] = (1 + t^{-1})\\sin(t^{-1/2}) + \\frac{t}{t+1} + \\frac{3}{t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]\\approx 1+\\frac{1}{\\sqrt{t}}+\\frac{2}{t}\\;\\text{as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t] = 1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t} + \\frac{5}{6\\,t^{3/2}} + O(t^{-2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{\\mathbb{E}[X_t] = \\frac{t}{t+1} + \\frac{3}{t} + \\Bigl(1 + \\frac{1}{t}\\Bigr)\\sin\\!\\bigl(t^{-1/2}\\bigr)\\ \\text{and}\\ \\mathbb{E}[X_t] = 1 + t^{-1/2} + 2 t^{-1} + O(t^{-3/2})\\ (t\\to\\infty)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\displaystyle \\mathbb{E}[X_t] \\approx \\frac{1}{\\sqrt{t}} + \\frac{2}{t} + \\frac{5}{6\\,t^{3/2}} + \\frac{1}{t^{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t} + \\frac{5}{6t^{3/2}} + \\frac{1}{t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t} + \\frac{5}{6t^{3/2}} + \\frac{1}{t^{2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t} + \\frac{5}{6\\,t^{3/2}} + O(t^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{t}{t+1} + \\frac{3}{t} + \\left(1 + \\frac{1}{t}\\right) \\sin\\left(\\frac{1}{\\sqrt{t}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-\\frac{5}{2} - 2\\sin(1) + \\frac{1}{\\sqrt{t}} + \\frac{2}{t} - \\frac{1}{6t^{3/2}} + \\frac{1}{t^2} + \\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t] = -2\\sin(1) - \\frac{5}{2} + \\frac{1}{\\sqrt{t}} + \\frac{2}{t} + \\frac{5}{6 t^{3/2}} + \\frac{1}{t^2} - \\frac{19}{120 t^{5/2}} + O(t^{-3})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t] = 1 + t^{-1/2} + 2 t^{-1} + \\frac{5}{6}t^{-3/2} + O(t^{-2}) \\quad\\text{as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t] = \\frac{t+1}{t}\\sin\\!\\bigl(t^{-1/2}\\bigr) + \\frac{t}{t+1} + \\frac{3}{t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{-2\\sin(1)-\\frac{5}{2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{E[X_t] \\approx -2\\sin(1) - \\frac{5}{2} + \\frac{1}{\\sqrt{t}} + \\frac{5}{6t^{3/2}} + \\frac{2}{t} + \\frac{1}{t^{2}}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]\\approx \\frac{1}{\\sqrt{t}}+\\frac{2}{t}+\\frac{5}{6\\,t^{3/2}} \\ (t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\displaystyle \\mathbb{E}[X_t] \\sim \\frac{1}{\\sqrt{t}} + \\frac{2}{t} + \\frac{5}{6 t^{3/2}} + \\frac{1}{t^2} + \\cdots\\qquad (t\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\mathbb{E}[X_t] = \\frac{t}{t+1} + \\frac{3}{t} + \\Bigl(1 + \\frac{1}{t}\\Bigr) \\sin\\!\\bigl(t^{-1/2}\\bigr) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t} + O\\!\\bigl(t^{-3/2}\\bigr)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle \\mathbb{E}[X_t] \\sim 1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t} + \\frac{5}{6 t^{3/2}} + O(t^{-2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\left(1 + \\frac{1}{t}\\right)\\sin\\left(t^{-1/2}\\right) + \\frac{t}{t+1} + \\frac{3}{t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "t^(-1/2)+2/t"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\mathbb{E}[X_t] = 1 + \\frac{1}{\\sqrt t} + \\frac{2}{t} + \\frac{5}{6 t^{3/2}} + O(t^{-2}) \\quad\\text{as } t\\to\\infty. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\lim_{t\\to\\infty}\\mathbb{E}[X_t]=-\\frac{5}{2}-2\\sin(1)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t] = 1 + \\frac{1}{\\sqrt{t}} + \\frac{2}{t} + \\frac{5}{6 t^{3/2}} + \\frac{1}{t^{2}} - \\frac{19}{120 t^{5/2}} + O\\!\\bigl(t^{-3}\\bigr).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t]=\\frac{t}{t+1}+\\frac{3}{t}+\\frac{\\cos(1/\\sqrt{t})}{\\sqrt{t}}+\\frac{\\sin(1/\\sqrt{t})}{t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle \\mathbb{E}[X_t] = \\frac{1}{\\sqrt{t}} + \\frac{2}{t} + \\frac{5}{6t^{3/2}} + \\frac{1}{t^2} + O\\!\\bigl(t^{-5/2}\\bigr)"
+  }
+]

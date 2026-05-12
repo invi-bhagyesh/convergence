@@ -1,0 +1,1014 @@
+[
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = 2 + \\tanh\\left(\\frac{x + \\frac{10}{9}t}{6}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((1/6)(x+(10/9)t))"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\left(\\frac{x+\\frac{10}{9}t+C}{6}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{3e^{\\frac{x}{3}+\\frac{10}{27}t}+1}{e^{\\frac{x}{3}+\\frac{10}{27}t}+1}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 3 - \\frac{2}{1 + \\exp\\!\\left(\\frac{x}{3} + \\frac{10}{27}t\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = 2 + \\tanh\\left(\\frac{1}{6}\\left(x + \\frac{10}{9}t\\right)\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = 2 + \\tanh\\left(\\frac{x + \\frac{10}{9}t - x_0}{6}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\left(\\frac{x+\\frac{10}{9}t+C}{6}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = 2 + \\tanh\\left( \\frac{x + \\frac{10}{9}t}{6} \\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((x+\\tfrac{10}{9}t)/6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)+2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = 2 + \\tanh\\left( \\frac{x + \\frac{10}{9}t}{6} \\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t) = 2 + \\tanh\\left(\\frac{x + \\frac{10}{9}t}{6}\\right)}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "There is no such traveling wave solution."
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(V(\\xi)=\\frac23\\frac{e^{|\\xi|/3}}{(e^{|\\xi|/3}+1)^2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=1+\\dfrac{2}{1+\\exp\\!\\left(-\\dfrac{x+\\frac{10}{9}t}{3}\\right)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "no solution"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(V(\\xi)=\\frac{3a}{2}\\sech^2\\!\\left(\\frac{\\sqrt a}{2}(\\xi-C)\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\left(\\frac{1}{6}\\left(x+\\frac{10}{9}t\\right)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=1+\\frac{2}{1+\\exp\\!\\left(-\\frac{1}{3}\\left(x+\\frac{10}{9}t-C\\right)\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = \\tanh\\left(\\frac{x + \\frac{10}{9}t}{6}\\right) + 2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\left(\\frac{x}{6}+\\frac{5}{27}t\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)+2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = 2 + \\tanh\\left(\\frac{x-ct}{6} + \\phi\\right), \\quad c = -\\frac{10}{9}, \\quad \\phi \\in \\mathbb{R}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = 2 + \\tanh\\left( \\frac{x + \\frac{10}{9} t}{6} \\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)+2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\left(\\frac{9x+10t}{54}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\left(\\frac{x+\\frac{10}{9}t+C}{6}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = 2 + \\tanh\\left( \\frac{x + \\frac{10}{9}t + \\xi}{6} \\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = 2 + \\tanh\\left(\\frac{x + \\frac{10}{9}t}{6}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = 2 + \\tanh\\left(\\frac{x + \\frac{10}{9}t - x_0}{6}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 3 - \\frac{2}{1+ \\exp\\left(\\frac{x}{3} + \\frac{10}{27}t\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{1+3\\exp\\left(\\frac{x+\\frac{10}{9}t}{3}\\right)}{1+\\exp\\left(\\frac{x+\\frac{10}{9}t}{3}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=1+\\frac{2}{1+B e^{-(x-ct)/3}},\\ c=-\\frac{10}{9}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = 2 + \\tanh\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\big((x+\\tfrac{10}{9}t-\\xi_0)/6\\big)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No such traveling wave solution exists (only trivial constant solution)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((9x+10t)/54)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{1}{6}\\left(x+\\frac{10}{9}t\\right)\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=U(x+\\tfrac{10}{9}t),\\;U(\\xi)=\\frac{1+3e^{\\xi/3}}{1+e^{\\xi/3} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((x+(10/9)t)/6)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t-x_0}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\left(\\frac{x+\\frac{10}{9}t+C}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((x+(10/9)t)/6)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = 2 + \\tanh\\left( \\frac{x + \\frac{10}{9}t}{6} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=1+\\frac{2}{1+e^{-\\frac{1}{3}\\left(x+\\frac{10}{9}t\\right)}}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\left(\\frac{9x+10t}{54}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\left(\\frac{1}{6}\\left(x+\\frac{10}{9}t\\right)\\right)+2}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\left(\\frac{x+\\frac{10}{9}t+C}{6}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = 2 + \\tanh\\left( \\frac{x + \\frac{10}{9} t}{6} \\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = \\dfrac{3 e^{\\frac{x}{3} + \\frac{10}{27}t} + 1}{e^{\\frac{x}{3} + \\frac{10}{27}t} + 1}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((x+\\tfrac{10}{9}t)/6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\left(\\frac{x+\\frac{10}{9}t+C}{6}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=1+\\frac{2}{1+K\\exp\\!\\left(-\\frac13\\left(x+\\frac{10}{9}t\\right)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(p(z)=p_{\\max}\\operatorname{sech}^2\\!\\big(\\omega(z-z_0)\\big)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\left(\\frac{9x+10t}{54}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=1+\\frac{2}{1+e^{-(x+\\frac{10}{9}t)/3}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = 2 + \\tanh\\left(\\frac{9x + 10t}{54}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t-x_0}{6}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution exists}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\left(\\frac{x+\\frac{10}{9}t+C}{6}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No solution}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{1}{6}\\left(x+\\frac{10}{9}t\\right)\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{1}{6}\\left(x+\\frac{10}{9}t\\right)\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 3 - \\frac{2}{1 + \\exp\\left( \\frac{x}{3} + \\frac{10}{27} t \\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t-\\xi_0}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\left(\\frac{9x+10t}{54}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = 2 + \\tanh\\left(\\frac{x + \\frac{10}{9}t}{6}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = \\tanh\\left(\\frac{x + \\frac{10}{9}t}{6}\\right) + 2}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\left(\\frac{1}{6}\\left(x+\\frac{10}{9}t\\right)\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = 2 + \\tanh\\left( \\frac{x}{6} + \\frac{5}{27} t \\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=1+\\frac{2}{1+\\exp\\left(-\\frac{x+\\frac{10}{9}t}{3}\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = 2 + \\tanh\\left( \\frac{x}{6} + \\frac{5}{27} t \\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{1}{6}\\left(x+\\frac{10}{9}t+C\\right)\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No such traveling wave solution exists.}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = 2 + \\tanh\\left(\\frac{x + \\frac{10}{9}t}{6}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=1+\\frac{2}{1+\\exp\\left(-\\frac{x}{3}-\\frac{10}{27}t+C\\right)}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t) = 2 + \\tanh\\left(\\frac{x + \\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(V(\\xi)=V_0\\,\\operatorname{sech}^2\\!\\left(\\sqrt{\\frac{V_0}{6}}(\\xi-\\xi_0)\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = 2 + \\tanh\\left(\\frac{x + \\frac{10}{9}t}{6}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((9x+10t)/54)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t) = 2 + \\tanh\\left(\\frac{x + \\frac{10}{9}t}{6}\\right)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = 2 + \\tanh\\left(\\frac{x + \\frac{10}{9}t}{6}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 3 - \\frac{2}{1 + C e^{\\frac{x}{3} + \\frac{10}{27} t}}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)+2}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\left(\\frac{1}{6}\\left(x+\\frac{10}{9}t\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=3-\\frac{2}{1+\\exp\\left(\\frac{x}{3}+\\frac{10}{27}t\\right)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=2+\\tanh\\left(\\frac{x}{6}+\\frac{5}{27}t\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=3-\\frac{2}{e^{(x-ct)/6}+1}\\) with \\(c=-\\frac{19}{18}\\) (i.e. \\(u(x,t)=3-\\frac{2}{e^{(x+\\frac{19}{18}t)/6}+1}\\))"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{\\xi}{6}\\right),\\ \\xi=x+\\frac{10}{9}t\\)"
+  }
+]

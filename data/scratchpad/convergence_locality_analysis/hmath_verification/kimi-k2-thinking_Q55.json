@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]\\approx\\frac{1}{3}\\sin^2\\!\\bigl(\\frac{t}{3}\\bigr)\\,e^{\\frac{t^3}{6}\\sin^2\\!\\bigl(\\frac{t}{3}\\bigr)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\,\\sin^{2}\\!\\bigl(\\tfrac{t}{3}\\bigr)\\,e^{\\,\\frac{t^{3}}{6}\\,\\sin^{2}\\!\\bigl(\\tfrac{t}{3}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^{2}\\!\\left(\\frac{t}{3}\\right)e^{\\frac{t^{3}}{6}\\sin^{2}\\!\\left(\\frac{t}{3}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\displaystyle \\mathbb{E}[X_t]=\\frac{e^{\\frac{t^3}{6}\\sin^2\\!\\bigl(\\frac{t}{3}\\bigr)}}{1+t^2}\\Bigl(\\frac{t^2}{3}\\sin^2\\!\\bigl(\\frac{t}{3}\\bigr)+1-\\frac{1}{t}+\\frac{6}{t^4\\sin^2\\!\\bigl(\\frac{t}{3}\\bigr)}\\Bigr)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t]\\sim\\frac{1}{3}\\sin^2\\!\\left(\\frac{t}{3}\\right)\\exp\\!\\left(\\frac{t^3}{6}\\sin^2\\!\\left(\\frac{t}{3}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\frac{1}{3}\\sin^2\\!\\left(\\frac{t}{3}\\right)e^{\\frac{t^3}{6}\\sin^2(t/3)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle \\mathbb{E}[X_t] \\sim \\frac{ \\sin^{2}(t/3) + (t/3)\\sin(t/3)\\cos(t/3) }{ (9/2)\\sin(t/3) + t\\cos(t/3) }\\, e^{(t^{3}/6)\\sin^{2}(t/3)} \\quad (t\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{E[X_t]\\approx\\frac{1}{3}\\sin^2\\!\\bigl(\\frac{t}{3}\\bigr)\\,e^{\\frac{t^3}{6}\\sin^2\\!\\bigl(\\frac{t}{3}\\bigr)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\mathbb{E}[X_t]\\sim \\frac{1}{3}\\sin^2(t/3)\\exp\\!\\left(\\frac{t^3}{6}\\sin^2(t/3)\\right)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t]\\sim\\frac{1}{3}\\sin^2\\!\\left(\\frac{t}{3}\\right)\\exp\\!\\left(\\frac{t^3}{6}\\sin^2\\!\\left(\\frac{t}{3}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3}\\sin^{2}(t/3)\\,e^{(t^{3}/6)\\sin^{2}(t/3)}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\mathbb{E}[X_t] \\sim \\frac{1}{3}\\,\\sin^{2}\\!\\bigl(\\tfrac{t}{3}\\bigr)\\,e^{\\frac{t^{3}}{6}\\,\\sin^{2}\\!\\bigl(\\tfrac{t}{3}\\bigr)} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]\\sim\\frac{1}{3}\\sin^{2}\\!\\left(\\frac{t}{3}\\right)e^{\\frac{t^{3}}{6}\\sin^{2}(t/3)}\\ (t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^{2}\\!\\left(\\frac{t}{3}\\right)e^{\\frac{t^{3}}{6}\\sin^{2}\\!\\left(\\frac{t}{3}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(F(t,x)=\\dfrac{e^{a(t)x}}{1+t^{2}}\\left[1+\\dfrac{x^{2}}{t^{2}}-\\dfrac{2x}{a(t)t^{2}}+\\dfrac{2}{a(t)^{2}t^{2}}\\right]+C(t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2(\\frac{t}{3})e^{\\frac{t^3}{6}\\sin^2(\\frac{t}{3})}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2\\left(\\frac{t}{3}\\right)e^{\\frac{t^3}{6}\\sin^2\\left(\\frac{t}{3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2\\!\\Bigl(\\frac{t}{3}\\Bigr)e^{\\frac{t^3}{6}\\sin^2\\!\\bigl(\\frac{t}{3}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle \\mathbb{E}[X_t]\\sim\\frac{1}{3}\\sin^{2}(t/3)\\,e^{\\frac{t^{3}}{6}\\sin^{2}(t/3)}\\ (t\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{(t^{3}/6)\\sin^{2}(t/3)}}{1+t^{2}}\\bigl(1+(t^{2}/3)\\sin^{2}(t/3)-1/t+6/(t^{4}\\sin^{2}(t/3))\\bigr)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]\\approx\\frac{1}{3}\\,\\sin^{2}\\!\\bigl(\\frac{t}{3}\\bigr)\\,e^{\\frac{t^{3}}{6}\\,\\sin^{2}\\!\\bigl(\\frac{t}{3}\\bigr)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{\\sin^2(t/3)}{3} \\, e^{\\, \\frac{t^3}{6} \\sin^2(t/3) } }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3}\\sin^{2}\\!\\left(\\frac{t}{3}\\right)e^{\\frac{t^{3}}{6}\\sin^{2}\\!\\left(\\frac{t}{3}\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\mathbb{E}[X_t] \\sim \\frac{1}{3}\\sin^2\\!\\bigl(\\tfrac{t}{3}\\bigr)\\exp\\!\\Bigl(\\frac{t^{3}}{6}\\sin^2\\!\\bigl(\\tfrac{t}{3}\\bigr)\\Bigr),\\qquad t\\to\\infty. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3}\\sin^{2}\\!\\left(\\frac{t}{3}\\right)e^{\\frac{t^{3}}{6}\\sin^{2}\\!\\left(\\frac{t}{3}\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]\\sim\\frac{1}{3}\\sin^{2}\\!\\bigl(\\tfrac{t}{3}\\bigr)\\,e^{\\frac{t^{3}}{6}\\sin^{2}\\!\\bigl(\\tfrac{t}{3}\\bigr)}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3}\\sin^2\\!\\Big(\\frac{t}{3}\\Big)\\exp\\!\\Big(\\frac{t^3}{6}\\sin^2\\!\\Big(\\frac{t}{3}\\Big)\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\,\\sin^{2}\\!\\bigl(\\tfrac{t}{3}\\bigr)\\,e^{\\,\\frac{t^{3}}{6}\\,\\sin^{2}\\!\\bigl(\\tfrac{t}{3}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t]\\ \\sim\\ \\frac{1}{3}\\,\\sin^{2}\\bigl(\\tfrac{t}{3}\\bigr)\\,e^{\\frac{t^{3}}{6}\\,\\sin^{2}\\bigl(\\tfrac{t}{3}\\bigr)}\\quad\\text{as }t\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]\\sim \\frac{1}{3}\\sin^2\\!\\left(\\frac{t}{3}\\right)\\exp\\!\\left(\\frac{t^3}{6}\\sin^2\\!\\left(\\frac{t}{3}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]\\sim\\frac{1}{3}\\sin^2(t/3)\\,e^{\\frac{t^3}{6}\\sin^2(t/3)}\\ \\text{as}\\ t\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2\\!\\left(\\frac{t}{3}\\right)\\,e^{\\frac{t^3}{6}\\sin^2\\left(\\frac{t}{3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3}\\sin^{2}(t/3)\\,e^{\\frac{t^{3}}{6}\\sin^{2}(t/3)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{1}{3}\\sin^2(t/3) e^{(t^3/6) \\sin^2(t/3)} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3}\\sin^2\\!\\left(\\frac{t}{3}\\right)e^{\\frac{t^3}{6}\\sin^2\\!\\left(\\frac{t}{3}\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1 + \\frac{1}{t} + \\frac{t^{2}}{3}\\sin^{2}\\!\\left(\\frac{t}{3}\\right)}{1 + t^{2}}\\,e^{\\frac{t^{3}}{6}\\sin^{2}\\!\\left(\\frac{t}{3}\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t] \\sim \\frac{1}{3}\\sin^{2}\\!\\big(\\frac{t}{3}\\big)\\,e^{\\frac{t^{3}}{6}\\sin^{2}\\!\\big(\\frac{t}{3}\\big)}\\quad\\text{as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]\\sim \\frac{1}{3}\\sin^2\\!\\left(\\frac{t}{3}\\right)e^{\\frac{t^3}{6}\\sin^2\\!\\left(\\frac{t}{3}\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]\\sim\\frac{1}{3}\\sin^{2}\\!\\bigl(\\frac{t}{3}\\bigr)\\,e^{\\frac{t^{3}}{6}\\sin^{2}\\!\\bigl(\\frac{t}{3}\\bigr)}\\quad(t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "E[X_t] \\sim \\frac{1}{3}\\exp\\!\\bigl(\\frac{t^{3}}{6}\\sin^{2}(\\frac{t}{3})\\bigr)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle \\mathbb{E}[X_t] \\approx \\frac{1}{3}\\,\\sin^2\\!\\Bigl(\\frac{t}{3}\\Bigr)\\,\\exp\\!\\Bigl(\\frac{t^3}{6}\\,\\sin^2\\!\\Bigl(\\frac{t}{3}\\Bigr)\\Bigr)\\ \\text{as }t\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3} \\sin^2\\left(\\frac{t}{3}\\right) e^{\\frac{t^3}{6} \\sin^2\\left(\\frac{t}{3}\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3}\\sin^2\\!\\bigl(\\frac{t}{3}\\bigr) e^{\\frac{t^3}{6}\\sin^2\\!\\bigl(\\frac{t}{3}\\bigr)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^{2}\\big(\\frac{t}{3}\\big) e^{ \\frac{t^{3}}{6}\\sin^{2}\\big(\\frac{t}{3}\\big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t]\\sim\\frac{1}{3}\\,\\sin^{2}\\!\\Bigl(\\frac{t}{3}\\Bigr)\\,e^{\\frac{t^{3}}{6}\\,\\sin^{2}\\!\\bigl(\\frac{t}{3}\\bigr)}\\quad\\text{as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\displaystyle \\mathbb{E}[X_t]\\approx \\frac{1}{3}\\sin^2\\!\\Bigl(\\frac{t}{3}\\Bigr)e^{\\frac{t^3}{6}\\sin^2(t/3)}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{1}{3} \\sin^2\\!\\bigl(\\tfrac{t}{3}\\bigr) \\, e^{\\frac{t^3}{6} \\sin^2\\bigl(\\tfrac{t}{3}\\bigr)} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sin^{2}(t/3)}{3}e^{\\frac{t^{3}}{6}\\sin^{2}(t/3)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3}\\sin^2(t/3)e^{(t^3/6)\\sin^2(t/3)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3}\\sin^2(t/3)e^{(t^3/6)\\sin^2(t/3)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\exp\\!\\bigl(\\frac{t^3}{6}\\sin^2(\\frac{t}{3})\\bigr)}{1+t^2}\\left(1+\\frac{t^2}{3}\\sin^2(\\frac{t}{3})-\\frac{1}{t}+\\frac{6}{t^4\\sin^2(\\frac{t}{3})}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^{2}\\left(\\frac{t}{3}\\right)e^{\\frac{t^{3}}{6}\\sin^{2}\\left(\\frac{t}{3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t] \\sim \\frac{t}{27}\\sin\\!\\big(\\frac{2t}{3}\\big)\\exp\\!\\big(\\frac{t^3}{6}\\sin^2\\!\\big(\\frac{t}{3}\\big)\\big)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle \\frac{\\sin^2(t/3)}{3} e^{\\frac{t^3}{6}\\sin^2(t/3)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{+\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3}\\sin^{2}\\!\\bigl(\\frac{t}{3}\\bigr)\\,e^{\\frac{t^{3}}{6}\\sin^{2}\\!\\bigl(\\frac{t}{3}\\bigr)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{1}{3}\\,\\sin^{2}\\!\\bigl(\\tfrac{t}{3}\\bigr)\\,e^{\\,\\frac{t^{3}}{6}\\,\\sin^{2}\\!\\bigl(\\tfrac{t}{3}\\bigr)} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]\\approx\\frac{1}{3}\\sin^2\\!\\bigl(\\frac{t}{3}\\bigr)e^{\\frac{t^3}{6}\\sin^2\\!\\bigl(\\frac{t}{3}\\bigr)}\\ (t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2\\!\\Big(\\frac{t}{3}\\Big)e^{\\frac{t^3}{6}\\sin^2\\left(\\frac{t}{3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3}\\sin^2(\\frac{t}{3})e^{\\frac{t^3}{6}\\sin^2(\\frac{t}{3})}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\displaystyle \\mathbb{E}[X_t] \\sim \\frac{1}{3} \\sin^2(t/3) e^{(t^3/6)\\sin^2(t/3)} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2\\!\\left(\\frac{t}{3}\\right)e^{\\frac{t^3}{6}\\sin^2\\!\\left(\\frac{t}{3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{e^{\\frac{t^3}{6}\\sin^2\\left(\\frac{t}{3}\\right)}}{1+t^2}\\Bigl(1+\\frac{t^2}{3}\\sin^2\\left(\\frac{t}{3}\\right)+\\frac{1}{t}\\Bigr)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t]\\sim \\frac{1}{3}\\sin^2(t/3)e^{\\frac{t^3}{6}\\sin^2(t/3)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{1}{3}\\,\\sin^{2}\\!\\bigl(\\frac{t}{3}\\bigr)\\,\\exp\\!\\Bigl(\\frac{t^{3}}{6}\\,\\sin^{2}\\!\\bigl(\\frac{t}{3}\\bigr)\\Bigr) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]=\\frac{e^{\\frac{t^3}{6}\\sin^2\\left(\\frac{t}{3}\\right)}}{1+t^2}\\left(1+\\frac{1}{t}+\\frac{t^2}{3}\\sin^2\\left(\\frac{t}{3}\\right)-\\frac{2\\sin\\left(\\frac{t}{3}\\right)}{t\\left(\\sin\\left(\\frac{t}{3}\\right)+\\frac{t}{3}\\cos\\left(\\frac{t}{3}\\right)\\right)}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3}\\sin^2(t/3)\\,e^{\\frac{t^3}{6}\\sin^2(t/3)}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{t^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t]\\sim\\frac{1}{3}\\bigl(\\sin(\\tfrac{t}{3})\\bigr)^2 e^{\\frac{t^3}{6}\\bigl(\\sin(\\tfrac{t}{3})\\bigr)^2}\\ (t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\displaystyle \\mathbb{E}[X_t] \\sim \\frac{1}{3}\\,\\sin^{2}\\!\\Bigl(\\frac{t}{3}\\Bigr)\\,\\exp\\!\\Bigl(\\frac{t^{3}}{6}\\,\\sin^{2}\\!\\bigl(\\tfrac{t}{3}\\bigr)\\Bigr) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t] \\approx \\frac{1}{3}\\sin^{2}\\big(\\frac{t}{3}\\big)e^{\\frac{t^{3}}{6}\\sin^{2}\\big(\\frac{t}{3}\\big)}\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3}\\sin^2\\left(\\frac{t}{3}\\right)e^{\\frac{t^3}{6}\\sin^2\\left(\\frac{t}{3}\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{1}{3}\\sin^2\\left(\\frac{t}{3}\\right) e^{\\frac{t^3}{6}\\sin^2\\left(\\frac{t}{3}\\right)} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t]\\sim\\frac{1}{3}\\sin^{2}\\!\\bigl(\\tfrac{t}{3}\\bigr)\\,e^{\\frac{t^{3}}{6}\\sin^{2}\\!\\bigl(\\tfrac{t}{3}\\bigr)}\\ (t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3}\\sin^{2}\\!\\bigl(\\tfrac{t}{3}\\bigr)\\,e^{\\frac{t^{3}}{6}\\sin^{2}\\!\\bigl(\\tfrac{t}{3}\\bigr)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2(t/3)e^{\\frac{t^3}{6}\\sin^2(t/3)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{1}{3}\\sin^2(t/3) e^{t^3\\sin^2(t/3)/6} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^{2}\\!\\bigl(\\frac{t}{3}\\bigr)e^{\\frac{t^{3}}{6}\\sin^{2}\\!\\bigl(\\frac{t}{3}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "(1 + t + (t^3/3) sin^2(t/3)) / (t + t^3) * exp((t^3/6) sin^2(t/3))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2(t/3)\\,e^{(t^3/6)\\sin^2(t/3)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^{2}\\!\\left(\\frac{t}{3}\\right)e^{\\frac{t^{3}}{6}\\sin^{2}\\!\\left(\\frac{t}{3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{m(t)=\\frac{1+\\frac{t^2}{3}\\sin^2\\bigl(\\tfrac{t}{3}\\bigr)}{1+t^2}e^{\\frac{t^3}{6}\\sin^2\\bigl(\\tfrac{t}{3}\\bigr)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\,\\sin^{2}\\!\\Bigl(\\frac{t}{3}\\Bigr)\\,e^{\\,t^{3}\\,\\sin^{2}(t/3)/6}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\approx \\frac{1}{3}\\sin^2\\!\\bigl(\\tfrac{t}{3}\\bigr)e^{\\frac{t^3}{6}\\sin^2(t/3)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{2}{3\\pi}}\\,t^{-3/2}\\,e^{\\,t^{3}/6}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2\\!\\bigl(\\tfrac{t}{3}\\bigr)\\,e^{\\frac{t^3}{6}\\sin^2\\!\\bigl(\\tfrac{t}{3}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^{2}\\!\\left(\\frac{t}{3}\\right)e^{\\frac{t^{3}}{6}\\sin^{2}\\!\\left(\\frac{t}{3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t]\\sim \\frac{1}{3}\\sin^2\\!\\left(\\frac{t}{3}\\right)\\,e^{\\frac{t^3}{6}\\sin^2\\left(\\frac{t}{3}\\right)}\\ (t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]\\sim\\frac{1}{3}\\sin^2\\left(\\frac{t}{3}\\right)e^{\\frac{t^3}{6}\\sin^2\\left(\\frac{t}{3}\\right)}\\ (t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t]\\sim\\frac{1}{3}\\sin^2\\!\\Big(\\frac{t}{3}\\Big)\\exp\\!\\Big(\\frac{t^{3}}{6}\\sin^2\\!\\Big(\\frac{t}{3}\\Big)\\Big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\mathbb{E}[X_t] \\sim \\frac{1}{3} \\sin^2\\!\\bigl(\\tfrac{t}{3}\\bigr)\\exp\\!\\Bigl(\\frac{t^3}{6}\\sin^2\\!\\bigl(\\tfrac{t}{3}\\bigr)\\Bigr)\\text{ as }t\\to\\infty. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3}\\sin^2\\!\\bigl(\\frac{t}{3}\\bigr)e^{\\frac{t^3}{6}\\sin^2\\!\\bigl(\\frac{t}{3}\\bigr)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t]\\sim \\frac{1}{3}\\sin^{2}(t/3)e^{\\frac{t^{3}}{6}\\sin^{2}(t/3)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t]\\sim \\frac{1}{3}\\sin^2\\!\\bigl(\\frac{t}{3}\\bigr)e^{\\frac{t^3}{6}\\sin^2(\\frac{t}{3})}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{\\frac{1}{3}\\sin^2\\!\\left(\\frac{t}{3}\\right)e^{\\frac{t^3}{6}\\sin^2\\!\\left(\\frac{t}{3}\\right)}}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t] \\sim e^{\\frac{t^3}{12}} \\text{ as } t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{E[X_t] = \\frac{1 + \\frac{t^2}{3}\\sin^2\\left(\\frac{t}{3}\\right) + \\frac{1}{t}}{1 + t^2} e^{\\frac{t^3}{6}\\sin^2\\left(\\frac{t}{3}\\right)}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{0}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{1+t^2}\\left(1+\\frac{t^2}{3}\\sin^2\\!\\left(\\frac{t}{3}\\right)+\\frac{1}{t}\\right)e^{\\frac{t^3}{6}\\sin^2\\!\\left(\\frac{t}{3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3}\\sin^2(t/3)e^{(t^3/6)\\sin^2(t/3)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2\\!\\Bigl(\\frac{t}{3}\\Bigr)e^{\\frac{t^3}{6}\\sin^2\\!\\bigl(t/3\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\displaystyle \\mathbb{E}[X_t] \\sim \\frac{1}{3}\\,\\sin^{2}(t/3)\\,e^{\\,\\frac{t^{3}}{6}\\,\\sin^{2}(t/3)} \\quad\\text{as }t\\to\\infty. }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t] \\sim \\frac{1}{4} e^{\\frac{t^3}{12}} \\text{ as } t \\to \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]\\approx\\frac{1}{3}\\sin^{2}\\!\\left(\\frac{t}{3}\\right)\\exp\\left(\\frac{t^{3}}{6}\\sin^{2}\\!\\left(\\frac{t}{3}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3}\\sin^{2}(t/3)\\,e^{\\frac{t^{3}}{6}\\sin^{2}(t/3)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{0}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\displaystyle \\frac{1}{t^{2}}\\,e^{\\frac{t^{3}}{6}\\sin^{2}\\!\\big(\\frac{t}{3}\\big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\mathbb{E}[X_t] \\sim \\frac{1}{3}\\,\\sin^2(\\frac{t}{3})\\,\\exp(\\frac{t^3}{6}\\,\\sin^2(\\frac{t}{3})) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3}\\sin^{2}(t/3)\\,e^{\\frac{t^{3}}{6}\\sin^{2}(t/3)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3}\\,\\sin^2\\!\\bigl(\\tfrac{t}{3}\\bigr)\\,e^{\\,\\frac{t^{3}}{6}\\,\\sin^{2}\\!\\bigl(\\tfrac{t}{3}\\bigr)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t]\\sim \\frac{1}{3}\\sin^{2}\\!\\left(\\frac{t}{3}\\right)\\exp\\!\\left(\\frac{t^{3}}{6}\\sin^{2}\\!\\left(\\frac{t}{3}\\right)\\right)\\ (t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]\\ \\sim\\ \\frac{1}{3}\\,\\sin^{2}\\!\\bigl(\\frac{t}{3}\\bigr)\\,e^{\\frac{t^{3}}{6}\\,\\sin^{2}\\!\\bigl(\\frac{t}{3}\\bigr)}\\text{ as }t\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\mathbb{E}[X_t] \\approx \\frac{1 + \\frac{t^{2}}{3}\\sin^{2}\\!\\big(\\frac{t}{3}\\big) + \\frac{1}{t}}{1 + t^{2}}\\,e^{\\,\\frac{t^{3}}{6}\\,\\sin^{2}\\!\\big(\\frac{t}{3}\\big)} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]\\sim \\frac{1}{3}\\sin^{2}\\!\\bigl(\\tfrac{t}{3}\\bigr)\\,e^{\\frac{t^{3}}{6}\\sin^{2}\\!\\bigl(\\tfrac{t}{3}\\bigr)}\\quad(t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle \\mathbb{E}[X_t] \\sim \\frac{1}{3}\\sin^{2}\\!\\Big(\\frac{t}{3}\\Big)\\exp\\!\\Big(\\frac{t^{3}}{6}\\sin^{2}\\!\\Big(\\frac{t}{3}\\Big)\\Big)\\quad(t\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3}\\sin^{2}\\!\\bigl(\\frac{t}{3}\\bigr)\\,e^{\\frac{t^{3}}{6}\\sin^{2}\\!\\bigl(\\frac{t}{3}\\bigr)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3}\\sin^2\\left(\\frac{t}{3}\\right)e^{\\frac{t^3}{6}\\sin^2\\left(\\frac{t}{3}\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2\\!\\bigl(\\tfrac{t}{3}\\bigr)\\,e^{\\frac{t^3}{6}\\sin^2\\!\\bigl(\\tfrac{t}{3}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\mathbb{E}[X_t] \\sim \\frac{1}{3} \\sin^2\\!\\Bigl(\\frac{t}{3}\\Bigr) \\exp\\!\\Bigl(\\frac{t^3}{6} \\sin^2\\!\\Bigl(\\frac{t}{3}\\Bigr)\\Bigr) \\qquad (t\\to\\infty). }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\displaystyle \\frac{2\\,t}{\\sin^2\\left(\\frac{t}{3}\\right)}\\exp\\!\\left(\\frac{t^3}{6}\\sin^2\\left(\\frac{t}{3}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]\\approx\\frac{1}{3}\\sin^{2}\\!\\bigl(\\frac{t}{3}\\bigr)e^{\\frac{t^{3}}{6}\\sin^{2}\\!\\bigl(\\frac{t}{3}\\bigr)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle \\frac{1}{3}\\sin^2\\!\\left(\\frac{t}{3}\\right)e^{\\frac{t^3}{6}\\sin^2\\left(\\frac{t}{3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^{2}(t/3)\\,e^{\\frac{t^{3}}{6}\\sin^{2}(t/3)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]\\sim\\frac{1}{3}\\sin^2\\left(\\frac{t}{3}\\right)\\,e^{\\frac{t^3}{6}\\sin^2\\left(\\frac{t}{3}\\right)}\\quad(t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]\\approx\\frac{1}{3}\\sin^2\\!\\bigl(\\frac{t}{3}\\bigr)\\,e^{\\frac{t^3}{6}\\sin^2\\!\\bigl(\\frac{t}{3}\\bigr)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t] \\sim \\frac{1}{3}\\sin^2\\!\\left(\\frac{t}{3}\\right)e^{\\frac{t^3}{6}\\sin^2\\left(\\frac{t}{3}\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\mathbb{E}[X_t] \\sim \\frac{1}{3}\\sin^2(t/3)e^{\\frac{t^3}{6}\\sin^2(t/3)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t] \\sim \\frac{1}{3}\\sin^2\\left(\\frac{t}{3}\\right) e^{\\frac{t^3}{6}\\sin^2\\left(\\frac{t}{3}\\right)} \\text{ as } t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2(t/3)e^{\\frac{t^3}{6}\\sin^2(t/3)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\displaystyle \\mathbb{E}[X_t]\\sim\\frac{\\sin^2\\!\\bigl(\\frac{t}{3}\\bigr)}{3}\\exp\\!\\Bigl(\\frac{t^3}{6}\\sin^2\\!\\bigl(\\frac{t}{3}\\bigr)\\Bigr)\\qquad(t\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3}\\sin^2\\!\\left(\\frac{t}{3}\\right)e^{\\frac{t^3}{6}\\sin^2\\left(\\frac{t}{3}\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3}\\sin^2\\!\\Bigl(\\frac{t}{3}\\Bigr)\\,e^{\\frac{t^3}{6}\\sin^2\\!\\bigl(\\frac{t}{3}\\bigr)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t] \\sim \\frac{1}{3}\\sin^2(t/3)\\,e^{\\frac{t^3}{6}\\sin^2(t/3)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3}\\sin^2(t/3)\\,e^{\\frac{t^3}{6}\\sin^2(t/3)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{1}{3}\\sin^2\\!\\bigl(\\frac{t}{3}\\bigr) e^{\\frac{t^3}{6}\\sin^2\\!\\bigl(\\frac{t}{3}\\bigr)} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^{2}\\!\\bigl(\\tfrac{t}{3}\\bigr)e^{\\frac{t^{3}}{6}\\sin^{2}\\!\\bigl(\\tfrac{t}{3}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^{2}\\!\\bigl(\\frac{t}{3}\\bigr)e^{\\frac{t^{3}}{6}\\sin^{2}\\!\\bigl(\\frac{t}{3}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2(t/3)\\,e^{\\frac{t^3}{6}\\sin^2(t/3)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3}\\sin^2\\!\\bigl(\\tfrac{t}{3}\\bigr)\\exp\\!\\Bigl(\\tfrac{t^3}{6}\\sin^2\\!\\bigl(\\tfrac{t}{3}\\bigr)\\Bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t]\\sim \\frac{1}{9}\\,e^{\\frac{t^{3}}{6}\\sin^{2}\\!\\bigl(\\frac{t}{3}\\bigr)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\mathbb{E}[X_t] \\sim \\frac{1}{3}\\sin^{2}\\!\\left(\\frac{t}{3}\\right)e^{\\frac{t^{3}}{6}\\sin^{2}\\!\\left(\\frac{t}{3}\\right)}\\ (t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t] = \\frac{1+\\frac{1}{t} + \\frac{t^2}{3}\\sin^2(\\frac{t}{3})}{1+t^2}\\exp\\!\\Big(\\frac{t^3}{6}\\sin^2(\\frac{t}{3})\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{1}{3}\\sin^2(\\frac{t}{3}) e^{\\frac{t^3}{6}\\sin^2(\\frac{t}{3})} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3}\\sin^2(t/3)\\,e^{\\frac{t^3}{6}\\sin^2(t/3)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]\\sim \\frac{1}{3}\\sin^{2}\\!\\big(\\frac{t}{3}\\big)\\exp\\!\\big(\\frac{t^{3}}{6}\\sin^{2}\\!\\big(\\frac{t}{3}\\big)\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3}\\sin^{2}\\!\\left(\\frac{t}{3}\\right)e^{\\frac{t^{3}}{6}\\sin^{2}\\!\\left(\\frac{t}{3}\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{1}{3}\\sin^{2}\\!\\bigl(\\tfrac{t}{3}\\bigr)\\,e^{\\frac{t^{3}}{6}\\,\\sin^{2}\\!\\bigl(\\tfrac{t}{3}\\bigr)} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2(t/3)\\,e^{(t^3/6)\\sin^2(t/3)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{1}{3}\\sin^2(\\frac{t}{3})\\,e^{\\frac{t^3}{6}\\sin^2(\\frac{t}{3})} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(E[X_t]\\sim \\frac{1}{3}\\sin^2(t/3)\\exp\\!\\left(\\frac{t^3}{6}\\sin^2(t/3)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t] \\sim \\frac{1}{3}\\sin^2\\!\\bigl(\\tfrac{t}{3}\\bigr)\\exp\\!\\bigl(\\tfrac{t^3}{6}\\sin^2(t/3)\\bigr)\\ (t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t] \\sim \\frac{1}{3}\\sin^2\\!\\bigl(\\tfrac{t}{3}\\bigr)\\exp\\!\\Bigl(\\frac{t^3}{6}\\sin^2\\!\\bigl(\\tfrac{t}{3}\\bigr)\\Bigr)\\ (t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]\\approx\\frac{6\\,t}{\\sin\\!\\bigl(\\frac{t}{3}\\bigr)\\,\\bigl(3\\sin\\!\\bigl(\\frac{t}{3}\\bigr)+2\\cos\\!\\bigl(\\frac{t}{3}\\bigr)\\bigr)}\\,\\exp\\!\\Bigl(\\frac{t^{3}}{6}\\,\\sin^{2}\\!\\bigl(\\frac{t}{3}\\bigr)\\Bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\mathbb{E}[X_t] \\sim \\frac{1}{3}\\sin^2\\!\\bigl(\\frac{t}{3}\\bigr) e^{ \\tfrac{t^3}{6} \\sin^2\\!\\bigl(\\frac{t}{3}\\bigr) } \\quad (t\\to\\infty) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3}\\sin^{2}(t/3)\\,e^{\\frac{t^{3}}{6}\\sin^{2}(t/3)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]\\approx\\frac{1}{3}\\,\\sin^{2}\\!\\big(\\frac{t}{3}\\big)\\,e^{\\frac{t^{3}}{6}\\,\\sin^{2}\\!\\big(\\frac{t}{3}\\big)}\\quad (t\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t]\\sim\\frac{1}{3}\\sin^2(t/3)e^{\\frac{t^3}{6}\\sin^2(t/3)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t]\\sim \\frac{1}{3}\\sin^{2}\\!\\bigl(t/3\\bigr)\\,e^{\\frac{t^{3}}{6}\\sin^{2}\\!\\bigl(t/3\\bigr)}\\ (t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t]\\sim \\frac{1}{3}\\sin^2\\!\\left(\\frac{t}{3}\\right)\\exp\\!\\left(\\frac{t^3}{6}\\sin^2\\!\\left(\\frac{t}{3}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]\\approx \\frac{1}{3}\\sin^2\\!\\bigl(\\tfrac{t}{3}\\bigr)\\,e^{\\frac{t^3}{6}\\sin^2\\!\\bigl(\\tfrac{t}{3}\\bigr)}\\ (t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3}\\sin^2\\!\\big(\\frac{t}{3}\\big) e^{\\frac{t^3}{6}\\sin^2\\!\\big(\\frac{t}{3}\\big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1+\\frac{1}{t}+\\frac{t^2}{3}\\sin^2\\left(\\frac{t}{3}\\right)}{1+t^2}e^{\\frac{t^3}{6}\\sin^2\\left(\\frac{t}{3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t] = \\frac{e^{\\frac{t^3}{6}\\,\\sin^2\\!\\left(\\frac{t}{3}\\right)}}{1+t^2}\\Biggl(\\frac{t^2}{3}\\,\\sin^2\\!\\left(\\frac{t}{3}\\right)+1-\\frac{1}{t}+\\frac{6}{t^4\\,\\sin^2\\!\\left(\\frac{t}{3}\\right)}\\Biggr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{(\\sin(t/3))^2}{3}\\,e^{\\frac{t^3}{6}(\\sin(t/3))^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{1+t^2}\\exp\\!\\left(\\frac{t^3}{6}\\sin^2\\!\\left(\\tfrac{t}{3}\\right)\\right)\\left(1+\\frac{t^2}{3}\\sin^2\\!\\left(\\tfrac{t}{3}\\right)-\\frac{1}{t}+\\frac{6}{t^4\\sin^2\\!\\left(\\tfrac{t}{3}\\right)}\\right)+C"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t] = \\frac{e^{t^3 \\sin^2\\left(\\frac{t}{3}\\right)/6}}{1 + t^2} \\left(1 + \\frac{t^2}{3} \\sin^2\\left(\\frac{t}{3}\\right) + \\frac{1}{t}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3}\\sin^2\\!\\big(\\frac{t}{3}\\big)e^{\\frac{t^3}{6}\\sin^2\\!\\big(\\frac{t}{3}\\big)}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "(1 + 1/t + (t^2/3) sin^2(t/3))/(1 + t^2) * exp( (t^3/6) sin^2(t/3) )"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\displaystyle \\mathbb{E}[X_t]=\\frac{1}{1+t^2}\\exp\\!\\Bigl(\\frac{t^{3}\\sin^{2}(t/3)}{6}\\Bigr)\\Bigl(\\frac{t^{2}\\sin^{2}(t/3)}{3}+1+o(1)\\Bigr)\\qquad (t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3}\\sin^{2}\\bigl(\\frac{t}{3}\\bigr) e^{\\frac{t^{3}}{6}\\sin^{2}\\bigl(\\frac{t}{3}\\bigr)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\displaystyle \\mathbb{E}[X_t] \\sim \\frac{1}{3}\\,\\sin^2\\!\\Bigl(\\frac{t}{3}\\Bigr)\\,e^{\\frac{t^3}{6}\\,\\sin^2\\!\\bigl(\\frac{t}{3}\\bigr)}\\quad(t\\to\\infty). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1 + \\frac{1}{t} + \\frac{t^{2}}{3}\\sin^{2}\\!\\bigl(\\frac{t}{3}\\bigr)}{1 + t^{2}}\\,e^{\\frac{t^{3}}{6}\\sin^{2}\\!\\bigl(\\frac{t}{3}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\mathbb{E}[X_t]\\sim\\frac{1}{3}\\sin^2\\!\\Big(\\frac{t}{3}\\Big)\\,e^{\\frac{t^3}{6}\\,\\sin^2\\!\\big(\\frac{t}{3}\\big)}\\quad (t\\to\\infty). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t]\\sim\\frac{1}{3}\\sin^{2}\\!\\left(\\frac{t}{3}\\right)e^{\\frac{t^{3}}{6}\\sin^{2}\\!\\left(\\frac{t}{3}\\right)}\\quad(t\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t^2}{3(1+t^2)}\\sin^2\\!\\left(\\tfrac{t}{3}\\right)\\exp\\!\\left(\\tfrac{t^3}{6}\\sin^2\\!\\left(\\tfrac{t}{3}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3} \\sin^{2}\\!\\big(\\frac{t}{3}\\big) e^{\\frac{t^3}{6} \\sin^{2}\\!\\big(\\frac{t}{3}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3}\\sin^{2}(t/3)\\,e^{\\frac{t^{3}}{6}\\sin^{2}(t/3)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^{2}\\!\\left(\\frac{t}{3}\\right)e^{\\frac{t^{3}}{6}\\sin^{2}\\!\\left(\\frac{t}{3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]\\approx\\frac{1}{3}\\sin^{2}(\\frac{t}{3})e^{\\frac{t^{3}}{6}\\sin^{2}(\\frac{t}{3})}\\ (t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^{2}\\!\\Bigl(\\frac{t}{3}\\Bigr)\\exp\\!\\Bigl(\\frac{t^{3}}{6}\\sin^{2}\\!\\Bigl(\\frac{t}{3}\\Bigr)\\Bigr)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3} e^{\\frac{t^3}{6}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\mathbb{E}[X_t] \\approx \\frac{1}{1+t^2} e^{\\,t^3/12} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t] = \\frac{e^{t^3 \\sin^2(t/3) / 6}}{1 + t^2} \\left(1 + \\frac{t^2}{3} \\sin^2\\left(\\frac{t}{3}\\right) + \\frac{1}{t}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{1}{3} \\sin^2\\left(\\frac{t}{3}\\right) e^{ \\frac{t^3}{6} \\sin^2\\left(\\frac{t}{3}\\right) } }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]\\sim\\frac{1}{3}\\sin^2\\!\\left(\\frac{t}{3}\\right)e^{\\frac{t^3}{6}\\sin^2\\!\\left(\\frac{t}{3}\\right)}\\quad(t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle \\mathbb{E}[X_t] \\sim \\frac{1}{3}\\sin^2\\!\\left(\\frac{t}{3}\\right)e^{\\frac{t^3}{6}\\sin^2\\!\\left(\\frac{t}{3}\\right)}\\quad(t\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]\\sim\\frac{1}{3}\\sin^{2}(t/3)\\,e^{\\frac{t^{3}}{6}\\sin^{2}(t/3)}\\ \\text{as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^{2}\\!\\Bigl(\\frac{t}{3}\\Bigr)e^{\\frac{t^{3}}{6}\\sin^{2}\\!\\left(\\frac{t}{3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]\\sim\\frac{1}{3}\\sin^2\\!\\Big(\\frac{t}{3}\\Big)\\,e^{\\frac{t^3}{6}\\sin^2\\!\\big(\\frac{t}{3}\\big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2(\\frac{t}{3})e^{\\frac{t^3}{6}\\sin^2(\\frac{t}{3})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t^2}{3(1+t^2)}\\sin^2(t/3)\\,e^{(t^3/6)\\sin^2(t/3)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{2}{3 t^2} e^{\\frac{t^3}{6} \\sin^2\\left(\\frac{t}{3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t]\\sim\\frac{1}{3}\\sin^{2}\\!\\bigl(\\tfrac{t}{3}\\bigr)\\exp\\!\\bigl(\\tfrac{t^{3}}{6}\\sin^{2}\\!\\bigl(\\tfrac{t}{3}\\bigr)\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\displaystyle \\mathbb{E}[X_t]\\sim\\frac{1+\\frac{t^{2}}{3}\\sin^{2}\\!\\bigl(\\frac{t}{3}\\bigr)+\\frac{1}{t}}{1+t^{2}}\\,e^{\\frac{t^{3}}{6}\\sin^{2}\\!\\bigl(\\frac{t}{3}\\bigr)}\\qquad (t\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{1}{3}\\,\\sin^{2}\\!\\bigl(\\frac{t}{3}\\bigr)\\,e^{\\,\\frac{t^{3}}{6}\\,\\sin^{2}\\!\\bigl(\\frac{t}{3}\\bigr)} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{t^2}{3(1+t^2)}\\sin^{2}\\!\\left(\\frac{t}{3}\\right)e^{\\frac{t^{3}}{6}\\sin^{2}\\!\\left(\\frac{t}{3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]=\\frac{1+\\frac{t^{2}}{3}\\sin^{2}(\\frac{t}{3})-\\frac{1}{t}+\\frac{6}{t^{4}\\sin^{2}(\\frac{t}{3})}}{1+t^{2}}\\,e^{\\frac{t^{3}}{6}\\sin^{2}(\\frac{t}{3})}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\mathbb{E}[X_t] = \\frac{e^{\\frac{t^3}{6} \\sin^2\\!\\big(\\frac{t}{3}\\big)}}{1 + t^2}\\Bigl(1 - \\frac{1}{t} + \\frac{t^2}{3}\\sin^2\\!\\big(\\frac{t}{3}\\big)\\Bigr) + \\frac{6}{t^4 \\sin^2\\!\\big(\\frac{t}{3}\\big) (1 + t^2)}\\Bigl(e^{\\frac{t^3}{6}\\sin^2\\!\\big(\\frac{t}{3}\\big)} - 1\\Bigr) }$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]\\sim \\frac{1}{3}\\sin^2\\!\\Bigl(\\frac{t}{3}\\Bigr)\\,e^{\\frac{t^3}{6}\\sin^2(\\frac{t}{3})}\\ \\text{as}\\ t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3} \\sin^2\\left(\\frac{t}{3}\\right) \\exp\\left(\\frac{t^3}{6} \\sin^2\\left(\\frac{t}{3}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^2\\!\\big(\\frac{t}{3}\\big)\\,e^{\\frac{t^3}{6}\\sin^2\\!\\big(\\frac{t}{3}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]\\approx\\frac{t^2}{3(1+t^2)}\\sin^2\\!\\bigl(\\tfrac{t}{3}\\bigr)\\,e^{\\,t^3\\sin^2(t/3)/6}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\mathbb{E}[X_t]\\sim \\frac{1}{3}\\sin^2\\!\\bigl(\\tfrac{t}{3}\\bigr)\\,e^{\\frac{t^3}{6}\\sin^2\\!\\bigl(\\tfrac{t}{3}\\bigr)}\\qquad (t\\rightarrow\\infty). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{3}\\sin^{2}\\!\\bigl(t/3\\bigr)\\,e^{\\frac{t^{3}}{6}\\sin^{2}(t/3)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\mathbb{E}[X_t]\\sim\\frac{1}{3}\\sin^2\\left(\\frac{t}{3}\\right)e^{\\frac{t^3}{6}\\sin^2\\left(\\frac{t}{3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]\\sim\\frac{1}{3}\\sin^2\\!\\bigl(\\frac{t}{3}\\bigr)e^{\\frac{t^3}{6}\\sin^2\\!\\bigl(\\frac{t}{3}\\bigr)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{3}\\sin^{2}\\!\\left(\\frac{t}{3}\\right)\\,e^{\\frac{t^{3}}{6}\\sin^{2}\\!\\left(\\frac{t}{3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]\\sim\\frac{1}{3}\\sin^2\\!\\bigl(\\frac{t}{3}\\bigr)\\,e^{\\,\\frac{t^3}{6}\\sin^2\\!\\bigl(\\frac{t}{3}\\bigr)}\\quad(t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle \\mathbb{E}[X_t] \\sim \\frac{\\sqrt{6\\pi}}{2}\\,t^{1/2}\\,e^{t^{3}/6} \\quad (t\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]\\sim \\frac{1}{3}\\sin^{2}\\!\\bigl(\\frac{t}{3}\\bigr)\\exp\\!\\bigl(\\frac{t^{3}}{6}\\sin^{2}\\!\\bigl(\\frac{t}{3}\\bigr)\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{1}{3}\\sin^2\\!\\left(\\frac{t}{3}\\right)\\exp\\!\\left(\\frac{t^3}{6}\\sin^2\\!\\left(\\frac{t}{3}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t] \\sim \\frac{1}{1+t^2} \\exp\\!\\Bigl(\\frac{t^3}{6}\\sin^2\\!\\bigl(\\frac{t}{3}\\bigr)\\Bigr) - 1\\quad (t\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\displaystyle \\mathbb{E}[X_t] \\sim \\frac{1}{3}\\sin^2\\!\\Big(\\frac{t}{3}\\Big)e^{\\frac{t^3}{6}\\sin^2\\big(\\frac{t}{3}\\big)}\\ (t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\mathbb{E}[X_t]\\approx\\frac{1}{3}\\sin^{2}\\!\\left(\\frac{t}{3}\\right)\\exp\\!\\left(\\frac{t^{3}}{6}\\sin^{2}\\!\\left(\\frac{t}{3}\\right)\\right)\\ (t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t]\\sim\\frac{1}{3}\\sin^{2}\\!\\bigl(\\tfrac{t}{3}\\bigr)\\,\\exp\\!\\Bigl(\\frac{t^{3}}{6}\\sin^{2}\\!\\bigl(\\tfrac{t}{3}\\bigr)\\Bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\displaystyle \\frac{1}{3}\\,\\sin^{2}\\!\\Bigl(\\frac{t}{3}\\Bigr)\\,\\exp\\!\\Bigl(\\frac{t^{3}}{6}\\,\\sin^{2}\\!\\Bigl(\\frac{t}{3}\\Bigr)\\Bigr) }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{1 + t^2} \\exp\\!\\Bigl(\\frac{t^3}{6}\\sin^2\\!\\bigl(\\frac{t}{3}\\bigr)\\Bigr)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t] \\sim \\frac{t^2}{3(1+t^2)}\\sin^2\\!\\bigl(\\tfrac{t}{3}\\bigr)\\,e^{\\frac{t^3}{6}\\sin^2\\!\\bigl(\\tfrac{t}{3}\\bigr)}\\quad(t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t] \\sim \\frac{1}{3} e^{t^{3}/6} \\text{ as } t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{1}{3} \\sin^{2}\\!\\bigl(\\tfrac{t}{3}\\bigr) e^{\\frac{t^{3}}{6} \\sin^{2}\\bigl(\\tfrac{t}{3}\\bigr)} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{t^{2}} e^{\\frac{t^{3}}{6}\\sin^{2}\\left(\\frac{t}{3}\\right)}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t] \\sim \\frac{1}{3}\\sin^{2}(t/3)e^{\\frac{t^{3}}{6}\\sin^{2}(t/3)}\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{E[X_t] \\sim \\frac{1}{9}\\,\\sin^2\\!\\Big(\\frac{t}{3}\\Big)\\,\\exp\\!\\Big(\\frac{t^3}{6}\\,\\sin^2\\!\\Big(\\frac{t}{3}\\Big)\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{1}{3} \\sin^{2}\\!\\bigl(\\frac{t}{3}\\bigr) e^{ \\frac{t^{3}}{6} \\sin^{2}\\!\\bigl(\\frac{t}{3}\\bigr) } }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{2}{3}\\,\\sin^{2}\\!\\bigl(\\frac{t}{3}\\bigr)\\,e^{\\frac{t^{3}}{6}\\,\\sin^{2}\\!\\bigl(\\frac{t}{3}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\displaystyle \\mathbb{E}[X_t] \\sim \\frac{1}{3}\\sin^2\\!\\bigl(\\tfrac{t}{3}\\bigr)\\,e^{\\frac{t^3}{6}\\sin^2\\left(\\frac{t}{3}\\right)} \\quad (t\\to\\infty). }"
+  }
+]

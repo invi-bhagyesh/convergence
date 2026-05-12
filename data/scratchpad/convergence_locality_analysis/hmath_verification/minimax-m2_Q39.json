@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{i}{2}(x-t)^2\\;;\\;-\\frac{i}{2}(x-t)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{\\sqrt{2}}(x-t)^2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u = \\frac{(x-t)^2}{\\sqrt{2}};\\; u = -\\frac{(x-t)^2}{\\sqrt{2}}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{-\\frac{(x-t)^2}{\\sqrt{2}}; \\frac{(x-t)^2}{\\sqrt{2}}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{1}{\\sqrt{2}} (x - t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}};-\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(t,x)=\\frac{1}{\\sqrt{2}}(x-t)^2+\\frac{\\sqrt{2}}{4}(x-t)^{-1};\\;u(t,x)=-\\frac{1}{\\sqrt{2}}(x-t)^2-\\frac{\\sqrt{2}}{4}(x-t)^{-1}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x - t)^2 + \\frac{1}{2(x - t)}}{\\sqrt{2}}; -\\frac{(x - t)^2 + \\frac{1}{2(x - t)}}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}} (x-t)^2;\\; -\\frac{1}{\\sqrt{2}} (x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}} + \\frac{\\sqrt{2}}{4 (x-t)} - \\frac{\\sqrt{2}}{4 (x-t)^2} ;\\ -\\frac{(x-t)^2}{\\sqrt{2}} - \\frac{\\sqrt{2}}{4 (x-t)} + \\frac{\\sqrt{2}}{4 (x-t)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}};\\ -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pm \\frac{\\sqrt{2}}{2}(x-t)^2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{i}{\\sqrt{2}}(x-t)^2+\\frac{i}{2\\sqrt{2}}\\frac{1}{x-t}+O((x-t)^{-4})\\;;\\;u(x,t)=-\\frac{i}{\\sqrt{2}}(x-t)^2-\\frac{i}{2\\sqrt{2}}\\frac{1}{x-t}+O((x-t)^{-4})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{(x-t)^2}{\\sqrt{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^{2}}{\\sqrt{2}};\\ -\\frac{(x-t)^{2}}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}};-\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}};-\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2 \\; ; \\; -\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{(x-t)^2}{\\sqrt{2}};\\ u(x,t)=-\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{(x-t)^2}{\\sqrt{2}};\\,-\\dfrac{(x-t)^2}{\\sqrt{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2 ; -\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pm\\left( \\frac{(x-t)^2}{\\sqrt{2}} + \\frac{\\sqrt{2}}{4\\,(x-t)}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}} ; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim \\pm \\dfrac{(x-t)^2}{\\sqrt{2}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}};-\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{\\sqrt{2}}(x-t)^2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^{2}}{\\sqrt{2}};-\\frac{(x-t)^{2}}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\pm \\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2 + \\frac{1}{2\\sqrt{2}(x-t)} \\; ; \\; -\\frac{1}{\\sqrt{2}}(x-t)^2 - \\frac{1}{2\\sqrt{2}(x-t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{\\sqrt{2}}(x-t)^2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2; -\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}};-\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}} ; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{ \\frac{1}{\\sqrt{2}}(x - t)^2 + \\frac{\\sqrt{2}}{4}\\frac{1}{x - t}\\;;\\;-\\frac{1}{\\sqrt{2}}(x - t)^2 - \\frac{\\sqrt{2}}{4}\\frac{1}{x - t} }\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2} ; \\boxed{-\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}};-\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\pm\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}};-\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{(x-t)^2}{\\sqrt{2}} + \\frac{1}{\\sqrt{2}(x-t)} ; -\\frac{(x-t)^2}{\\sqrt{2}} - \\frac{1}{\\sqrt{2}(x-t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}} (x-t)^2;\\ -\\frac{1}{\\sqrt{2}} (x-t)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{(x-t)^2}{\\sqrt{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{(x-t)^2}{\\sqrt{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}} ; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}};\\,-\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}};-\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{(x-t)^2}{\\sqrt{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}} ; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{i (x-t)^2}{\\sqrt{2}} \\; ; \\; -\\frac{i (x-t)^2}{\\sqrt{2}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{i (x-t)^2}{\\sqrt{2}} ; -\\frac{i (x-t)^2}{\\sqrt{2}} ; \\frac{\\sqrt{2}}{\\sqrt{(x-t)^2}} \\sin\\!\\Big(\\frac{(x-t)^2}{2}\\Big) ; \\frac{\\sqrt{2}}{\\sqrt{(x-t)^2}} \\cos\\!\\Big(\\frac{(x-t)^2}{2}\\Big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\frac{(x-t)^2}{\\sqrt{2}}; u(x,t) = -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}} ; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{\\sqrt{2}}(x-t)^2"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{(x-t)^2}{\\sqrt{2}} ; u(x,t) \\sim -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}};-\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}};\\ -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{\\sqrt{2}}(x-t)^2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{(x-t)^{-1/2} e^{-(x-t)^2/2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}} ; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x - t)^2}{\\sqrt{2}}; -\\frac{(x - t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t) \\sim \\frac{\\cos\\left(\\frac{(x-t)^2}{2}\\right)}{\\sqrt{|x-t|}} ; u(x,t) \\sim \\frac{\\sin\\left(\\frac{(x-t)^2}{2}\\right)}{\\sqrt{|x-t|}} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{(x-t)^2}{\\sqrt{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2 ; -\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2;-\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{1}{\\sqrt{2}}\\tanh(\\sqrt{2}\\,t)\\,(x-t)^2 \\;;\\; u(x,t) \\sim \\frac{1}{\\sqrt{2}}\\coth(\\sqrt{2}\\,t)\\,(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{e^{i\\frac{(x-t)^2}{2}}}{\\sqrt{x-t}};\\ \\frac{e^{-i\\frac{(x-t)^2}{2}}}{\\sqrt{x-t}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2 ; -\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}+\\frac{1}{2\\sqrt{2}(x-t)};-\\frac{(x-t)^2}{\\sqrt{2}}-\\frac{1}{2\\sqrt{2}(x-t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\u00b1\\frac{1}{\\sqrt{2}}(x-t)^2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}};-\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{\\sqrt{2}}(x-t)^2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2; -\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{(x-t)^2}{\\sqrt{2}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{\\sqrt{2}}(x-t)^2+\\frac{1}{2\\sqrt{2}(x-t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}};\\ -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2 ; -\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}+\\frac{1}{\\sqrt{2}(x-t)};-\\frac{(x-t)^2}{\\sqrt{2}}-\\frac{1}{\\sqrt{2}(x-t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2 ; -\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\cos\\left(\\frac{(x-t)^2}{2}\\right)}{\\sqrt{|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2 + \\frac{1}{\\sqrt{2}(x-t)}\\;;\\;-\\frac{1}{\\sqrt{2}}(x-t)^2 - \\frac{1}{\\sqrt{2}(x-t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2 ; -\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}} \\; ; \\; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{(x-t)^2}{\\sqrt{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{i}{\\sqrt{2}} (x - t)^2 \\;;\\; -\\frac{i}{\\sqrt{2}} (x - t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{(x-t)^2}{\\sqrt{2}} ; -\\frac{(x-t)^2}{\\sqrt{2}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pm \\frac{(x-t)^2}{\\sqrt{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2 ; -\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "(x-t)^2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{(x - t)^{2}}{\\sqrt{2}} ; -\\dfrac{(x - t)^{2}}{\\sqrt{2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}} ; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{\\sqrt{2}}(x-t)^2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2 ; -\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2; -\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{(x-t)^2/\\sqrt{2};\\ -(x-t)^2/\\sqrt{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{\\sqrt{2}}(x-t)^2 ; -\\frac{1}{\\sqrt{2}}(x-t)^2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ i \\frac{(x - t)^2}{\\sqrt{2}} ; -i \\frac{(x - t)^2}{\\sqrt{2}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\((x-t)^2\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\pm\\frac{(x-t)^2}{\\sqrt2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{(x-t)^2}{\\sqrt{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{(x-t)^2}{\\sqrt{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle u\\sim \\frac{1}{\\sqrt{2}}(x-t)^2\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2; -\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x - t)^2}{\\sqrt{2}};\\ -\\frac{(x - t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\sin\\!\\big(\\frac{1}{2}(x-t)^2\\big)}{\\sqrt{x-t}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\pm \\frac{1}{\\sqrt{2}}(x-t)^2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}} \\; ; \\; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim\\frac{1}{\\sqrt{2}}(x-t)^2;\\;u(x,t)\\sim-\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{\\sqrt{2}}{2}\\left((x-t)^2+\\dfrac{1}{2(x-t)}\\right);\\ -\\dfrac{\\sqrt{2}}{2}\\left((x-t)^2+\\dfrac{1}{2(x-t)}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\approx \\pm \\frac{(x - t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{\\frac{(x-t)^2}{\\sqrt{2}};\\ -\\frac{(x-t)^2}{\\sqrt{2}}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\sqrt{2}}{2} (x-t)^2 + \\frac{\\sqrt{2}}{4} \\frac{1}{x-t} \\; ; \\; -\\frac{\\sqrt{2}}{2} (x-t)^2 - \\frac{\\sqrt{2}}{4} \\frac{1}{x-t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x - t)^2}{\\sqrt{2}}; -\\frac{(x - t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u \\sim \\pm \\frac{(x-t)^2}{\\sqrt{2}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}+\\frac{1}{2\\sqrt{2}(x-t)};-\\frac{(x-t)^2}{\\sqrt{2}}-\\frac{1}{2\\sqrt{2}(x-t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{\\sqrt{2}}(x-t)^2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}} ; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}};\\;-\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t) = \\frac{(x - t)^2}{\\sqrt{2}} \\tanh\\!\\big(\\sqrt{2} t + C\\big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}} ; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2 ; -\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2 \\; ; \\; -\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}} \\; ; \\; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2 ; -\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{\\sqrt{2}} (x-t)^2; -\\frac{1}{\\sqrt{2}} (x-t)^2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}} ; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}+\\frac{1}{2\\sqrt{2}(x-t)};-\\frac{(x-t)^2}{\\sqrt{2}}-\\frac{1}{2\\sqrt{2}(x-t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}} (x-t)^2 ; -\\frac{1}{\\sqrt{2}} (x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2; -\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{i}{\\sqrt{2}} (x - t)^2 + \\frac{i}{2\\sqrt{2}} \\frac{1}{x - t} + \\frac{i}{2\\sqrt{2}} \\frac{1}{(x - t)^2} ; -\\frac{i}{\\sqrt{2}} (x - t)^2 - \\frac{i}{2\\sqrt{2}} \\frac{1}{x - t} - \\frac{i}{2\\sqrt{2}} \\frac{1}{(x - t)^2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{(x-t)^2}{\\sqrt{2}};\\ u(x,t)=-\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{(x-t)^2/\\sqrt{2};\\; -(x-t)^2/\\sqrt{2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}};\\ -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2; -\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = (x-t)^{-1/2} \\cos\\left(\\frac{(x-t)^2}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{\\frac{(x-t)^2}{\\sqrt{2}} \\,;\\, -\\frac{(x-t)^2}{\\sqrt{2}}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{\\tanh(\\sqrt{2}\\,t)}{\\sqrt{2}}\\,(x-t)^2 ; -\\frac{\\tanh(\\sqrt{2}\\,t)}{\\sqrt{2}}\\,(x-t)^2 ; \\frac{(x-t)^2}{\\sqrt{2}} ; -\\frac{(x-t)^2}{\\sqrt{2}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}} ; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2 ; -\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u = x-t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2;-\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}};\\ -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2 ; -\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x - t)^2}{\\sqrt{2}}; -\\frac{(x - t)^2}{\\sqrt{2}}; e^{-(x - t)^2/2}; -e^{-(x - t)^2/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{\\sqrt{2}} \\tanh(\\sqrt{2} t) (x-t)^2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{(x-t)^2/\\sqrt{2};\\;-(x-t)^2/\\sqrt{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2\\ ;\\ -\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}};\\ -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2 ; -\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}} (x-t)^2; -\\frac{1}{\\sqrt{2}} (x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{1}{\\sqrt{2}}(x-t)^2+\\frac{1}{2\\sqrt{2}(x-t)};\\;u(x,t)=-\\frac{1}{\\sqrt{2}}(x-t)^2-\\frac{1}{2\\sqrt{2}(x-t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}+\\frac{1}{2\\sqrt{2}(x-t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}};-\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}} ; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}};-\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\pm\\frac{1}{\\sqrt{2}}(x-t)^2;\\frac{1}{2\\sqrt{\\pi}}\\big|x-t\\big|^{-1/2}\\exp\\!\\big(-\\frac{2}{3}\\big|x-t\\big|^3\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}};-\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}};\\ -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x - t)^2}{\\sqrt{2}}; -\\frac{(x - t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2; -\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{\\sqrt{2}}(x-t)^2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}} ; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2\\ ;\\ -\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}} ; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\cos\\left(\\frac{(x-t)^2}{2}\\right)}{\\sqrt{|x-t|}};\\frac{\\sin\\left(\\frac{(x-t)^2}{2}\\right)}{\\sqrt{|x-t|}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{2}{\\sqrt{\\pi|x-t|}}\\cos\\!\\Big(\\frac{(x-t)^2}{2}-\\frac{3\\pi}{8}\\Big);\\ \\frac{2}{\\sqrt{\\pi|x-t|}}\\sin\\!\\Big(\\frac{(x-t)^2}{2}-\\frac{3\\pi}{8}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2;-\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2 ; -\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2 ; -\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{\\sqrt{|x-t|}} \\cos\\left(\\frac{(x-t)^2}{2}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{\\sqrt{2}}(x-t)^2"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}+\\frac{1}{2\\sqrt{2}(x-t)}; -\\frac{(x-t)^2}{\\sqrt{2}}-\\frac{1}{2\\sqrt{2}(x-t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\cos\\left(\\frac{(x-t)^2}{2}\\right)}{\\sqrt{|x-t|}};\\frac{\\sin\\left(\\frac{(x-t)^2}{2}\\right)}{\\sqrt{|x-t|}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\sin\\big(\\frac{(x-t)^2}{2}\\big)}{\\sqrt{|x-t|}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim (x-t)^{-1/2} \\cos\\left(\\frac{(x-t)^2}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\pm \\frac{(x-t)^2}{\\sqrt{2}} ; \\pm \\frac{e^{-(x-t)^2/2}}{|x-t|^{1/2}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{1}{2}(x-t)^2+\\frac{1}{2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{(x-t)^2}{\\sqrt{2}}; -\\frac{(x-t)^2}{\\sqrt{2}}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{(x-t)^2}{\\sqrt{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{1}{\\sqrt{2}}(x-t)^2 ; -\\frac{1}{\\sqrt{2}}(x-t)^2}"
+  }
+]

@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\ \\text{as}\\ x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim x - \\frac{1}{x}\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=x-\\frac{1}{x}+O\\!\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x\\; ; \\quad y \\sim -\\dfrac{x^3}{6}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y \\sim x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\quad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x \\text{ as } x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y\\sim x"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y\\sim x-\\frac{1}{x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y \\sim x"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y\\sim x"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\sim x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y\\sim x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x\\text{ as } x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=x-\\frac{1}{x}+O\\!\\bigl(x^{-3}\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = x - \\frac{1}{x} + O\\!\\big(\\frac{1}{x^3}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x \\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim x - \\frac{1}{x}\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=x-\\frac{1}{x}+O\\!\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y \\sim x - 1/x"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\sim x - \\frac{1}{x} + O(x^{-2})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y\\sim x-\\frac{1}{x}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=x-\\frac{1}{x}+O(x^{-3});\\ \\text{in particular } y\\sim x,\\ x\\to\\infty.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "x"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim x\\text{ as }x\\to\\infty\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y\\sim x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim x\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = x - \\frac{1}{x} + O\\!\\left(\\frac{1}{x^{3}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)=x-\\frac{1}{x}+O\\!\\left(x^{-3}\\right)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y\\sim x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=x-\\frac{1}{x}+O\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y \\sim x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "x"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=x-\\frac1{x}+O\\!\\left(\\frac1{x^3}\\right)\\qquad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x-\\frac{1}{x}+O(x^{-3})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y \\sim x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y \\sim x"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y\\sim x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\sim x\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y\\sim x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)=x-\\frac{1}{x}+O(x^{-3})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\sim x - \\dfrac{1}{x}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\sim x\\ (x\\to\\infty)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y\\sim x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) \\sim x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y \\sim x \\text{ as } x \\to \\infty$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)= x - \\frac{1}{x}+O\\!\\big(\\frac{1}{x^{3}}\\big)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=x-\\frac{1}{x}+O(x^{-3})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim x - \\frac{1}{x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y\\sim x$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim x \\qquad (x\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x - \\frac{1}{x}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\sim x\\ (x\\to\\infty)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y\\sim x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x - \\frac{1}{x}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y \\sim x}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x - \\frac{1}{x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y\\sim x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim x - \\frac{1}{x} + O\\!\\big(\\frac{1}{x^2}\\big)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y \\sim x"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y \\sim x"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y=x-\\frac{1}{x}+O(x^{-2})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y\\sim x}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim x - \\frac{1}{x} + O\\left(\\frac{1}{x^3}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y\\sim x;\\; y\\sim -\\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\sim x - \\frac{1}{x} + O\\!\\left(\\frac{1}{x^3}\\right)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y\\sim x-\\frac{1}{x}+O(x^{-3})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim x \\text{ as } x \\to \\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y \\sim x"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y\\sim x - \\frac{1}{x} + \\cdots}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\sim x"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y\\sim x\\;;\\;y\\sim -\\frac{x^3}{6}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\sim x\\text{ as }x\\to\\infty}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y \\sim x \\text{ as } x\\to\\infty}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y\\sim x}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=x-\\frac{1}{x}+O\\!\\left(\\frac{1}{x^{3}}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=x-\\frac{1}{x}+O(x^{-3})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y \\sim x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=x-\\frac{1}{x}+O\\!\\left(\\frac{1}{x^2}\\right)\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)=x-\\frac{1}{x}+O\\left(\\frac{1}{x^3}\\right)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y \\sim x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y\\sim x}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y\\sim x;\\; y\\sim -\\frac{x^3}{6}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y\\sim x \\text{ or } y\\sim -\\frac{1}{6}x^3}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y \\sim x"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x) \\sim x - \\frac{1}{x} + O(x^{-3})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x - \\frac{1}{x}\\quad (x\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y\\sim x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y\\sim x\\;;\\;y\\sim -\\frac{x^3}{6}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y \\sim x}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y\\sim x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x \\,- \\frac{1}{x} + O\\!\\left(\\frac{1}{x^2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim x-\\frac{1}{x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y\\sim x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y\\sim x;\\ -\\frac{x^3}{6} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x \\text{ as } x \\to \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y\\sim x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y \\sim x}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x - \\frac{1}{x} + O(x^{-3})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y \\sim x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) = x - \\frac{1}{x} + O\\!\\Big(\\frac{1}{x^3}\\Big)\\ \\text{as }x\\to\\infty}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y\\sim x"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x \\,\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=x"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim x - \\frac{1}{x} + O(x^{-3})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y \\sim x}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)=x-\\frac{1}{x}+O\\!\\left(\\frac{1}{x^3}\\right)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x \\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim x\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y\\sim x-\\frac{1}{x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) = x - \\frac{1}{x} + O(x^{-3})}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y\\sim x$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y \\sim x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y\\sim x;\\ y\\sim -\\tfrac16 x^3}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y \\sim x}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=x-\\frac{1}{x}+O(x^{-3})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y\\sim x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y\\sim x\\;;\\;y\\sim -\\frac{x^3}{6}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=x-\\frac{1}{x}+\\frac{1}{x^3}+O(x^{-5})\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y\\sim x;\\; y\\sim -\\frac{x^3}{6} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y \\sim x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y\\sim x}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim x - \\frac{1}{x} + O(x^{-3}) \\text{ as } x\\to\\infty.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y\\sim x}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y\\sim x}"
+  }
+]

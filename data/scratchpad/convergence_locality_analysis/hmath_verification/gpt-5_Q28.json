@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+\\frac{5}{729}(x-2t)^{-3/2}+o((x-2t)^{-3/2}),\\ \\text{and }u(x,t)\\to5\\text{ for }x<2t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{As }t\\to\\infty,\\ u(x,t)\\to U(y),\\ y=x-2t,\\ \\text{where }2U+\\tfrac13U^3-UU'=-2y^{-1/2}+\\tfrac{155}{3}\\ (\\Leftrightarrow\\ UU'=\\tfrac13(U^3+6U-155)+2y^{-1/2}),\\ U(\\pm\\infty)=5,\\ \\text{and }U(y)=5-\\tfrac{2}{27}y^{-1/2}-\\tfrac{20}{19683}y^{-1}+O(y^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2}),\\ x-2t\\to+\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)\\to U(\\xi),\\ \\xi=x-2t,\\ \\text{where }\\frac{d}{d\\xi}\\!\\left(\\frac{U^3}{3}-U\\,U'\\right)+2U'=\\xi^{-3/2},\\ U(\\pm\\infty)=5,\\ \\text{equivalently }\\frac{U^3}{3}-U\\,U'+2U=\\frac{155}{3}-2\\xi^{-1/2},\\ \\text{and }U(\\xi)=5-\\frac{2}{27}\\xi^{-1/2}-\\frac{20}{19683}\\xi^{-1}+\\frac{98087}{14348907}\\xi^{-3/2}+o(\\xi^{-3/2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&u(x,t)\\sim U(x-2t),\\ U(\\pm\\infty)=5,\\ \\frac13U^3+2U-UU'=\\frac{155}{3}-2(x-2t)^{-1/2}\\ (x>2t),\\ U(y)\\equiv5\\ (y<0),\\\\&u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2})\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&\\xi=x-2t,\\ u(x,t)\\sim U(\\xi)\\ \\text{as }t\\to\\infty\\ (\\xi>0),\\\\&U(\\xi)U'(\\xi)-\\tfrac13U(\\xi)^3-2U(\\xi)=2\\xi^{-1/2}-\\tfrac{155}{3},\\ \\ U(\\xi)\\to5\\text{ as }\\xi\\to\\infty,\\\\&U(\\xi)=5-\\tfrac{2}{27}\\xi^{-1/2}+o(\\xi^{-1/2})\\ (\\xi\\to\\infty)\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\xrightarrow[t\\to\\infty]{}U(x-2t)\\ \\text{away from }x=2t,\\ \\text{where }U(y)=5\\ (y<0)\\ \\text{and for }y>0:\\ 2U+\\frac13U^3-UU'=\\frac{155}{3}-2y^{-1/2},\\ U(y)\\to5,\\ \\text{with }U(y)=5-\\frac{2}{27}y^{-1/2}+O(y^{-1})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2}),\\ x-2t\\to+\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+\\frac{5}{729}(x-2t)^{-3/2}+O((x-2t)^{-5/2}),\\ (x-2t)>0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}u(x,t)=U(\\xi),\\ \\xi=x-2t,\\ \\frac{1}{3}U(\\xi)^3-U(\\xi)U'(\\xi)+2U(\\xi)=\\frac{155}{3}-2\\xi^{-1/2},\\ U(\\xi)\\to5\\ (\\xi\\to+\\infty),\\ U(\\xi)=5+\\frac{2}{27}\\xi^{-1/2}+O(\\xi^{-3/2})\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{Let }\\xi=x-2t.\\ \\text{As }t\\to\\infty\\text{ and away from }\\xi=0,\\ u(x,t)\\to U(\\xi)\\ \\text{with }\\frac13U(\\xi)^3-U(\\xi)U'(\\xi)+2\\xi^{-1/2}=\\frac{125}{3},\\ U(\\xi)\\to5\\text{ as }|\\xi|\\to\\infty,\\ \\text{equivalently }U'(\\xi)=\\frac{\\tfrac13U(\\xi)^3-\\tfrac{125}{3}+2\\xi^{-1/2}}{U(\\xi)},\\ \\text{and }U(\\xi)=5-\\frac{2}{25}\\xi^{-1/2}-\\frac{4}{3125}\\xi^{-1}+\\frac{1867}{234375}\\xi^{-3/2}+O(|\\xi|^{-2}).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+O((x-2t)^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim U(x-2t),\\ U(\\pm\\infty)=5,\\ U U'-2U-\\tfrac{1}{3}U^{3}=2(x-2t)^{-1/2}-\\tfrac{155}{3},\\ \\text{and for }x-2t\\to+\\infty,\\ U=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&\\text{As } t\\to\\infty,\\quad u(x,t)\\to V(x-2t),\\ \\text{where } \\frac{d}{dy}\\!\\left(\\frac{V^3}{3}-V V'+2V\\right)=y^{-3/2},\\ V(y)\\to5\\\\&\\text{so }\\frac{V^3}{3}-V V'+2V=\\frac{155}{3}-2y^{-1/2}\\ (y>0),\\ \\text{and }u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2})\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}u(x,t) &\\sim U(x-2t), \\quad x>2t, \\\\ U(\\xi) &= 5 + \\frac{2}{27}\\,\\xi^{-1/2} - \\frac{20}{19683}\\,\\xi^{-1} - \\frac{98887}{14348907}\\,\\xi^{-3/2} + O(\\xi^{-2}),\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}\\,(x-2t)^{-1/2}-\\frac{20}{19683}\\,(x-2t)^{-1}+\\mathcal{O}\\big((x-2t)^{-3/2}\\big)\\quad\\text{as }t\\to\\infty,\\ \\ x-2t\\to+\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2\\sqrt{\\pi}}{5\\sqrt{27/5}}\\exp\\!\\big(\\tfrac{27}{5}(x-2t)\\big)\\operatorname{erfc}\\!\\Big(\\sqrt{\\tfrac{27}{5}(x-2t)}\\Big)+o(1),\\ t\\to\\infty,\\ x>2t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5+\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}-\\frac{98087}{14348907}(x-2t)^{-3/2}+o((x-2t)^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5+\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98743}{14348907}(x-2t)^{-3/2}+o((x-2t)^{-3/2}),\\ t\\to\\infty,\\ x>2t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98287}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{As } t\\to\\infty,\\ u(x,t)\\to U(x-2t),\\ U(\\xi)=\\begin{cases}5,&\\xi<0,\\\\ \\text{unique solution of }\\frac13U^3-UU'+2U-2\\xi^{-1/2}=\\frac{155}{3},\\ U(+\\infty)=5,&\\xi>0,\\end{cases}\\ \\text{with }U(\\xi)=5+\\frac{2}{27}\\xi^{-1/2}-\\frac{20}{19683}\\xi^{-1}+O(\\xi^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&\\text{Let } z = x - 2t.\\ \\text{ As } t\\to\\infty \\text{ and away from } z=0,\\\\&u(x,t) \\sim \\begin{cases}5, & z\\ll -1,\\\\[4pt]5 - \\dfrac{2}{27}\\,z^{-1/2} - \\dfrac{20}{19683}\\,z^{-1} + \\dfrac{98087}{14348907}\\,z^{-3/2}+ O(z^{-2}), & z\\to +\\infty,\\end{cases}\\\\[6pt]&\\text{equivalently, } u(x,t) = 5 - \\dfrac{2}{27}\\,(x-2t)^{-1/2} + o\\big((x-2t)^{-1/2}\\big)\\ \\text{as } x-2t\\to +\\infty.\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim U(x-2t),\\ U(\\xi)=5-\\frac{2}{27}\\xi^{-1/2}-\\frac{20}{19683}\\xi^{-1}+\\frac{98087}{14348907}\\xi^{-3/2}+O(\\xi^{-2})\\ (\\xi\\to+\\infty),\\ U(\\xi)=5+O(e^{(27/5)\\xi})\\ (\\xi\\to-\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+o((x-2t)^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{5}{729}(x-2t)^{-3/2}+O((x-2t)^{-5/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,u(x,t)\\sim U(x-2t)\\text{ as }t\\to\\infty,\\ U\\,U'=2U+\\tfrac13U^3-\\tfrac{155}{3}+2(x-2t)^{-1/2},\\ U(\\xi)=5-\\tfrac{2}{27}\\xi^{-1/2}-\\tfrac{20}{19683}\\xi^{-1}+O(\\xi^{-3/2})\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+O((x-2t)^{-3/2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim U(y),\\ y=x-2t,\\ t\\to\\infty;\\ \\ U U'=\\frac{U^3}{3}+2U+2y^{-1/2}-\\frac{155}{3}\\ (y>0),\\ U(\\pm\\infty)=5,\\ U(y)=5+\\frac{2}{27}y^{-1/2}-\\frac{5}{27^2}y^{-3/2}+O(y^{-5/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+O((x-2t)^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&\\text{As } t\\to\\infty,\\ \\text{away from } x=2t,\\ u(x,t)\\to 5;\\\\&\\text{on }\\xi=x-2t>0,\\ u(x,t)\\to U(\\xi)\\ \\text{with }U(\\infty)=5,\\ U U'=2U+\\tfrac13U^3+2\\xi^{-1/2}-\\tfrac{155}{3},\\\\&U(\\xi)=5+e^{\\tfrac{27}{5}\\xi}\\int_{\\xi}^{\\infty}\\frac{2}{5}s^{-1/2}e^{-\\tfrac{27}{5}s}ds+o(e^{-\\tfrac{27}{5}\\xi}),\\ U(\\xi)^2=U_0^2+8\\xi^{1/2}+o(\\xi^{1/2}).\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+O\\!\\big((x-2t)^{-3/2}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+\\frac{5}{729}(x-2t)^{-3/2}+O((x-2t)^{-5/2))}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{As }t\\to\\infty,\\ u(x,t)\\to U(\\xi)\\text{ with }\\xi=x-2t,\\ \\ -U(\\xi)U'(\\xi)+\\frac{U(\\xi)^3}{3}-2U(\\xi)-2\\xi^{-1/2}=\\frac{95}{3},\\ U(\\xi)\\to5\\text{ as }\\xi\\to+\\infty;\\ \\ U(\\xi)=5+\\frac{2}{23\\xi^{1/2}}-\\frac{20}{23^3\\xi}+O(\\xi^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)\\sim 5+\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98743}{14348907}(x-2t)^{-3/2}-\\frac{2880118}{10460353203}(x-2t)^{-2}+\\cdots"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}u(x,t) &\\sim U(x-2t), \\quad t\\to\\infty, \\\\ U(\\xi) &= 5 - \\frac{2}{27}\\xi^{-1/2} - \\frac{20}{19683}\\xi^{-1} + \\frac{98087}{14348907}\\xi^{-3/2} + O(\\xi^{-2})\\ (\\xi\\to+\\infty), \\\\ &\\text{and }U(\\xi)\\to 5\\ (\\xi\\to-\\infty).\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=U(x-2t)\\text{ where }U(y)U'(y)-2U(y)-\\tfrac13U(y)^3=2y^{-1/2}-\\tfrac{155}{3},\\ U(+\\infty)=5,\\ \\text{and }U(y)=5-\\tfrac{2}{27}y^{-1/2}-\\tfrac{20}{19683}y^{-1}+\\tfrac{98287}{14348907}y^{-3/2}+\\tfrac{1433930038}{10460353203}y^{-2}+O(y^{-5/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98287}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2})\\text{ as }t\\to\\infty,\\ x>2t\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2})\\text{ for }x-2t\\to+\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\dfrac{2}{27}(x-2t)^{-1/2}-\\dfrac{20}{19683}(x-2t)^{-1}+\\dfrac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2})\\ \\text{as }t\\to\\infty,\\ x-2t\\to+\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=U(x-2t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98287}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,u(x,t)\\;=\\;5\\;+\\;\\mathbf{1}_{\\{x>2t\\}}\\left[\\;\\frac{2}{23}\\,(x-2t)^{-\\tfrac{1}{2}}\\;-\\;\\frac{20}{12167}\\,(x-2t)^{-1}\\;-\\;\\frac{181489}{19309029}\\,(x-2t)^{-\\tfrac{3}{2}}\\;+\\;O\\!\\left((x-2t)^{-\\tfrac{5}{2}}\\right)\\right]\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&\\text{Let } y = x - 2t,\\ \\text{and suppose } u(x,t) \\sim U(y)\\ \\text{as } t\\to\\infty\\ \\text{away from } y=0.\\\\&\\text{Then } U(y)\\ \\text{satisfies the first integral}\\quad \\frac{1}{3}U^3 - U U' + 2U + 2 y^{-1/2} = \\frac{155}{3},\\qquad (y>0),\\\\&\\text{with}\\ \\ U(y)\\to 5,\\ U'(y)\\to 0\\ \\text{as } y\\to+\\infty.\\\\&\\text{Consequently, the far-field asymptotics as } y\\to+\\infty \\text{ is} \\quad U(y) = 5-\\frac{2}{27}\\,y^{-1/2}-\\frac{20}{19683}\\,y^{-1}+\\frac{98087}{14348907}\\,y^{-3/2}+O(y^{-2}).\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5+\\frac{2}{27}(x-2t)^{-1/2}-\\frac{11}{11664}(x-2t)^{-1}+O((x-2t)^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&u(x,t)\\sim U(y),\\ y=x-2t>0,\\ \\text{where }U(y)\\,U'(y)=2U(y)+\\frac{U(y)^3}{3}+2y^{-1/2}-\\frac{155}{3},\\ U(+\\infty)=5,\\\\&\\text{and }U(y)=5-\\frac{2}{27}y^{-1/2}-\\frac{20}{19683}y^{-1}+\\frac{98087}{14348907}y^{-3/2}+O(y^{-2})\\ (y\\to+\\infty).\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+O((x-2t)^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}-\\frac{98543}{14348907}(x-2t)^{-3/2}+o\\!\\left((x-2t)^{-3/2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim U(x-2t),\\;U(y)=5-\\frac{2}{27}y^{-1/2}-\\frac{20}{19683}y^{-1}+\\frac{98087}{14348907}y^{-3/2}+O(y^{-2})\\ (y\\to+\\infty),\\;U(y)\\to5\\ (y\\to-\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+O((x-2t)^{-3/2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,u(x,t)\\sim U(x-2t),\\ U(+\\infty)=5,\\ U U'-\\frac{U^3}{3}-2U=2(x-2t)^{-1/2}-\\frac{155}{3},\\ U(y)=5-\\frac{2}{27}y^{-1/2}-\\frac{20}{19683}y^{-1}+O(y^{-3/2})\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2})\\quad(t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{As }t\\to\\infty,\\ u(x,t)\\to U(y),\\ y=x-2t,\\ \\text{where }-U(y)U'(y)+\\frac{U(y)^3}{3}+2U(y)=-\\frac{2}{\\sqrt{y}}+\\frac{155}{3}\\ (\\text{equiv. }U'=\\frac{U^2}{3}+2-\\frac{155}{3U}+\\frac{2}{U\\sqrt{y}}),\\ U(\\pm\\infty)=5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&\\text{As } t \\to \\infty,\\ \\ u(x,t) \\ \\sim\\ U(x-2t), \\ \\text{where for } y=x-2t>0:\\ U U' - \\tfrac{1}{3}U^3 - 2U = 2\\,y^{-1/2} - \\tfrac{155}{3},\\ U(y)\\to 5,\\\\&U(y)=5-\\frac{2}{27}y^{-1/2}-\\frac{20}{19683}y^{-1}+\\frac{98087}{14348907}y^{-3/2}+O(y^{-2}),\\ \\text{and for } y\\to-\\infty:\\ U(y)\\to 5.\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+o((x-2t)^{-1})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2}),\\ t\\to\\infty,\\ x-2t\\gg1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&\\text{As } t\\to\\infty \\text{ and away from the singular ray } x=2t,\\\\&u(x,t)\\sim\\begin{cases}5, & x<2t,\\\\[4pt]5-\\dfrac{2}{27}(x-2t)^{-1/2}-\\dfrac{20}{19683}(x-2t)^{-1}+\\dfrac{98{,}087}{14{,}348{,}907}(x-2t)^{-3/2}+O\\big((x-2t)^{-2}\\big), & x>2t,\\end{cases}\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{As } t\\to\\infty,\\ u(x,t)\\to U(y),\\ y=x-2t,\\ \\text{where }U'(y)=\\frac{\\tfrac13U(y)^3+2U(y)-\\tfrac{155}{3}+2y^{-1/2}}{U(y)},\\ y>0,\\ U(+\\infty)=5,\\ \\text{and }U(y)=5-\\frac{2}{27}y^{-1/2}-\\frac{20}{19683}y^{-1}+\\frac{98087}{14348907}y^{-3/2}+O(y^{-2}).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&\\text{for }y>0:\\ -V(y)V'(y)+\\tfrac13V(y)^3-2V(y)=\\tfrac{95}{3}-2y^{-1/2},\\ \\lim_{y\\to+\\infty}V(y)=5;\\\\&\\text{for }y<0:\\ V(y)\\equiv5;\\\\&\\text{as }y\\to+\\infty:\\ V(y)=5-\\frac{2}{23}y^{-1/2}-\\frac{20}{12167}y^{-1}+O(y^{-3/2}),\\ \\ y=x-2t.\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)\\sim U(x-2t),\\; U(s)=5-\\frac{2}{27}s^{-1/2}-\\frac{20}{19683}s^{-1}+\\frac{98087}{14348907}s^{-3/2}+O(s^{-2}),\\; s=x-2t\\to+\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&\\xi=x-2t,\\ u(x,t)\\sim U(\\xi)\\ (t\\to\\infty,\\ \\xi>0),\\\\&\\frac13U^3-UU'+2U=2\\xi^{-1/2}+\\frac{155}{3},\\quad U(\\xi)\\to5\\ \\text{as }\\xi\\to+\\infty,\\\\&U'(\\xi)=\\frac1U\\Big(\\frac13U^3+2U-\\frac{155}{3}-2\\xi^{-1/2}\\Big),\\\\&U(\\xi)=5+\\frac{2}{27}\\xi^{-1/2}-\\frac{20}{19683}\\xi^{-1}-\\frac{98087}{14348907}\\xi^{-3/2}+O(\\xi^{-2})\\ (\\xi\\to+\\infty),\\\\&U(\\xi)=U_0-\\frac{4}{U_0}\\xi^{1/2}+o(\\xi^{1/2})\\ (\\xi\\to0^+)\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&u(x,t)\\sim U(\\xi),\\ \\xi=x-2t,\\ \\xi>0,\\\\&\\frac{1}{3}U(\\xi)^3-U(\\xi)U'(\\xi)+2U(\\xi)+2\\xi^{-1/2}=\\frac{155}{3},\\ U(+\\infty)=5,\\\\&U(\\xi)=5-\\frac{2}{27}\\xi^{-1/2}-\\frac{20}{19683}\\xi^{-1}-\\frac{98743}{14348907}\\xi^{-3/2}+O(\\xi^{-2})\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}u(x,t)\\to U(y),\\ y=x-2t,\\ \\text{where }U(y)\\text{ satisfies }\\frac{1}{3}U^3-\\frac{1}{2}\\frac{d}{dy}(U^2)+2y^{-1/2}=-2U+\\frac{155}{3},\\ U(y)\\to5\\ (y\\to\\infty),\\ U(y)\\sim-3/y\\ (y\\to0^+)\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&\\text{As } t\\to\\infty \\text{ and away from the divergence at } x=2t,\\ u(x,t)\\to U(y),\\ y:=x-2t>0,\\\\&U(y)\\,U'(y)-\\tfrac{1}{3}U(y)^3-2\\,U(y)=2\\,y^{-1/2}-\\tfrac{155}{3},\\ \\ U(\\infty)=5,\\ U'(\\infty)=0,\\\\&U(y)=2\\sqrt{2}\\,y^{1/4}-\\frac{155\\sqrt{2}}{12}\\,y^{3/4}+o(y^{3/4})\\ (y\\downarrow0),\\\\&U(y)=5-\\frac{2}{27}\\,y^{-1/2}-\\frac{20}{19683}\\,y^{-1}+\\frac{98087}{14348907}\\,y^{-3/2}+o(y^{-3/2})\\ (y\\to\\infty)\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2}),\\ x>2t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)\\sim 5+\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}-\\frac{2,449,943}{358,722,675}(x-2t)^{-3/2}+o((x-2t)^{-3/2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,\\begin{aligned}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=U(x-2t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+O((x-2t)^{-3/2}),\\ x>2t,\\ t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}u(x,t)\\sim U(x-2t),\\ t\\to\\infty,\\ \\text{with }-2U(\\xi)+U(\\xi)U'(\\xi)-\\tfrac13U(\\xi)^3=2\\xi^{-1/2}-\\tfrac{155}{3},\\ \\xi=x-2t,\\ \\xi\\neq0,\\\\ U(\\xi)\\to5\\text{ as }\\xi\\to\\pm\\infty,\\ \\text{and for }\\xi\\to+\\infty:\\ U(\\xi)=5-\\frac{2}{27}\\xi^{-1/2}-\\frac{20}{19683}\\xi^{-1}+\\frac{98087}{14348907}\\xi^{-3/2}+O(\\xi^{-2}).\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98287}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2}),\\ t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\to U(y),\\ y=x-2t;\\ \\text{for }y>0:\\ \\frac{d}{dy}\\!\\left(\\frac13U^3-UU'+2U\\right)=y^{-3/2}\\iff UU'=\\frac13U^3+2U+2y^{-1/2}-\\frac{155}{3},\\ U(y)\\to5\\ (y\\to+\\infty),\\ U(y)=5+\\frac45y^{1/2}+O(y)\\ (y\\to0^+);\\ \\text{for }y<0:\\ U\\equiv5;\\ \\text{equivalently for }x>2t:\\ u=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+o((x-2t)^{-3/2}),\\ x<2t:\\ u\\to5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\to U(y),\\ y=x-2t>0,\\ \\text{where }U\\text{ solves }\\tfrac13U^3-UU'(y)+2y^{-1/2}=\\tfrac{155}{3}-2U,\\ U\\to5\\text{ as }y\\to\\infty,\\ U\\to5\\text{ as }y\\to0^+;\\ \\ U(y)=5+\\tfrac45y^{1/2}+O(y)\\ (y\\to0^+),\\ U(y)=5-\\tfrac{2}{27}y^{-1/2}+O(y^{-1})\\ (y\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{As }t\\to\\infty,\\ u(x,t)\\to U(y),\\ y=x-2t,\\ \\text{where }U^3/3-UU'+2U+2y^{-1/2}=155/3,\\ U(y)\\to5\\text{ as }y\\to+\\infty\\ (\\text{and }U(y)=5-\\frac{2}{27}y^{-1/2}-\\frac{20}{19683}y^{-1}+\\frac{98287}{14348907}y^{-3/2}+O(y^{-2}))}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&\\text{As }t\\to\\infty,\\ \\text{away from }x=2t,\\ \\ u(x,t)\\sim U(y),\\quad y=x-2t,\\\\&\\text{where }U(y)\\text{ solves }2U+\\frac{U^{3}}{3}-U\\,U'(y)=-2\\,y^{-1/2}+\\frac{155}{3}\\ (y>0),\\\\&\\text{and }U(y)=5-\\frac{2}{27}\\,y^{-1/2}-\\frac{20}{19683}\\,y^{-1}+\\frac{98087}{14348907}\\,y^{-3/2}+O(y^{-2}).\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim 5+\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}-\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{1}{27}\\Big[2(x-2t)^{-1/2}-e^{\\frac{27}{5}(x-2t)}\\Big(\\frac{27}{5}\\Big)^{1/2}\\Gamma\\!\\Big(-\\tfrac{1}{2},\\tfrac{27}{5}(x-2t)\\Big)\\Big]=5-\\frac{2}{27}(x-2t)^{-1/2}+\\frac{\\sqrt5}{27\\sqrt{27}}(x-2t)^{-3/2}+O((x-2t)^{-5/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2}),\\ x-2t\\to+\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=5+V(x-2t)+o(1),\\;V(y)=\\begin{cases}0,&y<0\\\\-\\dfrac{1}{27}\\Big[2y^{-1/2}-\\sqrt{\\dfrac{27}{5}}\\,e^{\\frac{27}{5}y}\\Gamma\\!\\big(-\\tfrac12,\\tfrac{27}{5}y\\big)\\Big],&y>0\\end{cases}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O\\!\\big((x-2t)^{-2}\\big)\\text{ as }t\\to\\infty,\\ x-2t>0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&\\text{As } t\\to\\infty \\text{ and for } x>2t,\\ \\ u(x,t)\\ \\sim\\ V(y),\\quad y:=x-2t,\\\\&\\text{where } V(y)\\ \\text{solves}\\quad V(y)\\,V'(y)+2\\,V(y)+\\frac{1}{3}V(y)^3=2\\,y^{-1/2}+\\frac{155}{3},\\quad V(+\\infty)=5,\\\\&\\text{with asymptotics}\\\\&\\quad V(y)\\sim 2\\sqrt{2}\\,y^{1/4}\\ \\ \\text{as }y\\downarrow 0^{+},\\\\&\\quad V(y)=5+\\frac{2}{27}\\,y^{-1/2}-\\frac{20}{19683}\\,y^{-1}+\\frac{98743}{14348907}\\,y^{-3/2}+O(y^{-2})\\ \\ \\text{as }y\\to+\\infty.\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+O((x-2t)^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+\\frac{115}{19683}(x-2t)^{-3/2}+o((x-2t)^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&\\text{As } t\\to\\infty,\\ \\ u(x,t)\\ \\sim\\ U(x-2t),\\ \\ y:=x-2t.\\\\&\\text{For } y>0:\\ \\ (1/3)\\,U(y)^3\\ -\\ U(y)\\,U'(y)\\ +\\ 2\\,U(y)\\ =\\ \\frac{155}{3}\\ -\\ 2\\,y^{-1/2},\\ \\ U(y)\\to 5\\ \\text{as}\\ y\\to+\\infty.\\\\&\\text{For } y<0:\\ \\ U(y)\\equiv 5.\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{10}{729}(x-2t)^{-1}+\\frac{10343}{118098}(x-2t)^{-3/2}+O((x-2t)^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2}),\\ t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+O((x-2t)^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&\\xi=x-2t,\\ \\xi>0;\\ u(x,t)=f(\\xi)\\ \\text{satisfies }\\frac13 f^3-ff'+2\\xi^{-1/2}+2f=\\frac{155}{3},\\ f(\\xi)\\to5\\ \\text{as }\\xi\\to+\\infty;\\\\&u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98287}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2})\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim U(\\xi),\\ \\xi=x-2t,\\ \\text{where }U U'-\\frac{U^3}{3}-2U-2\\xi^{-1/2}=-\\frac{155}{3},\\ \\xi>0,\\ U(\\xi)\\to 5\\text{ as }\\xi\\to+\\infty,\\ \\text{and }U(\\xi)=5-\\frac{2}{27}\\xi^{-1/2}-\\frac{20}{19683}\\xi^{-1}+\\frac{98087}{14348907}\\xi^{-3/2}+O(\\xi^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&\\text{As }t\\to\\infty,\\ \\text{away from }x=2t,\\ u(x,t)\\to U(x-2t),\\\\&U(y)U'(y)-\\frac{U(y)^3}{3}-2U(y)+\\frac{155}{3}=2y^{-1/2}\\ (y>0),\\quad U(y)\\equiv 5\\ (y<0),\\\\&U(y)\\to 5\\text{ as }y\\to+\\infty,\\ U(y)=5-\\frac{2}{27}y^{-1/2}+o(y^{-1/2}).\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&u(x,t)\\approx U(\\xi),\\ \\xi=x-2t>0,\\ \\text{where }U\\,U'+\\tfrac13U^3+2U=2\\xi^{-1/2}+\\tfrac{155}{3},\\ U(\\pm\\infty)=5,\\\\&\\text{equiv. }U'=\\frac{2\\xi^{-1/2}+\\tfrac{155}{3}-\\tfrac13U^3-2U}{U},\\ \\text{and }U(\\xi)=5+\\tfrac{2}{27}\\xi^{-1/2}-\\tfrac{20}{19683}\\xi^{-1}+\\tfrac{98743}{14348907}\\xi^{-3/2}+O(\\xi^{-2}).\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=U(x-2t),\\;U(y)\\sim 5-\\frac{2}{27}y^{-1/2}-\\frac{20}{19683}y^{-1}+\\frac{98087}{14348907}y^{-3/2}+O(y^{-2})\\ (y\\to+\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=U(x-2t)\\ \\text{with}\\ \\frac{1}{3}U(y)^3-U(y)U'(y)+2U(y)=\\frac{155}{3}-2y^{-1/2},\\ U(+\\infty)=5,\\ \\text{and}\\ U(y)=5-\\frac{2}{27}y^{-1/2}-\\frac{20}{19683}y^{-1}+\\frac{98087}{14348907}y^{-3/2}+O(y^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+\\frac{2867318}{10460353203}(x-2t)^{-2}+O((x-2t)^{-5/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim U(y),\\ y=x-2t,\\ \\tfrac{1}{3}U^3+2U-UU'=\\tfrac{155}{3}-2y^{-1/2}\\ (y>0),\\ U(y)\\to5\\text{ as }y\\to+\\infty,\\ u\\to5\\text{ for }y<0,\\ U(y)=5-\\tfrac{2}{27}y^{-1/2}-\\tfrac{20}{19683}y^{-1}+O(y^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+\\frac{2867318}{10460353203}(x-2t)^{-2}+\\cdots"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+O((x-2t)^{-3/2})\\text{ as }t\\to\\infty,\\;x-2t\\to+\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim\\begin{cases}5,&x<2t,\\\\[4pt]5-\\dfrac{2}{27}(x-2t)^{-1/2}+\\dfrac{5}{729}(x-2t)^{-3/2}+o\\!\\left((x-2t)^{-3/2}\\right),&x>2t,\\end{cases}\\ (t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim U(x-2t)\\text{ as }t\\to\\infty,\\;U(y)=\\begin{cases}5,&y<0,\\\\ \\text{bounded solution of }-U U'(y)+2U(y)+\\frac{U(y)^3}{3}= \\frac{155}{3}-2\\,y^{-1/2},&y>0,\\end{cases}\\;U(y)=5-\\frac{2}{27}y^{-1/2}-\\frac{20}{19683}y^{-1}+\\frac{98087}{14348907}y^{-3/2}+O(y^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=5+\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}-\\frac{98287}{14348907}(x-2t)^{-3/2}+O(|x-2t|^{-2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+\\frac{2867318}{10460353203}(x-2t)^{-2}+O((x-2t)^{-5/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O\\big((x-2t)^{-2}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&\\text{As }t\\to\\infty,\\ \\text{away from the singular ray }x=2t,\\ \\ u(x,t)\\sim U(y),\\quad y:=x-2t,\\\\&\\frac{1}{3}U(y)^{3}-U(y)U'(y)+2U(y)+2y^{-1/2}=\\frac{155}{3},\\ y\\neq 0,\\ \\text{with }U(y)\\to 5\\text{ as }y\\to\\pm\\infty\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&\\text{As } t\\to\\infty,\\ \\ u(x,t)\\ \\longrightarrow\\ U(y),\\quad y:=x-2t>0,\\\\&\\text{where } U \\text{ is the unique profile with } U(y)\\to 5 \\ (y\\to\\infty)\\ \\text{and}\\\\&\\qquad \\frac{d}{dy}\\!\\left(\\frac{U^3}{3}-U\\,U'+2U\\right)=y^{-3/2}\\ \\Longleftrightarrow\\ \\frac{U^3}{3}-U\\,U'+2U=\\frac{155}{3}-2\\,y^{-1/2},\\\\&\\text{with asymptotics for }y\\to\\infty:\\ U(y)=5-\\frac{2}{27}y^{-1/2}-\\frac{20}{19683}y^{-1}+\\frac{98087}{14348907}y^{-3/2}+O(y^{-2}).\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}u(x,t)\\to U(\\xi)\\text{ where }\\xi=x-2t>0,\\ \\frac13U^{3}-U\\,U'+2U=\\frac{155}{3}-2\\,\\xi^{-1/2},\\ U(\\xi)\\to5\\text{ as }\\xi\\to+\\infty,\\\\ U(\\xi)=5-\\frac{2}{27}\\xi^{-1/2}-\\frac{20}{19683}\\xi^{-1}+\\frac{98087}{14348907}\\xi^{-3/2}+\\frac{2867318}{10460353203}\\xi^{-2}+O(\\xi^{-5/2})\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+O((x-2t)^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{23}(x-2t)^{-1/2}-\\frac{20}{23^3}(x-2t)^{-1}+\\frac{181489}{19309029}(x-2t)^{-3/2}+O((x-2t)^{-2}),\\ x-2t\\to+\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+O((x-2t)^{-3/2}),\\ x>2t,\\ t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5+\\sum_{n=1}^{\\infty}c_n(x-2t)^{-n/2}=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+\\frac{2{,}867{,}318}{10{,}460{,}353{,}203}(x-2t)^{-2}+O((x-2t)^{-5/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+O((x-2t)^{-3/2})\\text{ as }t\\to\\infty,\\ x-2t\\to+\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=f(x-2t)\\ \\text{where }f f'=\\frac13(f-5)(f^2+5f+31)+2(x-2t)^{-1/2},\\ f(\\xi)\\to5\\text{ as }\\xi\\to+\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)={5 for x\u22122t<0; 5\u2212(2/27)(x\u22122t)^(\u22121/2)\u2212(20/19683)(x\u22122t)^(\u22121)+(98087/14348907)(x\u22122t)^(\u22123/2)+O((x\u22122t)^(\u22122)) for x\u22122t\u2192+\u221e}, with (1/3)U^3\u2212UU\u2032+2U+2y^(\u22121/2)=155/3 (y=x\u22122t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,u(x,t)\\;\\sim\\;5\\;-\\;\\frac{2}{27}\\,(x-2t)^{-1/2}\\;-\\;\\frac{20}{19683}\\,(x-2t)^{-1}\\;+\\;\\frac{98087}{14348907}\\,(x-2t)^{-3/2}\\;+\\;O\\!\\big((x-2t)^{-2}\\big)\\,,\\quad t\\to\\infty,\\;x-2t\\to+\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim 5-\\frac{2}{27}\\,(x-2t)^{-1/2}-\\frac{20}{19683}\\,(x-2t)^{-1}+\\frac{98087}{14348907}\\,(x-2t)^{-3/2}+O\\!\\left((x-2t)^{-2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}u(x,t)\\simeq U(y),\\ y=x-2t,\\ \\text{where }U(y)U'(y)-\\tfrac13U(y)^3-2U(y)=2y^{-1/2}-\\tfrac{155}{3},\\ U(y)\\to5,\\ U'(y)\\to0\\ \\text{as }y\\to\\pm\\infty,\\\\ U(y)=5+\\tfrac{2}{27}y^{-1/2}-\\tfrac{20}{19683}y^{-1}-\\tfrac{98087}{14348907}y^{-3/2}+O(y^{-2})\\ \\text{as }y\\to+\\infty\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+O((x-2t)^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{As }t\\to\\infty,\\ u(x,t)\\sim U(\\xi),\\ \\xi=x-2t,\\ \\text{where }U^3+6U+6\\,\\xi^{-1/2}-155=0,\\ U(\\xi)=\\sqrt[3]{\\frac{155}{2}-3\\xi^{-1/2}+\\sqrt{(3\\xi^{-1/2}-\\frac{155}{2})^2+8}}+\\sqrt[3]{\\frac{155}{2}-3\\xi^{-1/2}-\\sqrt{(3\\xi^{-1/2}-\\frac{155}{2})^2+8}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,u(x,t)\\sim U(x-2t),\\ U(y)\\text{ solves }U(y)\\,U'(y)=2\\,y^{-1/2}+\\tfrac{1}{3}\\big(U(y)^3+6U(y)-155\\big),\\ U(+\\infty)=5,\\ \\text{and }U(y)=5-\\frac{2}{27}\\,y^{-1/2}-\\frac{20}{19683}\\,y^{-1}+\\frac{98087}{14348907}\\,y^{-3/2}+O(y^{-2})\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,u(x,t)\\ \\sim\\ U(x-2t),\\quad U(y)=5-\\frac{2}{27}\\,y^{-1/2}-\\frac{20}{19683}\\,y^{-1}+O\\!\\big(y^{-3/2}\\big)\\ \\ \\text{as}\\ y=x-2t\\to+\\infty\\ (x>2t)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98987}{14348907}(x-2t)^{-3/2}+O\\!\\left((x-2t)^{-2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim U(x-2t),\\quad U(\\xi)=5-\\frac{2}{27}\\xi^{-1/2}-\\frac{20}{19683}\\xi^{-1}+\\frac{98087}{14348907}\\xi^{-3/2}+O(\\xi^{-2})\\ (\\xi\\to+\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5+\\frac{2}{27}(x-2t)^{-1/2}+O((x-2t)^{-1})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&u(x,t)\\sim\\begin{cases}5,&x-2t<0,\\\\ U(x-2t),&x-2t>0,\\end{cases}\\\\&\\text{where }U(\\xi)\\text{ solves }\\tfrac{1}{3}U^3-UU'+2U=\\tfrac{155}{3}-2\\xi^{-1/2},\\ U(\\xi)\\to5\\ (\\xi\\to+\\infty)\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5+W_\\infty(x-2t)+o(1),\\ W_\\infty(y)=-\\frac{2}{5\\alpha}y^{-1/2}+\\frac{e^{\\alpha y}}{5\\sqrt{\\alpha}}\\Gamma\\!\\left(-\\tfrac12,\\alpha y\\right),\\ \\alpha=\\frac{27}{5},\\ y>0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{Let }y=x-2t,\\ u(x,t)\\sim v(y)\\text{ where }(1/3)v^3-vv'+2v-2y^{-1/2}=155/3,\\ v(\\infty)=5,\\ \\text{and }v(y)=5+\\frac{2}{27}y^{-1/2}-\\frac{20}{19683}y^{-1}-\\frac{98087}{14348907}y^{-3/2}+\\frac{2,867,318}{10,460,353,203}y^{-2}+O(y^{-5/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{As }t\\to\\infty,\\ u(x,t)\\to U(x-2t),\\ U(y)\\equiv5\\text{ for }y<0,\\ \\text{and for }y>0:\\ U\\,U'-\\tfrac13U^3-2U-2y^{-1/2}+\\tfrac{155}{3}=0,\\ \\lim_{y\\to+\\infty}U=5,\\ \\text{with }U(y)=5-\\tfrac{2}{27}y^{-1/2}+O(y^{-1})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+O((x-2t)^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,u(x,t)\\sim U(x-2t)\\text{ as }t\\to\\infty,\\;-\\tfrac13U^3+U\\,U'=2U+2\\xi^{-1/2}-\\tfrac{155}{3},\\;\\xi>0\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98431}{14348907}(x-2t)^{-3/2}+O\\big((x-2t)^{-2}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\xrightarrow[t\\to\\infty]{}U(y),\\ y=x-2t,\\ \\text{where }U\\,U'=\\tfrac13(U^3+6U-155)+2H(y)y^{-1/2},\\ U(\\pm\\infty)=5\\ \\text{(with listed asymptotics)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{As }t\\to\\infty,\\ u(x,t)\\to U(y)\\text{ for }y=x-2t>0,\\ \\text{where }-U(y)U'(y)+\\tfrac13U(y)^3+2U(y)=2y^{-1/2}+\\tfrac{155}{3},\\ U(y)\\to5\\text{ as }y\\to+\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim 5-\\frac{2}{27}\\,(x-2t)^{-1/2}-\\frac{20}{19683}\\,(x-2t)^{-1}+\\frac{98087}{14348907}\\,(x-2t)^{-3/2}+O((x-2t)^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\to U(\\xi),\\ \\xi=x-2t,\\ \\text{where }U^3/3-UU'+2U+2\\xi^{-1/2}=155/3,\\ U(\\xi)\\to5;\\ \\text{and }u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\left(\\frac{5}{729}-\\frac{328}{14348907}\\right)(x-2t)^{-3/2}+O((x-2t)^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim U(\\xi),\\ \\xi=x-2t,\\ \\text{where }U\\,U'-\\frac{U^3}{3}-2U=2\\xi^{-1/2}-\\frac{155}{3},\\ U(\\xi)\\to5\\text{ as }\\xi\\to+\\infty\\ (\\text{and }U(\\xi)=5-\\frac{2}{27}\\xi^{-1/2}+\\cdots)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&\\text{Let } \\xi=x-2t,\\ u(x,t)\\xrightarrow[t\\to\\infty]{}U(\\xi),\\\\&U(\\xi)=\\begin{cases}5,&\\xi<0,\\\\ \\text{unique solution on }(0,\\infty)\\text{ of }U\\,U'=\\dfrac{(U-5)(U^2+5U+31)}{3}+2\\,\\xi^{-1/2},\\ U(0^+)=5,\\ U(\\infty)=5,&\\xi>0,\\end{cases}\\\\&U(\\xi)=5+\\frac{4}{5}\\xi^{1/2}+O(\\xi)\\ (\\xi\\downarrow0^+),\\quad U(\\xi)=5+\\frac{2}{27}\\xi^{-1/2}+O(\\xi^{-1})\\ (\\xi\\to+\\infty).\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+o((x-2t)^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{As }t\\to\\infty,\\ u(x,t)\\approx U(y),\\ y=x-2t,\\ \\text{where for }y>0:\\ -U U'(y)+\\frac{1}{3}U(y)^3+2U(y)=-2y^{-1/2}+\\frac{155}{3},\\ \\lim_{y\\to\\pm\\infty}U(y)=5;\\ \\text{and }U(y)=5-\\frac{2}{27}y^{-1/2}-\\frac{20}{19683}y^{-1}+\\frac{98087}{14348907}y^{-3/2}+\\frac{2{,}867{,}318}{10{,}460{,}353{,}203}y^{-2}+O(y^{-5/2}).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&\\text{As } t\\to\\infty,\\ \\ u(x,t)\\to U(x-2t)=:U(y),\\ \\ y>0,\\\\&\\text{where }U\\text{ is the unique (bounded) solution of}\\quad \\frac{1}{3}U^3+2U-U\\,U'(y)+2\\,y^{-1/2}=\\frac{155}{3},\\quad U(+\\infty)=5,\\\\&\\text{and, for }y\\to+\\infty,\\ \\ U(y)=5-\\frac{2}{27}y^{-1/2}-\\frac{20}{19683}y^{-1}+\\frac{98743}{14348907}y^{-3/2}+O(y^{-2}).\\\\&\\text{Consequently, }u(x,t)=5-\\frac{2}{27}(x-2t)_{+}^{-1/2}-\\frac{20}{19683}(x-2t)_{+}^{-1}+\\frac{98743}{14348907}(x-2t)_{+}^{-3/2}+O((x-2t)_{+}^{-2}).\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=U(x-2t)=5-\\frac{2}{27\\sqrt{x-2t}}-\\frac{20}{19683(x-2t)}+O((x-2t)^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,u(x,t)=U(x-2t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98287}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2})\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}u(x,t)\\xrightarrow[t\\to\\infty]{}U(x-2t),\\ \\text{with}\\ 2U+\\tfrac13U^3-UU'=-2(x-2t)^{-1/2}+\\tfrac{155}{3},\\ U(y)\\to5,\\ \\text{and }U(y)=5-\\frac{2}{27}y^{-1/2}-\\frac{20}{19683}y^{-1}+\\frac{98287}{14348907}y^{-3/2}+O(y^{-2})\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}y=x-2t,\\ u(x,t)\\to U(y),\\ U(+\\infty)=5,\\ \\text{where }U\\,U'-\\tfrac13U^3+2U=2y^{-1/2}-\\tfrac{95}{3},\\ \\text{and }U(y)=5-\\frac{2}{23}y^{-1/2}-\\frac{20}{12167}y^{-1}+\\frac{181489}{19309029}y^{-3/2}+O(y^{-2})\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5+\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}-\\frac{98087}{14348907}(x-2t)^{-3/2}+o\\!\\big((x-2t)^{-3/2}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2}),\\ x-2t\\to+\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}\\text{As }t\\to\\infty,\\ u(x,t)\\sim U(\\xi),\\ \\xi=x-2t;\\quad U(\\xi)=5\\ \\text{for }\\xi\\le0;\\\\ \\text{for }\\xi>0,\\ U U'=\\tfrac13 U^3+2U+2\\xi^{-1/2}-\\tfrac{155}{3},\\ U(0^+)=5,\\ U(+\\infty)=5;\\\\ U(\\xi)=5+\\tfrac45\\xi^{1/2}+O(\\xi)\\ (\\xi\\downarrow0^+),\\ U(\\xi)=5+\\tfrac{2}{27}\\xi^{-1/2}+O(\\xi^{-1})\\ (\\xi\\to+\\infty)\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{4}{3645}(x-2t)^{-1}+\\frac{2179}{295245}(x-2t)^{-3/2}+O((x-2t)^{-2})\\text{ as }t\\to\\infty,\\;x-2t\\to+\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,u(x,t)\\sim 5-\\frac{2}{27}\\,(x-2t)^{-1/2}-\\frac{20}{19683}\\,(x-2t)^{-1}+\\frac{294261}{43046721}\\,(x-2t)^{-3/2}+O\\big((x-2t)^{-2}\\big)\\,,\\quad t\\to\\infty.\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}\\,(x-2t)^{-1/2}-\\frac{20}{19683}\\,(x-2t)^{-1}+\\frac{97943}{14348907}\\,(x-2t)^{-3/2}+O\\big((x-2t)^{-2}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+O((x-2t)^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)\\sim U(\\xi),\\ \\xi=x-2t,\\ \\frac{1}{3}U^3-UU'+2U=\\frac{155}{3}-2\\xi^{-1/2},\\ U(\\xi)\\to 5,\\ \\text{and }u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+O((x-2t)^{-3/2})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=5+\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98743}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=U(x-2t),\\ U(\\xi)=5-\\frac{2}{27}\\xi^{-1/2}-\\frac{20}{19683}\\xi^{-1}+\\frac{98087}{14348907}\\xi^{-3/2}+O(\\xi^{-2})\\text{ as }\\xi\\to+\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)\\sim U(\\xi),\\ \\xi=x-2t,\\ \\text{where }\\frac{U^3}{3}-U\\,U'-2\\,\\xi^{-1/2}+2U=\\frac{155}{3},\\ U(\\xi)\\to5\\text{ as }\\xi\\to+\\infty,\\ \\text{and }U(\\xi)=5+\\frac{2}{27}\\xi^{-1/2}-\\frac{20}{19683}\\xi^{-1}-\\frac{98087}{14348907}\\xi^{-3/2}+O(\\xi^{-2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5+\\frac{2}{27}\\operatorname{sgn}(x-2t)\\lvert x-2t\\rvert^{-1/2}+o(\\lvert x-2t\\rvert^{-1/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{As }t\\to\\infty,\\ u(x,t)\\to U(\\xi)\\text{ with }\\xi=x-2t,\\ \\ U'(\\xi)=\\frac{2U+\\tfrac13U^3+2\\xi^{-1/2}-\\tfrac{155}{3}}{U},\\ \\xi>0,\\ U(\\xi)\\to5,\\ \\ U(\\xi)=5-\\frac{2}{27}\\xi^{-1/2}-\\frac{20}{19683}\\xi^{-1}+O(\\xi^{-3/2)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2}),\\ t\\to\\infty,\\ x-2t\\to+\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+o((x-2t)^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\to U(y),\\ y=x-2t,\\ y>0,\\ \\frac13U^3-UU'+2U+2y^{-1/2}=\\frac{155}{3},\\ U(y)\\to5\\text{ as }y\\to+\\infty,\\ U(y)=5-\\frac{2}{27}y^{-1/2}-\\frac{20}{19683}y^{-1}+\\frac{98287}{14348907}y^{-3/2}+O(y^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&\\text{As } t \\to \\infty,\\ \\ u(x,t) \\sim V(x-2t)\\ \\ \\text{on } \\{x>2t\\},\\\\&\\frac{d}{d\\xi}\\Big(2V(\\xi)+\\tfrac{1}{3}V(\\xi)^3 - V(\\xi)V'(\\xi)\\Big) = \\xi^{-3/2},\\qquad V(\\xi)\\to 5\\ \\text{as }\\xi\\to+\\infty,\\\\&V(\\xi)=5-\\frac{2}{27}\\,\\xi^{-1/2}-\\frac{20}{19683}\\,\\xi^{-1}+\\frac{98087}{14348907}\\,\\xi^{-3/2}+O(\\xi^{-2}).\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim U(\\xi),\\ \\xi=x-2t,\\ t\\to\\infty,\\ \\xi\\gg1,\\ \\text{where }U U'-\\tfrac13U^3-2U=2\\xi^{-1/2}-\\tfrac{155}{3},\\ U\\to5,\\ U'\\to0,\\ \\text{and }U(\\xi)=5-\\tfrac{2}{27}\\xi^{-1/2}+\\tfrac{5}{729}\\xi^{-3/2}+O(\\xi^{-5/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,u(x,t)\\sim\\begin{cases}5-\\dfrac{2}{27}(x-2t)^{-1/2}-\\dfrac{20}{19683}(x-2t)^{-1}+O\\big((x-2t)^{-3/2}\\big),&x-2t\\to+\\infty,\\\\[1.2ex]5+O\\!\\left(e^{\\tfrac{27}{5}(x-2t)}\\right),&x-2t\\to-\\infty,\\end{cases}\\quad t\\to\\infty.\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5+\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}-\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2}),\\ x-2t\\to+\\infty;\\ u(x,t)\\to 5\\text{ for }x-2t\\to-\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&\\text{Let }\\xi=x-2t.\\ \\text{As }t\\to\\infty,\\ u(x,t)\\to U(\\xi)\\ \\text{with }U(\\pm\\infty)=5,\\ \\text{where }U(\\xi)\\,U'(\\xi)-\\frac13U(\\xi)^3-2U(\\xi)=2\\xi^{-1/2}-\\frac{155}{3},\\ \\xi\\neq0;\\ \\text{hence for fixed }x,\\ u(x,t)\\to5.\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&\\text{Let }y=x-2t.\\ \\text{As }t\\to\\infty\\text{ and away from }y=0,\\,u(x,t)\\to U(y),\\\\&-U U'(y)+2U(y)+\\tfrac{1}{3}U(y)^{3}=\\tfrac{155}{3}-2y^{-1/2},\\ y>0,\\ U(+\\infty)=5,\\\\&U(y)=5-\\frac{2}{27}y^{-1/2}-\\frac{20}{27^{3}}y^{-1}+\\frac{98215}{27^{5}}y^{-3/2}+O(y^{-2}),\\\\&u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{27^{3}}(x-2t)^{-1}+O((x-2t)^{-3/2})\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+\\frac{2867318}{10460353203}(x-2t)^{-2}+O((x-2t)^{-5/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim 5-\\frac{2}{27}\\,(x-2t)^{-1/2}-\\frac{20}{19683}\\,(x-2t)^{-1}+\\frac{98087}{14348907}\\,(x-2t)^{-3/2}+O\\!\\left((x-2t)^{-2}\\right),\\quad t\\to\\infty,\\;\\; x-2t\\ge\\delta>0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+O((x-2t)^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\xrightarrow[t\\to\\infty]{}U(x-2t)\\text{ for }x-2t>0,\\; U(y)\\,U'(y)=\\tfrac{1}{3}U(y)^3+2U(y)-\\tfrac{155}{3}+2\\,y^{-1/2},\\; U(+\\infty)=5\\text{ (with given asymptotics)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim 5-\\frac{2}{27}\\,(x-2t)^{-1/2}-\\frac{20}{19683}\\,(x-2t)^{-1}+\\frac{98087}{14348907}\\,(x-2t)^{-3/2}+O\\!\\big((x-2t)^{-2}\\big)\\quad\\text{as }t\\to\\infty,\\ x-2t\\to+\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{5}\\sqrt{\\frac{5}{27}}\\sqrt{\\pi}\\exp\\!\\left(\\frac{27}{5}(x-2t)\\right)\\mathrm{erfc}\\!\\left(\\sqrt{\\frac{27}{5}(x-2t)}\\right)=5-\\frac{2}{27}(x-2t)^{-1/2}+\\frac{5}{27^{2}}(x-2t)^{-3/2}+O((x-2t)^{-5/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5+\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}-\\frac{98087}{14348907}(x-2t)^{-3/2}+O\\!\\left((x-2t)^{-2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}u(x,t)\\sim U(z),\\ z=x-2t>0,\\ \\frac{1}{3}U^3-UU'+2z^{-1/2}+2U=\\frac{155}{3},\\ U(+\\infty)=5,\\ \\text{and }U(z)=5-\\frac{2}{27}z^{-1/2}-\\frac{20}{19683}z^{-1}+\\frac{98087}{14348907}z^{-3/2}+O(z^{-2})\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=f(x-2t),\\ f(s)\\sim 2\\sqrt{2}\\,s^{1/4}\\ (s\\to0^+),\\ f(s)=5-\\frac{2}{27}s^{-1/2}-\\frac{20}{19683}s^{-1}+\\frac{98087}{3^{15}}s^{-3/2}+\\frac{2,867,318}{3^{21}}s^{-2}+O(s^{-5/2})\\ (s\\to+\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2}),\\ x-2t\\to+\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2}),\\ t\\to\\infty,\\ x>2t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2}),\\ x-2t\\to+\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&\\text{As }t\\to\\infty,\\ \\ u(x,t)\\ \\to\\ U(x-2t)\\ \\text{(away from }x=2t),\\\\&\\frac{1}{3}U(y)^3+2U(y)-U(y)U'(y)=\\frac{155}{3}-2y^{-1/2},\\ \\ U(\\pm\\infty)=5,\\\\&U(y)=5-\\frac{2}{27}y^{-1/2}-\\frac{20}{19683}y^{-1}+\\frac{98087}{14348907}y^{-3/2}+O(y^{-2})\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2}),\\ t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{As } t\\to\\infty,\\ u(x,t)\\sim U(x-2t)\\ \\text{where } \\tfrac{1}{3}U^3-UU'+2U+2\\,\\xi^{-1/2}=\\tfrac{155}{3}\\ (\\xi>0),\\ U(\\xi)\\to5\\ \\text{as }\\xi\\to+\\infty,\\ \\text{and }U(\\xi)=5-\\tfrac{2}{27}\\xi^{-1/2}-\\tfrac{20}{3^9}\\xi^{-1}+\\tfrac{98087}{3^{15}}\\xi^{-3/2}+\\tfrac{2867318}{3^{21}}\\xi^{-2}+O(\\xi^{-5/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&u(x,t)\\sim U(\\xi),\\ \\xi:=x-2t,\\\\&U(\\xi)U'(\\xi)-2U(\\xi)-\\tfrac13U(\\xi)^3=2\\xi^{-1/2}-\\tfrac{155}{3},\\ U(\\infty)=5,\\\\&U(\\xi)=5-\\tfrac{2}{27}\\xi^{-1/2}-\\tfrac{20}{19683}\\xi^{-1}+\\tfrac{98015}{14348907}\\xi^{-3/2}+O(\\xi^{-2})\\ (\\xi\\to+\\infty)\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim U(x-2t),\\;U(\\xi)=5-\\frac{2}{27}\\xi^{-1/2}-\\frac{20}{19683}\\xi^{-1}+\\frac{98087}{14348907}\\xi^{-3/2}+O(\\xi^{-2})\\text{ as }\\xi\\to+\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=U(x-2t),\\ -\\tfrac{1}{3}U(\\xi)^3+U(\\xi)U'(\\xi)+2\\xi^{-1/2}=-\\tfrac{125}{3},\\ \\xi>0,\\ U(+\\infty)=5,\\ \\text{with }U(\\xi)=5-\\frac{2}{25}\\xi^{-1/2}-\\frac{4}{3125}\\xi^{-1}+\\frac{1867}{234375}\\xi^{-3/2}+O(\\xi^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&\\text{Let }\\xi=x-2t.\\ \\text{As }t\\to\\infty,\\ u(x,t)\\to U(\\xi)\\ \\text{with}\\ U(\\pm\\infty)=5,\\\\&\\frac{1}{3}\\,U(\\xi)^3 - U(\\xi)\\,U'(\\xi) + 2\\,\\xi_+^{-1/2} = \\frac{125}{3},\\ \\text{with upstream/downstream implicit/ODE characterizations as given.}\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t) \\sim 5-\\frac{2}{27\\sqrt{x-2t}}-\\frac{20}{19683}\\frac{1}{x-2t}+\\frac{98087}{14348907}\\frac{1}{(x-2t)^{3/2}}-\\frac{1056162}{27^{7}}\\frac{1}{(x-2t)^{2}}+\\cdots"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=U(x-2t),\\ \\frac{1}{3}U(s)^3-U(s)U'(s)=-2U(s)-2s^{-1/2}+\\frac{155}{3},\\ U(s)\\to5\\text{ as }s\\to\\pm\\infty,\\ U(s)=5-\\frac{2}{27}s^{-1/2}-\\frac{20}{19683}s^{-1}+\\frac{98087}{14348907}s^{-3/2}+\\frac{2867318}{10460353203}s^{-2}+O(s^{-5/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}\\,(x-2t)^{-1/2}-\\frac{20}{19683}\\,(x-2t)^{-1}+\\frac{98087}{14348907}\\,(x-2t)^{-3/2}+O\\big((x-2t)^{-2}\\big)\\quad\\text{as }x-2t\\to+\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2}),\\ x-2t\\to+\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2}),\\ x-2t\\to+\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+\\frac{5}{729}(x-2t)^{-3/2}+o((x-2t)^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\to U(\\xi),\\ \\xi=x-2t,\\ \\xi>0,\\ \\text{where }U U'-\\tfrac13 U^3-2U=2\\xi^{-1/2}-\\tfrac{155}{3},\\ U(\\xi)\\to5\\text{ as }\\xi\\to+\\infty,\\ \\text{and }U(\\xi)=5-\\tfrac{2}{27}\\xi^{-1/2}-\\tfrac{20}{19683}\\xi^{-1}+\\tfrac{98087}{14348907}\\xi^{-3/2}+O(\\xi^{-2}).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{9}\\sqrt{\\frac{3\\pi}{5}}\\exp\\!\\big(\\frac{27}{5}(x-2t)\\big)\\,\\mathrm{erfc}\\!\\big(\\sqrt{\\frac{27}{5}(x-2t)}\\big)+o(1)\\ \\text{as }t\\to\\infty,\\ x>2t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned} &u(x,t)\\sim U(x-2t),\\ U(+\\infty)=5,\\ \\text{where }U(y)\\text{ satisfies }U(y)U'(y)-\\frac{U(y)^3}{3}-2U(y)=2y^{-1/2}-\\frac{155}{3},\\ y>0,\\\\ &\\text{and as }y\\to+\\infty:\\ U(y)=5-\\frac{2}{27}y^{-1/2}-\\frac{20}{19683}y^{-1}+\\frac{98087}{14348907}y^{-3/2}+O(y^{-2}).\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+\\frac{2867318}{10460353203}(x-2t)^{-2}+O((x-2t)^{-5/2}),\\ x-2t\\to+\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\begin{cases}5,&x<2t\\\\ U(\\xi),&x>2t,\\ \\xi=x-2t\\end{cases}\\ \\text{where }-\\tfrac13U^3+UU'-2U=2\\xi^{-1/2}-\\tfrac{155}{3},\\ U(\\xi)\\to5\\text{ as }\\xi\\to+\\infty,\\ \\text{with }U(\\xi)=5-\\tfrac{2}{27}\\xi^{-1/2}+\\tfrac{5}{729}\\xi^{-3/2}+O(\\xi^{-5/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&\\text{As } t\\to\\infty,\\ u(x,t)\\to U(\\xi),\\ \\xi=x-2t,\\ \\text{with }U(\\xi)\\equiv5\\text{ for }\\xi\\le0,\\\\&\\text{and for }\\xi>0:\\ \\frac{U^3}{3}-U\\,U' + 2\\,\\xi^{-1/2} + 2\\,U=\\frac{155}{3},\\ \\text{equiv. }U\\,U'=\\frac{U^3}{3}+2U+2\\,\\xi^{-1/2}-\\frac{155}{3},\\\\&U(0^+)=5,\\ U(+\\infty)=5,\\ U(\\xi)=5+\\frac{4}{5}\\xi^{1/2}+o(\\xi^{1/2})\\ (\\xi\\downarrow0),\\ U(\\xi)=5+\\frac{2}{27}\\xi^{-1/2}-\\frac{5}{729}\\xi^{-3/2}+\\cdots\\ (\\xi\\to+\\infty)\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&\\text{As } t\\to\\infty,\\ \\ u(x,t)\\ \\sim\\ U(x-2t),\\quad U(\\pm\\infty)=5, \\\\&\\text{where } U \\text{ is the unique C}^1\\text{ solution on }(0,\\infty)\\text{ of }\\\\&\\qquad U(y)\\,U'(y)=\\tfrac{1}{3}U(y)^3+2\\,U(y)+2\\,y^{-1/2}-\\tfrac{155}{3},\\qquad y>0,\\\\&\\text{with far-field expansion }U(y)=5-\\tfrac{2}{27}y^{-1/2}+\\tfrac{20}{19683}y^{-1}+\\tfrac{98015}{14348907}y^{-3/2}+O(y^{-2})\\quad (y\\to+\\infty),\\\\&\\text{and near the front }y=0^+:\\quad U'(y)\\sim \\tfrac{2}{U(0^+)}\\,y^{-1/2},\\ \\ U(y)=U(0^+)+\\tfrac{4}{U(0^+)}\\,y^{1/2}+o(y^{1/2}).\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+\\frac{2867318}{10460353203}(x-2t)^{-2}+O((x-2t)^{-5/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{As }t\\to\\infty,\\ u(x,t)\\to5\\text{ for fixed }x;\\ \\text{for }y=x-2t>0,\\ u(x,t)\\sim U(y)\\text{ where }\\frac13U^3-UU'-2U=2y^{-1/2}+\\frac{95}{3},\\ U(+\\infty)=5,\\ \\text{and }U(y)=5+\\frac{2}{23}y^{-1/2}-\\frac{20}{12167}y^{-1}+\\frac{183521}{19309029}y^{-3/2}+O(y^{-2}).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+\\frac{2867318}{10460353203}(x-2t)^{-2}+O((x-2t)^{-5/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)= 5 - \\frac{2}{27}\\,(x-2t)^{-1/2}- \\frac{20}{19683}\\,(x-2t)^{-1}+ \\frac{98087}{14348907}\\,(x-2t)^{-3/2}+ O\\!\\big((x-2t)^{-2}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}u(x,t)\\sim W(\\xi),\\ \\xi=x-2t,\\ \\frac{d}{d\\xi}\\left(2W+\\tfrac13W^3-WW'\\right)=\\xi^{-3/2},\\ \\text{equiv. }2W+\\tfrac13W^3-WW'=\\tfrac{155}{3}-2\\xi^{-1/2},\\ W(\\xi)\\to5\\ \\text{as }\\xi\\to+\\infty\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+o((x-2t)^{-3/2}),\\ t\\to\\infty,\\ x>2t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2}),\\ t\\to\\infty,\\ x-2t>0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{40}{19683}(x-2t)^{-1}+\\frac{293861}{14348907}(x-2t)^{-3/2}+O(|x-2t|^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\xi:=x-2t,\\ u(x,t)=U(\\xi)\\ (\\xi>0);\\ U U'=2U+\\tfrac13U^3-\\tfrac{155}{3}+2\\xi^{-1/2},\\ U(+\\infty)=5,\\ U'(+\\infty)=0;\\ \\text{equiv. }2U+\\tfrac13U^3-UU'=\\tfrac{155}{3}-2\\xi^{-1/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\phi(\\xi),\\ \\xi=x-2t,\\ \\ -\\frac{\\phi(\\xi)^3}{3}+\\phi(\\xi)\\phi'(\\xi)-2\\,\\xi^{-1/2}-2\\,\\phi(\\xi)\\equiv -\\frac{155}{3},\\ \\xi>0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2}),\\ \\text{as }x-2t\\to+\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}-\\frac{98743}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2}),\\ x-2t>0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim 5-\\frac{2}{27}(x-2t)_{+}^{-1/2}-\\frac{20}{19683}(x-2t)_{+}^{-1}+\\frac{10943}{1594323}(x-2t)_{+}^{-3/2}+O((x-2t)_{+}^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&u(x,t)\\sim V(y),\\ y=x-2t,\\ y>0,\\\\&\\frac{d}{dy}\\left(2V+\\frac{V^3}{3}-VV'\\right)=y^{-3/2},\\ V(y)\\to5\\ (y\\to+\\infty),\\\\&2V+\\frac{V^3}{3}-VV'=\\frac{155}{3}-2y^{-1/2},\\ \\text{with }V(y)=5-\\frac{2}{27}y^{-1/2}-\\frac{20}{19683}y^{-1}+O(y^{-3/2})\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}u(x,t)\\to U(\\xi),\\ \\xi=x-2t,\\ \\text{where }U\\text{ solves }-2U'=U^2U'-\\frac{d}{d\\xi}(UU')-\\xi^{-3/2},\\\\ \\text{equivalently }\\frac13U^3-UU'+2U=\\frac{155}{3}-2\\xi^{-1/2}\\ (\\xi>0),\\ U(\\xi)\\sim2\\sqrt2\\,\\xi^{1/4}\\text{ as }\\xi\\downarrow0,\\ U(\\xi)=5-\\frac{2}{27}\\xi^{-1/2}-\\frac{20}{19683}\\xi^{-1}+\\frac{98087}{14348907}\\xi^{-3/2}+o(\\xi^{-3/2})\\text{ as }\\xi\\to+\\infty.\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&\\text{Let } y = x - 2t. \\text{ As } t \\to \\infty,\\ \\ u(x,t) \\to V(y)\\ \\text{for}\\ y>0,\\\\&\\text{where } V \\text{ solves } V(y)\\,V'(y) - 2\\,V(y) - \\frac{1}{3} V(y)^3 + 2\\,y^{-1/2} \\;=\\; -\\frac{155}{3},\\qquad V(+\\infty)=5,\\\\&\\text{with asymptotics } V(y)=5+\\frac{2}{27}y^{-1/2}-\\frac{20}{19683}y^{-1}-\\frac{98087}{14348907}y^{-3/2}+\\frac{2867318}{10460353203}y^{-2}+O(y^{-5/2}),\\\\&\\text{and } V(y)\\sim-\\frac{3}{y}+\\frac{2}{3}y+\\frac{4}{21}y^{3/2}+\\cdots\\text{ as }y\\to0^+.\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{As }t\\to\\infty,\\ u(x,t)\\sim U(y)\\ (y=x-2t>0),\\ \\frac{1}{3}U^3-UU'+2y^{-1/2}=-2U+\\frac{155}{3},\\ U(y)\\to5\\ \\text{as}\\ y\\to+\\infty,\\ \\text{and }U(y)=5-\\frac{2}{27}y^{-1/2}-\\frac{20}{19683}y^{-1}+\\frac{98087}{14348907}y^{-3/2}+O(y^{-2}).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{As }t\\to\\infty,\\ u(x,t)\\to U(\\xi),\\ \\xi=x-2t,\\ \\text{where }U(\\xi)U'(\\xi)-2U(\\xi)-\\frac{U(\\xi)^3}{3}=2\\xi^{-1/2}-\\frac{155}{3},\\ \\xi>0,\\ U(\\xi)\\to 5\\text{ as }\\xi\\to+\\infty,\\ \\text{and }U(\\xi)=5-\\frac{2}{27}\\xi^{-1/2}-\\frac{20}{19683}\\xi^{-1}+\\frac{98087}{14348907}\\xi^{-3/2}+O(\\xi^{-2}).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim U(y),\\ y=x-2t>0,\\ \\frac{1}{3}U^3-UU'+2U+2y^{-1/2}=\\frac{155}{3},\\ U(y)\\to5\\text{ as }y\\to+\\infty\\text{ and }y\\to0^+, \\text{ with given asymptotic expansions}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,u(x,t)\\;=\\;5\\;-\\;\\frac{2}{27}\\,(x-2t)^{-1/2}\\;+\\;\\frac{5}{729}\\,(x-2t)^{-3/2}\\;+\\;O\\!\\big((x-2t)^{-5/2}\\big)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+O((x-2t)^{-3/2}),\\ x-2t\\to+\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim W(y),\\ y=x-2t,\\ t\\to\\infty,\\ y\\neq 0,\\ \\text{where }W\\text{ solves }2W+\\tfrac13W^3-WW'+2y^{-1/2}=\\tfrac{155}{3},\\ W(y)\\to5\\text{ as }y\\to+\\infty,\\ \\text{with }W(y)=5-\\tfrac{2}{27}y^{-1/2}-\\tfrac{20}{19683}y^{-1}+O(y^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&\\text{As } t\\to\\infty,\\ \\ u(x,t)\\sim U(x-2t),\\ \\ U\\text{ solves}\\\\&\\hspace{3em} \\frac{U^3}{3}-U\\,U'(y)+2U \\;=\\; \\frac{155}{3}\\;-\\;2\\,y^{-1/2},\\qquad y>0,\\quad U(y)\\to 5\\ \\ (y\\to+\\infty),\\\\[4pt]&\\text{hence } U(y)=5-\\frac{2}{27}\\,y^{-1/2}-\\frac{20}{19683}\\,y^{-1}+O(y^{-3/2})\\quad (y\\to+\\infty),\\\\&\\text{so } u(x,t)=5-\\frac{2}{27}\\,(x-2t)^{-1/2}-\\frac{20}{19683}\\,(x-2t)^{-1}+O\\!\\left((x-2t)^{-3/2}\\right)\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)\\to U(s) with s=x-2t, where (1/3)U(s)^3 - U(s)U'(s) + 2s^{-1/2} + 2U(s) = 155/3 (s>0), U(s)\\to5 as s\\to+\\infty, and U(s)=5-(2/27)s^{-1/2}-(20/19683)s^{-1}+(98087/14348907)s^{-3/2}+O(s^{-2) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{As }t\\to\\infty,\\ u(x,t)\\sim U(x-2t)\\ \\text{where }U(y)U'(y)-2U(y)-U(y)^3/3-2y^{-1/2}=-155/3,\\ U(0^+)=5,\\ U(+\\infty)=5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+\\frac{2867318}{10460353203}(x-2t)^{-2}+O((x-2t)^{-5/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+\\left(\\frac{5}{729}+\\frac{8}{1,594,323}\\right)(x-2t)^{-3/2}+O\\!\\left((x-2t)^{-5/2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&u(x,t)\\ \\sim\\ \\begin{cases}5, & x-2t<0,\\\\[4pt]5\\,+\\,\\dfrac{2}{27}\\,(x-2t)^{-1/2}\\ -\\ \\dfrac{20}{19683}\\,(x-2t)^{-1}\\ -\\ \\dfrac{98087}{14348907}\\,(x-2t)^{-3/2}\\ +\\ O\\big((x-2t)^{-2}\\big), & x-2t\\to+\\infty,\\end{cases}\\\\[6pt]&\\text{so that }u(\\pm\\infty,t)\\to 5\\ \\text{as }t\\to\\infty\\ \\text{(away from }x=2t\\text{), and }u\\text{ is nonconstant downstream.}\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}\\frac{1}{\\sqrt{|x-2t|}}-\\frac{20}{19683}\\frac{1}{|x-2t|}+O(|x-2t|^{-3/2}),\\ t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}-\\frac{98887}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2}),\\ x-2t\\to+\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}u(x,t) &\\sim U(x-2t),\\ \\text{where } \\frac{1}{3}U^3(\\xi) - U(\\xi)U'(\\xi) + 2U(\\xi) = \\frac{155}{3} - 2\\,\\xi^{-1/2}\\ (\\xi>0),\\ U(\\xi)\\to 5\\ \\text{as }\\xi\\to+\\infty,\\ U(\\xi)\\equiv 5\\ \\text{for }\\xi<0;\\\\ U(\\xi) &= 5 - \\frac{2}{27}\\xi^{-1/2} - \\frac{20}{19683}\\xi^{-1} + \\frac{98087}{14348907}\\xi^{-3/2} + O(\\xi^{-2})\\ \\text{as }\\xi\\to+\\infty.\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+o\\big((x-2t)^{-1/2}\\big)\\ \\text{as }t\\to\\infty,\\ x-2t\\to+\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,u(x,t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2}),\\ x-2t\\to+\\infty\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=U(x-2t),\\ U\\,U'=\\tfrac{1}{3}U^{3}+2U-\\tfrac{155}{3}+2(x-2t)^{-1/2},\\ U(+\\infty)=5,\\ \\text{with }U(y)=5-\\tfrac{2}{27}y^{-1/2}-\\tfrac{20}{19683}y^{-1}+\\tfrac{98087}{14348907}y^{-3/2}+O(y^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98087}{14348907}(x-2t)^{-3/2}+O((x-2t)^{-2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim 5+\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{98743}{14348907}(x-2t)^{-3/2}-\\frac{2880118}{10460353203}(x-2t)^{-2}+\\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&\\text{Let }\\xi:=x-2t,\\ \\text{and work on }\\xi>0.\\\\&\\text{As }t\\to\\infty,\\ u(x,t)\\sim U(\\xi)\\ \\text{where }U\\text{ solves}\\\\&\\qquad U(\\xi)\\,U'(\\xi)-\\frac{1}{3}U(\\xi)^3-2\\,U(\\xi)=2\\,\\xi^{-1/2}-\\frac{155}{3},\\quad U(\\xi)\\to 5\\ \\text{as }\\xi\\to+\\infty.\\\\&\\text{Near }\\xi\\downarrow 0:\\ U(\\xi)\\sim 2\\sqrt{2}\\,\\xi^{1/4}.\\\\&\\text{Far field }\\xi\\to+\\infty:\\ U(\\xi)=5-\\frac{2}{27}\\,\\xi^{-1/2}-\\frac{20}{19683}\\,\\xi^{-1}+\\frac{294261}{43046721}\\,\\xi^{-3/2}+O(\\xi^{-2}).\\\\&\\text{Consequently: }u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}-\\frac{20}{19683}(x-2t)^{-1}+\\frac{294261}{43046721}(x-2t)^{-3/2}+o((x-2t)^{-3/2}).\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim U(\\xi),\\ \\xi=x-2t,\\ t\\to\\infty;\\ U(\\xi)U'(\\xi)+\\frac13U(\\xi)^3+2U(\\xi)=\\frac{155}{3}-2\\xi^{-1/2},\\ \\xi>0,\\ U(\\xi)\\to5\\text{ as }\\xi\\to+\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim U(\\zeta),\\ \\zeta=x-2t>0;\\ U(\\zeta)U'(\\zeta)=\\tfrac13U(\\zeta)^3+2U(\\zeta)-\\tfrac{155}{3}+2\\zeta^{-1/2},\\ U(+\\infty)=5;\\ U(\\zeta)=5-\\tfrac{2}{27}\\zeta^{-1/2}+O(\\zeta^{-1})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}&\\text{As } t \\to \\infty,\\ \\text{with } y = x - 2t,\\\\&u(x,t) \\to \\begin{cases}5, & y < 0,\\\\[6pt]5 - \\dfrac{2}{27}\\, y^{-1/2} - \\dfrac{20}{19683}\\, y^{-1} + O\\!\\left(y^{-3/2}\\right), & y > 0,\\end{cases}\\\\[10pt]&\\text{and on } y>0 \\text{ the limiting profile obeys }u\\,u_y - 2u - \\dfrac{1}{3}u^3 = 2\\,y^{-1/2} - \\dfrac{155}{3},\\quad u(y)\\to 5\\ \\text{as}\\ y\\to+\\infty.\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\begin{aligned}u(x,t)\\sim U(\\xi),\\ \\xi=x-2t>0,\\ \\text{where }\\frac{1}{3}U(\\xi)^3+2U(\\xi)-U(\\xi)U'(\\xi)+2\\xi^{-1/2}=\\frac{155}{3},\\ U(\\xi)\\to5\\text{ as }\\xi\\to+\\infty.\\end{aligned}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27\\sqrt{x-2t}}-\\frac{20}{19683}\\frac{1}{x-2t}+\\frac{98087}{14348907}\\frac{1}{(x-2t)^{3/2}}+O((x-2t)^{-2}),\\ t\\to\\infty,\\ x>2t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5+\\frac{2}{27}\\frac{\\operatorname{sgn}(x-2t)}{\\sqrt{|x-2t|}}-\\frac{5}{729}\\frac{1}{|x-2t|^{3/2}}+o(|x-2t|^{-3/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{\\begin{aligned}&\\text{Let } y = x - 2t.\\ \\text{As } t\\to\\infty,\\ u(x,t)\\sim U(y)\\ \\text{where }U U' = 2U + \\frac{U^3}{3} + 2y^{-1/2} - \\frac{155}{3},\\ U(+\\infty)=5,\\\\&U(y)\\sim 2\\sqrt2\\,y^{1/4}\\ (y\\downarrow0^+),\\ \\text{and }U(y)=5-\\frac{2}{27}y^{-1/2}-\\frac{20}{19683}y^{-1}+\\frac{97943}{31434807}y^{-3/2}+O(y^{-2})\\ (y\\to+\\infty)\\end{aligned}}$"
+  }
+]

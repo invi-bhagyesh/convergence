@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ u(x,t) \\approx \\sqrt{\\log\\!\\big((x-t)^2\\big)} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim x-t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2 \\ln |x - t|} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2 \\ln |x - t|}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(\\ln((x-t)^2))^{1/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\ln(x - t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t) = (x - t) + O\\!\\big((x - t)^{-1}\\big)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\sqrt{\\ln|x-t|}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\sqrt{\\ln\\left((x-t)^2\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = (x - t) - \\frac{1}{2 (x - t)} - \\frac{1}{24 (x - t)^3} + O\\big((x - t)^{-5}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim -\\sqrt{2\\,\\ln|x-t|}\\quad\\text{as}\\ |x-t|\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) = \\sqrt{\\ln\\big((x-t)^2\\big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pm\\sqrt{2\\ln|x - t|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\ln|x - t|\\quad\\text{as}\\ |x-t|\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\pm \\sqrt{ \\frac{(x-t)^{3/2}}{4} \\Bigl[ 3\\cos\\!\\Bigl(\\frac{\\sqrt{7}}{2}\\ln(x-t)\\Bigr) + \\sqrt{7}\\,\\sin\\!\\Bigl(\\frac{\\sqrt{7}}{2}\\ln(x-t)\\Bigr) \\Bigr] + \\ln(x-t) } }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = A (x - t) + B - \\frac{1}{2 A (x - t)} + O((x - t)^{-2})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\pm\\sqrt{\\ln\\left((x-t)^2\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\sqrt{2 \\ln|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\sqrt{2\\,\\ln\\left((x - t)\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\ln|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\ln(|x-t|)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{2\\log|x-t|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\sqrt{2\\log|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{x - t - \\frac{1}{2(x - t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{2}{\\sqrt{3}} \\sqrt{\\ln|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\ln|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\sqrt{2\\log|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{2\\log(|x-t|)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{2\\sqrt{\\ln(x-t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\pm\\sqrt{ \\ln\\bigl((x-t)^2\\bigr) }\\quad\\text{as }|x-t|\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{2\\ln(x-t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim\\sqrt{2\\ln|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{x-t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2}\\left(\\ln|x-t|\\right)^{1/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\log|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\log(x-t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\ln|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "x - t"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\sqrt{2 \\ln |x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim (x-t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\ln|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim\\sqrt{2\\ln|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\pm\\sqrt{2\\ln\\big((x-t)^2\\big)}\\quad\\text{as }|x-t|\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{x - t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\sqrt{2\\ln|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2 \\log|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "x - t"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = (x - t) - \\frac{1}{2(x - t)} + O\\!\\big((x - t)^{-3}\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\sqrt{2\\log|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\log(x-t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2 \\ln |x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\ln(x-t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{2\\ln(x-t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\pm\\sqrt{\\ln((x-t)^2)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(t,x)\\sim \\frac{1}{x-t}\\text{ as }|x-t|\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\log|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{x-t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\ln|x-t|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{x-t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{2\\sqrt{\\log|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "x-t"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{2}{\\sqrt{3}} \\sqrt{\\log|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{2\\log|x-t|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{|x-t|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t) \\approx \\sqrt{2\\ln|x-t|}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\frac{1}{x-t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2 \\ln (x-t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{x-t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{x-t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{x-t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\sqrt{2\\log|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\sqrt{2\\ln|x-t|}\\text{ as }|x-t|\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim \\frac{1}{x-t}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim \\sqrt{2}\\,(\\ln|x-t|)^{1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{1}{2}\\log((x-t)^2)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{2\\log(x-t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\approx \\frac{1}{x-t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{2\\ln|x-t|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "x - t"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{x-t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = x-t - \\frac{1}{2(x-t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\ln|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "t-x"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)=\\pm\\sqrt{2\\ln|x-t|}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\sqrt{2\\ln|x-t|} \\text{ as } |x-t| \\to \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\approx \\sqrt{2\\ln|x-t|}\\text{ as }|x-t|\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim a(x-t)-\\frac{1}{2a}(x-t)^{-1}\\text{ as }|x-t|\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{2\\log|x-t|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{2\\ln|x-t|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\ln|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "x - t - \\frac{1}{2(x - t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\ln|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{x-t-\\frac{1}{2(x-t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\approx \\pm \\sqrt{2\\,\\log\\big((x-t)^2\\big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "x - t - \\frac{1}{2(x - t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{x - t - \\frac{1}{2(x - t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\ln(|x-t|)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2 \\log|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\sqrt{2\\ln|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "x-t"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{2\\ln(x-t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\ln|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pm \\sqrt{2 \\log |x-t|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\ln(x-t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{\\sqrt{2\\ln|x-t|}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\sqrt{\\frac{2}{x-t}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "x-t"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{x-t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim x-t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=x-t"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2 \\ln|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{2}{3}\\ln\\left((x-t)^2\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2 \\log(x-t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\sqrt{\\ln\\left((x - t)^2\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = x-t}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\pm \\sqrt{\\ln\\big((x-t)^2\\big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\approx \\pm\\sqrt{2\\ln\\big((x-t)^2\\big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{2\\log|x-t|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = (x-t) - \\frac{1}{2(x-t)} + O\\!\\big((x-t)^{-2}\\big) \\quad \\text{as}\\quad |x-t|\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t) \\sim x-t \\text{ as } |x-t| \\to \\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{1+\\ln|x-t|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\ln|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\log(|x-t|)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\sqrt{2\\log|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t) = a (x - t) + b + O((x - t)^{-1})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim x - t \\quad \\text{as } (x - t) \\to \\pm \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\ln|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim x-t \\text{ as } |x-t| \\to \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{2\\log|x-t|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\sqrt{2\\ln(x-t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{2\\ln|x-t|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\ln(x-t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\approx x-t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "x-t"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2 \\ln |x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2 \\ln(|x-t|)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "x - t"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{x - t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=x-t-\\frac{1}{2(x-t)}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{2\\ln|x-t|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "x - t"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 2\\sqrt{x-t}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\sqrt{\\ln\\left((x-t)^2\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "x - t"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\sqrt{\\ln((x-t)^2)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\pm\\sqrt{2\\,\\ln\\big((x-t)^2\\big)}\\quad\\text{as }|x-t|\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\approx \\pm\\sqrt{2\\ln|x-t|}\\quad\\text{as }|x-t|\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=x-t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\sqrt{2 \\ln|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{1}{x-t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\sqrt{2 \\ln|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{x-t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim\\sqrt{2\\ln|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{2\\ln\\left|x-t\\right|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{(x-t) - \\frac{1}{2(x-t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\ln(x-t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{2\\ln|x-t|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{2\\ln(x-t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{x-t}{2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "x-t"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim\\pm\\sqrt{2\\ln|x-t|}\\quad\\text{as }|x-t|\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim (x-t) - \\frac{1}{2(x-t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{2\\ln|x-t|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\log(x-t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{x-t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\ln|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{2\\log(|x-t|)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\log(|x-t|)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\ln|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\log|x-t|}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{u(x,t) \\sim \\sqrt{\\log((x-t)^2)}\\quad\\text{as }|x-t|\\to\\infty}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\pm \\sqrt{ \\ln\\big((x-t)^2\\big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{2 \\log|x-t|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\to C}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\frac{1}{x-t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{2\\ln|x-t|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)\\sim x-t\\text{ as }(x-t)\\to\\pm\\infty}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2 \\ln|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{2\\ln|x-t|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\ln(x-t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-\\frac{1}{x-t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim x - t \\quad \\text{as}\\ (x - t) \\to \\pm\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{x-t-\\frac{1}{2(x-t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\sqrt{2 \\ln |x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=x-t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "x-t"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{x-t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{2}\\left(\\ln|x-t|\\right)^{1/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "x-t"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2 \\log |x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\ln|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{x-t}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\sqrt{\\ln\\big((x-t)^2\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim x - t \\text{ as } |x-t|\\to\\infty.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\sqrt{\\ln\\!\\big((x-t)^2\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{-\\sqrt{2\\ln|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\sqrt{2}\\,\\big(\\ln|x-t|\\big)^{1/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\log|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\sqrt{2\\log|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{x-t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\sqrt{2\\log|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{x-t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\pm\\sqrt{2\\log|x - t|}\\text{ as }|x-t|\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{2 \\log|x-t|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\sqrt{e^{x-t}\\bigl(1+2\\operatorname{Ei}(-(x-t))\\bigr)-\\frac{4}{x-t}},\\ \\ u(x,t)\\sim e^{(x-t)/2}\\text{ as }x-t\\to+\\infty,\\ \\ u(x,t)\\sim\\sqrt{\\frac{6}{t-x}}\\text{ as }x-t\\to-\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{2\\,\\ln|x - t|}\\quad(|x - t|\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{x-t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{\\sqrt{2\\ln(x-t)}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\sqrt{2 \\ln|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\approx\\sqrt{2\\ln((x-t))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{x-t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\log|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\sqrt{2\\log|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim x-t - \\frac{1}{2(x-t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{x-t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\ln(x-t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\sqrt{2 \\ln|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\log|x-t|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\ln(x-t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\sqrt{2\\log|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim\\sqrt{2\\ln|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\sqrt{2\\ln|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\approx \\sqrt{2\\log|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\ln|x-t|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{x-t - \\frac{1}{2(x-t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{1}{x-t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\log|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim-\\sqrt{\\ln\\big((x-t)^2\\big)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{2\\ln|x-t|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\log|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "x-t"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\sqrt{2\\ln|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\ln(x-t)\\big(\\ln(\\ln(x-t))-1\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{2\\ln(x-t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{x-t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\ln|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt[4]{(x-t)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\ln|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{|x-t|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{2\\log|x-t|}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\sqrt{2\\ln|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2 \\ln (x-t)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) \\approx \\sqrt{\\ln\\big((x-t)^2\\big)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\sqrt{\\ln\\left((x-t)^2\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{x-t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "x-t-\\frac{1}{2(x-t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{2\\ln(x-t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim x-t}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\sqrt{2\\ln|x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=x-t-\\frac{1}{2(x-t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "x-t"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\sqrt{2 \\log |x-t|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{2\\ln|x-t|}"
+  }
+]

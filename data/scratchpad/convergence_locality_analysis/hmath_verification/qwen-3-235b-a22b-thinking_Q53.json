@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u2248 (1/cos 1)(cos x - e^{-x/\u03b5})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_comp(x)=\\cos(1)\\left[\\frac{1}{\\cos(x)}-e^{-x/\\epsilon}\\right]"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = [cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y_comp = [cos x - e^{-x/\u03b5}]/cos 1"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\frac{\\cos(x)}{\\cos(1)}-\\frac{1}{\\cos(1)}e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "[cos(x) - e^{-x/\u03b5)]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = [cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "[cos(x) - e^{-x/\u03b5}] / cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = [cos(x) - e^{-x/\u03b5}] / cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = [cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)\\approx\\frac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=cos(x)/cos(1) - e^{-x/\\epsilon}/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = [cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)=\\frac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cosx - e^{-x/\u03b5})/cos1"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\frac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) ~ [cos x - e^{-x/\u03b5}] / cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u223c [cos(x) - e^(-x/\u03b5)] / cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=\\dfrac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = [cos(x) - e^{-x/\u03b5}] / cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)=\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = (cos x - e^{-x/\u03b5})/cos 1"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u2248 [cos(x) - e^{-x/\u03b5}] / cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u2248 [cos(x) - e^{-x/\u03b5}] / cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y_uniform ~ (cos(x) - e^{-x/\u03b5}) / cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\frac{\\cos x-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y \u2248 [cos(x) - e^{-x/\u03b5}] / cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = [cos(x) - e^{-x/\u03b5}] / cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = [cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = (cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x) - e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y = (cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = (cos(x) - e^{-sin(x)/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos x - e^{-x/\u03b5})/cos 1"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos x - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos x - e^{-x / \\epsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u2248 (cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = [cos(x) - e^{-x/\u03b5}] / cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)=\\frac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x) - e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "[cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u2248 [cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\approx \\dfrac{\\cos(x)-e^{-x/\\varepsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x)-e^{-x/\\varepsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y_c(x) = [cos(x) - e^{-x/\u03b5}] / cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = [cos(x) - e^{-x/\u03b5}] / cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=\\dfrac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y \u2248 [cos(x) - exp(-x/\u03b5)]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y_unif = [cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\approx \\frac{\\cos(1)}{\\cos(x)}-\\cos(1)e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)=\\frac{\\cos x-e^{-x/\\varepsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y_comp(x)=\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) ~ [cos(x) - e^{-x/\u03b5}] / cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = [cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = (\\cos(x) - e^{-x/\\epsilon})/\\cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos x - e^{-x/\u03b5})/cos 1"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos x - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "[cos(x) - e^{-x/\u03f5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\approx \\frac{\\cos(x) - e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{\\cos(x) - e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = [cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = [cos(x) - e^{-x/\u03b5}] / cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos x - e^{-x/\\varepsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(1/\\cos(1))(\\cos(x)-e^{-x/\\epsilon})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\((\\cos x - e^{-x/\\epsilon})/\\cos 1\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=\\dfrac{\\cos(x)-e^{-x/\\varepsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = (cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\approx \\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = [cos(x) - e^{-x/\u03f5}] / cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "[cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos(x) - e^(-x/\u03b5))/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)=\\frac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = [cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "[cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=sec(1)(\\cos(x)-e^{-x/\\epsilon})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos x - e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "[cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "[cos(x) - e^(-x/\u03b5)]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y_comp = (cos x - e^{-x/\u03b5}) / cos 1"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos x - e^{-x/\\varepsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos x - e^{-x/\u03b5})/cos 1"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x) - e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=[cos(x)-e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cosx - e^{-x/\u03b5})/cos1"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = [cos(x) - e^{-x/\u03b5}] / cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y = [cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = [cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) = \\frac{\\cos(x)\\left(1-e^{-x/\\epsilon}\\right)}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = [cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\dfrac{\\cos(1)}{\\cos(x)}-\\cos(1)e^{-x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = [cos(x) - e^{-x/\u03b5}] / cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = [cos(x) - e^{-x/\u03b5)]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = [cos(x) - e^{-x/\u03b5}] / cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u2248 [cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = [cos(x) - e^(-x/\u03b5)]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = [cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = [cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "[cos(x) - e^{-x/\u03b5}] / cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "[cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = [cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y_composite = [cos(x) - e^{-x/\u03b5}] / cos(1)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{\\cos x \\left(1 - e^{-x / \\epsilon}\\right)}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = [cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=[cos(x)-e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)=\\frac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u2248 [cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u2248 [cos(x) - e^(-x/\u03b5)] / cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u2248 [cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\((\\cos x - e^{-x/\\epsilon})/\\cos 1\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)=\\frac{\\cos x-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\approx \\dfrac{\\cos(x)-e^{-x/\\varepsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\frac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{\\cos(x) - e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = (cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x) - e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "[cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u2248 (cos x - e^{-x/\u03b5}) / cos 1"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x) - e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos x - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = [cos(x) - e^{-x/\u03b5}] / cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x) - e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y = (cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos x - e^{-x/\u03b5})/cos 1"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\[ y(x) \\approx \\frac{\\cos(x) - e^{-x/\\epsilon}}{\\cos(1)} \\]"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=C(\\cos x-e^{-x/\\epsilon})=\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\approx \\dfrac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos x - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)=\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = [cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos x - e^{-x/\u03b5})/cos 1"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "[cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)\\approx\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=\\sec(1)\\left(\\cos x-e^{-x/\\epsilon}\\right)=\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) ~ (\\cos(x) - e^{-x/\\epsilon})/\\cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x) = \\frac{1}{\\cos(1)}(\\cos(x) - e^{-x/\\epsilon})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)\\approx[\\cos(x)-e^{-x/\\epsilon}]/\\cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = (1/cos(1))(\\cos(x) - e^{-x/\\epsilon})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = [cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "[cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y_uniform = [cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y_{\\text{comp}}=\\dfrac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)\\sim \\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y \\approx \\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\frac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x)=\\frac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\cos(x)}{\\cos(1)}(1-e^{-x/\\epsilon})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = [cos(x) - e^{-x/epsilon}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=(cos(x)-e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\cos(x)(1-e^{-x/\\epsilon})}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos x - e^{-x/\\varepsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y = (cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = (cos x - exp(-x/\u03f5))/cos 1"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x)-\\exp(-x/\\epsilon)}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos x - e^{-x/\u03b5}) / cos(1)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\cos(x) - e^{-\\sin(x)/\\epsilon}}{\\cos(1)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = [cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\dfrac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\frac{\\cos x-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos x - e^{-x/\u03b5})/cos 1"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)=\\frac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos x - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos x - e^{-x/\u03b5})/cos 1"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = (cos x - e^{-x/\u03b5})/cos 1"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=\\dfrac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\approx \\dfrac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = (cos x - e^{-x/\u03b5})/cos 1"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) ~ [cos(x) - e^{-x/\u03b5}] / cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y_c(x) = \\frac{\\cos(x) - e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim \\frac{\\sin 1}{\\sin x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)\\approx\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)=\\frac{\\cos(x)-e^{-\\sin(x)/\\epsilon}}{\\cos(1)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim 1-\\exp\\!\\left(-\\frac{2\\sin(1)(1-x)}{\\varepsilon}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = (cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u223c (cos x - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y=\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  }
+]

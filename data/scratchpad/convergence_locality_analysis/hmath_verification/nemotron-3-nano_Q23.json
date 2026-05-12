@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ I(x) \\underset{x\\to\\infty}{\\sim} \\frac{\\Gamma(x)}{2x} \\sim \\frac{\\sqrt{2\\pi}}{2}\\, x^{x-\\frac32} e^{-x} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{\\frac{\\pi}{2}}\\,x^{x-\\frac{3}{2}}e^{-x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ I(x) \\sim \\frac{\\Gamma(x)}{2x} \\sim \\frac{\\sqrt{2\\pi}}{2}\\,x^{x-3/2}\\,e^{-x} \\qquad (x\\to\\infty). }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{2}}\\,x^{x-\\frac{3}{2}}e^{-x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ I(x) \\sim \\frac{\\Gamma(x)}{2x}\\ \\sim\\ \\sqrt{\\frac{\\pi}{2}}\\,x^{\\,x-\\frac{3}{2}}e^{-x}\\qquad (x\\to\\infty).}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}\\sim \\sqrt{\\frac{\\pi}{2}}\\, x^{x-\\frac{3}{2}} e^{-x}\\ \\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x) \\sim \\Gamma(x)/(2x)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ I(x) \\sim \\frac{\\Gamma(x)}{2x} \\sim \\frac{\\sqrt{2\\pi}}{2} \\, x^{x-3/2} e^{-x} \\ \\text{as}\\ x\\to\\infty. }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x) \\sim \\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim\\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ I(x) \\sim \\frac{1}{2x}\\,\\Gamma(x) \\;\\sim\\; \\frac{\\sqrt{2\\pi}}{2}\\,x^{\\,x-\\frac32}\\,e^{-x} \\quad (x\\to\\infty) }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}\\sim\\frac{\\sqrt{2\\pi}}{2}\\,x^{x-\\frac{3}{2}}e^{-x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{\\sqrt{2\\pi}}{2}\\,x^{\\,x-\\tfrac{3}{2}}\\,e^{-x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\Gamma(x)}{2x} \\sim \\frac{\\sqrt{2\\pi}}{2}x^{x-\\frac32}e^{-x}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(x)\\sim \\frac{\\Gamma(x)}{2x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{I(x) \\sim \\frac{\\Gamma(x)}{2x} \\sim \\frac{\\sqrt{2\\pi}}{2}\\,x^{x-\\frac{3}{2}}e^{-x},\\; x\\to\\infty}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}\\sim \\sqrt{\\frac{\\pi}{2}}\\,x^{x-\\frac{3}{2}}e^{-x}\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ I(x) \\sim \\frac{\\Gamma(x)}{2x} \\ \\text{as}\\ x\\to\\infty }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x) \\sim \\sqrt{\\frac{\\pi}{2}} \\, x^{x-\\frac{3}{2}} e^{-x}, \\; x \\to \\infty}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{2}} \\; x^{x-\\frac{3}{2}} \\, e^{-x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x)\\sim \\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}\\sim \\sqrt{\\frac{\\pi}{2}}\\,x^{x-\\frac{3}{2}}e^{-x} \\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}\\sim \\sqrt{\\frac{\\pi}{2}}\\,x^{x-\\frac32}e^{-x}\\ (x\\to\\infty)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(x)\\sim \\frac{\\Gamma(x)}{2x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ I(x) \\sim \\frac{\\Gamma(x)}{2x}\\; \\sim\\; \\frac{\\sqrt{2\\pi}}{2} \\, x^{x-\\frac{3}{2}} e^{-x} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ \\frac{\\sqrt{2\\pi}}{2} \\, x^{x-\\frac{3}{2}} e^{-x} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ I(x) \\sim \\frac{\\Gamma(x)}{2x} \\quad \\text{as } x\\to\\infty. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{2}} \\, x^{\\,x-\\frac{3}{2}} e^{-x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(x)\\sim \\frac{\\Gamma(x)}{2x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\sqrt{\\frac{\\pi}{2}}\\,x^{x-\\frac{3}{2}}e^{-x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim\\frac{\\Gamma(x)}{2x}\\sim\\frac{\\sqrt{2\\pi}}{2}x^{x-\\frac{3}{2}}e^{-x}\\quad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}\\sim \\frac{\\sqrt{2\\pi}}{2}\\,x^{x-\\frac{3}{2}}e^{-x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\Gamma(x)}{2x} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{2}}\\, x^{\\,x-\\frac{3}{2}} \\, e^{-x} \\text{ as } x\\to\\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{2}}\\,x^{x-\\frac{3}{2}}e^{-x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{2}}\\, x^{\\,x-\\frac32}\\, e^{-x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{2x}\\,\\Gamma(x) \\sim \\frac{\\sqrt{2\\pi}}{2}\\, x^{x-\\frac{3}{2}} e^{-x},\\quad x\\to\\infty.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\sqrt{2\\pi}}{2}\\,x^{x-\\frac{3}{2}}e^{-x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\Gamma(x)/(2x)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim\\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\sqrt{2\\pi}}{2} x^{x-\\frac{3}{2}} e^{-x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(x)\\sim \\frac{\\Gamma(x)}{2x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\Gamma(x)}{2x} \\sim \\frac{\\sqrt{2\\pi}}{2}\\,x^{x-\\frac{3}{2}}e^{-x} \\quad (x\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\Gamma(x)/(2x)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\sqrt{2\\pi}}{2}\\,x^{x-\\tfrac{3}{2}}e^{-x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(x)\\sim \\frac{\\Gamma(x)}{2x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x} \\sim \\frac{\\sqrt{2\\pi}}{2}\\,x^{x-\\frac{3}{2}}e^{-x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}\\sim \\frac{\\sqrt{2\\pi}}{2}\\,x^{x-\\frac32}e^{-x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ I(x)\\sim \\frac{\\Gamma(x)}{2x} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{2}}\\, x^{x-\\frac{3}{2}} e^{-x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(x)\\sim \\frac{\\Gamma(x)}{2x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(x)\\sim \\frac{1}{2x}\\Gamma(x)\\sim \\sqrt{\\frac{\\pi}{2}}\\,x^{x-\\frac{3}{2}}e^{-x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x)\\sim \\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(x)\\sim \\Gamma(x)/(2x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{\\sqrt{\\frac{\\pi}{2}}\\,x^{x-\\frac{3}{2}}e^{-x}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x) \\sim \\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\sqrt{\\frac{\\pi}{2}}\\, x^{\\,x-\\frac32}\\, e^{-x} \\quad (x\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\sqrt{\\frac{\\pi}{2}}\\, x^{\\,x-\\frac{3}{2}} e^{-x} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ I(x) \\sim \\frac{\\sqrt{2\\pi}}{2}\\, x^{\\,x-\\frac32} e^{-x} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim\\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim\\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(x) \\sim \\sqrt{\\frac{\\pi}{2}} \\, x^{x-\\frac{3}{2}} e^{-x} \\ \\text{for large }x }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\Gamma(x)}{2x} \\sim \\sqrt{\\frac{\\pi}{2}}\\,x^{x-\\frac{3}{2}}e^{-x} \\quad (x\\to\\infty).}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(x)\\sim \\frac{\\Gamma(x)}{2x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\approx \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(x)\\sim \\frac{1}{2x}\\Gamma(x)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{2}}\\,x^{x-\\frac{3}{2}}e^{-x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(x)\\sim \\frac{\\Gamma(x)}{2x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\sqrt{2\\pi}}{2}\\,x^{x-\\frac32}e^{-x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(x)\\sim \\frac{\\Gamma(x)}{2x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(x)\\sim \\frac{\\Gamma(x)}{2x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x) \u223c (\u0393(x))/(2x)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\sqrt{\\frac{\\pi}{2}}\\,x^{x-\\frac{3}{2}}e^{-x}\\quad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\sqrt{2\\pi}}{2}\\,x^{x-\\frac{3}{2}}e^{-x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{2\\pi}}{2}\\,x^{x-\\frac{3}{2}}e^{-x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\sqrt{\\tfrac{\\pi}{2}}\\,x^{x-\\frac{3}{2}}e^{-x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(x)\\sim \\sqrt{\\frac{\\pi}{2}}\\,x^{x-\\frac32}e^{-x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\Gamma(x)}{2x} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(x)\\sim \\frac{\\Gamma(x)}{2x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ I(x) \\sim \\frac{\\Gamma(x)}{2x} \\;\\sim\\; \\sqrt{\\frac{\\pi}{2}}\\;x^{\\,x-\\frac32}\\,e^{-x}\\, \\qquad(x\\to\\infty) }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ I(x) \\sim \\frac{\\Gamma(x)}{2x}\\sim \\sqrt{\\tfrac{\\pi}{2}} \\, x^{x-\\frac32} e^{-x} \\quad (x\\to\\infty) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\displaystyle I(x) = \\sqrt{\\frac{\\pi}{2}} \\, x^{\\, x-\\frac{3}{2}} e^{-x}\\, \\bigl(1 + O(1/x)\\bigr),\\quad x\\to\\infty }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\Gamma(x)}{2x} \\sim \\sqrt{\\frac{\\pi}{2}}\\, x^{x-\\frac{3}{2}} e^{-x}\\quad (x\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{1}{2} \\sqrt{2\\pi}\\, x^{\\,x-\\frac32}\\, e^{-x},\\quad x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}\\sim \\frac{\\sqrt{2\\pi}}{2}\\,x^{x-\\frac{3}{2}}e^{-x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\sqrt{\\frac{\\pi}{2}}\\,x^{\\,x-\\frac32}e^{-x}\\,\\Big(1+O\\!\\big(\\frac1x\\big)\\Big)\\quad (x\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(x)\\sim \\frac{\\Gamma(x)}{2x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(x)\\sim \\sqrt{\\frac{\\pi}{2}}\\,x^{x-\\frac32}e^{-x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(x) \\sim \\frac{\\sqrt{2\\pi}}{2}\\, x^{\\,x-\\frac{3}{2}} e^{-x} \\quad (x\\to\\infty). }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\displaystyle \\sqrt{\\frac{\\pi}{2}}\\, x^{x-\\frac{3}{2}} e^{-x} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{ \\displaystyle I(x) \\sim \\sqrt{\\frac{\\pi}{2}} \\, x^{\\,x-\\frac{3}{2}} e^{-x} \\quad (x\\to\\infty) }\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x) \\sim \\Gamma(x)/(2x)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{\\frac{\\pi}{2}}\\,x^{x-\\frac32}e^{-x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\Gamma(x)}{2x}\\,}\\ (\\text{equivalently } \\boxed{\\frac{\\sqrt{2\\pi}}{2}\\,x^{x-\\frac32}e^{-x}})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x)\\sim \\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x) \u223c \u0393(x)/(2x)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\frac{\\sqrt{2\\pi}}{2}\\,x^{x-\\frac32}e^{-x}\\quad(x\\to\\infty)$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\displaystyle I(x)\\sim\\frac{\\Gamma(x)}{2x}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{\\frac{\\pi}{2}}\\,x^{x-\\frac{3}{2}}e^{-x} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\sqrt{2\\pi}}{2} x^{\\,x - \\frac{3}{2}} e^{-x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{2}}\\, x^{x-\\frac{3}{2}} e^{-x}\\sim \\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{\\sqrt{2\\pi}}{2} x^{x-\\tfrac{3}{2}} e^{-x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x)\\sim \\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\Gamma(x)}{2x} \\sim \\frac{\\sqrt{2\\pi}}{2}\\,x^{x-3/2}e^{-x}\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ I(x) \\sim \\frac{ \\Gamma(x)}{2x} \\sim \\frac{\\sqrt{2\\pi}}{2}\\,x^{x-\\frac{3}{2}} e^{-x} \\quad (x\\to\\infty) }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x) ~ \u0393(x)/(2x)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(x)\\sim \\frac{\\Gamma(x)}{2x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x)\\sim \\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ I(x) \\sim \\frac{\\Gamma(x)}{2x} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\sqrt{\\frac{\\pi}{2}}\\, x^{\\,x-3/2}\\,e^{-x}\\quad (x\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\sqrt{\\frac{\\pi}{2}}\\,x^{\\,x-\\frac32}e^{-x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(x) \\sim \\sqrt{\\frac{\\pi}{2}} \\, x^{\\,x-\\frac32} e^{-x} \\quad (x\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ I(x) \\sim \\frac{\\Gamma(x)}{2x} \\sim \\sqrt{\\frac{\\pi}{2}}\\,x^{\\,x-\\frac32}\\,e^{-x}\\qquad (x\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ I(x) \\sim \\frac{\\Gamma(x)}{2 x} \\sim \\frac{\\sqrt{2\\pi}}{2} \\, x^{\\,x-\\frac{3}{2}} e^{-x} ,\\qquad x\\to\\infty }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ I(x) \\sim \\frac{\\Gamma(x)}{2x} \\sim \\sqrt{\\frac{\\pi}{2}} \\, x^{x-\\frac{3}{2}} e^{-x}\\,. }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{ I(x) \\sim \\sqrt{\\frac{\\pi}{2}} \\, x^{x-\\frac{3}{2}} e^{-x} \\quad \\text{as } x \\to \\infty }\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\sqrt{\\frac{\\pi}{2}}\\,x^{x-\\frac{3}{2}}e^{-x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\Gamma(x)}{2x}\\Bigl(1 + \\frac{1}{4x}+ O(x^{-2})\\Bigr)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2 x} \\quad \\text{as } x \\to \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{2\\pi}}{2}\\,x^{x-\\frac{3}{2}}e^{-x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ I(x) \\sim \\frac{\\Gamma(x)}{2x} \\; \\text{as}\\; x\\to\\infty \\; \\sim \\sqrt{\\frac{\\pi}{2}} \\, x^{x-\\frac{3}{2}} e^{-x} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim\\frac{\\Gamma(x)}{2x}\\sim\\sqrt{\\frac{\\pi}{2}}\\,x^{x-\\frac32}e^{-x}\\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{\\sqrt{\\dfrac{\\pi}{2}}\\,x^{x-\\frac{3}{2}}e^{-x}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{I(x) \\sim \\frac{\\Gamma(x)}{2x} \\sim \\sqrt{\\frac{\\pi}{2}}\\, x^{x-\\frac{3}{2}} e^{-x} \\quad (x\\to\\infty)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{2}} \\, x^{x-\\frac{3}{2}} e^{-x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}\\sim \\sqrt{\\frac{\\pi}{2}}\\,x^{x-\\frac{3}{2}}e^{-x} \\ (x\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(x)\\sim \\frac{\\Gamma(x)}{2x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{2}}\\, x^{x-\\frac{3}{2}} e^{-x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{\\sqrt{2\\pi}}{2} x^{x-3/2} e^{-x} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim \\sqrt{\\frac{\\pi}{2}} \\, x^{\\,x-\\frac32} e^{-x} \\quad (x\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\dfrac{\\sqrt{2\\pi}}{2}\\,x^{x-\\frac{3}{2}}e^{-x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}\\sim\\sqrt{\\frac{\\pi}{2}}\\,x^{x-\\frac32}e^{-x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ I(x) \\sim \\frac{\\Gamma(x)}{2x} \\Big[ 1 + O\\!\\big(\\frac{1}{x}\\big) \\Big] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\sqrt{\\frac{\\pi}{2}}\\; x^{x-\\frac{3}{2}}\\,e^{-x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\sqrt{\\frac{\\pi}{2}}\\,x^{x-\\frac32}\\,e^{-x}\\big[1+O(1/x)\\big]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\sqrt{2\\pi}}{2}\\, x^{x-\\frac{3}{2}} e^{-x} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{ I(x) \\sim \\sqrt{\\frac{\\pi}{2}} \\, x^{\\,x-\\frac{3}{2}} e^{-x} }$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x)\\sim \\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\Gamma(x)}{2 x} \\sim \\frac{\\sqrt{2\\pi}}{2}\\,x^{x-\\frac{3}{2}} e^{-x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x) \\sim \\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\Gamma(x)}{2x} \\quad \\text{as } x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}\\sim \\frac{\\sqrt{2\\pi}}{2}\\,x^{x-\\frac32}e^{-x}\\quad (x\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{2 \\pi}}{2} x^{x - 3/2} e^{-x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(x) \\sim \\sqrt{\\frac{\\pi}{2}}\\,x^{\\,x-\\frac{3}{2}}\\,e^{-x}\\,,\\qquad x\\to\\infty }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\sqrt{2\\pi}}{2} \\, x^{x-\\frac{3}{2}} e^{-x} \\quad (x \\to \\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ I(x) \\sim \\frac{\\Gamma(x)}{2x} \\sim \\sqrt{\\frac{\\pi}{2}}\\, x^{x-\\frac{3}{2}} e^{-x} \\quad (x\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\Gamma(x)}{2x} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim\\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2 x } \\sim \\frac{\\sqrt{2\\pi}}{2} x^{x-3/2} e^{-x} \\quad (x\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\Gamma(x)}{2x} \\sim \\sqrt{\\frac{\\pi}{2}} \\, x^{\\,x-\\frac{3}{2}} \\, e^{-x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{1}{2}\\sqrt{2\\pi}\\,x^{x-\\frac{3}{2}}e^{-x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(x)\\sim \\frac{\\Gamma(x)}{2x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\sqrt{\\frac{\\pi}{2}}\\,x^{x-\\frac{3}{2}}e^{-x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sqrt{2\\pi}}{2}\\, x^{x-\\frac{3}{2}} e^{-x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ \\frac{\\sqrt{2\\pi}}{2} \\, x^{\\,x-\\frac{3}{2}} e^{-x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x) \\sim \\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ \\displaystyle I(x) \\sim \\frac{\\Gamma(x)}{2\\,x} \\; \\sim\\; \\sqrt{\\frac{\\pi}{2}}\\, x^{\\,x-\\frac{3}{2}} e^{-x} \\quad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\Gamma(x)}{2x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(x)\\sim \\frac{\\Gamma(x)}{2x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\Gamma(x)}{2x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x) \u223c \u0393(x)/(2x)"
+  }
+]

@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{2+x}\\text{ as }t\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}\\text{ as }t\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x+2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x+2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}\\text{ as }t\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)\\to \\frac{2}{x+2}\\text{ as }t\\to\\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{1}{1+x/2}=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\to \\frac{2}{x+2}\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\dfrac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{2}{x+2}=\\frac{1}{1+\\frac{x}{2}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)\\to \\frac{2}{x+2}=\\frac{1}{1+\\frac{x}{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)\\to \\frac{2}{x+2} \\text{ as } t\\to\\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x+2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)\\to 2/(x+2) as t\u2192\u221e"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{2}{x+2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{2+x}\\ \\text{as }t\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{2}{x+2}=\\frac{1}{1+\\frac{x}{2}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u=2/(x+2)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to U(x)=\\frac{2}{x+2}=\\frac{1}{1+\\frac12 x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "2/(x+2)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}\\text{ as }t\\to\\infty\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{2+x}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x)\\to \\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "2/(x+2)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\dfrac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle u(x,t)\\to \\frac{2}{x+2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "2/(x+2)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "2/(x+2)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x)=\\frac{2}{x+2}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\frac{2}{x+2}\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x+2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "2/(x+2)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{2}{x+2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\lim_{t\\to\\infty}u(x,t)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to U(x)=\\frac{1}{1+x/2}=\\frac{2}{2+x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}\\) (i.e., \\(u(x,t)=\\frac{2}{x+2}\\) independent of \\(t\\))"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "2/(x+2)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2/(x+2)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x+2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{1}{1+x/2}=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{1}{1+x/2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}=\\frac{1}{1+\\frac{x}{2}}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2/x"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{2+x}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)\\to \\frac{2}{x+2}\\text{ as }t\\to\\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "2/(x+2)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x+2}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "2/(x+2)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{2}{x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}=\\frac{1}{1+\\frac12 x}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{2}{2+x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "2/(x+2)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x)=\\frac{2}{x+2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "2/(x+2)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x+2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to u_s(x)=\\dfrac{2}{x+2}=\\dfrac{1}{1+\\frac{x}{2}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "2/(x+2)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u_s(x)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "2/(x+2)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u_s(x)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "2/(x+2)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(U(x)=\\frac{2}{x+c}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "2/(x+2)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x+2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{2+x}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x+2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{2}{x+2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "no solution to the boundary value problem (claims steady state does not exist)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)\\to \\frac{2}{x+2}\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x+2}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(U(\\xi)=\\frac{1}{\\xi}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x+2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x+2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "2/(x+2)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "2/(x+2)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}=\\frac{1}{1+\\frac{x}{2}}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\dfrac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{2}{x+2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)\\to \\frac{2}{x+2}\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x+2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x+2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=2/(x+2)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x)=\\frac{2}{x+2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}=\\frac{1}{1+\\frac{x}{2}}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "2/x"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)\\sim 2/x (also suggests steady state 2/(x+2))"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}=\\frac{1}{1+\\frac{x}{2}}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x+2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)\\to \\frac{2}{x+2}=\\frac{1}{1+\\frac{x}{2}}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}=\\frac{1}{1+\\frac{x}{2}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "U(x)=\\frac{2}{x+2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x+2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)\\to \\frac{2}{x+2}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle u(x)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}=\\frac{1}{1+\\frac{x}{2}}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to U(x)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{2}{x+2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{2}{x+2}=\\frac{1}{1+\\frac{x}{2}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}\\text{ as }t\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "2/(x+2)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\dfrac{2}{x+2}=\\dfrac{1}{1+\\tfrac{x}{2}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x+2}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x)=\\frac{2}{x+2}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}\\text{ as }t\\to\\infty\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "2/(x+2)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "2/(x+2)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(U(x)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2/x\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x)=2/(x+2)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2/(2+x)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{2}{x}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}\\text{ as }t\\to\\infty\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "2/(x+2)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}=\\frac{1}{1+\\frac{x}{2}}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}\\text{ as }t\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}=\\frac{1}{1+\\frac{x}{2}}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{2}{x+2}=\\frac{1}{1+\\frac{x}{2}}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "2/(x+2)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  }
+]

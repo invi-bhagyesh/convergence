@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx 162(1+2x)^{-4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\approx 162(1+2x)^{-4} - 161e^{-x/\\varepsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx 162(1+2x)^{-4}-161e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 \\exp\\!\\Big(-\\frac{x}{\\epsilon}\\Big)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\sim \\frac{162}{(1+2x)^4} - 161 e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\sim 162(1+2x)^{-4}-161e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx 162(1+2x)^{-4}-161\\exp\\!\\left(-\\tfrac{x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = 162\\,(1+2x)^{-4} - 161\\,e^{-x/\\varepsilon} + \\mathcal{O}(\\varepsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{162}{(1+2x)^4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{162}{(1+2x)^4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx 162(1+2x)^{-4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)\\approx 162(1+2x)^{-4}-161e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) \\sim 162\\,(1+2x)^{-4} - 161\\,\\exp\\!\\bigl(-\\frac{x}{\\epsilon}\\bigr) }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\approx 162(1+2x)^{-4}-161e^{-x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx 162(1+2x)^{-4}-161\\exp(-x/\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = 162 (1+2x)^{-4} - 161 e^{-x/\\varepsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\approx \\frac{162}{(1+2x)^4}-161e^{-x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx (1+2x)^{-4}+\\frac{161}{81}\\exp\\!\\left(\\frac{3(x-1)}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = \\frac{162}{(1+2x)^4} - 161 e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{162 (1 + 2x)^{-4} - 161 e^{-x / \\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx (1+2x)^{-4} + \\frac{161}{81} \\exp\\!\\Big(-\\frac{3}{\\epsilon}(1-x)\\Big) }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = 162 (1+2x)^{-4} - 161 e^{-\\frac{x}{\\epsilon}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{162}{(1+2x)^4}-161e^{-x/\\varepsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim 162(1+2x)^{-4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162(1+2x)^{-4} - 161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u2248 162(1+2x)^{-4} - 161 e^{-x/\u03b5}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim 162(1+2x)^{-4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{162}{(1+2x)^4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\approx 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim 162(1+2x)^{-4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\frac{162}{(1+2x)^4} - 161 e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{162}{(1+2x)^4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=(1+2x)^{-4}+\\left(2-\\frac{1}{81}\\right)e^{-\\frac{3(1-x)}{\\epsilon}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=162(1+2x)^{-4}-161e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u2248 162(1+2x)^{-4} - 161 e^{-x/\u03b5}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{162}{(1 + 2x)^4} - 161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx 162(1+2x)^{-4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{1}{(1+2x)^4}+\\frac{161}{81}\\exp\\!\\Big(-\\frac{3(1-x)}{\\epsilon}\\Big)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\approx 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\frac{162}{(1+2x)^4}-161e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\approx 162(1+2x)^{-4} - 161e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{162(1+2x)^{-4} - 161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx 162(1+2x)^{-4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "162(1+2x)^{-4} - 161 e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx 162(1+2x)^{-4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=162(1+2x)^{-4}-161e^{-x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx \\frac{1}{(1+2x)^4} + \\frac{161}{81}\\exp\\!\\left(\\frac{3(x-1)}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\approx 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=162(1+2x)^{-4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{162}{(1+2x)^4} - 161 \\, e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=162(1+2x)^{-4}-161e^{-x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim 162(1+2x)^{-4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{162}{(1+2x)^4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim 162(1+2x)^{-4}-161e^{-x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{162 (1+2x)^{-4} - 161 \\exp\\left(-\\frac{x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx 162(1+2x)^{-4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=162(1+2x)^{-4}-161e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{162}{(1+2x)^4} - 161\\exp\\left(-\\frac{x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{162}{(1+2x)^4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx 162(1+2x)^{-4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx \\frac{162}{(1+2x)^4}-161e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx 162(1+2x)^{-4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=162(1+2x)^{-4}-161e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim 162(1+2x)^{-4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=\\dfrac{162}{(1+2x)^4}-161e^{-x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=162(1+2x)^{-4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim (1+2x)^{-4} + \\frac{161}{81} e^{-3(1-x)/\\epsilon} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx 162(1+2x)^{-4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\approx 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx (1+2x)^{-4} + \\frac{161}{81}\\, \\exp\\!\\Big(-\\frac{3(1-x)}{\\epsilon}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim (1+2x)^{-4} + \\frac{161}{81} e^{-3(1-x)/\\epsilon} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = 162 (1 + 2x)^{-4} - 161 e^{-x / \\epsilon} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{162}{(1+2x)^4} - 161\\exp\\!\\bigl(-\\frac{x}{\\epsilon}\\bigr) \\ (\\epsilon \\to 0^+)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\approx 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{162}{(1+2x)^4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{162}{(1+2x)^4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=162(1+2x)^{-4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 \\exp\\!\\bigl(-\\frac{x}{\\varepsilon}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim (1+2x)^{-4}+\\frac{161}{81}e^{-\\frac{3(1-x)}{\\epsilon}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx 2\\left(\\frac{3}{1+2x}\\right)^4-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=162(1+2x)^{-4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim (1+2x)^{-4} + \\Bigl(2 - \\frac{1}{81}\\Bigr) \\exp\\!\\Bigl(-\\,\\frac{3(1-x)}{\\epsilon}\\Bigr) }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x)\\approx 162(1+2x)^{-4}-161e^{-x/\\epsilon}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\approx \\frac{162}{(1+2x)^4} - 161 e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y_comp = 162 (1+2x)^{-4} - 161 e^{-x/\u03b5}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1 + 2x)^{-4} - 161 e^{-x / \\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{162}{(1+2x)^4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=162(1+2x)^{-4}-161e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{162}{(1+2x)^4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=162(1+2x)^{-4}-161e^{-x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx 162(1+2x)^{-4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{162}{(1+2x)^4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=162(1+2x)^{-4}-161e^{-x/\\varepsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim 162 (1 + 2x)^{-4} - 161 e^{-x / \\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{162 (1 + 2x)^{-4} - 161 e^{-x / \\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim (1+2x)^{-4}\\left(162 - 161 e^{-x/\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx\\frac{162}{(1+2x)^4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u2248 162(1+2x)^{-4} - 161 e^{-x/\u03b5}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim 162(1+2x)^{-4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{162}{(1+2x)^4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx 2\\cdot 3^8(1+2x)^{-8}-(2\\cdot 3^8-1)e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=162(1+2x)^{-4}-161e^{-x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=162(1+2x)^{-4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\approx 162(1+2x)^{-4}-161e^{-x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{162}{(1+2x)^4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=162(1+2x)^{-4}-161e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162(1+2x)^{-4} - 161 \\exp\\!\\bigl(-\\frac{x}{\\epsilon}\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx 162(1+2x)^{-4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{162}{(1+2x)^4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}\\quad(\\epsilon\\to0^+)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = \\frac{162}{(1+2x)^4} - 161 e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\approx 162(1+2x)^{-4}-161e^{-x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=162(1+2x)^{-4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx 18(1+2x)^{-2} - 17 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx (1+2x)^{-4} + \\frac{161}{81} e^{-\\frac{3(1-x)}{\\epsilon}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=162(1+2x)^{-4}-161e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u2248 162(1+2x)^{-4} - 161 e^{-x/\u03b5}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx 162(1+2x)^{-4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{162}{(1+2x)^4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=162(1+2x)^{-4}-161e^{-x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=162(1+2x)^{-4}-161e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=162(1+2x)^{-4}-161e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{162}{(1+2x)^4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\approx 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx 162(1+2x)^{-4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{162}{(1+2x)^4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx 162(1+2x)^{-4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=(1+2x)^{-4}+\\dfrac{161}{81}e^{\\frac{3(x-1)}{\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{162}{(1+2x)^4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{162}{(1+2x)^4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{162}{(1+2x)^4} - 161 e^{-x/\\epsilon} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim (1+2x)^{-4} + \\left(2 - 3^{-4}\\right) e^{-\\frac{3(1-x)}{\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{ y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\varepsilon} }$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim (1+2x)^{-4}+\\left(2-\\frac{1}{81}\\right)\\exp\\!\\left(-\\frac{3}{\\epsilon}(1-x)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx 162(1+2x)^{-4} - 161\\exp\\!\\big(-\\frac{x + x^2}{\\epsilon}\\big)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon} + \\mathcal{O}(\\epsilon)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\frac{162}{(1+2x)^4}-161e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\approx 162(1+2x)^{-4}-161e^{-x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=(1+2x)^{-4}+(161/81)e^{3(x-1)/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u2248 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\approx 162(1+2x)^{-4}-161e^{-x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u2248 162(1+2x)^{-4} - 161 e^{-x/\u03b5}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim 162(1+2x)^{-4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\approx \\frac{162}{(1+2x)^4} - 161 e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162\\,(1+2x)^{-4} - 161\\, e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 \\exp(-x/\\epsilon)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162\\,(1+2x)^{-4} - 161\\,e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx 162(1+2x)^{-4}-161e^{-x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\sim 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim 162(1+2x)^{-4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx 162(1+2x)^{-4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{No uniformly valid approximation exists; the boundary conditions are incompatible with the singular perturbation structure.}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = (1 + 2x)^{-4} + \\left(2 - 3^{-4}\\right) e^{-\\frac{1-x}{\\epsilon}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\approx 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1 + 2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=162(1+2x)^{-4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim 162(1+2x)^{-4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "162(1+2x)^{-4}-161e^{-x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{162}{(1+2x)^4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\approx 162(1+2x)^{-4}-161\\,e^{-x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "(1+2x)^{-4}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{162}{(1+2x)^4} - 161 \\exp\\!\\Big(-\\frac{x}{\\epsilon}\\Big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx(1+2x)^{-4}+\\left(2-3^{-4}\\right)\\exp\\!\\left(-\\frac{3(1-x)}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = 162(1 + 2x)^{-4} - 161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{162}{(1+2x)^4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{162}{(1+2x)^4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx 162 (1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim 162(1+2x)^{-4}-161e^{-x/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx (1+2x)^{-4} + \\frac{161}{81}\\exp\\!\\Big(-\\frac{2-(x+x^2)}{\\epsilon}\\Big)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = 162(1+2x)^{-4} - 161 e^{-x/\\epsilon}}"
+  }
+]

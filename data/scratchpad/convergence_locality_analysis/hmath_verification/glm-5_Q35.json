@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim \\frac{C}{\\sqrt{t}} e^{-x^2/4t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim \\frac{C}{\\sqrt{t}} e^{-x^2/4Dt}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t) \\approx \\frac{A}{t^{1/2}} \\exp\\!\\left(-\\frac{x^2}{4Dt}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim \\dfrac{A}{\\sqrt{t}}e^{-x^{2}/4t}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim C\\,t^{-1/2}e^{-x^{2}/(4t)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim (T-t)^{-1/4} f\\left(\\frac{x}{\\sqrt{T-t}}\\right),\\ f(\\eta)\\sim A|\\eta|^{-1/2}\\ \\Rightarrow\\ y(x,t)\\to A|x|^{-1/2}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x,t)\\sim \\frac{C}{\\sqrt{t}}e^{-x^{2}/4t}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x,t) = (4t)^{-1/4}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim |T - t|^{-1/4} \\, F\\!\\left( \\frac{x}{\\sqrt{|T - t|}} \\right), \\quad \\text{where } F \\text{ satisfies } F'' + \\frac{\\xi}{2} F' + \\frac{1}{4} F + F^5 = 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\approx \\frac{A}{\\sqrt{t}}e^{-x^{2}/4t}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim t^{-1/2}\\) (with \\(y(x,t)\\approx \\frac{M_0}{\\sqrt{4\\pi t}}e^{-x^2/4t}\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\approx\\left(\\frac{3D}{4\\alpha t}\\right)^{1/4}(x-x_0)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim \\frac{C}{\\sqrt{t}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim \\frac{A}{\\sqrt{t}}e^{-x^{2}/4t}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim t^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim t^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim t^{-1/2}f(x\\,t^{-1/2})\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) = \\alpha^{-1/4} \\, t^{-1/2} \\, g\\!\\left( \\frac{x}{\\sqrt{D t}} \\right), \\quad \\text{where } g \\text{ satisfies } g'' + \\frac{1}{2}\\eta g' + \\frac{1}{2}g - g^5 = 0.}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim t^{-1/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim (T-t)^{-1/4}\\,\\Phi\\!\\left(\\frac{x}{\\sqrt{T-t}}\\right)\\text{ as }t\\to T^{-}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim t^{-1/4}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim t^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim C\\,t^{-1/2}e^{-x^{2}/4t}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y\\sim t^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x,t)\\approx (T-t)^{-1/4}f\\!\\left(\\frac{x}{\\sqrt{T-t}}\\right)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim C\\,t^{-1/2}e^{-x^{2}/4t}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim \\frac{M}{\\sqrt{4\\pi t}}e^{-x^{2}/4t}\\) (also stated as \\(y\\sim t^{-1/2}f(x/\\sqrt t)\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim t^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim t^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\approx A\\,t^{-1/2}e^{-x^{2}/(4t)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim \\dfrac{M}{\\sqrt{4\\pi t}}e^{-x^{2}/4t}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim t^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim t^{-1/2}F(x/\\sqrt{t})\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim\\left(\\frac{1}{2\\alpha}\\right)^{1/4}t^{-1/2}\\exp\\!\\left(-\\frac{x^2}{4t}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)=t^{-1/4}f\\!\\left(\\frac{x}{\\sqrt t}\\right)\\text{ where }f''+f^5+\\frac12\\eta f'+\\frac14 f=0,\\ f'(0)=0,\\ f(\\infty)=0,\\ f(\\eta)\\sim C\\eta^{-1/2}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\approx t^{-1/2}f\\!\\left(\\frac{x}{\\sqrt t}\\right)\\) (i.e., \\(y\\propto t^{-1/2}\\), Gaussian-like profile)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim \\frac{C}{\\sqrt{t}} \\exp\\left(-\\frac{x^2}{4t}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim \\frac{C}{\\sqrt{t}}e^{-x^{2}/4t}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim \\frac{C}{t^{1/2}}e^{-x^{2}/(4t)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x,t)\\sim t^{-1/2}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x,t) \\sim (T-t)^{-1/4} \\Phi\\left(\\frac{x}{\\sqrt{T-t}}\\right) \\text{ as } t \\to T}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t) \\sim \\left( \\frac{D}{\\alpha T} \\right)^{1/4} (T-t)^{-1/4} F\\!\\left( \\frac{x}{\\sqrt{D(T-t)}} \\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t) \\approx 2^{-1/4}\\, t^{-1/2}\\, e^{-x^2/4t}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x,t) \\sim \\alpha^{-1/4}(T-t)^{-1/4}\\Phi\\!\\left(\\frac{x-x_0}{\\sqrt{D(T-t)}}\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim t^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim t^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y \\sim (T-t)^{-1/4} f(x/\\sqrt{T-t})$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim C\\,t^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim \\alpha^{-1/4} t^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x,t)\\sim \\frac{A}{\\sqrt{t}}e^{-x^2/(4t)}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\approx C\\,t^{-1/2}e^{-x^{2}/4t}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim \\alpha^{-1/4} \\, t^{-1/2} \\, f\\!\\left( \\frac{x}{\\sqrt{D t}} \\right), \\quad f'' + f^5 + \\frac{1}{2}f + \\frac{1}{2}\\eta f' = 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim \\frac{M}{\\sqrt{4\\pi t}}\\exp\\!\\left(-\\frac{x^{2}}{4t}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x,t) \\sim \\frac{C}{\\sqrt{t}} \\exp\\left(-\\frac{x^2}{4t}\\right)}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x,t) \\sim \\alpha^{-1/4} t^{-1/4} F\\!\\left( \\frac{x}{\\sqrt{D t}} \\right), \\ \\text{where } F'' + \\frac{1}{2} \\zeta F' + \\frac{1}{4} F + F^5 = 0 }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim D^{1/4}\\alpha^{-1/4}t^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}f\\!\\left(\\frac{x-x_0}{\\sqrt{T-t}}\\right)\\) (or \\(y\\sim (T-t)^{-1/4}\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x,t)\\sim \\frac{C}{t^{1/2}}e^{-x^2/(4t)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\approx \\frac{M}{\\sqrt{4\\pi t}}\\exp\\!\\left(-\\frac{x^{2}}{4t}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\approx (T-t)^{-1/4}f\\!\\left(\\frac{x}{\\sqrt{T-t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim \\alpha^{-1/4}t^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t) \\approx \\frac{C}{\\sqrt{t}} e^{-x^2/(4t)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\approx \\dfrac{e^{-x^{2}/4t}}{2^{1/4}\\sqrt{t}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y \\sim (D/\\alpha)^{1/4} t^{-1/2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim t^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}\\,\\phi\\!\\left(\\eta\\right),\\ \\eta=\\dfrac{x-x_0}{\\sqrt{D(T-t)}}\\ \\text{with}\\ \\phi''+\\alpha\\phi^5-\\tfrac14\\phi-\\tfrac12\\eta\\phi'=0\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim t^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y \\sim t^{-1/2}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y \\approx \\dfrac{(3/4)^{1/4}}{\\sqrt{x-x_0}}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x,t)\\sim\\left(\\frac{D}{\\alpha}\\right)^{1/4}(t-t_0)^{-1/2}\\exp\\!\\left(-\\frac{x^2}{4D(t-t_0)}\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim t^{-1/2}f(\\xi),\\ \\xi=x/\\sqrt{t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim \\frac{M}{\\sqrt{4\\pi t}}e^{-x^{2}/4t}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\approx t^{-1/2}f(x/\\sqrt t)\\) (typically \\(f(\\xi)\\propto e^{-\\xi^2/4}\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim t^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim \\left(\\frac{D}{\\alpha}\\right)^{1/4} t^{-1/2}\\exp\\!\\left(-\\frac{x^2}{4Dt}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim (T-t)^{-1/4}f\\!\\left(\\frac{x}{\\sqrt{T-t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\approx \\frac{C}{\\sqrt{t}}\\,\\exp\\!\\left(-\\frac{x^{2}}{4t}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim \\frac{C}{\\sqrt{t}} e^{-x^2/(4t)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x,t)\\approx \\left(\\frac{D}{\\alpha}\\right)^{1/4}\\frac{1}{\\sqrt{t}}\\exp\\!\\left(-\\frac{x^2}{4Dt}\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y\\sim x^{-1/2}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim \\alpha^{-1/4}(T-t)^{-1/4}G\\!\\left(\\frac{x}{\\sqrt{D(T-t)}}\\right),\\ \\text{with }G(\\xi)\\sim C\\,\\xi^{-1/2}\\ \\text{so }y(x,t)\\to \\alpha^{-1/4}C D^{1/4}/\\sqrt{|x|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x,t)\\sim t^{-1/2}e^{-x^2/4t}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim t^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim \\frac{A}{t^{1/2}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim t^{-1/2}f(x/\\sqrt{t})\\) (and/or \\(y(x,t)=(2\\alpha)^{-1/4}t^{-1/2}\\))"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x,t)\\approx (T-t)^{-1/4}f\\!\\left(x/\\sqrt{T-t}\\right)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim \\alpha^{-1/4}(T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t) \\sim \\frac{A}{\\sqrt{t}} e^{-x^2/4t}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim t^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y\\sim t^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\approx (T-t)^{-1/4}F\\!\\left(\\frac{x}{\\sqrt{T-t}}\\right)\\) (in particular \\(y\\sim (T-t)^{-1/4}\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim \\dfrac{M}{\\sqrt{4\\pi t}}\\exp\\!\\left(-\\dfrac{x^{2}}{4t}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y \\sim t^{-1/2}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)=t^{-1/2}f\\!\\left(x/\\sqrt{t}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\( y(x,t) \\sim \\frac{M}{\\sqrt{4\\pi t}} e^{-x^2/4t} \\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim \\frac{M}{\\sqrt{t}}e^{-x^{2}/4t}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\propto t^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim A\\,(T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y \\sim t^{-1/2}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\left(\\frac{3D}{4\\alpha T}\\right)^{1/4}x^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x,t)\\approx (4(T-t))^{-1/4}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim C\\,t^{-1/2}\\) (specifically \\(y=(1/2)^{-1/4}t^{-1/2}\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim t^{-1/4}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x,t)\\approx (3/4)^{1/4}x^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x,t)\\sim (D/\\alpha)^{1/4}t^{-1/2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim t^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y \\sim t^{-1/2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y \\sim (T-t)^{-1/4}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim t^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim (T-t)^{-1/4}F\\!\\left(\\frac{x}{\\sqrt{T-t}}\\right)\\text{ as }t\\to T^{-}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim \\frac{C}{\\sqrt{t}}\\,e^{-x^{2}/(4t)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim t^{-1/2} e^{-x^2/4t}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim \\dfrac{C}{\\sqrt{t}}\\exp\\!\\left(-\\dfrac{x^{2}}{4t}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim t^{-1/2} f\\!\\left(\\frac{x}{t^{1/2}}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\approx \\dfrac{A}{\\sqrt{t}}e^{-x^{2}/4t}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim t^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y \\sim t^{-1/2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x,t) \u223c (T - t)^{-1/4} f( x / \u221a(T - t) ), where f satisfies that ODE"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y \\sim t^{-1/2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim t^{-1/2}e^{-x^{2}/4t}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x,t) \\approx (2\\alpha)^{-1/4} t^{-1/2}\\exp(-x^2/4Dt)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x,t) \\sim (T-t)^{-1/4} u\\left(\\frac{x}{\\sqrt{T-t}}\\right)}$ where $u$ solves $u'' + \\frac{1}{2}\\xi u' + \\frac{1}{4}u + u^5 = 0$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim t^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim \\frac{A}{\\sqrt{t}}e^{-x^{2}/4t}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x,t) \\sim t^{-1/2} e^{-x^2/4t}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\approx \\frac{A}{\\sqrt{t}} \\exp\\left( -\\frac{x^2}{4t} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t)\\sim\\frac{1}{(T-t)^{1/4}}\\,f\\!\\left(\\frac{x}{(T-t)^{1/2}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim t^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\approx \\frac{A}{\\sqrt{t}}e^{-x^{2}/(4t)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x,t)\\sim \\dfrac{1}{(2|\\alpha|)^{1/4}\\sqrt{4\\pi t}}\\,e^{-x^{2}/(4t)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim t^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x,t) \\sim (T-t)^{-1/4} f\\!\\left(\\frac{x}{\\sqrt{T-t}}\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x,t)\\sim t^{-1/2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y\\sim t^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim t^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x,t) \\sim \\frac{A}{\\sqrt{t}} e^{-x^2/4t}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x,t)\\approx \\frac{C}{\\sqrt{t}}e^{-x^2/4t}\\ (\\text{equivalently }y\\sim t^{-1/2})$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim t^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y\\sim t^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x,t)\\approx A x^{-1/2}t^{-1/4}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim \\frac{C}{\\sqrt{t}}\\,\\exp\\!\\left(-\\frac{x^{2}}{4t}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x,t) \\sim (\\alpha t)^{-1/4} \\, G\\!\\left( \\frac{x}{\\sqrt{D t}} \\right), \\quad G'' + \\frac{\\eta}{2} G' + \\frac{1}{4} G + G^{5} = 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y \\sim t^{-1/2}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\left(\\frac{3}{4}\\right)^{1/4} x^{-1/2}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim t^{-1/2}Y(x/\\sqrt{t})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x,t)\\approx\\left(\\frac{D}{2\\alpha}\\right)^{1/4}\\frac{1}{\\sqrt{t}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y \\sim t^{-1/2}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y = A x^{-1/2},\\; A=(3/4)^{1/4}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim (T-t)^{-1/4}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim t^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x,t) \\sim \\frac{C}{\\sqrt{t}} e^{-x^2/4t}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x,t) \\sim (T-t)^{-1/4}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x,t)\\approx\\left(\\frac{3D}{4\\alpha t}\\right)^{1/4}x^{-1/2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim A\\,t^{-1/2}e^{-x^{2}/4t}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim t^{-1/4}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\sim t^{-1/2}\\) (also \\(y(x,t)=t^{-1/2}F(x/\\sqrt{t})\\), \\(y=(2/\\alpha)^{1/4}t^{-1/2}\\))"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim x^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim t^{-1/2}f(x/\\sqrt{t})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y \\sim (T-t)^{-1/4}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x,t)\\sim t^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x,t)\\approx \\frac{1}{\\sqrt{t}}\\,f\\!\\left(\\frac{x}{\\sqrt{t}}\\right)$ (with scaling $y\\sim t^{-1/2}$)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y\\sim t^{-1/2}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  }
+]

@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}=\\frac{1}{(1+0.5x)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t) \\sim t^{-1} f(x/t^{1/2}),\\; f''+\\tfrac12\\xi f'-\\sqrt{f}\\,f'+f-2.5f^2=0,\\; f(\\xi)\\sim 4/\\xi^2\\;(\\xi\\to\\infty)\\ \\text{so}\\ u(x,t)\\sim 4/x^2"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)\\to \\frac{4}{(2+x)^2} as t\\to\\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t) \\xrightarrow[t\\to\\infty]{} \\frac{4}{(x+2)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx t^{-1}f(x/\\sqrt t)\\) where \\(f''+(\\xi/2)f'-\\sqrt f\\,f'+f-\\tfrac52 f^2=0,\\ f(\\xi)\\sim4\\xi^{-2}\\ ( \\xi\\to0),\\ f(\\xi)\\to0\\ (\\xi\\to\\infty)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "4/(x+2)^2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u_{\\infty}(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{1}{\\left(1+\\frac{x}{2}\\right)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\frac{4}{(x+2)^2}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(2+x)^2}=\\frac{1}{(1+x/2)^2}=\\frac{1}{(1+0.5x)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\((1+x/2)^{-2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)\\to \\frac{4}{(x+2)^2}\\text{ as }t\\to\\infty}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\dfrac{4}{(x+2)^2}=\\left(\\dfrac{2}{x+2}\\right)^2\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx \\frac1t\\,F\\!\\left(\\frac{x}{\\sqrt t}\\right),\\; F''+\\left(\\frac{\\xi}{2}-\\sqrt F\\right)F'+F-\\frac52F^2=0,\\; F(0)=\\frac25,\\; F(\\xi)\\to0,\\; F(\\xi)\\sim C\\,\\xi e^{-\\xi^2/4}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\dfrac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{\\left(1+\\frac{x}{2}\\right)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "4/(x+2)^2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=4/(x+2)^2"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to (1+x/2)^{-2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}=\\frac{1}{(1+x/2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim \\frac{4}{x^{2}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{4}{x^{2}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{4}{(x+2)^2}=\\frac{1}{(1+x/2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=4/x^2"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{4}{(x+2)^2}=\\frac{1}{(1+0.5\\,x)^2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "4/(x+2)^2"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=(1+x/2)^{-2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "4/(x+2)^2"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "4/(x+2)^2"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u_s(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx t^{-1}\\Phi(x/\\sqrt{t})\\) where \\(\\Phi\\) solves \\(\\Phi''+(\\eta/2-\\sqrt{\\Phi})\\Phi'+\\Phi-\\tfrac52\\Phi^2=0\\) with \\(\\Phi(\\eta)\\to0\\) as \\(\\eta\\to\\infty\\) and \\(\\Phi(\\eta)\\sim4/\\eta^2\\) as \\(\\eta\\to0\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{(1+x/2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to (1+x/2)^{-2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{4}{(x+2)^2}=(1+\\tfrac{x}{2})^{-2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(U(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}=\\frac{1}{(1+0.5x)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u_{\\infty}(x)=\\frac{1}{(1+x/2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{4}{x^{2}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(U(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u_{\\infty}(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{4}{(x+2)^2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\to \\frac{4}{(x+2)^2}\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle u(x,t)\\to \\frac{4}{(x+2)^2}=\\frac{1}{(1+0.5\\,x)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(U(x)=\\dfrac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to (1+x/2)^{-2}\\text{ as }t\\to\\infty\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=4/(x+2)^2"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x)=4/(x+2)^2"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{(1+x/2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\displaystyle u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\left(1+\\frac{x}{2}\\right)^{-2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=4/(x+2)^2"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{1}{(1+\\frac{x}{2})^{2}}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u_{\\infty}(x) = \\frac{4}{(x+2)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\to \\frac{4}{(x+2)^2}, \\quad x\\ge0.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\dfrac{4}{(x+2)^2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to(1+x/2)^{-2}=(2/(x+2))^{2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\left(1+\\frac{x}{2}\\right)^{-2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle u(x,t)\\xrightarrow[t\\to\\infty]{}\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=4/(x+2)^2"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=(1+x/2)^{-2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}=(1+x/2)^{-2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{1}{(1+x/2)^2}=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u_\\infty(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\dfrac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=(1+x/2)^{-2}=4/(x+2)^2\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\displaystyle u_{\\infty}(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=4/(x+2)^2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{1}{\\left(1+\\frac{x}{2}\\right)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{4}{x^{2}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\lim_{t\\to\\infty}u(x,t)=\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u_{\\infty}(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u_{\\infty}(x)=\\left(1+\\frac{x}{2}\\right)^{-2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle u(x,t)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=4/(x+2)^2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "4/(x+2)^2"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{4}{(x+2)^2}=\\frac{1}{(1+0.5x)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t) \u2248 (1/t) f(x/\u221at) with f(\u03be) ~ 4/\u03be^2 as \u03be\u21920 (so u \u2248 4/x^2)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "4/(x+2)^2"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{4}{(x+2)^2}=\\frac{1}{(1+0.5x)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}=\\left(1+\\frac{x}{2}\\right)^{-2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "4/(x+2)^2"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(1 + x/2)^{-2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "4/(x+2)^2"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{1}{(1+\\frac{x}{2})^{2}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{1}{(1+\\frac{x}{2})^{2}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=4/(x+2)^2"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{1}{(1+x/2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u_s(x)=\\Bigl(1+\\frac{x}{2}\\Bigr)^{-2}=\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{4}{(x+2)^2}=(1+x/2)^{-2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=(1+x/2)^{-2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{1}{(1+x/2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=4/(x+2)^2"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}=\\frac{1}{(1+0.5x)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{1}{(1+x/2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to (1+x/2)^{-2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\((1+x/2)^{-2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=(1+0.5x)^{-2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\dfrac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x)=4/(x+2)^2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x)=4/(x+2)^2"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=(1+x/2)^{-2}=\\frac{1}{(1+0.5x)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to U(x)=\\frac{4}{(2+x)^2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(U(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)\\to \\frac{4}{(x+2)^2}=\\frac{1}{(1+0.5x)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u_{\\infty}(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(U(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)\\to \\frac{4}{(x+2)^2} as t\\to\\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(U(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim \\frac{3}{5t}\\operatorname{sech}^2\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{1}{(1+x/2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to (1+x/2)^{-2}\\) (i.e., \\(U(x)=(1+0.5x)^{-2}\\))"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle u(x,t)\\to \\frac{1}{\\left(1+\\frac{x}{2}\\right)^2}=\\frac{4}{(2+x)^2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{4}{(2+x)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(U(x)=\\frac{1}{(1+x/2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=4/(x+2)^2"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(U(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle u(x,t)\\to \\frac{4}{(x+2)^2}=\\frac{1}{(1+0.5x)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u_{\\infty}(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle u_{\\infty}(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u_{\\infty}(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u_s(x)=\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "4/(x+2)^2"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "4/(x+2)^2"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x)=\\frac{4}{(x+2)^2}=\\frac{1}{(1+0.5x)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}=\\left(\\frac{2}{x+2}\\right)^2\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to(1+x/2)^{-2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\dfrac{4}{(x+2)^2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\displaystyle u_\\infty(x)=\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\displaystyle u_s(x)=\\frac{4}{(x+2)^2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\) as \\(t\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(U(x)=\\frac{4}{(x+2)^2}=\\frac{1}{(1+0.5\\,x)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\to U(x)=\\frac{4}{(x+2)^2}=\\frac{1}{(1+0.5x)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{4}{(x+2)^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to \\frac{4}{(x+2)^2}\\text{ as }t\\to\\infty\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{4}{(x+2)^2}"
+  }
+]

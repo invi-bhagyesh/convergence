@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5-\\frac{2}{27\\sqrt{x-2t}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5+\\frac{2}{27\\sqrt{x-2t}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\frac{1}{2}u^2-\\frac{1}{3}u^3-2u=-\\frac{235}{6}+\\begin{cases}2(x-2t)^{-1/2}&x>2t\\\\-2(2t-x)^{-1/2}&x<2t\\end{cases}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=f(x-2t)\\text{ with }f f'-\\frac13 f^3-2f=\\frac{2}{\\sqrt{x-2t}}-\\frac{155}{3}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim 5+\\frac{2}{23}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5+\\frac{2}{27}\\lvert x-2t\\rvert^{-1/2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f(x-2t)\\) where \\(f\\) satisfies \\(f f'=\\frac13 f^3+2f+2(x-2t)^{-1/2}-\\frac{155}{3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)\\approx 5+\\frac{2}{27}(x-2t)^{-1/2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5+\\frac{2}{27}(x-2t)^{-1/2}+\\mathcal{O}((x-2t)^{-1})}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{23}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=5-\\frac{2}{27\\sqrt{x-2t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{23}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5\\text{ for }x<2t,\\;\\;u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}\\text{ for }x>2t\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim 5-\\frac{2}{27\\sqrt{x-2t}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim\\begin{cases}5-\\frac{2}{27}(x-2t)^{-1/2}&x>2t\\\\5&x<2t\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y=\\frac{2}{27}\\xi^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t) \\approx 5 + \\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t) \\approx 5 - \\frac{2}{27}\\,\\operatorname{sgn}(x-2t)\\,|x-2t|^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5\\text{ for }x<2t;\\;u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}\\text{ for }x>2t\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+\\mathcal{O}((x-2t)^{-1})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u u_x-\\frac13u^3-2u-2(2t-x)^{-1/2}=-\\frac{155}{3}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)\\approx 5+\\frac{2}{27}(x-2t)^{-1/2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5+\\frac{2}{27\\sqrt{x-2t}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5+\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim 5-\\frac{2}{27}\\lvert x-2t\\rvert^{-1/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5-\\frac{2\\sqrt{\\pi}}{\\sqrt{135}}\\begin{cases}e^{27(x-2t)/5}&x-2t\\le0\\\\ e^{27(x-2t)/5}\\operatorname{erfc}\\!\\big(\\sqrt{\\tfrac{27(x-2t)}{5}}\\big)&x-2t>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{5}{138}\\ln\\!\\left(\\frac{(u-5)^2}{u^2+5u+19}\\right)+\\frac{38}{69\\sqrt{51}}\\arctan\\!\\left(\\frac{2u+5}{\\sqrt{51}}\\right)=\\frac{2}{3}(x-2t)+C"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=5-\\frac{2}{23}(x-2t)^{-1/2}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5+\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{135}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t) \\approx 5 - \\frac{2}{27}\\,|x-2t|^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u\\to 5\\) with transient term \\(-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)\\approx 5-\\frac{2}{27\\sqrt{x-2t}}\\text{ for }x>2t,\\ \\ u(x,t)=5\\text{ for }x<2t$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t) \\approx 5 - \\frac{2}{27}(x-2t)^{-1/2}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5+\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27\\sqrt{|x-2t|}}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=5$ for $x<2t$, $u(x,t)\\approx 5-\\frac{2}{23\\sqrt{x-2t}}$ for $x\\to\\infty$, and $u(x,t)\\approx \\sqrt{8}(x-2t)^{1/4}$ for $x\\to2t^+$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27\\sqrt{2t-x}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)\\approx 5+\\frac{2}{27}(x-2t)^{-1/2}$ for $x>2t$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=5\\text{ for }x<2t,\\ \\ u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+\\dots\\text{ for }x\\gg 2t$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{23}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27\\sqrt{x-2t}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=5+\\frac{2}{27}(x-2t)^{-1/2}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=5$ for $x<2t$ and $u(x,t)=U(x-2t)$ for $x>2t$ with $U(\\xi)U'(\\xi)-\\frac13U(\\xi)^3-2U(\\xi)=2\\xi^{-1/2}-\\frac{155}{3}$ and $U(\\xi)\\to5$ as $\\xi\\to\\infty$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)\\approx 5-\\frac{2}{27\\sqrt{x-2t}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "For $\\xi<0$: $u(x,t)=5$; for $\\xi>0$: $u(x,t)=5-\\frac{2\\sqrt{15\\pi}}{45}e^{27\\xi/5}\\operatorname{erfc}\\!\\left(\\sqrt{\\frac{27\\xi}{5}}\\right)$, where $\\xi=x-2t$."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)\\approx 5+\\frac{2}{23}(x-2t)^{-1/2}$ for $x>2t$ and $u(x,t)\\approx 5+\\frac{2}{27}(2t-x)^{-1/2}$ for $x<2t$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=5$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}\\frac{\\operatorname{sgn}(x-2t)}{\\sqrt{|x-2t|}}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=f(\\xi),\\ \\xi=x-2t,\\ \\text{with }f\\text{ satisfying } f\\frac{df}{d\\xi}-\\frac13 f^3-2f=\\frac{2}{\\sqrt{\\xi}}-\\frac{155}{3},\\ \\lim_{\\xi\\to\\infty}f(\\xi)=5}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5+\\frac{2}{27}\\frac{\\operatorname{sgn}(x-2t)}{\\sqrt{|x-2t|}}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=5+\\frac{2}{27}(x-2t)^{-1/2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}\\) (with mention of \\(u=5\\) for \\(x<2t\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)\\sim 5-\\frac{2}{27}(x-2t)^{-1/2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)\\sim 5+\\frac{2}{27}(x-2t)^{-1/2}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5+\\frac{2}{27}(2t-x)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5+\\frac{2}{27}\\frac{1}{\\sqrt{|x-2t|}}+\\mathcal{O}\\left(\\frac{1}{|x-2t|}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u \\approx 5 - \\frac{2}{23}\\xi^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)\\sim 5+\\frac{2}{27}(x-2t)^{-1/2}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(U \\approx 5 - \\frac{2}{23}\\,\\xi^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5+\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u \\approx 5-\\frac{2}{27}(x-2t)^{-1/2}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u \\approx 5 - \\frac{2}{27}(x-2t)^{-1/2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)\\approx 5+\\frac{2}{27}(x-2t)^{-1/2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5+\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5-\\frac{2}{27\\sqrt{x-2t}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\approx 5 - \\frac{2}{27}(x-2t)^{-1/2}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(f(\\xi)=5+\\frac{10}{9}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}$ (with an additional piecewise form $u(x,t)\\approx 5+\\frac{2}{27}(2t-x)^{-1/2}$ for $x<2t$)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}+\\mathcal{O}(|x-2t|^{-3/2})\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u \\approx 5-\\frac{2}{27}\\xi^{-1/2}=5-\\frac{2}{27}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5+\\frac{2}{27}\\frac{\\operatorname{sgn}(x-2t)}{\\sqrt{|x-2t|}}+o(|x-2t|^{-1/2})\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27}(x-2t)^{-1/2}\\) (for \\(x>2t\\); \\(u\\approx 5\\) for \\(x<2t\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\approx 5 - \\frac{2}{27}(x-2t)^{-1/2}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t) \\approx 5 - \\frac{2}{27}\\,|x-2t|^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\frac{2}{27\\sqrt{x-2t}}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5-\\operatorname{sgn}(x-2t)\\frac{2}{27}\\lvert x-2t\\rvert^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(z) \\approx 5-\\frac{2}{27}z^{-1/2}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=5-\\frac{2}{7}(x-2t)^{-1/2}\\text{ for }x>2t,\\;\\;u(x,t)=5+\\frac{2}{7}(2t-x)^{-1/2}\\text{ for }x<2t$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f(x-2t)\\) where \\(f(\\xi) f'(\\xi)-\\frac13 f(\\xi)^3-2f(\\xi)+\\frac{155}{3}=2\\xi^{-1/2}\\) for \\(\\xi>0\\), and \\(f(\\xi)=5\\) for \\(\\xi<0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=5-\\frac{2}{23}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "no solution satisfying the boundary conditions $u\\to5$ at $\\infty$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\approx 5+\\frac{4}{5}(x-2t)^{1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=5+\\frac{2}{27}(x-2t)^{-1/2}+O((x-2t)^{-1})\\text{ as }x-2t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=5-\\frac{2}{23}(x-2t)^{-1/2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=5-\\frac{2}{27}(x-2t)^{-1/2}$"
+  }
+]

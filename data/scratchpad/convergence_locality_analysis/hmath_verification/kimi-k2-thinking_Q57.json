@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{75}{(2+3x)^2}-\\frac{71}{4}\\exp\\!\\left(-\\frac{2x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} \\exp\\!\\Big(-\\frac{2x}{\\epsilon}\\Big) }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\varepsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{75}{(2+3x)^2}-\\frac{71}{4}\\exp\\!\\left(-\\frac{2x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x)=\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx \\frac{75}{(2+3x)^2}-\\frac{71}{4}\\exp\\!\\left(-\\frac{2x}{\\epsilon}\\right)\\,}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\varepsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\varepsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{3 (2+3\\cdot 1)^2}{(2+3x)^2}-\\left(\\frac{3 (2+3\\cdot 1)^2}{(2+3\\cdot 0)^2}-1\\right)\\exp\\left(-\\frac{(2+3\\cdot 0)x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ \\displaystyle y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4}\\,e^{-2x/\\epsilon} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\varepsilon} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} \\exp\\left(-\\frac{2x}{\\epsilon}\\right)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\varepsilon} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\varepsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} \\exp\\left(-\\frac{2x}{\\epsilon}\\right)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx \\frac{75}{(2+3x)^2}-\\frac{71}{4}\\exp\\!\\left(-\\frac{2x}{\\epsilon}\\right)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\varepsilon} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4}\\,e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2}-\\frac{71}{4}\\exp\\!\\left(-\\frac{2x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} \\exp\\left(-\\frac{2x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\frac{75}{(2+3x)^2}-\\frac{71}{4}\\exp\\!\\big(-\\frac{2x+\\frac32 x^2}{\\epsilon}\\big)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} \\exp\\!\\left(-\\frac{2x}{\\varepsilon}\\right) }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} \\exp\\left(-\\frac{2x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}\\,e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ \\displaystyle y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}\\exp\\!\\left(-\\frac{2x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4}\\exp\\!\\Big(-\\frac{2x}{\\epsilon}\\Big)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\varepsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4}\\,e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}\\exp\\!\\big(-\\frac{2x}{\\epsilon}\\big)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\varepsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{75}{(2+3x)^2}-\\frac{71}{4}\\exp\\left(-\\frac{2x}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\varepsilon} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\[ y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon} \\]"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4}\\exp\\left(-\\frac{2x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} \\exp\\left(-\\frac{2x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\varepsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}\\exp\\left(-\\frac{2x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x)\\approx \\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4}\\exp\\left(-\\frac{2x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{75}{(3x+2)^2}-\\frac{71}{4}e^{-2x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) \\;=\\; \\frac{75}{(2+3x)^2}\\;-\\;\\frac{71}{4}\\,e^{-2x/\\varepsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx \\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{75}{(2+3x)^{2}} - \\frac{71}{4} e^{-2x/\\epsilon} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\displaystyle y(x)\\approx \\frac{75}{(2+3x)^2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ \\frac{75}{(2+3x)^2} - \\frac{71}{4}\\exp\\!\\left(-\\frac{2x}{\\varepsilon}\\right) }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx \\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x) = \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\dfrac{75}{(2+3x)^2} - \\dfrac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4}\\,e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y_{\\text{uni}}(x)=\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4}e^{-2x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} \\exp\\left(-\\frac{2x}{\\varepsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y_{\\text{uniform}}(x)=\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4}\\,e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4}\\exp\\left(-\\frac{2x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} \\exp\\left(-\\frac{2x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{75}{(2+3x)^2}+\\left(1-\\frac{75}{4}\\right)e^{-2x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)\\approx \\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\varepsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\varepsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ \\displaystyle y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} \\exp\\left(-\\frac{2x}{\\epsilon}\\right) }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4}\\,e^{-2x/\\varepsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4}\\,e^{-2x/\\epsilon} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} \\exp\\left(-\\frac{2x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{75}{(2+3x)^2}+\\left(1-\\frac{75}{4}\\right)e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4}\\,e^{-2x/\\epsilon} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)\\sim \\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4}\\,\\exp\\!\\Bigl(-\\frac{2x}{\\epsilon}\\Bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{75}{(2+3x)^2}-\\frac{71}{4}\\,e^{-2x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\varepsilon}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} \\exp\\left(-\\frac{2x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\varepsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\varepsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx \\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\displaystyle y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}\\exp\\!\\left(-\\frac{2x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} \\exp\\left(-\\frac{2x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\varepsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} \\exp\\left(-\\frac{2x}{\\epsilon}\\right).}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\varepsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{75}{(2+3x)^2}-\\frac{71}{4}\\exp\\!\\left(-\\frac{2x}{\\varepsilon}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\dfrac{75}{(2+3x)^2} - \\dfrac{71}{4} \\exp\\!\\left(-\\dfrac{2x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)\\approx \\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\varepsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\varepsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x) \\sim \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\displaystyle \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2 x/\\epsilon}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} \\exp\\left(-\\frac{2x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} \\, e^{-2x/\\epsilon} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\varepsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4}\\exp\\left(-\\frac{2x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} \\exp\\!\\bigl(-\\tfrac{2x}{\\epsilon}\\bigr)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4}\\,\\exp\\!\\Big(-\\frac{2x}{\\epsilon}\\Big)\\,.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}\\,e^{-2x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} \\exp\\left(-\\frac{2x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x) \\approx \\frac{75}{(2+3x)^2}-\\frac{71}{4}\\exp\\!\\left(-\\frac{2x+\\frac{3}{2}x^2}{\\epsilon}\\right)\\,}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\varepsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{75}{(2+3x)^2} - \\frac{71}{4}\\exp\\left(-\\frac{2x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4}\\, e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} \\exp\\left(-\\frac{2x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx\\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{75}{(2+3x)^2} - \\frac{71}{4} e^{-2x/\\epsilon}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{75}{(2+3x)^2}-\\frac{71}{4}e^{-2x/\\epsilon}}"
+  }
+]

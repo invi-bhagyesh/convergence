@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x)=\\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}+\\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}}\\Big[2^{-7/4}e^{-x^2/(2\\epsilon)}(D_{-3/2}(\\frac{\\sqrt{2}x}{\\sqrt{\\epsilon}})+D_{-3/2}(-\\frac{\\sqrt{2}x}{\\sqrt{\\epsilon}}))-\\big|\\frac{x}{\\sqrt{\\epsilon}}\\big|^{1/2}\\Big]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\frac{\\sqrt{|\\sin x|}-\\sqrt{|x|}}{\\sqrt{\\sin 1}}+\\epsilon^{1/4}2^{-7/4}(\\sin 1)^{-1/2}e^{-x^{2}/(2\\epsilon)}\\big[D_{-3/2}(\\tfrac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}})+D_{-3/2}(-\\tfrac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}})\\big]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\frac{1}{\\sqrt{\\sin 1}} \\Bigl(\\sqrt{|\\sin x|} - \\sqrt{|x|} + \\varepsilon^{1/4}\\,\\Phi\\!\\bigl(\\tfrac{x}{\\sqrt{\\varepsilon}}\\bigr)\\Bigr) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x)=\\sqrt{\\frac{|\\sin x|}{\\sin 1}}+\\frac{\\Gamma(1/4)}{2\\sqrt{\\pi\\,\\sin 1}}\\Bigg[\\frac{|x|}{\\epsilon^{1/4}}\\,e^{-x^{2}/\\epsilon}\\,{}_1F_{1}\\!\\Big(\\frac{5}{4};\\frac{3}{2};\\frac{x^{2}}{\\epsilon}\\Big)-\\sqrt{\\frac{|x|}{\\sin 1}}\\Bigg]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)=\\frac{1}{\\sqrt{\\sin 1}}\\Big[\\sqrt{|\\sin x|}-\\sqrt{|x|}+\\frac{\\epsilon^{1/4}}{2^{5/4}}e^{-x^{2}/(2\\epsilon)}\\big(D_{-3/2}(\\tfrac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}})+D_{-3/2}(-\\tfrac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}})\\big)\\Big]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}}+\\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}}\\Big[\\frac{\\Gamma(3/4)}{\\sqrt{\\pi}}e^{-x^2/\\epsilon}\\,{}_1F_1(\\tfrac34,\\tfrac12,\\tfrac{x^2}{\\epsilon})-\\big|\\tfrac{x}{\\sqrt\\epsilon}\\big|^{1/2}\\Big]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\sqrt{\\frac{|\\sin x|}{\\sin 1}} + \\varepsilon^{1/4}\\Bigg[ \\frac{e^{-x^{2}/\\varepsilon}}{\\sqrt{\\sin 1}}\\,{}_1F_{1}\\!\\Big(\\frac{3}{4};\\frac{1}{2};\\frac{x^{2}}{\\varepsilon}\\Big) - \\frac{1}{\\sqrt{\\sin 1}}\\Big(\\frac{|x|}{\\sqrt{\\varepsilon}}\\Big)^{1/2}\\Bigg] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin(1)}} + \\frac{\\epsilon^{1/4}}{2^{7/4}\\sqrt{\\sin(1)}} e^{-x^2/(2\\epsilon)} D_{-3/2}\\!\\left(-\\sqrt{2}\\,\\frac{x}{\\sqrt{\\epsilon}}\\right) - \\frac{|x|^{1/2}}{\\sqrt{\\sin(1)}}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x) \\approx \\frac{\\sqrt{|\\sin(x)|}}{\\sqrt{\\sin(1)}} + \\epsilon^{1/4} Y\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right) - \\frac{\\sqrt{|x|}}{\\sqrt{\\sin(1)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\frac{\\sqrt{|\\sin x|} - \\sqrt{|x|}}{\\sqrt{\\sin 1}} + \\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}} 2^{-1/4} e^{-x^2/(2\\epsilon)} \\big[ D_{-3/2}\\!\\big(\\tfrac{\\sqrt{2}x}{\\sqrt{\\epsilon}}\\big) + D_{-3/2}\\!\\big(-\\tfrac{\\sqrt{2}x}{\\sqrt{\\epsilon}}\\big) \\big] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x)=\\sqrt{\\frac{|\\sin x|}{\\sin 1}}+\\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}}\\frac{\\Gamma(3/4)}{\\sqrt{\\pi}}\\,e^{-x^{2}/\\epsilon}\\,{}_1F_{1}\\!\\Big(\\frac{3}{4};\\frac{1}{2};\\frac{x^{2}}{\\epsilon}\\Big)-\\sqrt{\\frac{|x|}{\\sin 1}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\, y_{\\text{unif}}(x) = (\\sin 1)^{-1/2}\\Big[ |\\sin x|^{1/2} - |x|^{1/2} + \\epsilon^{1/4}\\,\\frac{\\Gamma(3/4)}{\\sqrt{\\pi}}\\,M\\!\\Big(-\\frac14,\\frac12,-\\frac{x^2}{\\epsilon}\\Big)\\Big]\\, }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\dfrac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin(1)}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim\\frac{1}{\\sqrt{\\sin 1}}\\Big\\{\\sqrt{|\\sin x|}-\\sqrt{|x|}+\\varepsilon^{1/4}\\,\\frac{e^{-x^2/(2\\varepsilon)}}{2^{7/4}}\\big[D_{-3/2}(\\tfrac{\\sqrt{2}\\,x}{\\sqrt{\\varepsilon}})+D_{-3/2}(-\\tfrac{\\sqrt{2}\\,x}{\\sqrt{\\varepsilon}})\\big]\\Big\\}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\sim \\frac{1}{\\sqrt{\\sin 1}}\\left(\\sqrt{|\\sin x|}-\\sqrt{|x|}+\\epsilon^{1/4}\\frac{\\Gamma(3/4)}{\\sqrt{\\pi}}e^{-x^{2}/\\epsilon}M\\!\\left(\\frac{3}{4},\\frac{1}{2},\\frac{x^{2}}{\\epsilon}\\right)\\right)\\ (\\epsilon\\to0^+)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x)=\\frac{\\sqrt{|\\sin x|}-\\sqrt{|x|}}{\\sqrt{\\sin 1}}+\\frac{\\epsilon^{1/4}}{2^{7/4}\\sqrt{\\sin 1}}e^{-x^{2}/(2\\epsilon)}\\Big[D_{-3/2}\\!\\Big(\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Big)+D_{-3/2}\\!\\Big(-\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Big)\\Big]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)=\\frac{1}{\\sqrt{\\sin 1}}\\Big[\\sqrt{|\\sin x|}-\\sqrt{|x|}+\\epsilon^{1/4}\\frac{\\Gamma(3/4)}{\\sqrt{\\pi}}\\,M(-\\tfrac14,\\tfrac12,-\\tfrac{x^2}{\\epsilon})\\Big]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{\\sqrt{|\\sin(x)|} - \\sqrt{|x|}}{\\sqrt{\\sin(1)}} + \\epsilon^{1/4} Z\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\rm unif}(x)=\\frac{1}{\\sqrt{\\sin1}}\\Bigg[\\sqrt{|\\sin x|}-\\sqrt{|x|}+\\epsilon^{1/4}\\,\\frac{\\Gamma(\\tfrac34)}{\\sqrt{\\pi}}\\,e^{-x^{2}/\\epsilon}\\,M\\!\\Big(\\frac{3}{4},\\frac{1}{2},\\frac{x^{2}}{\\epsilon}\\Big)\\Bigg] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{unif}(x) \\sim \\frac{\\sqrt{\\sin(x)\\,\\text{sgn}(x)}}{\\sqrt{\\sin(1)}} + \\frac{\\epsilon^{1/4}}{\\sqrt{\\sin(1)}} \\left[Y\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right) - \\sqrt{\\left|\\frac{x}{\\sqrt{\\epsilon}}\\right|}\\right]}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{1}{\\sqrt{\\sin 1}} \\Bigl[ \\sqrt{|\\sin x|} + \\epsilon^{1/4} \\, Y\\!\\Bigl(\\frac{x}{\\sqrt{\\epsilon}}\\Bigr) - \\sqrt{|x|} \\Bigr] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x)\\sim\\sqrt{\\frac{|\\sin x|}{\\sin 1}}+\\epsilon^{1/4}\\Bigg[\\frac{\\sqrt{\\pi}}{2^{3/4}\\sqrt{\\sin 1}}\\,e^{-x^{2}/(2\\epsilon)}\\,V\\!\\Big(1,\\sqrt{\\frac{2}{\\epsilon}}\\,x\\Big)-\\sqrt{\\frac{|x|}{\\sqrt{\\epsilon}\\,\\sin 1}}\\Bigg]\\qquad(\\epsilon\\to0^{+}) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_{\\text{unif}}(x)\\approx \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}+\\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}}\\left[\\frac{\\Gamma(3/4)}{\\Gamma(1/2)}e^{-x^{2}/\\epsilon}\\,{}_1F_1\\!\\left(\\frac{3}{4};\\frac{1}{2};\\frac{x^{2}}{\\epsilon}\\right)-\\sqrt{\\left|\\frac{x}{\\sqrt{\\epsilon}}\\right|}\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{\\sqrt{|\\sin x|} - \\sqrt{|x|}}{\\sqrt{\\sin 1}} + \\frac{\\varepsilon^{1/4}\\sqrt{\\pi}}{2^{3/4}\\sqrt{\\sin 1}} \\exp\\!\\Big(-\\frac{x^2}{2\\varepsilon}\\Big) V\\!\\Big(1,\\sqrt{\\frac{2}{\\varepsilon}}\\,x\\Big).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\ \\sim\\ \\sqrt{\\frac{|\\sin x|}{\\sin 1}}\\;+\\;\\epsilon^{1/4}\\Bigg[\\frac{\\Gamma(-\\frac14)}{\\sqrt{\\pi\\sin 1}}\\,e^{-x^{2}/\\epsilon}\\,{}_1F_{1}\\!\\Big(\\frac34;\\frac12;\\frac{x^{2}}{\\epsilon}\\Big)\\;-\\;\\sqrt{\\frac{|x|}{\\sin 1}}\\Bigg]\\qquad(\\epsilon\\to0^{+})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{uni}}(x) \\approx \\frac{1}{\\sqrt{\\sin 1}} \\Big[ \\sqrt{|\\sin x|} + \\epsilon^{1/4}\\,\\frac{\\Gamma(\\tfrac34)}{\\sqrt{\\pi}}\\, e^{-x^{2}/\\epsilon}\\, M(\\tfrac34,\\tfrac12,\\tfrac{x^{2}}{\\epsilon}) - \\sqrt{|x|} \\Big] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\displaystyle y(x)\\approx \\frac{\\sqrt{|\\sin(x)|}}{\\sqrt{\\sin(1)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x)=\\sqrt{\\frac{|\\sin x|}{\\sin 1}}-\\sqrt{\\frac{|x|}{\\sin 1}}+\\epsilon^{1/4}\\frac{\\Gamma(3/4)}{\\sqrt{\\pi\\sin 1}}e^{-x^2/\\epsilon}\\,{}_1F_1\\!\\left(\\frac34;\\frac12;\\frac{x^2}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}+\\frac{\\Gamma(3/4)}{\\sqrt{\\pi\\,\\sin 1}}\\epsilon^{1/4}e^{-x^2/\\epsilon}\\,{}_1F_1\\!\\left(\\frac34,\\frac12,\\frac{x^2}{\\epsilon}\\right)-\\frac{\\sqrt{|x|}}{\\sqrt{\\sin 1}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}} + \\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}} \\Bigg[ 2^{-7/4} e^{-x^{2}/(2\\epsilon)} \\Big( D_{-3/2}\\!\\Big(\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Big) + D_{-3/2}\\!\\Big(-\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Big) \\Big) - \\sqrt{\\bigg|\\frac{x}{\\sqrt{\\epsilon}}\\bigg|} \\Bigg] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\( \\boxed{ y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}} + \\epsilon^{1/4}\\,\\frac{1}{\\sqrt{\\sin 1}}\\Big[ e^{-x^2/(2\\epsilon)}\\Big(D_{-3/2}\\Big(\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Big)+D_{-3/2}\\Big(-\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Big)\\Big) \\Big] -\\sqrt{\\frac{|x|}{\\sin 1}} } \\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\rm unif}(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\frac{1}{\\sqrt{\\sin 1}} \\Bigl( \\sqrt{|\\sin x|} - \\sqrt{|x|} + \\frac{\\epsilon^{1/4}}{2^{7/4}} \\exp\\!\\Big(-\\frac{x^{2}}{2\\epsilon}\\Big) D_{-3/2}\\!\\Big(-\\sqrt{\\frac{2}{\\epsilon}}\\,x\\Big) \\Bigr) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\begin{cases}\\sqrt{\\frac{-\\sin(x)}{\\sin(1)}}&-1\\le x<0,\\\\ \\sqrt{\\frac{\\sin(x)}{\\sin(1)}}&0<x\\le 1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}} + \\epsilon^{1/4}\\,\\frac{1}{2^{5/4}\\,\\sqrt{\\sin 1}}\\, \\exp\\!\\Bigl(-\\frac{x^{2}}{2\\epsilon}\\Bigr)\\, D_{-3/2}\\!\\Bigl(-\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Bigr) - \\frac{\\sqrt{|x|}}{\\sqrt{\\sin 1}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x)=\\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}+\\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}}\\left[Y_0\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)-\\sqrt{\\left|\\frac{x}{\\sqrt{\\epsilon}}\\right|}\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\sqrt{\\frac{|\\sin x|}{\\sin 1}} + \\epsilon^{1/4}\\,\\frac{\\Gamma(3/4)}{\\sqrt{\\pi\\,\\sin 1}}\\, {}_1F_1\\!\\Big(-\\frac14; \\frac12; -\\frac{x^2}{\\epsilon}\\Big) - \\sqrt{\\frac{|x|}{\\sin 1}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x) \\sim \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}} + \\frac{\\epsilon^{1/4}}{2^{7/4}\\,\\sqrt{\\sin 1}}\\,\\exp\\!\\Big(-\\frac{x^2}{2\\epsilon}\\Big)\\,D_{-3/2}\\!\\Big(-\\sqrt{2}\\,\\frac{|x|}{\\sqrt{\\epsilon}}\\Big) - \\frac{\\sqrt{|x|}}{\\sqrt{\\sin 1}}\\,}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)=\\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}+\\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}}\\left[\\frac{\\sqrt{2\\pi}}{\\Gamma(\\tfrac14)}e^{-x^{2}/(2\\epsilon)}\\left(D_{-3/2}\\!\\left(\\frac{\\sqrt2\\,x}{\\sqrt\\epsilon}\\right)+D_{-3/2}\\!\\left(-\\frac{\\sqrt2\\,x}{\\sqrt\\epsilon}\\right)\\right)-\\sqrt{\\frac{|x|}{\\sqrt\\epsilon}}\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_unif(x) = \u221a{|sin x| / sin 1} + (\u03b5^{1/4} \u0393(3/4) / (\u221a\u03c0 \u221a{sin 1})) M(-1/4, 1/2, -x^2/\u03b5) - \u221a{|x| / sin 1}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sqrt{\\frac{\\sin|x|}{\\sin 1}}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x)=\\frac{\\sqrt{|\\sin x|}-\\sqrt{|x|}}{\\sqrt{\\sin 1}}+\\varepsilon^{1/4}\\frac{\\Gamma(3/4)}{\\sqrt{\\pi\\sin 1}}\\,{}_1F_1\\!\\left(-\\frac14;\\frac12;-\\frac{x^2}{\\varepsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)\\approx \\sqrt{\\frac{|\\sin x|}{\\sin(1)}}+\\frac{\\varepsilon^{1/4}}{\\sqrt{\\sin(1)}}\\frac{\\Gamma(3/4)}{\\sqrt{\\pi}}e^{-\\xi^2}M\\!\\left(\\frac34,\\frac12,\\xi^2\\right)-\\frac{\\varepsilon^{1/4}}{\\sqrt{\\sin(1)}}\\sqrt{|\\xi|}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)=\\frac{\\sqrt{|\\sin x|}-\\sqrt{|x|}}{\\sqrt{\\sin(1)}}+\\frac{\\Gamma(3/4)}{\\sqrt{\\pi\\sin(1)}}\\,\\epsilon^{1/4}e^{-x^2/\\epsilon}\\,{}_1F_1\\!\\left(\\frac{3}{4};\\frac{1}{2};\\frac{x^2}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim \\sqrt{\\frac{|\\sin x|}{\\sin 1}}+\\frac{\\epsilon^{1/4}}{2^{7/4}\\sqrt{\\sin 1}}e^{-x^2/(2\\epsilon)}\\left[D_{-3/2}\\!\\left(\\frac{\\sqrt2\\,x}{\\sqrt\\epsilon}\\right)+D_{-3/2}\\!\\left(-\\frac{\\sqrt2\\,x}{\\sqrt\\epsilon}\\right)\\right]-\\sqrt{\\frac{|x|}{\\sin 1}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\dfrac{\\sqrt{|\\sin(x)|}}{\\sqrt{\\sin(1)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\sqrt{\\sin(|x|)/\\sin(1)}+\\varepsilon^{1/4}\\,(1/\\sqrt{\\sin(1)})\\,[F(x/\\sqrt{\\varepsilon})-\\sqrt{|x|/\\sqrt{\\varepsilon}}]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\frac{1}{\\sqrt{\\sin 1}} \\Big( \\sqrt{|\\sin x|} - \\sqrt{|x|} + \\epsilon^{1/4}\\,\\frac{\\Gamma(3/4)}{\\sqrt{\\pi}} e^{-x^2/\\epsilon}\\, {}_1F_1\\!\\big(\\tfrac{3}{4};\\tfrac{1}{2};\\tfrac{x^2}{\\epsilon}\\big) \\Big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)=\\dfrac{\\sqrt{|\\sin x|}-\\sqrt{|x|}}{\\sqrt{\\sin 1}}+\\dfrac{\\epsilon^{1/4}}{2^{7/4}\\sqrt{\\sin 1}}e^{-x^2/(2\\epsilon)}D_{-3/2}\\!\\left(-\\sqrt{\\tfrac{2}{\\epsilon}}\\,x\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{out}}(x)=\\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin(1)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x) \\sim \\sqrt{\\frac{|\\sin(x)|}{\\sin(1)}} + \\frac{1}{\\sqrt{\\sin(1)}}\\left[\\epsilon^{1/4} Y\\!\\left(\\frac{x}{\\epsilon^{1/2}}\\right) - \\sqrt{|x|}\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)=\\dfrac{|\\sin x|^{1/2}-|x|^{1/2}}{\\sqrt{\\sin 1}}+\\dfrac{\\epsilon^{1/4}}{2^{7/4}\\sqrt{\\sin 1}}e^{-x^2/(2\\epsilon)}\\big[D_{-3/2}(\\sqrt{2}x/\\sqrt{\\epsilon})+D_{-3/2}(-\\sqrt{2}x/\\sqrt{\\epsilon})\\big]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\sqrt{\\frac{|\\sin x|}{\\sin 1}} + \\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}} \\Bigl[ Y\\!\\Bigl(\\frac{x}{\\sqrt{\\epsilon}}\\Bigr) - \\sqrt{\\frac{|x|}{\\sqrt{\\epsilon}}} \\Bigr] }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\frac{1}{\\sqrt{\\sin 1}} \\Big[ \\sqrt{|\\sin x|} + \\epsilon^{1/4}\\,\\frac{\\Gamma(3/4)}{\\sqrt{\\pi}}\\,e^{-x^{2}/\\epsilon}\\;{}_1F_1(\\tfrac{3}{4};\\tfrac{1}{2};\\tfrac{x^{2}}{\\epsilon}) - \\sqrt{|x|} \\Big] \\ (\\epsilon\\to0^+)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{1}{\\sqrt{\\sin 1}}\\Bigl(\\sqrt{|\\sin x|}-\\sqrt{|x|}+\\epsilon^{1/4}Z\\!\\bigl(\\tfrac{x}{\\sqrt{\\epsilon}}\\bigr)\\Bigr),\\ \\ Z(\\xi)=-2^{-7/4}e^{-\\xi^{2}/2}\\bigl[D_{-3/2}(\\sqrt{2}\\xi)+D_{-3/2}(-\\sqrt{2}\\xi)\\bigr]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx K\\sqrt{|\\sin x|}+\\epsilon^{1/4}K\\left(\\frac{H_{1/2}(i x/\\sqrt{\\epsilon})+H_{1/2}(-i x/\\sqrt{\\epsilon})}{2}-\\left|\\frac{x}{\\sqrt{\\epsilon}}\\right|^{1/2}\\right),\\ K=1/\\sqrt{\\sin 1}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}} - \\sqrt{\\frac{|x|}{\\sin 1}} + \\frac{\\epsilon^{1/4}}{2^{7/4}\\sqrt{\\sin 1}} \\exp\\!\\Bigl(-\\frac{x^2}{2\\epsilon}\\Bigr) D_{-3/2}\\!\\Bigl(-\\sqrt{\\frac{2}{\\epsilon}}\\,x\\Bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x)=\\sqrt{\\frac{|\\sin x|}{\\sin 1}}+\\epsilon^{1/4}\\,\\frac{\\Gamma\\!\\big(\\tfrac34\\big)}{\\sqrt{\\pi\\,\\sin 1}}\\,e^{-x^{2}/\\epsilon}\\,M\\!\\bigg(\\frac34,\\frac12,\\frac{x^{2}}{\\epsilon}\\bigg)-\\sqrt{\\frac{|x|}{\\sin 1}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\sqrt{\\frac{|\\sin x|}{\\sin 1}} + \\epsilon^{1/4} \\frac{\\Gamma(3/4)}{\\sqrt{\\pi\\sin 1}} \\, e^{-x^{2}/\\epsilon} \\, M\\!\\Big(\\frac{3}{4},\\frac{1}{2},\\frac{x^{2}}{\\epsilon}\\Big) - \\sqrt{\\frac{|x|}{\\sin 1}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\sqrt{\\frac{|\\sin(x)|}{\\sin(1)}}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\sqrt{\\frac{|\\sin x|}{\\sin 1}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\sqrt{\\frac{|\\sin x|}{\\sin 1}} + \\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}} \\left[ \\frac{\\Gamma(3/4)}{\\sqrt{\\pi}} e^{-x^{2}/\\epsilon} \\, {}_1F_{1}\\!\\Bigl(\\frac34;\\frac12;\\frac{x^{2}}{\\epsilon}\\Bigr) - \\Bigl|\\frac{x}{\\sqrt{\\epsilon}}\\Bigr|^{1/2} \\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}} - \\frac{\\sqrt{|x|}}{\\sqrt{\\sin 1}} - \\frac{\\epsilon^{1/4}}{4\\sqrt{\\sin 1}} \\exp\\!\\Big(-\\frac{x^{2}}{2\\epsilon}\\Big) \\Big[ D_{-3/2}\\!\\Big(\\frac{\\sqrt{2}x}{\\sqrt{\\epsilon}}\\Big) + D_{-3/2}\\!\\Big(-\\frac{\\sqrt{2}x}{\\sqrt{\\epsilon}}\\Big) \\Big] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)\\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}}+\\varepsilon^{1/4}w_{\\text{even}}(x/\\sqrt{\\varepsilon})-\\sqrt{\\frac{|x|}{\\sin 1}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\frac{1}{\\sqrt{\\sin 1}}\\bigl[\\sqrt{|\\sin x|}-\\sqrt{|x|}+\\epsilon^{1/4}Y(x/\\sqrt{\\epsilon})\\bigr]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)=\\dfrac{|\\sin x|^{1/2}-|x|^{1/2}}{\\sqrt{\\sin 1}}+\\dfrac{\\varepsilon^{1/4}2^{-7/4}}{\\sqrt{\\sin 1}}e^{-x^2/(2\\varepsilon)}\\left[D_{-3/2}\\!\\left(\\sqrt{2/\\varepsilon}\\,x\\right)+D_{-3/2}\\!\\left(-\\sqrt{2/\\varepsilon}\\,x\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{1}{\\sqrt{\\sin 1}} \\Bigg[ \\sqrt{|\\sin x|} + \\Big(\\frac{\\epsilon}{2}\\Big)^{1/4} e^{-x^{2}/(2\\epsilon)} \\Big( D_{-3/2}\\!\\Big(\\frac{\\sqrt{2}x}{\\sqrt{\\epsilon}}\\Big) + D_{-3/2}\\!\\Big(-\\frac{\\sqrt{2}x}{\\sqrt{\\epsilon}}\\Big) \\Big) - \\sqrt{|x|} \\Bigg] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx \\frac{1}{\\sqrt{\\sin 1}}\\sqrt{|\\sin x|} + \\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}}\\left(\\frac{\\sqrt{\\pi}}{2^{3/4}} V\\!\\bigl(1,\\sqrt{2}\\,\\frac{x}{\\sqrt{\\epsilon}}\\bigr) e^{-x^{2}/(2\\epsilon)} - \\sqrt{|x|}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{1}{\\sqrt{\\sin 1}}\\Bigg[ \\sqrt{|\\sin x|} - \\sqrt{|x|} + \\epsilon^{1/4}\\,\\frac{\\Gamma\\!\\big(\\frac{3}{4}\\big)}{\\sqrt{\\pi}}\\;{}_1F_1\\!\\Big(-\\frac{1}{4};\\frac{1}{2};-\\frac{x^2}{\\epsilon}\\Big) \\Bigg] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx\\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}+\\varepsilon^{1/4}\\frac{\\Gamma(3/4)}{\\sqrt\\pi\\,\\sqrt{\\sin 1}}\\left[e^{-x^{2}/\\varepsilon}M\\!\\left(\\frac{3}{4},\\frac{1}{2},\\frac{x^{2}}{\\varepsilon}\\right)-\\sqrt{\\frac{|x|}{\\sqrt\\varepsilon}}\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}} + \\epsilon^{1/4} \\left[\\frac{\\sqrt{\\pi}}{2^{3/4}\\sqrt{\\sin 1}} e^{-x^2/(2\\epsilon)} V\\!\\left(1,\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\right) - \\sqrt{\\frac{|x|}{\\epsilon^{1/2}\\sin 1}}\\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)=\\sqrt{\\frac{|\\sin x|}{\\sin 1}}+\\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}}\\left[V\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)-\\left|\\frac{x}{\\sqrt{\\epsilon}}\\right|^{1/2}\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{(\\epsilon/128)^{1/4}}{\\sqrt{\\sin(1)}}\\sqrt{\\frac{\\sin|x|}{|x|}}\\,e^{-x^{2}/(2\\epsilon)}\\Big[D_{-3/2}\\!\\bigl(x\\sqrt{2/\\epsilon}\\bigr)+D_{-3/2}\\!\\bigl(-x\\sqrt{2/\\epsilon}\\bigr)\\Big]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{1}{\\sqrt{\\sin 1}} \\Big[ \\sqrt{|\\sin x|} - \\sqrt{|x|} + \\epsilon^{1/4} Y(x/\\sqrt{\\epsilon}) \\Big],\\; Y''+2\\xi Y' - Y = 0,\\; Y(\\xi)\\sim\\sqrt{|\\xi|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)\\sim \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}} + \\epsilon^{1/4} \\left[ \\frac{1}{\\sqrt{\\sin 1}}\\,U\\!\\Big(-\\frac14,\\frac12,-\\frac{x^2}{\\epsilon}\\Big) - \\frac{\\sqrt{|x|}}{\\sqrt{\\sin 1}} \\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 \\frac{|sin(x)|^{1/2}}{\\sqrt{sin(1)}} + \\frac{\\epsilon^{1/4} \\Gamma(3/4)}{\\sqrt{\\pi sin(1)}} M\\left(-\\frac{1}{4}, \\frac{1}{2}, -\\frac{x^2}{\\epsilon}\\right) - \\frac{|x|^{1/2}}{\\sqrt{sin(1)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{\\sqrt{|\\,\\sin x\\,|}}{\\sqrt{\\sin 1}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\frac{1}{\\sqrt{\\sin 1}}\\Big[ \\sqrt{|\\sin x|} - \\sqrt{|x|} + \\epsilon^{1/4}\\,\\frac{\\Gamma(3/4)}{\\sqrt{\\pi}}\\; {}_1F_1\\!\\Big(-\\frac{1}{4};\\frac{1}{2};-\\frac{x^{2}}{\\epsilon}\\Big) \\Big] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y_{\\text{unif}}(x)=\\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}+\\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}}\\!\\left[\\frac{\\Gamma(3/4)}{\\Gamma(1/2)}e^{-x^2/\\epsilon}\\,{}_1F_1\\!\\Big(\\frac{3}{4};\\frac{1}{2};\\frac{x^2}{\\epsilon}\\Big)-\\Big(\\frac{|x|}{\\sqrt{\\epsilon}}\\Big)^{1/2}\\right]\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}} \\,\\frac{e^{-x^2/(2\\varepsilon)}}{2^{3/4}\\,\\Gamma(3/4)}\\,\\Big[ D_{-3/2}\\!\\Big(\\frac{\\sqrt{2}\\,x}{\\sqrt{\\varepsilon}}\\Big) + i\\, D_{-3/2}\\!\\Big(-\\frac{\\sqrt{2}\\,x}{\\sqrt{\\varepsilon}}\\Big) \\Big]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\frac{\\sqrt{|\\sin x|} - \\sqrt{|x|}}{\\sqrt{\\sin 1}} + \\epsilon^{1/4}\\,\\frac{2^{-7/4}}{\\sqrt{\\sin 1}}\\,e^{-x^{2}/(2\\epsilon)}\\Big(D_{-3/2}\\!\\big(\\sqrt{2}\\,x/\\sqrt{\\epsilon}\\big)+D_{-3/2}\\!\\big(-\\sqrt{2}\\,x/\\sqrt{\\epsilon}\\big)\\Big) + \\mathcal{O}(\\epsilon^{1/2}) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{\\sqrt{|\\sin(x)|}}{\\sqrt{\\sin(1)}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}+\\epsilon^{1/4}\\frac{\\Gamma(\\tfrac34)}{\\sqrt{\\pi\\sin 1}}e^{-x^{2}/\\epsilon}M(\\tfrac34,\\tfrac12,\\tfrac{x^{2}}{\\epsilon})-\\sqrt{\\frac{|x|}{\\sin 1}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x)=\\frac{\\sqrt{|\\sin x|}}{\\sqrt{|\\sin 1|}}+\\frac{\\epsilon^{1/4}}{\\sqrt{|\\sin 1|}}\\left[e^{-x^2/(2\\epsilon)}\\Big(2^{-7/4}U\\!\\big(1,\\tfrac{\\sqrt{2}x}{\\sqrt{\\epsilon}}\\big)+\\sqrt{\\pi}\\,2^{-3/4}V\\!\\big(1,\\tfrac{\\sqrt{2}x}{\\sqrt{\\epsilon}}\\big)\\Big)-\\sqrt{\\tfrac{|x|}{\\sqrt{\\epsilon}}}\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}} + \\frac{\\epsilon^{1/4}}{2^{7/4}\\sqrt{\\sin 1}} e^{-x^{2}/(2\\epsilon)}\\Big[ D_{-3/2}\\!\\Big(\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Big) + D_{-3/2}\\!\\Big(-\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Big) \\Big] - \\frac{\\sqrt{|x|}}{\\sqrt{\\sin 1}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}} + \\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}} \\frac{D_{-3/2}\\!\\big(\\sqrt{2}\\,x/\\sqrt{\\epsilon}\\big) + D_{-3/2}\\!\\big(-\\sqrt{2}\\,x/\\sqrt{\\epsilon}\\big)}{2\\,D_{-3/2}(0)} - \\sqrt{\\frac{|x|}{\\sin 1}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}} + \\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}} \\Bigl( \\frac{\\Gamma(3/4)}{\\sqrt{\\pi}} \\, {}_1F_1\\!\\Bigl(-\\frac14;\\frac12;-\\frac{x^2}{\\epsilon}\\Bigr) - \\Bigl|\\frac{x}{\\sqrt{\\epsilon}}\\Bigr|^{1/2} \\Bigr) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_{\\text{unif}}(x)=\\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}+\\frac{\\epsilon^{1/4}}{2^{7/4}\\sqrt{\\sin 1}}e^{-x^2/(2\\epsilon)}\\!\\left[D_{-3/2}\\!\\left(\\frac{\\sqrt{2}x}{\\sqrt{\\epsilon}}\\right)+D_{-3/2}\\!\\left(-\\frac{\\sqrt{2}x}{\\sqrt{\\epsilon}}\\right)\\right]-\\frac{\\sqrt{|x|}}{\\sqrt{\\sin 1}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\sqrt{\\frac{|\\sin x|}{\\sin 1}} + \\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}} \\left[ \\frac{e^{-x^2/(2\\epsilon)}}{2^{5/4}} \\bigl( D_{-3/2}\\!\\bigl(\\sqrt{2/\\epsilon}\\,x\\bigr) + D_{-3/2}\\!\\bigl(-\\sqrt{2/\\epsilon}\\,x\\bigr) \\bigr) - \\sqrt{\\Bigl|\\frac{x}{\\sqrt{\\epsilon}}\\Bigr|} \\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\frac{1}{\\sqrt{\\sin 1}} \\biggl\\{ \\sqrt{|\\sin x|} + \\epsilon^{1/4} e^{-x^2/(2\\epsilon)} \\Big[ D_{-3/2}\\Big(\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Big) + D_{-3/2}\\Big(-\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Big) \\Big] - \\sqrt{|x|} \\biggr\\} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\rm unif}(x) = \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}} + \\epsilon^{1/4} Y\\!\\Bigl(\\frac{x}{\\sqrt{\\epsilon}}\\Bigr) - \\frac{\\sqrt{|x|}}{\\sqrt{\\sin 1}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\sqrt{\\frac{|\\sin x|}{\\sin 1}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim \\sqrt{\\frac{|\\sin(x)|}{\\sin(1)}}+\\frac{\\epsilon^{1/4}}{\\sqrt{\\sin(1)}}\\Bigl[\\Psi\\!\\bigl(\\tfrac{x}{\\sqrt{\\epsilon}}\\bigr)-\\sqrt{\\bigl|\\tfrac{x}{\\sqrt{\\epsilon}}\\bigr|}\\Bigr]\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x) = \\sqrt{\\frac{|\\sin(x)|}{\\sin(1)}} + \\frac{\\epsilon^{1/4}}{\\sqrt{\\sin(1)}} \\exp\\!\\left(-\\frac{x^2}{\\epsilon}\\right) \\frac{\\Gamma(3/4)}{\\sqrt{\\pi}} \\, {}_1F_1\\!\\Bigl(\\frac{3}{4}; \\frac{1}{2}; \\frac{x^2}{\\epsilon}\\Bigr) - \\sqrt{\\frac{|x|}{\\sin(1)}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y_{\\text{unif}}(x)=\\frac{|\\sin x|^{1/2}-|x|^{1/2}}{\\sqrt{\\sin 1}}+\\epsilon^{1/4}\\frac{\\Gamma(3/4)}{\\sqrt{\\pi\\sin 1}}\\;{}_1F_1\\!\\Big(-\\frac14;\\frac12;-\\frac{x^2}{\\epsilon}\\Big)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\frac{\\sqrt{|\\sin(x)|} - \\sqrt{|x|}}{\\sqrt{\\sin(1)}} + \\epsilon^{1/4}\\,\\frac{\\sqrt{\\pi}}{2^{3/4}\\,\\sqrt{\\sin(1)}}\\,\\exp\\!\\Bigl(-\\frac{x^2}{2\\epsilon}\\Bigr)\\,D_{-3/2}\\!\\Bigl(\\sqrt{2}\\,\\frac{x}{\\sqrt{\\epsilon}}\\Bigr)\\,. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\sqrt{\\frac{|\\sin x|}{\\sin 1}} + \\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}} \\Bigg[ \\frac{e^{-x^2/(2\\epsilon)}}{2^{7/4}} \\Big( D_{-3/2}\\!\\big(\\sqrt{2}\\,\\tfrac{x}{\\sqrt{\\epsilon}}\\big) + D_{-3/2}\\!\\big(-\\sqrt{2}\\,\\tfrac{x}{\\sqrt{\\epsilon}}\\big) \\Big) - \\Big|\\tfrac{x}{\\sqrt{\\epsilon}}\\Big|^{1/2} \\Bigg] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)\\sim \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\displaystyle y(x)\\approx\\sqrt{\\frac{|\\sin x|}{\\sin 1}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\sqrt{\\frac{|\\sin(x)|}{\\sin(1)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\rm unif}(x) = \\sqrt{\\frac{|\\sin x|}{\\sin 1}} + \\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}} \\Big[ \\frac{\\sqrt{\\pi}}{2^{3/4}}\\,V(1,\\frac{\\sqrt{2}x}{\\sqrt{\\epsilon}}) - \\Big|\\frac{x}{\\sqrt{\\epsilon}}\\Big|^{1/2} \\Big] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) \\;=\\; \\frac{1}{\\sqrt{\\sin 1}}\\Bigl(\\sqrt{|\\sin x|} - \\sqrt{|x|}\\Bigr) \\;+\\; \\epsilon^{1/4}\\,\\frac{\\sqrt{\\pi}}{2^{3/4}\\,\\sqrt{\\sin 1}}\\,\\exp\\!\\Bigl(-\\frac{x^{2}}{2\\epsilon}\\Bigr)\\,V\\!\\Bigl(1,\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Bigr) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}} + \\epsilon^{1/4}\\left[ Y\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right) - \\frac{1}{\\sqrt{\\sin 1}}\\left|\\frac{x}{\\sqrt{\\epsilon}}\\right|^{1/2}\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\;\\approx\\; \\frac{\\sqrt{|\\sin x|} - \\sqrt{|x|}}{\\sqrt{\\sin 1}} \\;+\\; \\epsilon^{1/4}\\,\\frac{\\Gamma(3/4)}{\\sqrt{\\pi}\\,\\sqrt{\\sin 1}}\\;{}_1F_1\\!\\Big(-\\frac{1}{4};\\frac{1}{2};-\\frac{x^2}{\\epsilon}\\Big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\sqrt{\\frac{|\\sin x|}{\\sin 1}} + \\epsilon^{1/4} \\sqrt{\\frac{1}{\\sin 1}} \\left[ \\mathcal{Z}\\!\\Bigl(\\frac{x}{\\sqrt{\\epsilon}}\\Bigr) - \\sqrt{\\Bigl|\\frac{x}{\\sqrt{\\epsilon}}\\Bigr|} \\right] }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)=\\frac{1}{\\sqrt{\\sin 1}}\\left[\\sqrt{|\\sin x|}+ \\varepsilon^{1/4}\\frac{\\Gamma(3/4)}{\\sqrt{\\pi}}\\,M\\!\\left(-\\tfrac14,\\tfrac12,-\\frac{x^2}{\\varepsilon}\\right)-\\sqrt{|x|}\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\displaystyle y_{\\text{unif}}(x)=\\frac{\\sqrt{|\\sin x|}-\\sqrt{|x|}}{\\sqrt{\\sin 1}}+\\epsilon^{1/4}\\frac{\\Gamma(3/4)}{\\sqrt{\\pi\\sin 1}}e^{-x^2/\\epsilon}M\\!\\left(\\tfrac34,\\tfrac12,\\tfrac{x^2}{\\epsilon}\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}} + \\epsilon^{1/4}\\,\\frac{\\Gamma(3/4)}{\\sqrt{\\pi\\,\\sin 1}}\\,e^{-x^2/\\epsilon}\\,M\\!\\big(\\tfrac34,\\tfrac12,\\tfrac{x^2}{\\epsilon}\\big) - \\sqrt{\\frac{|x|}{\\sin 1}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)=\\sqrt{\\frac{|\\sin x|}{\\sin 1}}+\\varepsilon^{1/4}\\frac{\\Gamma(3/4)}{\\sqrt{\\pi\\sin 1}}e^{-x^{2}/\\varepsilon}M\\!\\left(\\tfrac34,\\tfrac12,\\tfrac{x^{2}}{\\varepsilon}\\right)-\\sqrt{\\frac{|x|}{\\sin 1}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}+\\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}}\\,2^{-7/4}e^{-x^2/(2\\epsilon)}\\left[D_{-3/2}\\!\\left(\\frac{\\sqrt{2}x}{\\sqrt{\\epsilon}}\\right)+D_{-3/2}\\!\\left(-\\frac{\\sqrt{2}x}{\\sqrt{\\epsilon}}\\right)\\right]-\\frac{\\sqrt{|x|}}{\\sqrt{\\sin 1}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)=\\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}+\\epsilon^{1/4}\\frac{1}{4\\sqrt{\\sin 1}}e^{-x^{2}/(2\\epsilon)}\\left[D_{-3/2}\\!\\left(\\sqrt{\\frac{2}{\\epsilon}}x\\right)+D_{-3/2}\\!\\left(-\\sqrt{\\frac{2}{\\epsilon}}x\\right)\\right]-\\frac{\\sqrt{|x|}}{\\sqrt{\\sin 1}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\frac{1}{\\sqrt{\\sin(1)}}\\Big[ \\sqrt{|\\sin(x)|}-\\sqrt{|x|}+\\frac{\\epsilon^{1/4}}{2^{7/4}}e^{-x^{2}/(2\\epsilon)}\\big(D_{-3/2}(\\sqrt{2/\\epsilon}\\,x)+D_{-3/2}(-\\sqrt{2/\\epsilon}\\,x)\\big)\\Big]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)=\\frac{\\sqrt{|\\sin x|}-\\sqrt{|x|}}{\\sqrt{\\sin 1}}+\\epsilon^{1/4}\\frac{\\sqrt{\\pi}}{2^{3/4}\\sqrt{\\sin 1}}e^{-x^2/(2\\epsilon)}\\left[V\\!\\left(1,\\sqrt{2}\\frac{x}{\\sqrt{\\epsilon}}\\right)+V\\!\\left(1,-\\sqrt{2}\\frac{x}{\\sqrt{\\epsilon}}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\frac{1}{\\sqrt{\\sin 1}}\\Big[ \\sqrt{|\\sin x|} - \\sqrt{|x|} + \\epsilon^{1/4}\\,\\mathcal{Y}\\!\\Big(\\frac{x}{\\sqrt{\\epsilon}}\\Big) \\Big] }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x) = \\sqrt{\\frac{|\\sin x|}{\\sin 1}} + \\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}} \\left( \\frac{e^{-x^2/(2\\epsilon)}}{2^{7/4}} \\left[ D_{-3/2}\\!\\left(\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\right) + D_{-3/2}\\!\\left(-\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\right) \\right] - \\sqrt{\\Big|\\frac{x}{\\sqrt{\\epsilon}}\\Big|} \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)=C\\left[\\sqrt{\\frac{\\sin(|x|)}{\\sin(1)}}+\\epsilon^{1/4}Y_0\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)-\\sqrt{|x|}\\right],\\; C=\\frac1{\\sqrt{\\sin(1)}}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}+O(\\epsilon^{1/4})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\sqrt{\\frac{|\\sin x|}{\\sin 1}} + \\frac{\\varepsilon^{1/4}}{\\sqrt{\\sin 1}}\\left[ e^{-x^{2}/\\varepsilon}\\,M\\!\\left(\\frac34,\\frac12,\\frac{x^{2}}{\\varepsilon}\\right) - \\left(\\frac{|x|}{\\varepsilon^{1/2}}\\right)^{1/2}\\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin(1)}} + \\frac{\\epsilon^{1/4}}{\\sqrt{\\sin(1)}}\\left[ \\frac{\\sqrt{\\pi}}{2^{3/4}} \\exp\\!\\left(-\\frac{x^2}{2\\epsilon}\\right) V\\!\\left(1,\\sqrt{2}\\,\\frac{x}{\\sqrt{\\epsilon}}\\right) - \\left|\\frac{x}{\\sqrt{\\epsilon}}\\right|^{1/2} \\right] \\quad (\\epsilon \\to 0^+).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx \\frac{1}{\\sqrt{\\sin 1}}\\Bigl[ \\sqrt{|\\sin x|}-\\sqrt{|x|}+(2\\varepsilon)^{1/4}e^{-x^{2}/(2\\varepsilon)}\\Re\\!\\bigl(D_{1/2}(i\\sqrt{2}\\,x/\\sqrt{\\varepsilon})\\bigr)\\Bigr]\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\sqrt{\\frac{|\\sin(x)|}{\\sin(1)}}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}} + \\epsilon^{1/4} \\frac{e^{-x^2/(2\\epsilon)}}{2^{5/4} \\sqrt{\\sin 1}} \\Bigl[ D_{-3/2}\\!\\bigl(\\tfrac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\bigr) + D_{-3/2}\\!\\bigl(-\\tfrac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\bigr) \\Bigr] - \\frac{\\sqrt{|x|}}{\\sqrt{\\sin 1}} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\sqrt{\\frac{|\\sin x|}{\\sin 1}} + \\frac{\\epsilon^{1/4}}{2^{7/4}\\sqrt{\\sin 1}}\\Biggl[ \\exp\\!\\Big(-\\frac{x^2}{2\\epsilon}\\Big) D_{-3/2}\\!\\Big(-\\sqrt{\\frac{2}{\\epsilon}}\\,x\\Big) - 2^{7/4}\\sqrt{\\Big|\\frac{x}{\\sqrt{\\epsilon}}\\Big|}\\Biggr] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\frac{\\sqrt{|\\sin x|}-\\sqrt{|x|}}{\\sqrt{\\sin 1}} + \\epsilon^{1/4}\\,\\frac{e^{-x^{2}/(2\\epsilon)}}{2^{3/4}\\sqrt{\\pi\\,\\sin 1}}\\,\\Gamma\\!\\Big(\\frac34\\Big)\\Big[ D_{-3/2}\\!\\Big(\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Big)+D_{-3/2}\\!\\Big(-\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Big)\\Big] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{1}{\\sqrt{\\sin 1}}\\left[\\sqrt{|\\sin x|}-\\sqrt{|x|}+\\epsilon^{1/4}\\frac{\\Gamma(3/4)}{\\sqrt{\\pi}}e^{-x^{2}/\\epsilon}M\\!\\left(\\frac{3}{4},\\frac{1}{2},\\frac{x^{2}}{\\epsilon}\\right)\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx \\frac{1}{\\sqrt{\\sin 1}}\\Big(\\sqrt{|\\sin x|}-|x|^{1/2}\\Big)+\\epsilon^{1/4}\\frac{\\Gamma(\\frac34)}{\\sqrt{\\pi\\sin 1}}\\;{}_1F_1\\!\\Big(-\\frac14;\\frac12;-\\frac{x^2}{\\epsilon}\\Big)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}} + \\frac{1}{\\sqrt{\\sin 1}} \\Big[ \\epsilon^{1/4} Y\\!\\Big(\\frac{x}{\\sqrt{\\epsilon}}\\Big) - \\sqrt{|x|} \\Big] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{1}{\\sqrt{\\sin 1}} \\left[ \\sqrt{|\\sin x|} - \\sqrt{|x|} + \\epsilon^{1/4} 2^{-7/4} \\exp\\!\\Big(-\\frac{x^2}{2\\epsilon}\\Big) D_{-3/2}\\!\\Big(-x\\sqrt{\\frac{2}{\\epsilon}}\\Big) \\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\, y(x) \\approx \\frac{1}{\\sqrt{\\sin 1}}\\Big[ \\sqrt{|\\sin x|} - \\sqrt{|x|} + \\frac{\\epsilon^{1/4}}{2^{5/4}}e^{-x^{2}/(2\\epsilon)}\\big( D_{-3/2}(\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}) + D_{-3/2}(-\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}) \\big) \\Big] \\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\sqrt{\\frac{|\\sin x|}{\\sin 1}} - \\sqrt{\\frac{|x|}{\\sin 1}} + \\frac{\\epsilon^{1/4}}{2^{5/4}\\sqrt{\\sin 1}}\\,e^{-x^{2}/(2\\epsilon)}\\,\\Re\\!\\Big[D_{-3/2}\\!\\big(-\\sqrt{2/\\epsilon}\\,x\\big)\\Big] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\frac{1}{\\sqrt{\\sin 1}} \\Bigg[ \\sqrt{|\\sin x|} - \\sqrt{|x|} + \\epsilon^{1/4} \\, 2^{-7/4} e^{-x^{2}/(2\\epsilon)} \\Big( D_{-3/2}\\!\\Big(-\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Big) + D_{-3/2}\\!\\Big(\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Big) \\Big) \\Bigg] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}} + \\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}}\\left[ \\frac{\\Gamma(3/4)}{\\sqrt{\\pi}}\\;{}_1F_1\\!\\Big(-\\frac14;\\frac12;-\\frac{x^2}{\\epsilon}\\Big) - \\sqrt{\\Big|\\frac{x}{\\sqrt{\\epsilon}}\\Big|}\\right]\\qquad (-1\\le x\\le1,\\;\\epsilon\\to0^+). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}} + \\epsilon^{1/4}\\,\\frac{\\Gamma(3/4)}{\\sqrt{\\pi\\,\\sin 1}} \\left[ e^{-x^{2}/\\epsilon}\\,M\\!\\Big(\\frac{3}{4},\\frac{1}{2},\\frac{x^{2}}{\\epsilon}\\Big) - \\Big(\\frac{|x|}{\\sqrt{\\epsilon}}\\Big)^{1/2} \\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{\\sqrt{\\lvert\\sin x\\rvert}}{\\sqrt{\\sin 1}} + e^{-x^{2}/(2\\epsilon)}\\!\\Bigg[\\frac{\\epsilon^{1/4}}{2^{7/4}\\sqrt{\\sin 1}}\\Big(D_{-3/2}\\!\\bigl(-\\sqrt{2}\\,x/\\sqrt{\\epsilon}\\bigr)+D_{-3/2}\\!\\bigl(\\sqrt{2}\\,x/\\sqrt{\\epsilon}\\bigr)\\Big)-\\frac{\\sqrt{\\lvert x\\rvert}}{\\sqrt{\\sin 1}}\\Bigg] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_{\\text{unif}}(x)=\\sqrt{\\frac{|\\sin x|}{\\sin 1}}+\\frac{\\varepsilon^{1/4}}{2^{7/4}\\sqrt{\\sin 1}}\\left[\\exp\\!\\left(-\\frac{x^2}{2\\varepsilon}\\right)D_{-3/2}\\!\\left(-\\frac{\\sqrt{2}\\,x}{\\sqrt{\\varepsilon}}\\right)-\\sqrt{\\frac{|x|}{\\sqrt{\\varepsilon}}}\\right]+o(\\varepsilon^{1/4})\\ (\\varepsilon\\to0^+)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x) = \\frac{|\\sin x|^{1/2}}{\\sqrt{\\sin 1}} + \\frac{\\epsilon^{1/4}}{2^{7/4} \\sqrt{\\sin 1}} \\exp\\!\\bigl(-\\frac{x^2}{2\\epsilon}\\bigr) \\Bigl[ D_{-3/2}\\!\\bigl(\\sqrt{2/\\epsilon}\\,x\\bigr) + D_{-3/2}\\!\\bigl(-\\sqrt{2/\\epsilon}\\,x\\bigr) \\Bigr] - \\frac{|x|^{1/2}}{\\sqrt{\\sin 1}}.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{\\sqrt{|\\sin x|}-\\sqrt{|x|}}{\\sqrt{\\sin 1}} + \\frac{\\sqrt{\\pi}\\,\\epsilon^{1/4}}{2^{3/4}\\sqrt{\\sin 1}}\\,\\exp\\!\\Big(-\\frac{x^{2}}{2\\epsilon}\\Big)\\,V\\!\\Big(1,\\sqrt{\\frac{2}{\\epsilon}}\\,x\\Big)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\simeq \\sqrt{\\frac{|\\sin x|}{\\sin 1}} + \\epsilon^{1/4} \\frac{\\Gamma(3/4)}{\\sqrt{\\pi\\,\\sin 1}} \\exp\\!\\Big(-\\frac{x^2}{2\\epsilon}\\Big) M\\!\\Big(\\frac34,\\frac12,\\frac{x^2}{\\epsilon}\\Big) - \\sqrt{\\frac{|x|}{\\sin 1}}\\exp\\!\\Big(-\\frac{x^2}{2\\epsilon}\\Big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\frac{1}{\\sqrt{\\sin(1)}}\\Big(\\sqrt{|\\sin(x)|} - \\sqrt{|x|}\\Big) + \\epsilon^{1/4} \\frac{\\Gamma(3/4)}{\\sqrt{\\pi \\sin(1)}}\\, {}_1F_1\\!\\Big(-\\frac{1}{4};\\frac{1}{2};-\\frac{x^2}{\\epsilon}\\Big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)=\\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}+\\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}}\\left[\\frac{\\Gamma(3/4)}{\\sqrt{\\pi}}e^{-x^{2}/\\epsilon}\\,{}_1F_1\\!\\left(\\frac{3}{4};\\frac12;\\frac{x^{2}}{\\epsilon}\\right)-\\left|\\frac{x}{\\sqrt{\\epsilon}}\\right|^{1/2}\\right]+O(\\epsilon^{1/2})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y_{\\text{unif}}(x)=\\sqrt{\\frac{|\\,\\sin x\\,|}{\\sin 1}}+\\frac{\\varepsilon^{1/4}}{\\sqrt{\\sin 1}}\\Big[\\exp(-x^{2}/\\varepsilon)\\,{}_1F_1(\\tfrac34;\\tfrac12;x^{2}/\\varepsilon)-(\\tfrac{|x|}{\\sqrt{\\varepsilon}})^{1/2}\\Big]\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\sqrt{\\frac{|\\sin x|}{\\sin 1}} + \\frac{\\epsilon^{1/4}\\,\\Gamma(3/4)}{\\sqrt{\\pi\\,\\sin 1}}\\,{}_1F_1\\!\\Big(-\\frac14;\\frac12;-\\frac{x^2}{\\epsilon}\\Big) - \\sqrt{\\frac{|x|}{\\sin 1}} \\qquad (\\epsilon\\to0^+). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\sqrt{\\frac{\\sin|x|}{\\sin 1}}+\\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}}\\frac{\\Gamma(3/4)}{\\sqrt{\\pi}}e^{-x^2/\\epsilon}{}_1F_1(\\tfrac34;\\tfrac12;\\tfrac{x^2}{\\epsilon})-\\frac{1}{\\sqrt{\\sin 1}}\\sqrt{|x|}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}}+\\epsilon^{1/4}\\frac{\\Gamma(3/4)}{\\sqrt{\\pi}\\,4^{1/4}\\sqrt{\\sin 1}}\\;{}_1F_1\\!\\Big(-\\frac14;\\frac12;-4\\frac{x^2}{\\epsilon}\\Big)-\\sqrt{\\frac{|x|}{\\sin 1}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\sqrt{\\frac{|\\sin(x)|}{\\sin(1)}} \\text{ as } \\epsilon \\to 0^+}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx \\frac{1}{\\sqrt{\\sin 1}}\\Big[\\sqrt{|\\sin x|}+\\epsilon^{1/4}\\big(\\sqrt{2}\\,e^{-x^{2}/(2\\epsilon)}(D_{-3/2}(\\tfrac{\\sqrt{2}x}{\\sqrt{\\epsilon}})+D_{-3/2}(-\\tfrac{\\sqrt{2}x}{\\sqrt{\\epsilon}}))-\\sqrt{|\\tfrac{x}{\\sqrt{\\epsilon}}|}\\big)\\Big]\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x)=\\sqrt{\\frac{|\\sin x|}{\\sin 1}}+\\varepsilon^{1/4}\\,\\frac{1}{\\sqrt{\\sin 1}}\\Bigl[\\frac{\\Gamma(3/4)}{\\sqrt\\pi}e^{-x^{2}/\\varepsilon}\\,{}_1F_1\\!\\bigl(\\tfrac34;\\tfrac12;\\tfrac{x^{2}}{\\varepsilon}\\bigr)-\\sqrt{\\frac{|x|}{\\sqrt\\varepsilon}}\\Bigr]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\frac{1}{\\sqrt{\\sin 1}} \\Bigg[ \\sqrt{|\\sin x|} + \\epsilon^{1/4}\\,\\frac{\\Gamma(3/4)}{\\sqrt{\\pi}}\\,e^{-x^{2}/\\epsilon}\\,{}_1F_{1}\\!\\Big(\\frac{3}{4};\\frac{1}{2};\\frac{x^{2}}{\\epsilon}\\Big) - \\sqrt{|x|} \\Bigg] \\qquad (\\epsilon\\to0^{+}) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}} + \\frac{\\varepsilon^{1/4}}{2^{7/4}\\sqrt{\\sin 1}} \\exp\\!\\Big(-\\frac{x^{2}}{2\\varepsilon}\\Big) \\Big[ D_{-3/2}\\!\\Big(\\frac{\\sqrt{2}x}{\\sqrt{\\varepsilon}}\\Big) + D_{-3/2}\\!\\Big(-\\frac{\\sqrt{2}x}{\\sqrt{\\varepsilon}}\\Big) \\Big] - \\sqrt{\\frac{|x|}{\\sin 1}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}} + \\epsilon^{1/4}\\,\\frac{\\Gamma(3/4)}{\\sqrt{\\pi}\\,\\sqrt{\\sin 1}}\\,e^{-x^{2}/\\epsilon}\\,M\\!\\Big(\\frac{3}{4},\\frac{1}{2},\\frac{x^{2}}{\\epsilon}\\Big) - \\frac{\\sqrt{|x|}}{\\sqrt{\\sin 1}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\sqrt{\\frac{|\\sin x|}{\\sin 1}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{\\sqrt{|\\sin(x)|}}{\\sqrt{\\sin(1)}}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\sqrt{\\frac{|\\sin x|}{\\sin 1}} + \\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}} \\Bigg[ \\frac{e^{-x^{2}/(2\\epsilon)}}{2^{7/4}} \\Big( D_{-3/2}\\!\\Big(\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Big) + D_{-3/2}\\!\\Big(-\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Big) \\Big) - \\sqrt{\\frac{|x|}{\\sqrt{\\epsilon}}} \\Bigg] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x)=\\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}+\\frac{\\epsilon^{1/4}}{2^{7/4}\\sqrt{\\sin 1}}\\,e^{-x^{2}/(2\\epsilon)}\\Big[D_{-\\frac32}\\!\\Big(\\sqrt{\\frac{2}{\\epsilon}}\\,x\\Big)+D_{-\\frac32}\\!\\Big(-\\sqrt{\\frac{2}{\\epsilon}}\\,x\\Big)\\Big]-\\frac{\\sqrt{|x|}}{\\sqrt{\\sin 1}}+O(\\epsilon^{1/2}) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}} + \\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}}\\,2^{-7/4}\\,e^{-x^{2}/(2\\epsilon)}\\Big[ D_{-3/2}\\!\\Big(\\sqrt{\\frac{2}{\\epsilon}}\\,x\\Big) + D_{-3/2}\\!\\Big(-\\sqrt{\\frac{2}{\\epsilon}}\\,x\\Big) \\Big] - \\frac{\\sqrt{|x|}}{\\sqrt{\\sin 1}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{\\sqrt{|\\sin(x)|}}{\\sqrt{\\sin(1)}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}} + \\epsilon^{1/4}\\,\\frac{\\Gamma\\!\\bigl(\\frac34\\bigr)}{\\sqrt{\\pi\\,\\sin 1}}\\,e^{-x^2/\\epsilon}\\,M\\!\\Bigl(\\frac34,\\frac12,\\frac{x^2}{\\epsilon}\\Bigr) - \\sqrt{\\frac{|x|}{\\sin 1}}.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sqrt{\\frac{|\\,\\sin x\\,|}{\\sin 1}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{\\sqrt{|\\sin(x)|}}{\\sqrt{\\sin(1)}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\( \\displaystyle y_{\\text{unif}}(x)=\\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}+\\frac{\\varepsilon^{1/4}}{\\sqrt{\\sin 1}}\\Big[\\mathcal{Y}\\!\\big(\\tfrac{x}{\\sqrt{\\varepsilon}}\\big)-\\big(\\tfrac{|x|}{\\varepsilon^{1/2}}\\big)^{1/2}\\Big]\\) (equivalently \\( \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}+\\frac{\\varepsilon^{1/4}}{\\sqrt{\\sin 1}}\\mathcal{Y}(\\tfrac{x}{\\sqrt{\\varepsilon}})-\\frac{\\sqrt{|x|}}{\\sqrt{\\sin 1}}\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\;\\approx\\;\\frac{\\sqrt{|\\sin x|}-\\sqrt{|x|}}{\\sqrt{\\sin 1}}\\;+\\;\\epsilon^{1/4}\\,\\frac{e^{-x^{2}/(2\\epsilon)}}{\\sqrt{2\\pi}}\\Big[\\,D_{-3/2}\\!\\Big(\\sqrt{\\frac{2}{\\epsilon}}\\,x\\Big)+D_{-3/2}\\!\\Big(-\\sqrt{\\frac{2}{\\epsilon}}\\,x\\Big)\\Big]\\, }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{\\sqrt{|\\sin(x)|}}{\\sqrt{\\sin(1)}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)=\\sqrt{\\frac{|\\sin x|}{\\sin 1}}+\\epsilon^{1/4}Y\\!\\big(\\frac{x}{\\sqrt{\\epsilon}}\\big)-\\sqrt{\\frac{|x|}{\\sin 1}}\\) (or explicitly \\( \\sqrt{\\frac{|\\sin x|}{\\sin 1}}+\\epsilon^{1/4}\\frac{\\Gamma(3/4)}{\\sqrt{\\pi\\sin 1}}e^{-x^2/\\epsilon}{}_1F_1(\\frac34;\\frac12;\\frac{x^2}{\\epsilon})-\\sqrt{\\frac{|x|}{\\sin 1}} \\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x)=\\sqrt{\\frac{|\\sin x|}{\\sin 1}}+\\frac{\\varepsilon^{1/4}}{\\sqrt{\\sin 1}}\\left[\\mathcal{Y}\\!\\left(\\frac{x}{\\sqrt{\\varepsilon}}\\right)-\\sqrt{\\frac{|x|}{\\sqrt{\\varepsilon}}}\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\sqrt{\\frac{|\\sin x|}{\\sin 1}} + \\varepsilon^{1/4}\\,\\frac{2^{-7/4}}{\\sqrt{\\sin 1}}\\,e^{-x^{2}/(2\\varepsilon)}\\,D_{-3/2}\\!\\Big(-\\sqrt{2}\\,\\frac{x}{\\sqrt{\\varepsilon}}\\Big)\\qquad (\\varepsilon\\to0^+). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\frac{|\\sin x|^{1/2}}{\\sqrt{\\sin 1}} + \\epsilon^{1/4}\\Bigg[ \\frac{e^{-x^{2}/(2\\epsilon)}}{2^{7/4}\\sqrt{\\sin 1}}\\Big(D_{-3/2}\\!\\Big(\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Big)+D_{-3/2}\\!\\Big(-\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Big)\\Big) - \\frac{|x|^{1/2}}{\\sqrt{\\sin 1}} \\Bigg] \\qquad (\\epsilon\\to0^{+}). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\frac{1}{\\sqrt{\\sin 1}}\\left[\\sqrt{|\\sin x|}-\\sqrt{|x|}+\\epsilon^{1/4}\\frac{\\Gamma(3/4)}{\\sqrt{\\pi}}e^{-x^{2}/\\epsilon}\\,{}_1F_1\\!\\left(\\frac{3}{4};\\frac{1}{2};\\frac{x^{2}}{\\epsilon}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\sqrt{\\frac{|\\sin x|}{\\sin 1}} + \\frac{\\epsilon^{1/4}}{2^{7/4}\\sqrt{\\sin 1}}\\,e^{-x^{2}/(2\\epsilon)}\\Big[ D_{-3/2}\\!\\Big(\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Big) + D_{-3/2}\\!\\Big(-\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Big) \\Big] - \\frac{\\sqrt{|x|}}{\\sqrt{\\sin 1}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x)=\\sqrt{\\frac{|\\sin x|}{\\sin 1}}+\\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}}\\Bigg[\\frac{\\sqrt{\\pi}}{2^{3/4}}e^{-x^{2}/(2\\epsilon)}\\Big(D_{-3/2}\\Big(\\frac{\\sqrt{2}x}{\\sqrt{\\epsilon}}\\Big)+D_{-3/2}\\Big(-\\frac{\\sqrt{2}x}{\\sqrt{\\epsilon}}\\Big)\\Big)-\\sqrt{\\Big|\\frac{x}{\\sqrt{\\epsilon}}\\Big|}\\Bigg]\\,.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}} + \\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}} \\left[ \\frac{\\Gamma(1/2)}{\\Gamma(3/4)}\\,e^{-x^{2}/\\epsilon}\\,{}_1F_{1}\\!\\Big(\\frac34;\\frac12;\\frac{x^{2}}{\\epsilon}\\Big) - \\sqrt{\\frac{|x|}{\\sqrt{\\epsilon}}} \\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x) \\sim \\frac{1}{\\sqrt{\\sin 1}} \\left( \\sqrt{|\\sin x|} - \\sqrt{|x|} + \\epsilon^{1/4}\\,\\frac{\\Gamma(3/4)}{\\sqrt{\\pi}} \\exp\\!\\left(-\\frac{x^{2}}{\\epsilon}\\right) {}_1F_{1}\\!\\left(\\frac{3}{4};\\frac{1}{2};\\frac{x^{2}}{\\epsilon}\\right) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx\\sqrt{\\frac{|\\sin x|}{\\sin 1}}\\,}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)=\\sqrt{\\frac{|\\sin x|}{\\sin 1}}-\\frac{\\sqrt{|x|}}{\\sqrt{\\sin 1}}+\\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}}\\frac{\\Gamma(3/4)}{\\sqrt{\\pi}}e^{-x^2/\\epsilon}M\\!\\left(\\frac{3}{4},\\frac{1}{2},\\frac{x^2}{\\epsilon}\\right)+o(\\epsilon^{1/4})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)=\\sqrt{\\frac{|\\sin x|}{\\sin 1}}+\\epsilon^{1/4}\\frac{\\Gamma(3/4)}{\\sqrt{\\pi\\sin 1}}\\,{}_1F_1\\!\\left(-\\tfrac14;\\tfrac12;-\\tfrac{x^2}{\\epsilon}\\right)-\\sqrt{\\frac{|x|}{\\sin 1}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\frac{1}{\\sqrt{\\sin(1)}} \\left[ \\sqrt{|\\sin(x)|} - \\sqrt{|x|} + \\frac{\\Gamma(3/4)}{\\sqrt{\\pi}} \\epsilon^{1/4} e^{-x^2/\\epsilon} \\, {}_1F_1\\!\\left(\\frac{3}{4}; \\frac{1}{2}; \\frac{x^2}{\\epsilon}\\right) \\right]}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\frac{1}{\\sqrt{\\sin 1}} \\bigg[ \\sqrt{|\\sin x|} - \\sqrt{|x|} + \\epsilon^{1/4}\\,\\frac{\\Gamma(3/4)}{\\sqrt{\\pi}}\\;{}_1F_1\\!\\Big(-\\frac14;\\frac12;-\\frac{x^2}{\\epsilon}\\Big) \\bigg] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}}+\\epsilon^{1/4}\\frac{\\Gamma(3/4)}{\\sqrt{\\pi\\sin 1}}e^{-x^{2}/\\epsilon}M\\!\\left(\\frac34,\\frac12,\\frac{x^{2}}{\\epsilon}\\right)-\\sqrt{\\frac{|x|}{\\sin 1}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}} + \\epsilon^{1/4}\\,\\frac{\\Gamma(3/4)}{\\sqrt{\\pi\\,\\sin 1}}\\;{}_1F_1\\!\\Big(-\\frac{1}{4};\\frac{1}{2};-\\frac{x^2}{\\epsilon}\\Big) - \\sqrt{\\frac{|x|}{\\sin 1}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx\\sqrt{\\frac{|\\sin x|}{\\sin 1}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\displaystyle y_{\\rm unif}(x)\\approx \\frac{1}{\\sqrt{\\sin 1}}\\Big(\\sqrt{|\\sin x|}-\\sqrt{|x|}\\Big)+\\frac{\\epsilon^{1/4}}{2^{7/4}\\sqrt{\\sin 1}}e^{-x^2/(2\\epsilon)}\\Big[D_{-3/2}\\!\\Big(\\frac{\\sqrt{2}x}{\\sqrt{\\epsilon}}\\Big)+D_{-3/2}\\!\\Big(-\\frac{\\sqrt{2}x}{\\sqrt{\\epsilon}}\\Big)\\Big]$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}\\;(\\varepsilon\\to0^+)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}} + \\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}} \\left[ 2^{-7/4} e^{-x^{2}/(2\\epsilon)} \\Big( D_{-3/2}\\!\\Big(\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Big) + D_{-3/2}\\!\\Big(-\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Big) \\Big) - \\Big|\\frac{x}{\\sqrt{\\epsilon}}\\Big|^{1/2} \\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x)=\\sqrt{\\frac{|\\sin x|}{\\sin 1}}+\\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}}\\Bigg[\\frac{e^{-x^{2}/(2\\epsilon)}}{2^{7/4}}\\,D_{-3/2}\\!\\Bigl(-\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Bigr)-\\sqrt{\\frac{|x|}{\\sqrt{\\epsilon}}}\\Bigg]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx \\frac{\\sqrt{|\\sin(x)|}}{\\sqrt{\\sin(1)}} + \\epsilon^{1/4}\\frac{\\Gamma(3/4)}{\\sqrt{\\pi}}\\,{}_1F_1\\!\\left(-\\frac14,\\frac12,\\frac{x^2}{\\epsilon}\\right)-\\frac{\\sqrt{|x|}}{\\sqrt{\\sin(1)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x) \\sim \\sqrt{\\frac{|\\sin(x)|}{\\sin(1)}} + \\frac{\\Gamma\\!\\left(\\frac14\\right)}{2\\sqrt{\\pi\\,\\sin(1)}}\\,\\epsilon^{-1/4}x\\; {}_1F_1\\!\\Bigl(\\frac14,\\frac32,-\\frac{x^2}{\\epsilon}\\Bigr) -\\sqrt{\\frac{|x|}{\\sin(1)}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\simeq \\sqrt{\\frac{|\\sin x|}{\\sin 1}} + \\frac{\\epsilon^{1/4}}{2^{7/4}\\sqrt{\\sin 1}} e^{-x^{2}/(2\\epsilon)} \\Big[ D_{-3/2}\\!\\Big(\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Big) + D_{-3/2}\\!\\Big(-\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Big) \\Big] - \\sqrt{\\frac{|x|}{\\sin 1}}.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\sqrt{\\frac{|\\sin x|}{\\sin 1}} + \\epsilon^{1/4}\\,\\frac{1}{\\sqrt{\\sin 1}}\\left[\\frac{\\Gamma(3/4)}{\\sqrt{\\pi}}\\;{}_1F_1\\!\\Big(-\\frac14;\\frac12;-\\frac{x^2}{\\epsilon}\\Big)-\\sqrt{\\Big|\\frac{x}{\\sqrt{\\epsilon}}\\Big|}\\right] + O(\\epsilon^{5/4}) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x)= \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}+\\frac{\u03b5^{1/4}}{2^{1/4}\\,\\sqrt{\\sin 1}}\\,\\exp\\!\\Big(-\\frac{x^{2}}{2\u03b5}\\Big)\\,\\Big[ D_{-3/2}\\!\\Big(\\frac{\\sqrt{2}\\,x}{\\sqrt{\u03b5}}\\Big)+ D_{-3/2}\\!\\Big(-\\frac{\\sqrt{2}\\,x}{\\sqrt{\u03b5}}\\Big)\\Big]-\\frac{\\sqrt{|x|}}{\\sqrt{\\sin 1}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x) \\sim \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin(1)}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\sqrt{\\frac{|\\sin x|}{\\sin 1}} + \\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}} \\left[ \\frac{e^{-x^2/(2\\epsilon)}}{2^{7/4}} \\Big( D_{-3/2}\\!\\big(\\sqrt{2}\\,x/\\sqrt{\\epsilon}\\big) + D_{-3/2}\\!\\big(-\\sqrt{2}\\,x/\\sqrt{\\epsilon}\\big) \\Big) - \\sqrt{\\big|x/\\sqrt{\\epsilon}\\big|} \\right] \\quad (\\epsilon\\to0^+). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}} + \\epsilon^{1/4}\\,\\frac{1}{\\sqrt{\\sin 1}}\\Big[e^{-x^2/(2\\epsilon)}\\,D_{-3/2}\\!\\Big(-\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Big) - \\Big(\\frac{|x|}{\\sqrt{\\epsilon}}\\Big)^{1/2}\\Big]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\frac{1}{\\sqrt{\\sin 1}} \\left[ \\sqrt{\\sin|x|} - \\sqrt{|x|} + \\epsilon^{1/4}\\,\\frac{\\Gamma(\\tfrac34)}{\\sqrt{\\pi}}\\,e^{-x^{2}/\\epsilon}\\,{}_1F_1\\!\\Big(\\tfrac34;\\tfrac12;\\tfrac{x^{2}}{\\epsilon}\\Big) \\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx\\sqrt{\\frac{|\\sin x|}{\\sin 1}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\frac{1}{\\sqrt{\\sin 1}}\\left[\\sqrt{|\\sin x|}+\\epsilon^{1/4}\\left(Y_0\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)-|x|^{1/2}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x) = \\frac{\\sqrt{|\\,\\sin x\\,|}}{\\sqrt{\\sin 1}} + \\epsilon^{1/4}\\,\\mathcal{Y}\\!\\Big(\\frac{x}{\\sqrt{\\epsilon}}\\Big) - \\frac{\\sqrt{|x|}}{\\sqrt{\\sin 1}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{1}{\\sqrt{\\sin(1)}}\\Big[\\sqrt{|\\sin x|} - \\sqrt{|x|} + \\epsilon^{1/4}\\frac{\\Gamma(3/4)}{\\sqrt{\\pi}}e^{-x^2/\\epsilon}{}_1F_1(\\tfrac{3}{4};\\tfrac12;\\tfrac{x^2}{\\epsilon})\\Big]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}} + \\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}} \\Bigg[ \\frac{e^{-x^{2}/(2\\epsilon)}}{2^{7/4}} \\big( D_{-3/2}(\\sqrt{2}x/\\sqrt{\\epsilon}) + D_{-3/2}(-\\sqrt{2}x/\\sqrt{\\epsilon}) \\big) - \\sqrt{\\frac{|x|}{\\sqrt{\\epsilon}}} \\Bigg] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x) \\sim \\sqrt{\\frac{|\\sin x|}{\\sin 1}}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}} + \\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}}\\left[\\frac{1}{2^{7/4}}e^{-x^2/(2\\epsilon)}\\left(D_{-3/2}\\!\\left(\\frac{\\sqrt2\\,x}{\\sqrt\\epsilon}\\right)+D_{-3/2}\\!\\left(-\\frac{\\sqrt2\\,x}{\\sqrt\\epsilon}\\right)\\right)-\\left|\\frac{x}{\\sqrt\\epsilon}\\right|^{1/2}\\right]\\ (\\epsilon\\to0^+)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}} \\quad \\text{for } -1 \\le x \\le 1.}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x)=\\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}+O(\\epsilon^{1/4})\\ (\\epsilon\\to0^{+})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{1}{\\sqrt{\\sin 1}}\\Big[ \\sqrt{|\\sin x|} + \\epsilon^{1/4}\\Big(e^{-x^2/(2\\epsilon)} D_{-3/2}\\!\\Big(-\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Big) - \\sqrt{\\big|x/\\sqrt{\\epsilon}\\big|}\\Big) \\Big] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x) \\approx \\sqrt{\\dfrac{|\\sin x|}{\\sin 1}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\frac{1}{\\sqrt{\\sin 1}}\\Bigg[ \\sqrt{|\\sin x|} - \\sqrt{|x|} + \\epsilon^{1/4} 2^{-7/4} e^{-x^{2}/(2\\epsilon)} \\Big(D_{-3/2}\\!\\Big(-\\frac{\\sqrt{2}x}{\\sqrt{\\epsilon}}\\Big) - D_{-3/2}\\!\\Big(\\frac{\\sqrt{2}x}{\\sqrt{\\epsilon}}\\Big) \\Big) \\Bigg] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}} + \\frac{\\varepsilon^{1/4}}{\\sqrt{\\sin 1}} \\left[ 2^{-7/4} e^{-x^{2}/(2\\varepsilon)} \\Bigl(D_{-3/2}\\!\\bigl(\\tfrac{x}{\\sqrt{\\varepsilon/2}}\\bigr)+D_{-3/2}\\!\\bigl(-\\tfrac{x}{\\sqrt{\\varepsilon/2}}\\bigr)\\Bigr) - \\sqrt{\\frac{|x|}{\\sqrt{\\varepsilon}}} \\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}} + \\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}} \\Big[ \\sqrt{2}\\,e^{-x^{2}/(2\\epsilon)}\\,D_{-3/2}\\!\\Big(-\\sqrt{2}\\,\\frac{x}{\\sqrt{\\epsilon}}\\Big) - \\sqrt{\\Big|\\frac{x}{\\sqrt{\\epsilon}}\\Big|}\\Big] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)\\sim \\sqrt{\\frac{|\\sin x|}{\\sin 1}}+\\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}}\\left[\\sqrt{\\frac{2}{\\pi}}e^{-x^2/(2\\epsilon)}D_{1/2}\\!\\left(i\\sqrt{2}\\,\\frac{x}{\\sqrt{\\epsilon}}\\right)-\\sqrt{\\left|\\frac{x}{\\sqrt{\\epsilon}}\\right|}\\right]\\ (\\epsilon\\to0^+)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y_{unif}(x)=\\frac{\\sqrt{|\\sin(x)|}-\\sqrt{|x|}}{\\sqrt{\\sin(1)}}+\\frac{\\epsilon^{1/4}}{\\sqrt{\\sin(1)}}\\,Y\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)=\\frac{\\sqrt{|\\sin(x)|}}{\\sqrt{\\sin(1)}}+\\epsilon^{1/4}Y\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)-\\frac{\\sqrt{|x|}}{\\sqrt{\\sin(1)}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{1}{\\sqrt{\\sin 1}} \\left\\{ \\sqrt{|\\sin x|} + \\epsilon^{1/4}\\,\\frac{\\Gamma(3/4)}{\\Gamma(1/2)} \\Big[ e^{-x^{2}/\\epsilon}\\,M\\!\\Big(\\frac34,\\frac12;\\frac{x^{2}}{\\epsilon}\\Big) - \\frac{\\Gamma(1/2)}{\\Gamma(3/4)}\\Big(\\frac{|x|}{\\sqrt{\\epsilon}}\\Big)^{1/2} \\Big] \\right\\}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\sqrt{\\frac{|\\sin x|}{\\sin 1}} + \\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}}\\Bigg[ \\frac{e^{-x^{2}/(2\\epsilon)}}{4\\sqrt{\\pi}\\,2^{1/4}}\\Big(D_{-3/2}\\!\\big(\\tfrac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\big)+D_{-3/2}\\!\\big(-\\tfrac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\big)\\Big)-\\sqrt{\\frac{|x|}{\\sqrt{\\epsilon}}}\\Bigg] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_{\\text{unif}}(x)=\\frac{|\\sin x|^{1/2}}{\\sqrt{\\sin 1}}+\\frac{\\Gamma\\!\\left(\\frac34\\right)\\epsilon^{1/4}}{\\sqrt{\\pi\\,\\sin 1}}\\exp\\!\\left(-\\frac{x^{2}}{\\epsilon}\\right)\\,{}_1F_1\\!\\left(\\frac34;\\frac12;\\frac{x^{2}}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\frac{1}{\\sqrt{\\sin(1)}}\\big(\\sqrt{|\\sin(x)|}-\\sqrt{|x|}\\big)+\\frac{\\epsilon^{1/4}}{\\sqrt{\\sin(1)}}\\frac{\\Gamma(3/4)}{\\sqrt{\\pi}}e^{-x^{2}/\\epsilon}\\,{}_1F_{1}\\!\\left(\\frac{3}{4};\\frac12;\\frac{x^{2}}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx \\frac{1}{\\sqrt{\\sin 1}}\\Big[\\sqrt{|\\sin x|}-\\sqrt{|x|}+\\epsilon^{1/4}\\frac{\\Gamma(3/4)}{\\sqrt{\\pi}}\\,{}_1F_1(-\\tfrac14;\\tfrac12;-\\tfrac{x^2}{\\epsilon})\\Big]\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{1}{\\sqrt{\\sin 1}} \\left[ \\sqrt{|\\sin x|} - |x|^{1/2} + \\epsilon^{1/4}\\,\\frac{\\sqrt{\\pi}}{2^{3/4}} \\exp\\!\\Bigl(-\\frac{x^2}{2\\epsilon}\\Bigr) V\\!\\Bigl(1,\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Bigr) \\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{\\,y(x)\\approx \\frac{1}{\\sqrt{\\sin 1}}\\left[\\sqrt{|\\sin x|}-\\sqrt{|x|}+\\varepsilon^{1/4}\\frac{\\Gamma(3/4)}{\\sqrt{\\pi}}\\,{}_1F_1\\!\\left(-\\frac14;\\frac12;-\\frac{x^2}{\\varepsilon}\\right)\\right]\\,}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\sqrt{\\frac{|\\sin x|}{\\sin 1}} + \\epsilon^{1/4} Y\\!\\big(\\frac{x}{\\sqrt{\\epsilon}}\\big) - \\sqrt{\\frac{|x|}{\\sin 1}},\\ \\epsilon\\to0^{+},\\ \\text{with }Y''+2\\xi Y'-Y=0,\\ Y(\\xi)\\sim\\sqrt{|\\xi|} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\sqrt{\\frac{|\\sin x|}{\\sin 1}} + \\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}} \\left[ \\frac{\\Gamma(3/4)}{\\sqrt{\\pi}}\\,e^{-x^{2}/\\epsilon}\\, {}_1F_1\\!\\Big(\\frac{3}{4};\\frac{1}{2};\\frac{x^{2}}{\\epsilon}\\Big) - \\sqrt{\\frac{|x|}{\\sqrt{\\epsilon}}} \\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)=\\frac{1}{\\sqrt{\\sin 1}}\\Big[\\sqrt{|\\sin x|}-\\sqrt{|x|}+\\epsilon^{1/4}\\frac{\\Gamma(3/4)}{\\sqrt{\\pi}}\\,{}_1F_1(-\\tfrac14;\\tfrac12;-\\tfrac{x^2}{\\epsilon})\\Big]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x)= \\frac{1}{\\sqrt{\\sin 1}}\\Bigg[\\sqrt{|\\sin x|} + \\epsilon^{1/4}\\,\\exp\\!\\Big(-\\frac{x^2}{2\\epsilon}\\Big) D_{-3/2}\\!\\Big(\\sqrt{\\frac{2}{\\epsilon}}\\,x\\Big) \\Bigg] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x)=\\sqrt{\\frac{|\\sin x|}{\\sin 1}}+\\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}}\\Phi\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)-\\sqrt{\\frac{|x|}{\\sin 1}},\\ \\Phi''+2\\xi\\Phi'-\\Phi=0,\\ \\Phi(\\xi)\\sim\\sqrt{|\\xi|}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\sqrt{\\frac{| \\sin x |}{\\sin 1}} + \\epsilon^{1/4} \\frac{1}{\\sqrt{\\sin 1}} \\Bigg\\{ \\sqrt{2}\\, e^{-x^2/(2\\epsilon)} D_{-3/2}\\!\\Big(\\frac{\\sqrt{2}\\,x}{\\sqrt{\\epsilon}}\\Big) - \\sqrt{\\Big|\\frac{x}{\\sqrt{\\epsilon}}\\Big|} \\Bigg\\} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}} \\text{ as } \\epsilon\\to0^+}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y_{\\text{approx}}(x)=\\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}+\\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}}\\left[\\Psi\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)-\\left|\\frac{x}{\\sqrt{\\epsilon}}\\right|^{1/2}\\right],\\ \\Psi(\\xi)=\\frac{e^{-\\xi^{2}/2}}{\\sqrt{2\\pi}}\\left(D_{-3/2}(\\sqrt{2}\\xi)+D_{-3/2}(-\\sqrt{2}\\xi)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = \\frac{1}{\\sqrt{\\sin 1}} \\Big[ \\sqrt{|\\sin x|} - \\sqrt{|x|} + \\epsilon^{1/4} \\frac{\\Gamma(3/4)}{\\sqrt{\\pi}} e^{-x^2/\\epsilon} {}_1F_1\\!\\big(\\frac{3}{4};\\frac{1}{2};\\frac{x^2}{\\epsilon}\\big) \\Big] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\sqrt{\\frac{|\\sin x|}{\\sin 1}} + \\frac{\\epsilon^{1/4}}{\\sqrt{\\sin 1}} \\Bigg[ \\frac{e^{-x^2/(2\\epsilon)}}{2 D_{-3/2}(0)}\\Big( D_{-3/2}\\!\\Big(-\\frac{x}{\\sqrt\\epsilon}\\Big) + D_{-3/2}\\!\\Big(\\frac{x}{\\sqrt\\epsilon}\\Big) \\Big) - \\sqrt{\\Big|\\frac{x}{\\sqrt\\epsilon}\\Big|} \\Bigg] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x)=\\frac{\\sqrt{|\\sin x|}}{\\sqrt{\\sin 1}}+\\frac{\\Gamma(3/4)}{\\sqrt{\\pi\\,\\sin 1}}\\varepsilon^{1/4}\\exp\\!\\Bigl(-\\frac{x^{2}}{\\varepsilon}\\Bigr){}_1F_{1}\\!\\Bigl(\\frac34;\\frac12;\\frac{x^{2}}{\\varepsilon}\\Bigr)-\\frac{\\sqrt{|x|}}{\\sqrt{\\sin 1}}}"
+  }
+]

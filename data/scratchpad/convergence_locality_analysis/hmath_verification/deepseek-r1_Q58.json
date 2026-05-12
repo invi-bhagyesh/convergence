@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{\\frac{6v}{5}}{1+\\sqrt{1+\\frac{3}{5}v}\\,\\cosh\\!\\left(\\sqrt{2v}\\,(x-vt)\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{12}{5} \\text{sech}^2\\left(\\frac{x - ct}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f(x-ct)\\) where \\(f''+\\frac{5}{3}f^3+5f^2-2cf=0\\) (with decay at \\(|\\xi|\\to\\infty\\); also \\((f')^2=\\frac{5}{6}f^2(U-f)(U+f+4)\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{A(A+4)\\,\\sech^{2}\\!\\left(k(x-ct)\\right)}{A\\tanh^{2}\\!\\left(k(x-ct)\\right)+A+4},\\;k=\\dfrac{\\sqrt5\\sqrt{A(A+4)}}{2\\sqrt6},\\;c=\\dfrac{5A^{2}+20A}{12}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{6}{2\\cosh\\!\\left(\\frac{5\\sqrt3}{3}(x-5t)\\right)+1}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{A(A+4)}{2+(A+2)\\cosh\\!\\left(\\sqrt{\\frac{5}{6}A(A+4)}\\left(x-\\frac{5}{12}A(A+4)t\\right)\\right)}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{a(a+4)}{(a+2)\\cosh\\!\\left(\\sqrt{\\frac{5}{6}a(a+4)}\\,\\left(x-\\frac{5a}{12}(a+4)t\\right)\\right)+2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{6}{2\\cosh(\\sqrt{10}(x-5t))+1}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{a(a+4)\\,\\sech^{2}\\!\\left(\\frac12\\sqrt{\\frac56}\\sqrt{a(a+4)}\\left(x-\\frac{5}{12}a(a+4)t\\right)\\right)}{2(a+2)-a\\,\\sech^{2}\\!\\left(\\frac12\\sqrt{\\frac56}\\sqrt{a(a+4)}\\left(x-\\frac{5}{12}a(a+4)t\\right)\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2\\,\\mathrm{sech}^2\\!\\left(\\sqrt5\\left(x-\\frac{25}{3}t\\right)\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{6}{1+2\\cosh\\!\\left(\\sqrt{10}\\,(x-5t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{A\\,\\sech^2\\!\\big(\\delta(x-ct)\\big)}{1+\\kappa^2\\tanh^2\\!\\big(\\delta(x-ct)\\big)}\\), with \\(c=\\tfrac{5}{12}A(A+4),\\ \\kappa=\\sqrt{\\tfrac{A}{A+4}},\\ \\delta=\\tfrac12\\sqrt{\\tfrac56A(A+4)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{\\dfrac{A(A+4)}{2}}{1+\\left(1+\\dfrac{A}{2}\\right)\\cosh\\!\\left(\\sqrt{\\dfrac{5}{6}A(A+4)}\\left(x-\\dfrac{5}{12}A(A+4)\\,t\\right)\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{6}{1+2\\cosh(\\sqrt{10}\\,x-5t)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{6}{1+2\\cosh\\!\\left(\\sqrt{10}\\,(x-5t)\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{\\dfrac{6c}{5}}{\\sqrt{1+\\dfrac{3c}{5}}\\cosh\\!\\left(\\dfrac{6\\sqrt{2c}}{5}(x-ct)\\right)+1}\\ \\text{for }c>0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{12c}{5}\\operatorname{sech}^2\\!\\left(\\sqrt{\\frac{5c}{6}}(x-ct)\\right)\\text{ for }c>0}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\dfrac{5}{2+3\\cosh\\!\\left(\\dfrac{5\\sqrt6}{6}\\left(x-\\dfrac{25}{12}t\\right)\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{16}{3}\\frac{\\sech^{2}\\!\\left(\\frac{2\\sqrt{30}}{9}\\left(x-\\frac{80}{27}t\\right)\\right)}{5-\\sech^{2}\\!\\left(\\frac{2\\sqrt{30}}{9}\\left(x-\\frac{80}{27}t\\right)\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{6}{2\\cosh(\\sqrt{10}(x-5t))+1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=-\\frac{6}{5}\\frac{1}{x^{2}+\\frac{3}{10}}=-\\frac{12}{10x^{2}+3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{6c}{5}\\sech^2\\!\\left(\\frac{\\sqrt{2c}}{2}(x-ct)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{1}{1+\\frac{\\sqrt6}{2}\\cosh\\!\\left(\\sqrt{\\frac53}\\left(x+\\frac{18}{25}t\\right)\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ u(x,t)=\\frac{8\\,\\sech^2\\!\\left(2\\sqrt{\\frac{5}{3}}\\left(x-\\frac{40}{3}t\\right)\\right)}{3-\\sech^2\\!\\left(2\\sqrt{\\frac{5}{3}}\\left(x-\\frac{40}{3}t\\right)\\right)}\\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{A(A+4)}{(A+2)\\cosh\\!\\left(\\sqrt{\\frac56A(A+4)}\\left(x-\\frac{5}{12}A(A+4)t\\right)\\right)+2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f(x-ct)\\) where \\(f''+\\frac{5}{3}f^3+5f^2-2cf=0\\) (also suggested \\(u=A\\,\\mathrm{sech}^2(p(x-ct))\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{\\frac{3}{5}\\sqrt{\\frac{10}{13}}}{\\cosh\\left(x-\\frac{1}{2}t\\right)+\\sqrt{\\frac{10}{13}}}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{6}{1+2\\cosh\\!\\left(2\\sqrt{10}\\,(x-5t)\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{A(A+4)\\,\\sech^{2}\\!\\left(\\sqrt{\\frac{5}{24}A(A+4)}\\left(x-\\frac{5}{12}A(A+4)t\\right)\\right)}{2(A+2)-A\\,\\sech^{2}\\!\\left(\\sqrt{\\frac{5}{24}A(A+4)}\\left(x-\\frac{5}{12}A(A+4)t\\right)\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{a(a+4)\\,\\sech^2\\!\\left(\\frac12\\sqrt{\\frac56 a(a+4)}\\left(x-\\frac{5}{12}a(a+4)\\,t\\right)\\right)}{a+4+a\\,\\tanh^2\\!\\left(\\frac12\\sqrt{\\frac56 a(a+4)}\\left(x-\\frac{5}{12}a(a+4)\\,t\\right)\\right)}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=6\\,\\frac{\\sech^{2}\\!\\left(\\frac{\\sqrt{10}}{2}(x-5t)\\right)}{4-\\sech^{2}\\!\\left(\\frac{\\sqrt{10}}{2}(x-5t)\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[\\boxed{u(x,t)=2\\,\\frac{\\sech^{2}\\!\\left(\\frac{\\sqrt{10}}{2}(x-5t)\\right)}{1+\\frac{1}{3}\\tanh^{2}\\!\\left(\\frac{\\sqrt{10}}{2}(x-5t)\\right)}}\\]"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{\\tfrac12\\,a(a+4)}{1+\\left(1+\\tfrac a2\\right)\\cosh\\!\\left(\\sqrt{\\tfrac56\\,a(a+4)}\\left(x-\\tfrac{5}{12}a(a+4)\\,t\\right)\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=0\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{18k^2}{5\\left(1+\\sqrt{1+\\frac{6}{5}k^2}\\cosh\\!\\big(k(x-4k^2t)\\big)\\right)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{a(a+4)}{2+(a+2)\\cosh\\!\\left(\\sqrt{\\frac{5}{12}a(a+4)}\\left(x-\\frac{5}{12}a(a+4)t\\right)\\right)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{M(M+4)}{2(M+2)\\cosh^2\\!\\left(\\tfrac12\\sqrt{\\tfrac{5}{6}M(M+4)}\\,(x-ct)\\right)-M},\\quad c=\\tfrac{5}{3}M+\\tfrac{5}{12}M^2\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2\\,\\sech^{2}\\!\\left(\\frac{\\sqrt{5}}{2}(x-5t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f\\!\\left(x-\\frac{25}{12}t\\right)\\) with \\(f\\) given implicitly by \\(\\int_{f(z)}^{1}\\frac{df}{f\\sqrt{(1-f)(5+f)}}=\\sqrt{\\frac{5}{6}}|z|\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=U(x-ct),\\; c=\\frac{5A(A+4)}{12},\\; \\tfrac12 U''+\\tfrac52 U^2+\\tfrac56 U^3-cU=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[u(x,t)=\\frac{a(a+4)}{2+(a+2)\\cosh\\!\\left(\\sqrt{\\frac56\\,a(a+4)}\\left(x-\\frac5{12}a(a+4)t\\right)\\right)}\\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{A(A+4)}{2+(A+2)\\cosh\\!\\left(\\sqrt{\\frac56A(A+4)}\\left(x-\\frac{5}{12}A(A+4)t\\right)\\right)}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2\\,\\dfrac{\\sech^{2}\\!\\left(\\frac{\\sqrt{10}}{2}(x-5t)\\right)}{1+\\frac13\\tanh^{2}\\!\\left(\\frac{\\sqrt{10}}{2}(x-5t)\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=-\\frac{12}{10x^2+3}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{a(a+4)}{(a+2)\\cosh\\!\\left(\\sqrt{\\frac{5a}{6(a+4)}}\\left(x-\\frac{5}{12}a(a+4)t\\right)\\right)+2}\\) for some \\(a>0\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{6}{2\\cosh(\\sqrt{10}(x-5t))+1}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{6c}{5+\\sqrt{25+15c}\\,\\cosh(\\sqrt{2c}\\,(x-ct))}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=-\\dfrac{12}{10x^{2}+3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=-\\frac{25}{9}c\\,\\sech^2\\!\\left(\\frac{\\sqrt{c}}{2}(x-ct)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{6c}{5\\left(1+\\sqrt{1+\\frac{3c}{5}}\\cosh\\!\\left(\\sqrt{2c}(x-ct)\\right)\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=-2+(a+2)\\frac{1-\\left(\\sqrt{\\frac{a}{a+4}}\\tanh\\!\\left(\\sqrt{\\frac{c}{2}}(x-ct)\\right)\\right)^2}{1+\\left(\\sqrt{\\frac{a}{a+4}}\\tanh\\!\\left(\\sqrt{\\frac{c}{2}}(x-ct)\\right)\\right)^2},\\ \\ c=\\frac{5}{12}a(a+4)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{6c/5}{\\sqrt{1+3c/5}\\,\\cosh\\!\\left(\\sqrt{2c}\\,(x-ct)\\right)+1}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{6k^{2}/5}{1+\\sqrt{1+3k^{2}/5}\\,\\cosh\\!\\left(\\sqrt{2}\\,k\\,(x-k^{2}t)\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=-\\frac{12}{3+10x^2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=-6\\,\\sech\\!\\left(\\sqrt{10}\\,(x-5t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=a\\frac{1-\\frac{a}{a+4}\\tanh^2(\\kappa(x-ct))}{1+\\frac{a}{a+4}\\tanh^2(\\kappa(x-ct))},\\quad c=\\frac{5}{12}a(a+4),\\ \\kappa=\\frac12\\sqrt{\\frac56 a(a+4)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{b}{2+\\sqrt{b+4}\\cosh\\!\\left(\\sqrt{\\frac{5}{6}b}\\left(x-\\frac{5}{12}bt\\right)\\right)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=A\\,\\sech^{2}\\!\\left(\\tfrac12\\sqrt{\\tfrac56A}\\left(x-\\left(\\tfrac{5}{12}A^{2}+\\tfrac53A\\right)t\\right)\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\dfrac{6}{1+2\\cosh\\!\\left(\\sqrt{10}\\,(x-5t)\\right)}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, t) = \\frac{3}{2}\\left(4\\,\\mathrm{sech}^2\\!\\left(\\frac{\\sqrt{10}}{2}(x-5t)\\right)-1\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[u(x,t)=\\frac{a(a+4)}{(a+2)\\cosh\\!\\left(\\sqrt{\\frac56\\,a(a+4)}\\left(x-\\frac{5a(a+4)}{12}t\\right)\\right)+2},\\ a>0\\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{6}{1+2\\cosh(\\sqrt{10}(x-5t))}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{12}{10\\left(x-\\frac{40}{3}t\\right)^2+3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2\\left(\\sqrt{1+\\frac{6}{5}k^2}-1\\right)\\sech^2\\!\\left(k(x-2k^2t)\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=4\\,\\operatorname{sech}^2\\!\\left(2\\sqrt{\\frac{5}{3}}\\left(x-\\frac{40}{3}t\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{6}{1+2\\cosh(\\sqrt{10}(x-5t))}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f(x-ct),\\; f(\\xi)=\\dfrac{\\tfrac{12}{5}c}{\\sqrt{4+\\tfrac{12}{5}c}\\,\\cosh\\!\\left(\\sqrt{2c}\\,\\xi+\\cosh^{-1}\\!\\left(1+\\dfrac{4}{\\sqrt{4+\\tfrac{12}{5}c}}\\right)\\right)-2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2\\,\\sech^2\\!\\left(\\frac{\\sqrt{30}}{3}(x-5t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,u(x,t)=\\frac{a(a+4)}{2(a+2)\\cosh^{2}\\!\\left(\\sqrt{\\frac{5}{24}a(a+4)}\\left(x-\\frac{5}{12}a(a+4)t\\right)\\right)-a}\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=A\\,\\operatorname{sech}^2\\!\\left(\\frac{\\sqrt5}{2}A\\,(x-5At)\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=-\\frac{12}{10x^2+3}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=U(\\xi),\\ \\xi=x-ct,\\ c=\\frac{5}{12}a(a+4),\\ U(0)=a,\\ U'=-\\sqrt{\\frac{5}{3}}\\,U\\sqrt{(a-U)(U+4+a)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{A(A+4)}{2+(A+2)\\cosh\\!\\left(\\sqrt{\\frac{5A(A+4)}{6}}\\left(x-\\frac{5A(A+4)}{12}t\\right)\\right)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2\\,\\text{sech}^2\\!\\left(\\sqrt{\\frac{10}{3}}\\,(x-5t)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{6}{1+2\\cosh(\\sqrt{10}(x-5t))}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{A(A+4)}{2+(A+2)\\cosh\\!\\left(\\sqrt{\\frac{5}{6}A(A+4)}\\,(x-ct)\\right)}}\\text{ with }c=\\frac{5}{12}A(A+4)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=A\\,\\mathrm{sech}^2\\!\\big(B(x-ct)\\big)\\) with \\(c=\\tfrac{5}{12}A^2+\\tfrac{5}{3}A\\), \\(B^2=\\tfrac{5}{12}A^2+\\tfrac{5}{6}A\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=-\\dfrac{12}{10x^2+3}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{6}{1+2\\cosh\\!\\left(\\frac{\\sqrt{10}}{3}(x-5t)\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{6c}{5}\\,\\frac{\\sech^{2}\\!\\left(\\sqrt{\\frac{c}{2}}(x-ct)\\right)}{1+\\sqrt{\\frac{5+3c}{5}}\\cosh\\!\\left(\\sqrt{2c}(x-ct)\\right)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, t) = \\frac{6c}{5} \\operatorname{sech}^{2}\\left( \\sqrt{\\frac{c}{2}} (x - c t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{A(A+4)}{2+(A+2)\\cosh\\!\\left(\\sqrt{\\frac{5A(A+4)}{6}}\\,(x-ct)\\right)},\\quad c=\\frac{5}{12}A(A+4)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t)=\\frac{a(a+4)}{(a+2)\\cosh\\!\\left(\\sqrt{\\frac{5}{6}a(a+4)}\\left(x-\\frac{5}{12}a(a+4)t\\right)\\right)+2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{6}{2\\cosh(\\sqrt{10}(x-5t))+1}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2\\,\\dfrac{\\sech^{2}\\!\\left(\\sqrt{10}\\,(x-5t)\\right)}{1+\\frac13\\,\\tanh^{2}\\!\\left(\\sqrt{10}\\,(x-5t)\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=-\\frac{12}{10x^2+3}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{6}{1+2\\cosh\\!\\left(2\\sqrt{10}\\,(x-5t)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=a\\,\\dfrac{\\sech^{2}\\!\\big(k(x-ct)\\big)}{1+\\frac{a}{a+4}\\tanh^{2}\\!\\big(k(x-ct)\\big)},\\quad c=\\frac{5}{12}a(a+4),\\ k=\\frac{1}{2}\\sqrt{2c}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,u(x,t)=\\frac{a\\,\\sech^{2}\\!\\left(\\frac{\\sqrt{2}}{2}\\sqrt{c}\\,(x-ct)\\right)}{1+\\frac{a}{a+4}\\tanh^{2}\\!\\left(\\frac{\\sqrt{2}}{2}\\sqrt{c}\\,(x-ct)\\right)}\\ \\text{where}\\ c=\\frac{5}{3}a+\\frac{5}{12}a^{2},\\ a>0\\,}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=-2\\,\\mathrm{sech}^2\\!\\left(\\sqrt{\\frac{5}{6}}\\left(x+\\frac{5}{3}t\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=-\\frac{12}{10x^{2}+3}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{A(A+4)}{2+(A+2)\\cosh\\!\\left(\\sqrt{\\tfrac{5}{6}A(A+4)}\\left(x-\\tfrac{5}{12}A(A+4)t\\right)\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\dfrac{6}{5}\\,\\mathrm{sech}^{2}\\!\\left(\\dfrac{\\sqrt{10}}{4}\\left(x-\\dfrac{25}{12}t\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{\\kappa^2}{2+\\sqrt{\\kappa^2+4}\\cosh\\!\\left(\\sqrt{\\frac56}\\,\\kappa\\left(x-\\frac{5}{12}\\kappa^2 t\\right)\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{A(A+4)\\,\\sech^{2}\\!\\left(\\tfrac12\\sqrt{\\tfrac56A(A+4)}\\,(x-ct)\\right)}{A+4+A\\,\\tanh^{2}\\!\\left(\\tfrac12\\sqrt{\\tfrac56A(A+4)}\\,(x-ct)\\right)},\\quad c=\\tfrac{5}{12}A(A+4)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=-\\frac{12}{10x^2+3}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{6}{2\\cosh(\\sqrt{10}(x-5t))+1}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=6/(2*cosh(sqrt(10)*(x-3t))+1)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2\\,\\text{sech}^2\\!\\left(\\sqrt5\\,(x-5t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{\\frac{6c}{5}}{1+\\sqrt{1+\\frac{3c}{5}}\\cosh(\\sqrt{2c}(x-ct))},\\ c>0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[u(x,t)=\\frac{\\alpha}{2+\\sqrt{\\alpha+4}\\cosh\\!\\left(\\sqrt{\\frac{5}{6}\\alpha}\\left(x-\\frac{5}{12}\\alpha t\\right)\\right)}\\,,\\ \\alpha>0\\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=a\\,\\sech^{2}\\!\\left(\\sqrt{\\frac{5}{24}a(a+4)}\\left(x-\\frac{5}{12}a(a+4)\\,t\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[u(x,t)=2\\sqrt5\\,\\sech\\!\\left(\\frac5{\\sqrt3}\\left(x-\\frac{25}3t\\right)+\\operatorname{arcosh}(\\sqrt5)\\right)\\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{6}{1+2\\cosh\\!\\left(2\\sqrt5\\,(x-5t)\\right)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)= -\\dfrac{24}{6+5(x-ct)^2}\\) (with \\(c=0\\), so \\(u(x,t)=-\\dfrac{24}{6+5x^2}\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6}{1+2\\cosh(\\sqrt{10}(x-5t))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=A\\,\\text{sech}^{2}\\!\\left(\\sqrt{\\dfrac{5A(A+4)}{12}}\\left(x+\\dfrac{5A(A+4)}{12}t\\right)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{3}{2}\\sech^2\\!\\left(\\frac{\\sqrt5}{2}(x-5t)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{3}{5}\\frac{k^{2}}{1+\\sqrt{1-\\frac{k^{2}}{3}}}\\frac{1}{\\cosh\\!\\left(k\\left(x-\\frac{k^{2}}{2}t\\right)\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[u(x,t)=\\frac{A}{2+\\sqrt{A+4}\\cosh\\!\\left(\\sqrt{\\frac{5A}{6}}\\left(x-\\frac{5A}{12}t\\right)\\right)}\\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{6}{1+2\\cosh\\!\\left(\\sqrt{10}\\,(x-5t)\\right)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{A(A+4)}{2+(A+2)\\cosh\\!\\left(\\sqrt{\\frac{5A(A+4)}{6}}\\left(x-\\frac{5}{12}A(A+4)t\\right)\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[u(x,t)=m\\,\\frac{\\sech^2\\!\\left(\\sqrt{\\frac{5}{24}m(m+4)}\\,(x-ct)\\right)}{1+\\frac{m}{m+4}\\tanh^2\\!\\left(\\sqrt{\\frac{5}{24}m(m+4)}\\,(x-ct)\\right)},\\quad c=\\frac{5}{12}m(m+4)\\]"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\frac{240}{11\\cosh(x-200t)+1}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=A\\,\\operatorname{sech}^{2}\\!\\left(\\sqrt{\\frac{5A(A+4)}{24}}\\,(x-ct)\\right),\\ \\ c=\\frac{5A(A+2)}{12}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[u(x,t)=a\\,\\frac{\\sech^{2}\\!\\left(\\frac12\\sqrt{\\frac56a(a+4)}\\left(x-\\frac{5}{12}a(a+4)t\\right)\\right)}{1+\\frac{a}{a+4}\\tanh^{2}\\!\\left(\\frac12\\sqrt{\\frac56a(a+4)}\\left(x-\\frac{5}{12}a(a+4)t\\right)\\right)}\\quad(a>0)\\]"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\dfrac{6c}{5}\\left[1+\\sqrt{1+\\dfrac{3c}{5}}\\cosh\\!\\left(\\sqrt{2c}\\,(x-ct)\\right)\\right]^{-1}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{6\\,\\operatorname{sech}^2\\!\\left(\\frac{\\sqrt{10}}{2}\\lvert x-5t\\rvert\\right)}{3+\\tanh^2\\!\\left(\\frac{\\sqrt{10}}{2}\\lvert x-5t\\rvert\\right)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=0}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=2\\operatorname{sech}^2(x-5t)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{6}{2\\cosh(\\sqrt{10}(x-5t))+1}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{A^2-4}{A+2\\cosh\\!\\left(\\sqrt{\\frac{5}{6}(A^2-4)}\\left(x-\\frac{5}{12}(A^2-4)t\\right)\\right)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=6\\Big/\\left(2\\cosh\\!\\left(2\\sqrt{\\tfrac{5}{18}}\\,(x-5t)\\right)+1\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{a(a+4)\\,\\sech^{2}\\!\\left(\\frac{\\sqrt{30}}{12}\\sqrt{a(a+4)}\\left(x-\\frac{5}{12}a(a+4)t\\right)\\right)}{2(a+2)-a\\,\\sech^{2}\\!\\left(\\frac{\\sqrt{30}}{12}\\sqrt{a(a+4)}\\left(x-\\frac{5}{12}a(a+4)t\\right)\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6}{1+2\\cosh(\\sqrt{10}(x-5t))}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{6}{1+2\\cosh\\!\\left(\\frac{\\sqrt{10}}{2}(x-5t)\\right)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=A\\,\\text{sech}^2\\!\\left(b(x-ct)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{6}{2\\cosh(\\sqrt{10}(x-5t))+1}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{D}{2+\\sqrt{D+4}\\cosh\\!\\left(\\sqrt{\\frac{5}{6}D}\\left(x-\\frac{5}{12}Dt\\right)\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{a(a+4)}{(a+2)\\cosh\\!\\left(\\sqrt{\\dfrac56\\,a(a+4)}\\left(x-\\dfrac{5}{12}a(a+4)t\\right)\\right)+2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{6c/5}{1+\\sqrt{1+3c/5}\\,\\cosh\\!\\left(\\sqrt{2c}\\,(x-ct)\\right)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=-\\dfrac{12}{10x^{2}+3}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\dfrac{a(a+4)}{(a+2)\\cosh(\\kappa(x-ct))+2},\\;c=\\dfrac{5}{3}a+\\dfrac{5}{12}a^{2},\\;\\kappa=\\sqrt{\\dfrac{5}{6}a(a+4)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{a(a+4)\\,\\sech^{2}\\!\\left(\\frac12\\sqrt{\\frac56(a+4)}\\left(x-\\frac{5a(a+4)}{12}t\\right)\\right)}{2(a+2)-a\\,\\sech^{2}\\!\\left(\\frac12\\sqrt{\\frac56(a+4)}\\left(x-\\frac{5a(a+4)}{12}t\\right)\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6}{2\\cosh(\\sqrt{10}\\,(x-5t))+1}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, t) = 2 \\sech^{2}\\left(\\sqrt{\\frac{10}{3}} (x - 5t)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=f(x-ct)\\ \\text{where }c>0,\\ f''(\\xi)=2cf-5f^2-\\frac{5}{3}f^3,\\ \\lim_{\\xi\\to\\pm\\infty}f=f'=f''=0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=6\\,\\dfrac{\\operatorname{sech}^2(\\sqrt{10}(x-5t))}{4-\\operatorname{sech}^2(\\sqrt{10}(x-5t))}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\sqrt{\\frac{6}{5}}\\,k\\,\\operatorname{sech}\\!\\left(k\\left(x+\\frac{1}{2}(5-k^2)t\\right)\\right)-1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\frac{6}{1+2\\,\\cosh\\left(\\sqrt{10}\\,(x-5t)\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\dfrac{\\frac{6}{5}c}{1+\\sqrt{1+\\frac{3}{5}c}\\,\\cosh\\!\\left(\\sqrt{2c}(x-ct)\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\sqrt{A(A+4)}\\,\\sech\\!\\left(\\sqrt{\\frac{5}{6}A(A+4)}\\left(x-\\left(\\frac{5}{3}A+\\frac{5}{12}A^2\\right)t\\right)-\\cosh^{-1}\\!\\left(\\sqrt{1+\\frac{4}{A}}\\right)\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=f(x-ct)\\ \\text{where}\\ c=\\dfrac{5}{3}a+\\dfrac{5}{12}a^{2}\\ \\text{and}\\ f\\ \\text{solves}\\ (f')^{2}=\\dfrac{5}{6}f^{2}\\left((a+2)^{2}-(f+2)^{2}\\right)\\ \\text{with}\\ f\\to0,\\ f'\\to0\\ \\text{as}\\ |x|\\to\\infty}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=4\\,\\sech\\!\\left(4\\sqrt{\\tfrac{5}{6}}\\,(x-5t)\\right)-2\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ \\boxed{ u(x,t) = \\frac{6}{1 + 2 \\cosh \\left( \\sqrt{10} (x - 5t) \\right)} } \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=A\\,\\sech\\!\\left(\\sqrt{\\frac56}\\,A\\left(x-\\left(\\frac53A+\\frac5{12}A^2\\right)t\\right)\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\dfrac{6}{3+\\cosh\\left(\\sqrt{\\dfrac{5}{6}}(x-5t)\\right)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{6}{1+2\\cosh(\\sqrt{10}(x-5t))}\\)"
+  }
+]

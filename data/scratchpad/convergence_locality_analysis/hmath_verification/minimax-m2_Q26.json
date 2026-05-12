@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\Big(\\tfrac{t}{2}(\\cos(2x)-3)\\Big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u\\sim e^{-t(1+\\sin^2 x)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left( \\frac{(\\cos(2x)-3)t}{2} \\right) \\text{ as } t \\to \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim e^{-t(1+\\sin^2 x)}\\quad\\text{as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\exp\\!\\big[-t\\bigl(1+\\sin^2x\\bigr)\\big]\\bigl(1+o(1)\\bigr)\\quad\\text{as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim e^{-\\frac{3t}{2}}e^{\\frac{t}{2}\\cos(2x)}\\quad\\text{as }t\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\exp\\!\\big(-t(1+\\sin^2 x)\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)\\sim \\exp[-t(1+\\sin^2 x)]\\ \\text{as }t\\to\\infty}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\big(-t-\\sqrt{2\\pi}e^{t^2/2}\\sin^2 x+O(e^{-t^2/2})\\big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\!\\big(-\\tfrac{t}{2}(3-\\cos(2x))\\big)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim M(x)\\,t^{-1}\\) as \\(t\\to\\infty\\), where \\(M'(x)=-\\sin(2x)M(x)^2\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(-\\frac{t}{2}(3-\\cos(2x))\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t}{2}\\cos(2x)-\\frac{3t}{2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)\\sim\\exp\\!\\Big(\\frac{t}{2}\\cos(2x)-\\frac{3t}{2}\\Big)\\quad\\text{as }t\\to\\infty}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim e^{-t(1+\\sin^2 x)} \\text{ as } t \\to \\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left(-\\frac{t}{2}(3-\\cos(2x))\\right)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\exp\\left(-\\frac{3-\\cos(2x)}{2}t\\right)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t}{2}(\\cos 2x-3)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to 0\\text{ as }t\\to\\infty\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\left(-\\tfrac{t}{2}(3-\\cos(2x))\\right)=\\exp\\!\\left(-t(1+\\sin^2 x)\\right)\\ \\text{as }t\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(-\\frac{t}{2}(3 - \\cos(2x))\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left( \\frac{t}{2} (\\cos(2x)-3) \\right) \\text{ as } t \\to \\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left( \\frac{t}{2}(\\cos(2x)-3) \\right) \\text{ as } t \\to \\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\big(\\tfrac{t}{2}(\\cos(2x)-3)\\big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t}{2}(\\cos(2x)-3)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(-\\frac{t}{2}(3-\\cos(2x))\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left(-t(1+\\sin^2 x)\\right)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(-t(1+\\sin^2 x)\\right)\\text{ as }t\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\left(\\frac{\\cos(2x)}{2}-\\frac{3}{2}\\right)t\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim e^{-t(1+\\sin^2 x)}\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\exp\\!\\Big(-\\frac{t}{2}\\big(3-\\cos(2x)\\big)\\Big)\\ \\text{(and }u(x,t)\\sim \\exp\\!\\big(-\\frac{t}{2}(3-\\cos(2x))\\big)\\text{ as }t\\to\\infty\\text{)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim e^{-t(1+\\sin^2 x)} \\text{ as } t \\to \\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(-\\frac{t}{2}(3-\\cos(2x))\\right)\\text{ as }t\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\exp\\left(\\frac{t}{2}(\\cos(2x)-3)\\right)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\big(-t(1+\\sin^2 x)\\big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim e^{-t(1+\\sin^2 x)} \\text{ as } t \\to \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left(\\frac{\\cos(2x)-3}{2}t\\right)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t}{2}(\\cos(2x)-3)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t}{2}\\cos(2x)-\\frac{3t}{2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim \\exp\\!\\left(-\\frac{3-\\cos(2x)}{2}\\,t\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left( -\\frac{t}{2}(3 - \\cos(2x)) \\right) \\text{ as } t \\to \\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t}{2}(\\cos(2x)-3)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t}{2}(\\cos(2x)-3)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\exp\\{-t(1+\\sin^2 x)\\}\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left( \\frac{t}{2}(\\cos(2x)-3) \\right) \\text{ as } t \\to \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim e^{-t(1+\\sin^2 x)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\exp\\!\\big(-t(1+\\sin^2 x)\\big)=\\exp\\!\\big(-\\tfrac{t}{2}(3-\\cos(2x))\\big)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t}{2}(\\cos(2x)-3)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\exp\\!\\big(-t(1+\\sin^2 x)\\big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t(1+\\sin^2 x)},\\;u(x,t)\\to0\\text{ as }t\\to\\infty,\\;e^{-2t}\\le u(x,t)\\le e^{-t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t}{2}(\\cos(2x)-3)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left(-t\\left(1+\\sin^2 x\\right)\\right)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(-\\frac{t}{2}(3-\\cos(2x))\\right)=\\exp\\left(-t(1+\\sin^2(x))\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t}{2}(\\cos 2x-3)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(-\\frac{t}{2}(3-\\cos(2x))\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t) \\sim \\exp(-t(1+\\sin^2 x)) as t\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\left(-\\frac{3t}{2}+\\frac{t}{2}\\cos(2x)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(-\\frac{3}{2}t+\\frac{t}{2}\\cos(2x)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t}{2}\\cos(2x)-\\frac{3t}{2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim -\\exp\\!\\Big(-\\frac{t}{2}\\big(3-\\cos(2x)\\big)\\Big)\\quad (t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t}{2}(\\cos(2x)-3)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t}{2}(\\cos 2x-3)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t(\\cos(2x)-3)}{2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\left(-\\frac{t}{2}\\bigl(3-\\cos(2x)\\bigr)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim e^{-t} \\text{ as } t \\to \\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp(-t(1+\\sin^2 x))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)\\sim \\exp\\!\\left(\\frac{t}{2}(\\cos 2x-3)\\right)\\ (t\\to\\infty)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left( \\frac{t}{2} (\\cos(2x) - 3) \\right) \\text{ as } t \\to \\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t}{2}(\\cos(2x)-3)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t}{2}(\\cos(2x)-3)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left(\\frac{t}{2}(\\cos(2x)-3)\\right)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t}{2}(\\cos(2x)-3)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\to 0 \\text{ as } t \\to \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(t,x) \\sim \\exp\\left(-t(1+\\sin^2 x)\\right)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim e^{-t(1+\\sin^2 x)} \\text{ as } t \\to \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t) \\sim \\exp\\!\\big(-t\\big(1+\\sin^2 x\\big)\\big)\\quad\\text{as }t\\to\\infty.}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{-t(1+\\sin^2 x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim e^{-3\\sin^2 x} e^{-t^2 \\sin^2 x - t \\cos(2x)} \\quad \\text{as} \\quad t \\to \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left(\\frac{t}{2}(\\cos(2x)-3)\\right)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left( \\frac{t}{2} (\\cos(2x) - 3) \\right) \\quad \\text{as } t \\to \\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(-\\frac{t}{2}(3-\\cos(2x))\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t) \\sim e^{-t (1 + \\sin^2 x)}\\ \\text{as}\\ t\\to\\infty}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\exp\\left(\\frac{t}{2}(\\cos(2x)-3)\\right)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left(-\\frac{t}{2}(3-\\cos(2x))\\right)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left(-\\frac{t}{2}(3-\\cos(2x))\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim\\exp\\!\\left(-\\frac{t}{2}(3-\\cos(2x))\\right)=e^{-t(2-\\cos^2(x))}\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left( -\\frac{3 - \\cos(2x)}{2} t \\right) \\text{ as } t \\to \\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(-\\frac{t}{2}(3-\\cos(2x))\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\exp\\big(-\\tfrac{t}{2}(3-\\cos 2x)\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\exp\\!\\big(-\\tfrac{t}{2}(3-\\cos 2x)+\\mathcal{O}(e^{-t^2/2})\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim e^{-t(2-\\cos^2 x)}\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\left(\\tfrac{t}{2}(\\cos(2x)-3)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{e^{-t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{t\\cos^2 x} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(-\\frac{t}{2}(3-\\cos(2x))\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left(-t\\left(1+\\sin^2 x\\right)\\right) \\text{ as } t \\to \\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(-\\frac{t}{2}\\left(3-\\cos(2x)\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left(-t\\left(1+\\sin^2 x\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim e^{-\\frac{1}{2}(3-\\cos(2x))t}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\exp\\!\\big(t\\cos^2 x-2t\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim e^{t(\\cos^2 x-2)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{-t(1+\\sin^2 x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(-\\frac{t}{2}(3-\\cos(2x))\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t) \\sim \\exp\\!\\Big(-\\frac{3-\\cos(2x)}{2}\\,t\\Big) \\quad (t\\to\\infty). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim e^{-t} \\text{ as } t \\to \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\lim_{t\\to\\infty} u(x,t)=0,\\quad u(x,t)\\sim \\exp\\!\\Big(-\\frac{3-\\cos(2x)}{2}\\,t\\Big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\exp\\left(-\\frac{3-\\cos(2x)}{2}t\\right)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim e^{-t(1+\\sin^2 x)} \\text{ as } t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(-\\frac{t}{2}(3-\\cos(2x))\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left(-\\frac{t}{2}(3-\\cos(2x))\\right)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\left(-\\frac{3}{2}+\\frac{1}{2}\\cos(2x)\\right)t\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t}{2}\\cos(2x)-\\frac{3t}{2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim\\exp\\left(-\\frac{t}{2}(3-\\cos(2x))\\right)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left( \\frac{t}{2} (\\cos(2x) - 3) \\right) \\text{ as } t \\to \\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim\\exp\\left(-\\frac{t}{2}(3-\\cos(2x))\\right)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left( \\frac{t}{2}(\\cos(2x)-3) \\right) \\text{ as } t \\to \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left(-\\frac{3-\\cos(2x)}{2}t\\right)\\ \\text{as}\\ t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim\\exp\\left(-\\frac{t}{2}(3-\\cos(2x))\\right)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t}{2}(\\cos(2x)-3)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left(-t(1+\\sin^2 x)\\right)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp(-t(1+\\sin^2 x))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\Big(\\frac{t}{2}\\big(\\cos(2x)-3\\big)\\Big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t}{2}(\\cos(2x)-3)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\left(-\\left(1+\\sin^2 x\\right)t\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim e^{-t(1+\\sin^2 x)} \\text{ as } t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t}{2}(\\cos(2x)-3)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left(-\\frac{t}{2}(3-\\cos(2x))\\right)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left( \\frac{t}{2}(\\cos(2x)-3) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\!\\big(-\\frac{3-\\cos(2x)}{2}\\,t\\big)\\quad (t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left(-t\\left(1+\\sin^2 x\\right)\\right) \\text{ as } t \\to \\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\Big(\\frac{t}{2}\\cos(2x)-\\frac{3t}{2}\\Big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim \\exp\\!\\big(-t(1+\\sin^2 x)\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim e^{-t}\\exp\\!\\Big(\\frac{\\cos(2x)-1}{2}\\Big)\\ \\text{as }t\\to\\infty,\\ \\text{i.e., }\\lim_{t\\to\\infty}e^{t}u(x,t)=\\exp\\!\\Big(\\frac{\\cos(2x)-1}{2}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\exp\\left(-\\frac{3-\\cos(2x)}{2}t\\right)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left(-\\frac{t}{2}(3-\\cos(2x))\\right)\\quad\\text{as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim e^{-t(1+\\sin^2 x)} \\text{ as } t \\to \\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\big(-\\tfrac{t}{2}(3-\\cos 2x)\\big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\Big(\\frac{t}{2}(\\cos(2x)-3)\\Big)=e^{-t(2-\\cos^2 x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t)\\sim \\exp\\!\\left(-\\frac{3}{2}t+\\frac{t}{2}\\cos(2x)\\right)\\ (t\\to\\infty)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{-t(1+\\sin^2 x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)\\sim \\exp\\!\\left(-t(1+\\sin^2 x)\\right)\\text{ as }t\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim e^{-t}e^{-\\sin^{2}x}\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(-\\frac{3-\\cos(2x)}{2}t\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\exp(-t(\\sin^2 x+1)),\\quad t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\approx \\exp\\left( -\\frac{t}{2} (3 - \\cos(2x)) \\right) \\text{ for large } t.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left( \\frac{t}{2} (\\cos(2x)-3) \\right) \\text{ as } t \\to \\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left( -\\frac{t}{2} (3 - \\cos(2x)) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(-\\frac{3}{2}t+\\frac{1}{2}t\\cos(2x)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left( -\\frac{t}{2} (3 - \\cos(2x)) \\right)\\text{ as } t \\to \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\exp\\left(-\\frac{3t}{2}+\\frac{t}{2}\\cos(2x)\\right)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\exp\\!\\big(\\frac{t}{2}(\\cos 2x-3)\\big)\\ \\text{as }t\\to\\infty,\\ \\lim_{t\\to\\infty}u(x,t)=0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left(-\\frac{t}{2}(3-\\cos(2x))\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\Big(-\\frac{t}{2}\\big(3-\\cos(2x)\\big)\\Big)\\ \\text{as}\\ t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{ u(x,t) \\sim \\exp\\!\\Big[-\\frac{t}{2}\\big(3 - \\cos(2x)\\big)\\Big]\\quad\\text{as }t\\to\\infty. }\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{u(x,t)=\\exp\\!\\big(-\\tfrac{3-\\cos(2x)}{2}\\,t\\big)\\,(1+o(1))}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left(-\\frac{t}{2}(3-\\cos(2x))\\right)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\exp\\!\\big(-\\frac{t}{2}(3-\\cos(2x))\\big)\\ \\text{as }t\\to\\infty,\\ \\text{so }\\lim_{t\\to\\infty}u(x,t)=0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left[\\frac{t}{2}(\\cos(2x)-3)\\right] \\quad (t\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t}{2}(\\cos(2x)-3)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\exp\\big(-t(1+\\sin^2 x)\\big)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{u(x,t) \\sim e^{-t(1+\\sin^2 x)}\\quad (t\\to\\infty)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(-\\frac{3t}{2}+\\frac{t}{2}\\cos(2x)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left( -\\frac{t}{2}(3 - \\cos(2x)) \\right) \\text{ as } t \\to \\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim e^{-t(1+\\sin^2 x)} \\text{ as } t \\to \\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\exp\\!\\big(-\\tfrac{t}{2}(3-\\cos 2x)\\big),\\ t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(-\\frac{t}{2}(3-\\cos(2x))\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ u(x,t) \\sim \\exp\\!\\big( -t (1 + \\sin^2 x) \\big) \\text{ as } t \\to \\infty. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim e^{\\sin^2(x)} e^{-t(1+\\sin^2(x))} \\text{ as } t \\to \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left(-\\frac{t}{2}(3-\\cos(2x))\\right)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\exp\\left(-\\frac{3-\\cos(2x)}{2}t\\right)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(-\\frac{t}{2}(3-\\cos(2x))\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\big(-t(1+\\sin^{2}x)\\big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\left(\\frac{t}{2}(\\cos(2x)-3)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\exp\\left(-\\frac{3t}{2}+\\frac{t}{2}\\cos(2x)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t}{2}(\\cos(2x)-3)\\right)\\quad\\text{as}\\quad t\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t) \\sim e^{\\frac{t}{2}(\\cos 2x - 3)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim e^{-t(1+\\sin^2 x)}\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left(-\\frac{1}{2}(3-\\cos(2x))t\\right)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(t,x)\\sim \\exp\\!\\big(-\\tfrac{t}{2}(3-\\cos 2x)\\big)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)\\to 0\\text{ as }t\\to\\infty\\text{ for all }x$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left( \\frac{t}{2}(\\cos(2x)-3) \\right) \\text{ as } t \\to \\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t}{2}\\cos 2x-\\frac{3t}{2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\{-t(1+\\sin^2 x)\\}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\Big\\{\\frac{t}{2}\\big(\\cos(2x)-3\\big)\\Big\\}\\quad\\text{as }t\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\exp\\!\\big[-\\tfrac{t}{2}\\big(3-\\cos(2x)\\big)\\big]\\quad\\text{as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim e^{-t \\cos^2 x} \\text{ as } t \\to \\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\exp(-t\\cos^2 x)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\exp\\!\\big(-\\frac{t}{2}(3-\\cos 2x)\\big),\\quad t\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\Big(-\\frac{3-\\cos(2x)}{2}\\,t\\Big)\\quad\\text{as }t\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim\\exp\\left(\\frac{t}{2}\\cos(2x)-\\frac{3t}{2}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(-\\frac{t}{2}(3-\\cos(2x))\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim e^{-t(1+\\sin^2 x)} \\text{ as } t \\to \\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\exp\\left(-\\frac{t}{2}(3-\\cos(2x))\\right)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left(-t(1+\\sin^2 x)\\right)\\ \\text{as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t) \\sim \\exp\\left(t(\\cos^2 x - 2)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim e^{-t(1+\\sin^2 x)} \\text{ as } t \\to \\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\Big(-\\dfrac{t}{2}\\big(3-\\cos(2x)\\big)\\Big)\\quad (t\\to\\infty)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim e^{-t(1+\\sin^2 x)} \\text{ as } t \\to \\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\left(\\frac{t}{2}(\\cos(2x)-3)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(-\\frac{3-\\cos(2x)}{2}t\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left( \\frac{t}{2} (\\cos(2x) - 3) \\right) \\text{ as } t \\to \\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t}{2}\\cos(2x)-\\frac{3t}{2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t}{2}(\\cos(2x)-3)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{-t(1+\\sin^{2}x)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\!\\Big(-\\frac{3-\\cos(2x)}{2}\\,t\\Big) \\quad (t\\to\\infty).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t}{2}(\\cos(2x)-3)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim e^{-t(1+\\sin^2 x)} \\text{ as } t \\to \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\exp\\!\\Big(e^{-t^{2}/2}\\,\\ln\\frac{\\cos^{2}x}{2-\\cos^{2}x}+\\frac{t}{2}\\big(\\cos(2x)-3\\big)\\Big),\\ \\text{so}\\ \\lim_{t\\to\\infty}u(x,t)=0,\\ u(x,t)\\sim\\exp\\!\\Big(-\\frac{t}{2}\\big(3-\\cos(2x)\\big)\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(-\\frac{3-\\cos(2x)}{2}t\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\Big(\\frac{t}{2}\\cos(2x)-\\frac{3t}{2}+e^{-t^2/2}\\ln\\frac{1+\\cos(2x)}{\\cos(2x)-3}\\Big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\exp\\left(\\frac{t}{2}(\\cos 2x-3)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim e^{-t(1+\\sin^2 x)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim e^{-t(1+\\sin^2 x)} \\text{ as } t \\to \\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(t,x) \\sim \\exp\\!\\big(-t\\,(1+\\sin^2 x)\\big)\\quad\\text{as }t\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim e^{-t(1+\\sin^2(x))} \\text{ as } t \\to \\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\exp\\left(\\frac{t}{2}(\\cos(2x)-3)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim\\exp\\left(-\\frac{t}{2}\\big(3-\\cos(2x)\\big)\\right)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left(-\\frac{3-\\cos(2x)}{2}\\,t\\right)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\big(\\tfrac{t}{2}(\\cos 2x - 3)\\big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left( -\\frac{3t}{2} + \\frac{t}{2} \\cos(2x) \\right) \\text{ as } t \\to \\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\exp\\!\\left(-t(1+\\sin^2 x)\\right)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\!\\Big(-\\frac{1}{2}(3-\\cos 2x)\\,t\\Big)\\ \\text{as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim e^{-t} \\sec 2x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(-\\frac{3-\\cos(2x)}{2}\\,t\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left(-\\frac{1}{2}(3-\\cos(2x))t\\right)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim e^{-t(1+\\sin^2 x)}\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim e^{-t}\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\left(\\frac{t}{2}(\\cos 2x-3)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left(-\\frac{t}{2}(3-\\cos(2x))\\right)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(\\frac{t}{2}(\\cos(2x)-3)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim e^{-t(1+\\sin^2 x)}\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim e^{-t(1+\\sin^2 x)}\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\big(-\\tfrac{3}{2}t+\\tfrac{t}{2}\\cos(2x)\\big)=\\exp\\big(-\\tfrac{t}{2}(3-\\cos(2x))\\big),\\ t\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim e^{-(1+\\sin^2 x)t}\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=e^{-t\\cos^2 x}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim \\exp\\!\\big(-\\tfrac{3-\\cos(2x)}{2}\\,t\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim e^{-t(1+\\sin^2 x)}\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\!\\Big(-\\frac{t}{2}\\big(3-\\cos(2x)\\big)\\Big)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\to 0\\text{ as }t\\to\\infty\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\!\\Big(-\\frac{t}{2}\\big(3-\\cos 2x\\big)\\Big)\\ \\text{as } t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim e^{-t(1+\\sin^2 x)}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) \\sim \\exp\\left( -\\frac{t}{2}(3 - \\cos(2x)) \\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left( - \\frac{3t}{2} + \\frac{t}{2} \\cos(2x) \\right) \\left( \\frac{\\cos^2 x}{2 - \\cos^2 x} \\right)^{e^{-t^2/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(-\\frac{t}{2}(3-\\cos(2x))\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(-\\frac{t}{2}(3-\\cos(2x))\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\exp\\big(-\\tfrac{1}{2}(3-\\cos 2x)\\,t\\big)\\quad (t\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t) \\sim e^{-t(1+\\sin^2 x)} \\text{ as } t\\to\\infty"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)\\sim \\exp\\left(-t(1+\\sin^2(x))\\right)\\text{ as }t\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\exp\\left(-\\frac{3-\\cos(2x)}{2}t\\right)"
+  }
+]

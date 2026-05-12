@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)\\text{ as }x\\to0}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4}-\\frac{x}{2}\\ln(2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) \\approx \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{1}{2}\\ln(2)\\,x+O(x^{2})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2),\\quad x\\to0.}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{\\ln 2}{2}\\,x+O(x^2)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{\\pi}{4}-\\dfrac{\\ln 2}{2}x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+\\mathcal{O}(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^{2})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+\\mathcal{O}(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\pi}{4}-\\frac{x}{2}\\ln(2)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{1}{2}\\ln 2\\,x+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{\\ln 2}{2}x+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + \\mathcal{O}(x^2)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{1}{2}\\ln(2)\\,x+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+\\mathcal{O}(x^{2})}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2} \\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{4} - \\frac{x}{2}\\ln 2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2} \\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x)=\\frac{\\pi}{4}-\\frac{\\ln 2}{2}x+o(x)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2} \\ln 2 + O(x^2)\\ \\text{as }x\\to0}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\pi}{4}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{\\ln 2}{2}x+O(x^2)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)\\quad (x\\to 0)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{\\ln 2}{2}\\,x + O(x^2)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)\\ (x\\to0)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\approx \\frac{\\pi}{4}-\\frac{x}{2}\\ln 2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) \\approx \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{1}{2}\\ln 2\\,x+o(x)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x\\ln2}{2}+O(x^2)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2} \\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\approx \\frac{\\pi}{4}-\\frac{x}{2}\\ln 2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{1}{2}\\ln 2\\,x+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{\\ln 2}{2}x+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + o(x)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\approx\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{\\ln 2}{2}x + O(x^2)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\pi}{4}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{4} - \\frac{x}{2}\\ln 2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{\\ln 2}{2}\\,x+O(x^2)\\ (x\\to0)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) \\approx \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{4}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{1}{2}\\ln 2 \\, x + O(x^2)\\quad(x\\to 0^+)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{\\ln 2}{2}x+O(x^2)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\pi/4\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{1}{2}\\ln(2)\\,x+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{1}{2}\\ln(2)\\,x+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{4} - \\frac{x \\ln 2}{2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{1}{2}\\ln(2)\\,x+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x) \u2248 \u03c0/4 - (x/2) ln 2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + \\mathcal{O}(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{1}{2}\\ln 2\\,x+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{1}{2}\\ln 2\\,x+O(x^2)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2} \\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\pi}{4}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{4} - \\frac{\\ln 2}{2} x + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) \\approx \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + \\mathcal{O}(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(x)=\\frac{\\pi}{4}-\\frac{1}{2}\\ln(2)\\,x+O(x^2)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2} \\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + \\mathcal{O}(x^2)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) \\approx \\frac{\\pi}{4} - \\frac{x}{2} \\ln 2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{\\ln 2}{2}x+O(x^2)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) \\approx \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{1}{2}\\ln(2)\\,x+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{1}{2}\\ln 2\\,x+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x) \u2248 \u03c0/4 \u2212 (x/2) ln 2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\pi}{4}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{1}{2}\\ln 2 \\, x + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) \\approx \\frac{\\pi}{4} - \\frac{\\ln 2}{2} x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+o(x)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{\\pi}{4}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{\\ln 2}{2}x+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{1}{2}\\ln 2\\,x+O(x^2)\\text{ as }x\\to 0}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2} \\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{\\ln 2}{2}x + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\pi}{4}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+\\mathcal{O}(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{1}{2}\\ln(2)\\,x+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\approx \\frac{\\pi}{4}-\\frac{x}{2}\\ln 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{\\pi}{4}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{\\ln 2}{2}\\,x+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\pi/4 - (\\ln 2)/2\\, x\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+o(x)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)\\ (x\\to 0)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2} \\ln 2 + o(x)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x)=\\frac{\\pi}{4}-\\frac{1}{2}\\ln(2)\\,x+o(x)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{4}-\\frac{1}{2}\\ln(2)\\,x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) \\approx \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x)=\\frac{\\pi}{4}-\\frac{\\ln2}{2}x+o(x)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+\\mathcal{O}(x^2)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{1}{2}x\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\pi}{4}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(x)\\approx \\frac{\\pi}{4}-\\frac{\\ln 2}{2}x\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+o(x)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+o(x)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) \\approx \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) \\approx \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{1}{2}\\ln 2\\,x+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x)=\\frac{\\pi}{4}-\\frac{1}{2}\\ln(2)\\,x+O(x^2)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{\\ln 2}{2}x + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) \\approx \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{\\pi}{4}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{1}{2}\\ln 2 \\, x + o(x)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+o(x)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\pi}{4} - \\frac{x \\ln 2}{2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+\\mathcal{O}(x^2)\\quad(x\\to 0)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2),\\quad x\\to0}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{\\pi}{4}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{4}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{1}{2}x\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{1}{2}\\ln(2)\\,x + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{\\pi}{4} - \\frac{x}{2}\\ln 2 + O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{\\pi}{4}-\\dfrac{\\ln 2}{2}x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\pi}{4}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{\\pi}{4}-\\frac{x}{2}\\ln 2+O(x^2)}"
+  }
+]

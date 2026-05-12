@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(U(\\xi)=\\tanh(e^{c\\xi})\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh\\!\\left(e^{x-t}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t) = tanh(e^{x - t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(\\exp(x-t))\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t) = tanh(e^{x - t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(e^{x-t})"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(U(z)=\\tanh(Ae^{-vz})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\tanh\\!\\left(D\\,e^{c(x-ct)}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\tanh\\!\\big(B e^{c(x-ct)}\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\tanh\\!\\left(\\frac{K e^{c(x-ct)}}{2}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u=\\tanh\\!\\big(Ce^{\\alpha(x-\\alpha t)}\\big)\\) with \\(C=1\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(e^{x-t})"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(e^{x-t})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{e^{D e^{c(x-ct)}}-1}{e^{D e^{c(x-ct)}}+1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\tanh\\!\\big(k\\,e^{c(x-ct)}\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\tanh(D e^{c x-c^2 t})\\) (with \\(D=1,\\ c=1\\Rightarrow u=\\tanh(e^{x-t})\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\tanh\\!\\left(Ae^{-c(x+ct)}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\tanh\\!\\big(e^{c(x-ct)}\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\tanh(\\tfrac12 e^{c(x-ct-C)})\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh\\!\\left(e^{x-t}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\tanh\\!\\big(Ce^{-kz}\\big)\\) where \\(z=x-ct\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh\\!\\left(e^{x-t}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(U(\\eta)=\\tanh(Ae^{v\\eta}),\\ \\eta=x-vt\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\tanh\\!\\left(\\tfrac12\\exp(-k(x+kt)+B)\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh\\!\\left(e^{x-t}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(\\exp(x-t))\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\tanh\\!\\big(B e^{\\kappa (x-\\kappa t)}\\big)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\tanh\\!\\big(\\exp(v(x-vt))\\big)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\tanh\\!\\big(Ae^{c(x-ct)}\\big)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\( \\dfrac{v}{1-U^{2}}=-\\dfrac{c}{2}\\ln\\!\\left(\\dfrac{1+U}{1-U}\\right) \\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\tanh\\!\\left(k e^{v(x-vt)}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(v(\\xi)=\\tanh\\!\\big(K e^{c\\xi}\\big)\\) with \\(K=1,\\ c\\approx1\\) (i.e., \\(v(\\xi)=\\tanh(e^{c\\xi})\\))"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(B e^{c(x-ct)})\\) with \\(B=1,\\ c=1\\), i.e. \\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh\\!\\big(e^{x-t}\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{c(x-t)})\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(e^{x-t})"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\tanh(B e^{-c(x+ct)})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh\\!\\left(e^{x-t}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(e^{x-t})"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(e^{x-t})"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(e^{x-t})"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(\\exp(x-t))"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t) = tanh(e^{x - t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(e^{x-t})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x+1)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "(1 - u)^2 (u + 2) = 0.157 e^{3.366 (x + 3.366 t)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(t,x)=tanh(exp(x - t))"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(exp(x-t))"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(exp(x-t))"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\phi=\\tanh\\!\\left(\\frac{M}{2}e^{-k\\xi}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh\\!\\left(e^{x-t}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(\\exp(x-t))\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(\\exp(x-t))\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t) = tanh(e^{x - t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh\\!\\left(e^{x-t}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t) = tanh(e^{x - t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh\\!\\left(e^{x-t}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u=\\tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t) = tanh(e^{x - t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t) = tanh(e^{x - t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(exp(x-t))"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh\\!\\left(e^{x-t}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(exp(x-t))"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(\\exp(x-t))"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh\\!\\left(e^{x-t}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh\\!\\left(e^{x-t}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(e^{x-t})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(e^{x-t})\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\tanh\\!\\left(e^{-(x+t)}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(e^{x-t})"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  }
+]

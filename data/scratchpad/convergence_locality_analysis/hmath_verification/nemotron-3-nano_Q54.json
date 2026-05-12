@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{10}{\\epsilon^{3/2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10\\,\\epsilon^{-3/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\approx 10\\,\\epsilon^{-3/2}-15000\\,\\epsilon^{-5/2}+O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10\\,\\epsilon^{-3/2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(\\epsilon)\\sim 10\\,\\epsilon^{-3/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) = 10\\,\\epsilon^{-3/2} - 1.5\\times10^{4}\\,\\epsilon^{-5/2} + \\mathcal O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{10}{\\epsilon^{3/2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{10 \\epsilon^{-3/2} - 15000 \\epsilon^{-5/2} + \\mathcal{O}(\\epsilon^{-7/2})}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\approx \\frac{10}{\\epsilon^{3/2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\epsilon^{-3/2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{10}{\\epsilon^{3/2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\,\\epsilon^{-3/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{10 \\epsilon^{-3/2} - 15000 \\epsilon^{-5/2} + O(\\epsilon^{-7/2})}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\,\\epsilon^{-3/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(\\epsilon) \\sim \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} + \\cdots }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\sim 10\\,\\epsilon^{-3/2}\\quad(\\epsilon\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\displaystyle I(\\epsilon)=\\frac{10}{\\epsilon^{3/2}}-\\frac{3\\,000\\,015\\,000}{\\epsilon^{5/2}}+O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\sim \\frac{10}{\\epsilon^{3/2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\sim 10\\epsilon^{-3/2}-15000\\epsilon^{-5/2}+O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{10}{\\epsilon^{3/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(\\epsilon) \\sim \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} + O\\!\\left(\\frac{1}{\\epsilon^{7/2}}\\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(\\epsilon) \\sim \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} + O(\\epsilon^{-7/2}) }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10\\epsilon^{-3/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{10 \\epsilon^{-3/2} - 15000 \\epsilon^{-5/2} + O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(\\epsilon) \\approx \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} \\ (\\epsilon \\to \\infty)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{10}{\\epsilon^{3/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\displaystyle I(\\epsilon)\\sim \\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}+O(\\epsilon^{-7/2})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) = 10 \\epsilon^{-3/2} - 15000 \\epsilon^{-5/2} + O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{\\frac{10}{\\epsilon^{3/2}}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} + \\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{I(\\epsilon)\\approx \\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}+O(\\epsilon^{-7/2})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{10\\,\\epsilon^{-3/2} - 15000\\,\\epsilon^{-5/2} + \\mathcal{O}(\\epsilon^{-7/2})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(\\epsilon) \\approx \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{10\\,\\epsilon^{-3/2} - 15000\\,\\epsilon^{-5/2} + \\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}+O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{10}{\\epsilon^{3/2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{10}{\\epsilon^{3/2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\approx \\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}+O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\sim \\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}+\\mathcal{O}(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{ I(\\epsilon) = \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} + O(\\epsilon^{-7/2}) }\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\epsilon^{-3/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(\\epsilon) \\approx \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(\\epsilon)=\\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}+O(\\epsilon^{-7/2})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(\\epsilon) \\sim \\frac{10}{\\epsilon^{3/2}} - \\frac{3,000,015,000}{\\epsilon^{5/2}} + O(\\epsilon^{-7/2})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle I(\\epsilon) \\sim 10\\,\\epsilon^{-3/2} - \\frac{15000}{\\epsilon^{5/2} } \\quad (\\epsilon\\to\\infty)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10\\epsilon^{-3/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(\\epsilon) \\sim \\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}+\\mathcal{O}(\\epsilon^{-7/2})}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{10}{\\epsilon^{3/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$I(\\epsilon)\\approx10\\epsilon^{-3/2}-\\frac{15000}{\\epsilon^{5/2}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$10\\epsilon^{-3/2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\displaystyle I(\\epsilon) \\approx \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}+O(\\epsilon^{-7/2})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{10\\epsilon^{-3/2} - 15000\\,\\epsilon^{-5/2} + \\mathcal{O}(\\epsilon^{-7/2})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(\\epsilon) \\sim \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} + \\cdots }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{10}{\\epsilon^{3/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I \\approx 10\\,\\varepsilon^{-3/2} - 3{,}000{,}015{,}000\\,\\varepsilon^{-5/2} + \\cdots\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} + O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ \\displaystyle I(\\epsilon) \\approx \\frac{10}{\\epsilon^{3/2}} \\quad (\\epsilon \\to \\infty). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} \\,\\, (\\epsilon\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{10}{\\epsilon^{3/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\sim \\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I \u2248 \u03b5^{-3/2}[10 - 15000/\u03b5 + ...]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(\\epsilon)\\sim 10\\,\\epsilon^{-3/2}-\\frac{3{,}000{,}015{,}000}{\\epsilon^{5/2}}+\\cdots}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(\\epsilon)\\sim 10\\,\\epsilon^{-3/2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$10/\\epsilon^{3/2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\sim \\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}+\\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(\\epsilon) \\sim \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} + \\cdots\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{ I(\\epsilon) \\approx \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} + O(\\epsilon^{-7/2})}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ \\frac{10}{\\epsilon^{3/2}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\displaystyle I(\\epsilon) \\simeq \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} \\quad (\\epsilon\\to\\infty). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$I(\\epsilon)\\sim 10\\,\\epsilon^{-3/2}-\\frac{3}{2}(2{,}000{,}010{,}000)\\epsilon^{-5/2}+O(\\epsilon^{-7/2})$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\displaystyle I(\\epsilon) \\simeq \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(\\epsilon) = \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} + O(\\epsilon^{-7/2}),\\ \\epsilon\\to\\infty }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} + O(\\epsilon^{-7/2}) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\;\\underset{\\epsilon\\to\\infty}{\\sim}\\;10\\,\\epsilon^{-3/2}\\;-\\;15000\\,\\epsilon^{-5/2}+O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{10\\,\\epsilon^{-3/2}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(\\epsilon) = \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} + O(\\epsilon^{-7/2}) }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{10\\,\\epsilon^{-3/2}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim 10\\,\\epsilon^{-3/2}\\quad (\\epsilon\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{10}{\\epsilon^{3/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)=10\\,\\epsilon^{-3/2}-3.000015\\times10^{9}\\,\\epsilon^{-5/2}+O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(\\epsilon) \\approx 10\\,\\epsilon^{-3/2} - 15000\\,\\epsilon^{-5/2}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\sim \\frac{10}{\\epsilon^{3/2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{10}{\\epsilon^{3/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(\\epsilon)=\\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}+\\mathcal{O}(\\epsilon^{-7/2})}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{\\frac{10}{\\epsilon^{3/2}}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(\\epsilon)\\sim 10\\,\\epsilon^{-3/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{10\\,\\epsilon^{-3/2} - 15000\\,\\epsilon^{-5/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(\\epsilon) \\approx 10 \\epsilon^{-3/2} -15000 \\epsilon^{-5/2} + o(\\epsilon^{-5/2})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(\\epsilon)\\sim \\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}+\\cdots\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\epsilon^{-3/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{10\\epsilon^{-3/2} - \\frac{15000}{\\epsilon^{5/2}} + \\dots}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{\\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} + \\mathcal{O}(\\epsilon^{-7/2})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle I(\\epsilon)=\\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}+O(\\epsilon^{-7/2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\sim \\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}+O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{I(\\epsilon)\\sim 10\\epsilon^{-3/2}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\approx \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} + O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$10\\epsilon^{-3/2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\epsilon^{-3/2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\,\\epsilon^{-3/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\sim \\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}+O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\approx \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} + O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim \\frac{10}{\\epsilon^{3/2}} - \\frac{3{,}000{,}015{,}000}{\\epsilon^{5/2}} + \\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{10}{\\epsilon^{3/2}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{10}{\\epsilon^{3/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} \\; (\\epsilon\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{10}{\\epsilon^{3/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(\\epsilon)\\sim \\frac{10}{\\epsilon^{3/2}}-\\frac{3\\cdot10^{4}}{2\\,\\epsilon^{5/2}}+O(\\epsilon^{-7/2})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) = \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} + \\mathcal{O}(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(\\epsilon)\\approx 10\\epsilon^{-3/2}-15000\\epsilon^{-5/2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10\\epsilon^{-3/2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10\\,\\epsilon^{-3/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{10\\epsilon^{-3/2} - \\frac{15000}{\\epsilon^{5/2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\approx \\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}+O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{10}{\\epsilon^{3/2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(\\epsilon) \\sim \\dfrac{10}{\\epsilon^{3/2}} - \\dfrac{15000}{\\epsilon^{5/2}}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\displaystyle I(\\epsilon)\\sim \\frac{10}{\\epsilon^{3/2}}-\\frac{3{,}000{,}015{,}000}{\\epsilon^{5/2}}+O(\\epsilon^{-7/2})$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\sim 10\\,\\epsilon^{-3/2}-15000\\,\\epsilon^{-5/2}+O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(\\epsilon)\\approx 10\\,\\epsilon^{-3/2}-15000\\,\\epsilon^{-5/2}+O(\\epsilon^{-7/2})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{10}{\\epsilon^{3/2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{10}{\\epsilon^{3/2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{\\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}+O(\\epsilon^{-7/2})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(\\epsilon) \\sim \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$I(\\epsilon) \\sim \\frac{10}{\\epsilon^{3/2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim \\frac{10}{\\epsilon^{3/2}} - \\frac{3{,}000{,}015{,}000}{\\epsilon^{5/2}} + O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\,\\epsilon^{-3/2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\sim \\frac{10}{\\epsilon^{3/2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(\u03b5) \u223c 10 \u03b5^{-3/2} \u2212 3,000,015,000 \u03b5^{-5/2} + \u22ef"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\sim \\frac{10}{\\epsilon^{3/2}}\\ (\\epsilon\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(\\epsilon)\\approx \\frac{10}{\\epsilon^{3/2}}-\\frac{3{,}000{,}015{,}000}{\\epsilon^{5/2}}+\\cdots\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)=\\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}+O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(\\epsilon) \\sim \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} \\;(\\epsilon\\to\\infty)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}+\\mathcal{O}(\\epsilon^{-7/2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(\\epsilon)=\\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}+O(\\epsilon^{-7/2})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\approx \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\sim \\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}+O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{10}{\\epsilon^{3/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{10\\,\\epsilon^{-3/2} - 15000\\,\\epsilon^{-5/2}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\sim \\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}+O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\approx \\frac{10}{\\varepsilon^{3/2}}-\\frac{15000}{\\varepsilon^{5/2}}+\\mathcal{O}(\\varepsilon^{-7/2})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{10}{\\epsilon^{3/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle I(\\epsilon)=10\\,\\epsilon^{-3/2}-15000\\,\\epsilon^{-5/2}+O(\\epsilon^{-7/2})"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\epsilon^{-3/2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{10}{\\epsilon^{3/2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{ I(\\epsilon) \\sim \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} + O\\!\\big(\\epsilon^{-7/2}\\big) }\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{10}{\\epsilon^{3/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(\\epsilon) \\approx \\dfrac{10}{\\epsilon^{3/2}} - \\dfrac{15000}{\\epsilon^{5/2}} + O(\\epsilon^{-7/2}) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(10\\epsilon^{-3/2}-\\frac{15000}{\\epsilon^{5/2}}+O(\\epsilon^{-7/2})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(\\epsilon)\\sim 10\\epsilon^{-3/2}-15000\\,\\epsilon^{-5/2}+\\cdots}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\epsilon^{-3/2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10\\,\\epsilon^{-3/2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{10}{\\epsilon^{3/2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\sim 10\\,\\epsilon^{-3/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{ \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} + O(\\epsilon^{-7/2}) }\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{10\\,\\epsilon^{-3/2} - 15000\\,\\epsilon^{-5/2} + O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(\\epsilon) \\sim \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} + \\mathcal{O}(\\epsilon^{-7/2}) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}+\\cdots}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} + O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{10}{\\epsilon^{3/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim 10\\epsilon^{-3/2} - 15000\\epsilon^{-5/2} \\;(+ \\,\\text{higher-order terms}) }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(I(\\epsilon)=10\\,\\epsilon^{-3/2}-3{,}000{,}015{,}000\\,\\epsilon^{-5/2}+O(\\epsilon^{-7/2})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim 10 \\epsilon^{-3/2} - 15000 \\, \\epsilon^{-5/2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\sim \\frac{10}{\\epsilon^{3/2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(\\epsilon)\\approx \\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}+\\cdots\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{10\\epsilon^{-3/2} - 15000\\epsilon^{-5/2} + \\mathcal{O}(\\epsilon^{-7/2})}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{10}{\\epsilon^{3/2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{10}{\\epsilon^{3/2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\frac{10}{\\epsilon^{3/2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{ I(\\epsilon) = \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} + O\\!\\left(\\frac{1}{\\epsilon^{7/2}}\\right) }\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}+O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\;=\\;10\\,\\epsilon^{-3/2}\\;-\\;15000\\,\\epsilon^{-5/2}\\;+\\;O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$10\\epsilon^{-3/2}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\; \\approx\\; 10\\,\\epsilon^{-3/2}\\;-\\;15000\\,\\epsilon^{-5/2}\\;+\\;O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$\\boxed{10\\epsilon^{-3/2}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\displaystyle \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} + \\cdots }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\epsilon^{-3/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\,\\epsilon^{-3/2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{10\\,\\epsilon^{-3/2}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} + O(\\epsilon^{-7/2}) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} + O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{10\\,\\epsilon^{-3/2} - \\frac{15000}{\\epsilon^{5/2}}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\sim\\frac{10}{\\epsilon^{3/2}}\\text{ as }\\epsilon\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{10\\,\\epsilon^{-3/2}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\approx \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(\\epsilon) \\simeq \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(\\epsilon) = \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} + O\\!\\left(\\frac{1}{\\epsilon^{7/2}}\\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\sim 10\\epsilon^{-3/2}-15000\\epsilon^{-5/2}+O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{10\\epsilon^{-3/2}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim 10\\,\\epsilon^{-3/2} - 15000\\,\\epsilon^{-5/2}\\quad(\\epsilon\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(\\epsilon)\\approx \\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{10}{\\epsilon^{3/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\sim \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} \\; (\\epsilon \\to \\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$10\\epsilon^{-3/2} - 15000\\epsilon^{-5/2} + O(\\epsilon^{-7/2})$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{10}{\\epsilon^{3/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)=10\\epsilon^{-3/2} - 15000\\epsilon^{-5/2}+O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\approx\\dfrac{10}{\\epsilon^{3/2}}-\\dfrac{15000}{\\epsilon^{5/2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\sim \\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}+O\\!\\left(\\frac{1}{\\epsilon^{7/2}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{ I(\\epsilon) \\sim \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} + O(\\epsilon^{-7/2}) }\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10\\,\\epsilon^{-3/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\simeq \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} + O\\!\\left(\\frac{1}{\\epsilon^{7/2}}\\right)\\ (\\epsilon\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{10\\,\\epsilon^{-3/2} - 15000\\,\\epsilon^{-5/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{I(\\epsilon) \\sim 10\\,\\epsilon^{-3/2} - 15000\\,\\epsilon^{-5/2} + O(\\epsilon^{-7/2})}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{10\\,\\epsilon^{-3/2} - 15000\\,\\epsilon^{-5/2} + \\mathcal{O}(\\epsilon^{-7/2})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{ \\displaystyle I(\\epsilon)\\sim\\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)=\\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}+O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(\\epsilon) = \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} + O(\\epsilon^{-7/2}) \\ (\\epsilon\\to\\infty) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) \\approx \\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}+\\cdots}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{10}{\\epsilon^{3/2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{ I(\\epsilon) = 10\\,\\epsilon^{-3/2} - 15000\\,\\epsilon^{-5/2} + O(\\epsilon^{-7/2}) }\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} + \\mathcal{O}(\\epsilon^{-7/2})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) = \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} + O\\!\\big(\\epsilon^{-7/2}\\big)\\quad(\\epsilon\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{10}{\\epsilon^{3/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}+O(\\epsilon^{-7/2})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{10\\,\\epsilon^{-3/2} - 15000\\,\\epsilon^{-5/2} + O(\\epsilon^{-7/2})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{ I(\\epsilon) \\sim \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} + O(\\epsilon^{-7/2}) }\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(\\epsilon)\\approx \\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}+O(\\epsilon^{-7/2})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{10\\epsilon^{-3/2} -15000\\epsilon^{-5/2} + O(\\epsilon^{-7/2})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}+O(\\epsilon^{-7/2})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{10}{\\epsilon^{3/2}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{10}{\\epsilon^{3/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(\\epsilon) \\sim \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} + \\cdots }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ I(\\epsilon) \\approx \\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{10\\epsilon^{-3/2}-\\frac{15000}{\\epsilon^{5/2}}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)=\\frac{10}{\\epsilon^{3/2}}-\\frac{3.000015\\times10^{9}}{\\epsilon^{5/2}}+O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(\\epsilon)\\approx \\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}+O(\\epsilon^{-7/2})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(\\epsilon)\\approx \\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{I(\\epsilon) \\sim 10\\,\\epsilon^{-3/2} - 15000\\,\\epsilon^{-5/2} \\text{ as }\\epsilon\\to\\infty}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10\\,\\epsilon^{-3/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{10}{\\epsilon^{3/2}} - \\frac{15000}{\\epsilon^{5/2}} + O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon) = 10\\,\\epsilon^{-3/2} - 15000\\,\\epsilon^{-5/2} + O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{10 \\epsilon^{-3/2} - 15000 \\epsilon^{-5/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{10\\epsilon^{-3/2} - \\frac{15000}{\\epsilon^{5/2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{10 \\epsilon^{-3/2} - 3.000015\\times10^9 \\epsilon^{-5/2} + O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{10}{\\epsilon^{3/2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\sim 10\\,\\epsilon^{-3/2}-15000\\,\\epsilon^{-5/2}+O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\sim \\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}+O(\\epsilon^{-7/2})}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{10}{\\epsilon^{3/2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{10\\epsilon^{-3/2} - 15000\\epsilon^{-5/2} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{10\\,\\epsilon^{-3/2} - \\frac{15000}{\\epsilon^{5/2}}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{10\\,\\epsilon^{-3/2}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "10 \u03b5^{-3/2}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{10\\,\\epsilon^{-3/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(\\epsilon)\\sim\\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(I(\\epsilon) \\approx 10\\epsilon^{-3/2}-15000\\,\\epsilon^{-5/2}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{10\\epsilon^{-3/2}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{10 \\epsilon^{-3/2} - \\frac{15000}{\\epsilon^{5/2}}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{10}{\\epsilon^{3/2}}-\\frac{15000}{\\epsilon^{5/2}}}"
+  }
+]

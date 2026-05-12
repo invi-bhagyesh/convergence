@@ -1,0 +1,1014 @@
+[
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx e^{-x^2/2}\\left[1+\\frac12\\operatorname{erfc}\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx e^{-x^{2}/2}\\,\\Big( \\frac{3}{2} - \\frac{1}{2}\\tanh\\frac{x}{2\\varepsilon}\\Big) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim e^{-x^2/2}\\left[1+\\tfrac12\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)\\right]\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^2/2}\\Bigl[\\frac{3}{2} - \\frac{1}{2}\\tanh\\bigl(\\frac{x}{\\sqrt{\\epsilon}}\\bigr)\\Bigr]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx\\begin{cases}2e^{-x^2/2},&-1\\le x<0,\\\\e^{-x^2/2},&0<x\\le1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^2/2} \\begin{cases} 2 & \\text{if } x < 0 \\\\ 1 & \\text{if } x > 0 \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx e^{-x^{2}/2}\\bigl[1+H(-x)\\bigr]=\\begin{cases}2e^{-x^{2}/2},&x<0\\\\e^{-x^{2}/2},&x>0\\end{cases}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx e^{-x^2/2}\\left(1+\\frac{1}{1+e^{x/\\epsilon}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim e^{-x^2/2}\\Bigl(\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\!\\bigl(\\frac{x}{\\sqrt{2\\epsilon}}\\bigr)\\Bigr)\\ (\\epsilon\\to0+)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{3-\\tanh\\left(\\frac{x}{\\epsilon}\\right)}{2}e^{-x^2/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim e^{-x^2/2} \\left[1+\\frac{1}{2}\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]\\qquad (\\epsilon\\to0+).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim 2 e^{-x^2/2} - e^{-1/2} e^{-(1 - x)/\\epsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{\\,y(x)\\approx e^{-x^2/2}\\left[1+\\tfrac12\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]\\,}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx e^{-x^2/2}\\bigl[2 - e^{-(1-x)/\\epsilon}\\bigr]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\begin{cases} 2\\,e^{-x^2/2}, & x<0, \\\\ e^{-x^2/2}, & x>0, \\end{cases} \\quad\\text{as } \\varepsilon\\to0^+. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim\\begin{cases}2e^{-x^{2}/2},&-1\\le x<0,\\\\ e^{-x^{2}/2},&0<x\\le1,\\end{cases}\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\begin{cases}2e^{-x^2/2},&-1\\le x<0,\\\\ e^{-x^2/2},&0<x\\le 1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{e^{-x^2/2}}{2}\\left(3-\\tanh\\left(\\frac{x}{\\epsilon}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x)=\\begin{cases}2e^{-x^2/2},&-1\\le x<0,\\\\ e^{-x^2/2},&0<x\\le 1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx\\begin{cases}2e^{-x^{2}/2},&-1\\le x<0\\\\ e^{-x^{2}/2},&0<x\\le 1\\end{cases}\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^2/2}\\left[\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx\\begin{cases}2e^{-x^{2}/2},&-1\\le x<0,\\\\[2pt]e^{-x^{2}/2},&0<x\\le1,\\end{cases}\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^2/2}\\left[\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^2/2}\\left[1+\\tfrac12\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{-x^{2}/2}\\Bigl[2-\\tfrac12\\bigl(1+\\tanh(\\tfrac{x}{\\sqrt{\\epsilon}})\\bigr)\\Bigr]}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{-x^2/2}\\Bigl[1+\\frac12\\operatorname{erfc}\\!\\bigl(\\frac{x}{\\sqrt{2\\varepsilon}}\\bigr)\\Bigr]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^{2}/2}\\bigl[1+H(-x)\\bigr]\\) (i.e. \\(y(x)\\approx 2e^{-x^{2}/2}\\) for \\(x<0\\), \\(y(x)\\approx e^{-x^{2}/2}\\) for \\(x>0\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle y(x) \\approx \\frac{3 - \\tanh\\!\\bigl(\\frac{x}{\\epsilon}\\bigr)}{2}\\,e^{-x^2/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\begin{cases}2e^{-x^2/2},&-1\\le x<0,\\\\ e^{-x^2/2},&0<x\\le 1.\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^2/2}\\left[\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 2e^{-x^2/2} for -1\u2264x<0, y(x) \u2248 e^{-x^2/2} for 0<x\u22641"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=x^{-\\,\\nu}\\left[C_1 J_\\nu\\!\\left(\\frac{x}{\\sqrt{\\varepsilon}}\\right)+C_2 Y_\\nu\\!\\left(\\frac{x}{\\sqrt{\\varepsilon}}\\right)\\right],\\ \\nu=\\frac{1/\\varepsilon-1}{2}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{-x^2/2}\\left[\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\begin{cases} 2\\,e^{-x^{2}/2}, & x<0, \\\\ e^{-x^{2}/2}, & x>0. \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim e^{-x^2/2} \\left[ \\frac{3}{2} - \\frac{1}{2} \\operatorname{erf}\\!\\left( \\frac{x}{\\sqrt{2 \\epsilon}} \\right) \\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{-x^{2}/2}\\left[\\frac{3}{2}-\\frac{1}{2}\\tanh\\!\\left(\\frac{x}{\\epsilon}\\right)+O(\\epsilon)\\right]\\text{ for }-1\\le x\\le 1}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\begin{cases} 2\\,e^{-x^{2}/2}, & -1 \\le x < 0, \\\\[4pt] e^{-x^{2}/2}, & 0 < x \\le 1. \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx e^{-x^2/2}\\left[1 + \\frac12\\operatorname{erfc}\\!\\Big(\\frac{x}{\\sqrt{2\\varepsilon}}\\Big)\\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x) \\approx e^{-x^{2}/2}\\left[\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]\\quad (\\epsilon\\to0^{+}).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^{2}/2}\\bigl(2-H(x)\\bigr)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx\\begin{cases}2e^{-x^2/2},&-1\\le x<0,\\\\ e^{-x^2/2},&0<x\\le1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\begin{cases}2e^{-x^{2}/2},&-1\\le x<0,\\\\ e^{-x^{2}/2},&0<x\\le 1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{-x^2/2}\\left(1+\\frac{1}{1+e^{x/\\epsilon}}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\begin{cases}2e^{-x^2/2},&x<0,\\\\ e^{-x^2/2},&x>0.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\begin{cases} 2\\,e^{-x^{2}/2}, & -1\\le x<0,\\\\[4pt] e^{-x^{2}/2}, & 0< x\\le 1, \\end{cases}\\qquad \\text{as }\\epsilon\\to0^{+}.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim\\begin{cases}2e^{-x^{2}/2},&-1\\le x<0\\\\ e^{-x^{2}/2},&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{ y(x) \\sim \\begin{cases}2\\,e^{-x^{2}/2}, & -1 \\le x<0,\\\\ e^{-x^{2}/2}, & 0<x\\le 1,\\end{cases} }$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)\\sim \\begin{cases}2e^{-x^{2}/2},&-1\\le x<0,\\\\ e^{-x^{2}/2},&0<x\\le 1,\\end{cases}\\ (\\varepsilon\\to0^+)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx 2e^{-x^{2}/2}-e^{-1/2}\\exp\\!\\big(-(1-x)/\\varepsilon\\big)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)\\sim \\begin{cases}2e^{-x^{2}/2},&-1\\le x<0\\\\ e^{-x^{2}/2},&0<x\\le 1\\end{cases}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim e^{-x^{2}/2}\\left[\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x)=\\begin{cases}2e^{-x^{2}/2},&-1\\le x<0,\\\\ e^{-x^{2}/2},&0<x\\le1.\\end{cases}}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx\\begin{cases}2e^{-x^{2}/2},&-1\\le x<0,\\\\ e^{-x^{2}/2},&0<x\\le 1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim\\begin{cases}2e^{-x^2/2},&x<0\\\\ e^{-x^2/2},&x>0\\end{cases}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx e^{-x^2/2}\\left[1+\\frac12\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]\\quad(\\epsilon\\to0^+)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx\\left(\\frac{3}{2}-\\frac{1}{2}\\operatorname{sgn}(x)\\right)e^{-x^2/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\begin{cases}2e^{-x^2/2},&-1\\le x<0,\\\\ e^{-x^2/2},&0<x\\le 1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\begin{cases}2e^{-x^2/2},&x<0\\\\e^{-x^2/2},&x>0\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim[1+H(-x)]e^{-x^{2}/2}\\ (\\varepsilon\\to0^{+}) (equivalently y(x)\\sim 2e^{-x^{2}/2}\\text{ for }x<0,\\ y(x)\\sim e^{-x^{2}/2}\\text{ for }x>0)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{-x^2/2}\\bigl[2H(-x)+H(x)\\bigr]\\ (\\epsilon\\to0^+)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^{2}/2}\\left[\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\begin{cases} 2\\,e^{-x^{2}/2}, & -1 \\le x < 0, \\\\ e^{-x^{2}/2}, & 0 < x \\le 1. \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx 2e^{-x^2/2}-e^{-1/2}\\exp\\!\\left(-\\frac{1-x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\begin{cases} 2 e^{-x^2/2}, & -1 \\le x < 0, \\\\ e^{-x^2/2}, & 0 < x \\le 1, \\end{cases} \\quad \\text{as }\\epsilon \\to 0^+ }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx\\begin{cases}2e^{-x^2/2},&-1\\le x<0,\\\\ e^{-x^2/2},&0<x\\le1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx 2 e^{-x^2/2} - e^{-1/2}\\exp\\!\\bigl(-(1-x)/\\epsilon\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx\\begin{cases}2e^{-x^2/2},&-1\\le x<0\\\\ e^{-x^2/2},&0<x\\le 1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx e^{-x^{2}/2}\\,\\Bigl[\\frac{3}{2}-\\frac{1}{2}\\,\\operatorname{erf}\\Bigl(\\frac{x}{\\sqrt{2\\epsilon}}\\Bigr)\\Bigr]\\, }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{-x^2/2}\\big(1+H(-x)\\big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx\\begin{cases}2e^{-x^2/2},&-1\\le x<0,\\\\ e^{-x^2/2},&0<x\\le1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\simeq e^{-x^2/2}\\left[\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim\\begin{cases}2e^{-x^{2}/2},&x<0\\\\e^{-x^{2}/2},&x>0\\end{cases}\\) (equivalently \\(y(x)\\sim e^{-x^{2}/2}[1+H(-x)]\\))"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^2/2}\\left[\\frac{3}{2} - \\frac{1}{2}\\operatorname{erf}\\!\\Big(\\frac{x}{\\sqrt{2\\varepsilon}}\\Big)\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx 2 e^{-x^{2}/2} - e^{-1/2}\\exp\\!\\bigl(-\\frac{1-x}{\\epsilon}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\begin{cases}2e^{-x^2/2},&-1\\le x<0,\\\\ e^{-x^2/2},&0<x\\le 1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^{2}/2}\\left[1+\\tfrac12\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^2/2}\\left[1+\\tfrac12\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx 2e^{-x^{2}/2}-e^{-1/2}\\exp\\!\\left(-\\frac{1-x}{\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^{2}/2}\\left[1+\\tfrac12\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\displaystyle y(x)\\approx\\begin{cases}2e^{-x^{2}/2},&-1\\le x<0\\\\ e^{-x^{2}/2},&0<x\\le 1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\left(\\frac{3}{2}-\\frac{1}{2}\\tanh\\!\\left(\\frac{x}{\\varepsilon}\\right)\\right)e^{-x^{2}/2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x) \\approx e^{-x^2/2}\\left(\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx e^{-x^2/2}\\,\\bigl(2-H(x)\\bigr)=\\begin{cases}2e^{-x^2/2},&-1\\le x<0,\\\\ e^{-x^2/2},&0<x\\le 1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{-x^2/2}\\bigl(1+H(-x)\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\begin{cases}2e^{-x^2/2},&-1\\le x<0,\\\\ e^{-x^2/2},&0<x\\le1,\\end{cases}\\text{ as }\\varepsilon\\to0^+}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x) \\approx e^{-x^2/2}\\left[1+\\frac12\\left(1-\\tanh\\left(\\frac{x}{\\epsilon}\\right)\\right)\\right]}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)\\sim e^{-x^2/2}\\left[\\frac{3}{2}-\\frac{1}{2}\\tanh\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases} 2 e^{-x^2/2}, & -1 \\le x<0,\\\\ e^{-x^2/2}, & 0<x\\le 1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx 2e^{-x^2/2}-e^{-1/2}\\exp\\!\\left(-\\frac{1-x}{\\epsilon}\\right)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx 2e^{-x^2/2} - e^{-1/2}\\exp\\!\\bigl(-(1-x)/\\varepsilon\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\begin{cases} 2\\,e^{-x^{2}/2}, & -1 \\le x < 0,\\\\[4pt] e^{-x^{2}/2}, & 0 < x \\le 1, \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) \\;=\\; e^{-x^2/2}\\Bigl[\\,\\frac{3}{2}-\\frac12\\operatorname{erf}\\!\\Bigl(\\frac{x}{\\sqrt{2\\varepsilon}}\\Bigr)\\Bigr]\\;+\\;O(\\varepsilon) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{-x^2/2}\\left[1+\\frac12\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim e^{-x^2/2}\\left[\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) = e^{-x^2/2} \\left[ \\frac{3}{2} - \\frac{1}{2} \\tanh\\!\\left(\\frac{x}{\\varepsilon}\\right) \\right] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases} 2 e^{-x^2/2}, & -1 \\le x < 0, \\\\ e^{-x^2/2}, & 0 < x \\le 1. \\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx 2e^{-x^2/2}-e^{-1/2}\\exp\\!\\big(-(1-x)/\\varepsilon\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim e^{-x^2/2}\\left[\\frac{3}{2}-\\frac{1}{2}\\tanh\\!\\left(\\frac{x}{\\epsilon}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{-x^2/2}\\Bigl[1+\\frac12\\,\\operatorname{erfc}\\Bigl(\\frac{x}{\\sqrt{2\\varepsilon}}\\Bigr)\\Bigr]\\qquad(\\varepsilon\\to0+)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim e^{-x^2/2}\\left[1+\\tfrac12\\operatorname{erfc}\\!\\left(\\tfrac{x}{\\sqrt{2\\varepsilon}}\\right)\\right]\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx\\begin{cases}2e^{-x^2/2},&-1\\le x<0\\\\ e^{-x^2/2},&0<x\\le1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\begin{cases}2e^{-x^2/2},&-1\\le x<0\\\\ e^{-x^2/2},&0<x\\le 1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx 2\\,e^{-x^{2}/2} - e^{-1/2}\\,\\exp\\!\\Big(-\\frac{1-x}{\\epsilon}\\Big)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx\\begin{cases}2e^{-x^{2}/2}&x<0\\\\ e^{-x^{2}/2}&x>0\\end{cases}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{-x^{2}/2}\\left(\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\sim e^{-x^{2}/2}\\left[1+\\tfrac12\\operatorname{erfc}\\!\\left(\\tfrac{x}{\\sqrt{2\\epsilon}}\\right)\\right]\\ (\\epsilon\\to0^{+})}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx\\begin{cases}2e^{-x^{2}/2}&-1\\le x<0\\\\ e^{-x^{2}/2}&0<x\\le 1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^{2}/2}\\left[\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\approx\\left[1+\\tfrac12\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]e^{-x^2/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\begin{cases}2 e^{-x^2/2}, & -1 \\le x < 0,\\\\ e^{-x^2/2}, & 0 < x \\le 1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^{2}/2}\\left[1+\\tfrac12\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx\\begin{cases}2e^{-x^{2}/2},&-1\\le x<0,\\\\e^{-x^{2}/2},&0<x\\le1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{-x^2/2}\\bigl(1+e^{-(1+x)/\\epsilon}\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^{2}/2}\\left(\\frac{3}{2} - \\frac{1}{2}\\,\\operatorname{erf}\\!\\Bigl(\\frac{x}{\\sqrt{2\\epsilon}}\\Bigr)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\begin{cases}2e^{-x^2/2},&-1\\le x<0,\\\\ e^{-x^2/2},&0<x\\le1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\left(\\frac{3}{2}-\\frac{1}{2}\\tanh\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\right)e^{-x^2/2}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\begin{cases} 2 e^{-x^2/2}, & x<0, \\\\ e^{-x^2/2}, & x>0. \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim e^{-x^2/2}\\left[1 + \\frac{1}{1 + e^{x/\\epsilon}}\\right] \\quad (\\epsilon \\to 0^+), }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx\\begin{cases}2e^{-x^{2}/2},&-1\\le x<0,\\\\ e^{-x^{2}/2},&0<x\\le1,\\end{cases}\\text{ as }\\epsilon\\to0^+}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{-x^{2}/2}\\left[1+\\frac{1}{2}\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\,\\varepsilon}}\\right)\\right]\\quad(\\varepsilon\\to0^{+})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{comp}}(x)=2e^{-x^{2}/2}-e^{-1/2}e^{-(1-x)/\\varepsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{\\,y(x)\\sim e^{-x^2/2}\\left[\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)\\right]\\text{ as }\\varepsilon\\to0^+\\,}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x)\\sim\\begin{cases}2e^{-x^{2}/2},&-1\\le x<0,\\\\ e^{-x^{2}/2},&0<x\\le1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{\\,y(x)\\approx e^{-x^{2}/2}\\left[1+\\tfrac12\\,\\operatorname{erfc}\\!\\left(\\tfrac{x}{\\sqrt{2\\epsilon}}\\right)\\right]\\;=\\;e^{-x^{2}/2}\\tfrac{3-\\operatorname{erf}\\!\\left(\\tfrac{x}{\\sqrt{2\\epsilon}}\\right)}{2}\\,}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{-x^2/2}\\left(\\frac{3}{2}-\\frac{1}{2}\\tanh\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\right)\\quad\\text{as }\\epsilon\\to0^+}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=2e^{-x^2/2}\\text{ for }x\\in[-1,0)\\text{ and }y(x)=e^{-x^2/2}\\text{ for }x\\in(0,1]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx e^{-x^2/2} \\begin{cases} 2, & x < 0,\\\\ 1, & x > 0, \\end{cases} \\quad \\text{as } \\epsilon \\to 0^+. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx 2 e^{-x^2/2} - e^{-1/2} e^{-(1 - x)/\\epsilon}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y_{uniform}(x)=e^{-x^2/2}\\left(1+\\frac{1}{1+e^{x/\\sqrt{\\epsilon}}}\\right)=e^{-x^2/2}\\frac{2+e^{x/\\sqrt{\\epsilon}}}{1+e^{x/\\sqrt{\\epsilon}}}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{-x^{2}/2}\\left[1+\\frac{1}{2}\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)\\right]\\ (\\varepsilon\\to0^+)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx\\left[\\frac{3}{2}-\\frac{1}{2}\\tanh\\!\\left(\\frac{x}{\\varepsilon}\\right)\\right]e^{-x^{2}/2}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx e^{-x^2/2}\\left[\\frac{3}{2}-\\frac{1}{2}\\tanh\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases}2\\,e^{-x^2/2}, & -1\\le x<0,\\\\[4pt] e^{-x^2/2}, & 0<x\\le1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim e^{-x^2/2}\\left[1+\\tfrac12\\,\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim e^{-x^2/2}\\,\\Big[ \\frac{3}{2} - \\frac{1}{2} \\tanh\\!\\Big(\\frac{x}{\\varepsilon}\\Big) \\Big] \\qquad (\\varepsilon\\to0^+) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim e^{-x^2/2}\\Big[\\frac{3}{2} - \\frac{1}{2}\\operatorname{erf}\\big(\\frac{x}{\\sqrt{2\\varepsilon}}\\big)\\Big]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{-x^2/2}+e^{-x^2/2}H(-x)\\ \\equiv\\ \\begin{cases}2e^{-x^2/2},&x\\in[-1,0)\\\\ e^{-x^2/2},&x\\in(0,1]\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\begin{cases}2\\,e^{-x^{2}/2}, & -1 \\le x < 0,\\\\[4pt] e^{-x^{2}/2}, & 0 < x \\le 1,\\end{cases} \\qquad (\\epsilon \\to 0^{+}).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^2/2} + e^{-1/2} e^{-(1+x)/\\epsilon} }"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x) \\approx \\begin{cases}2e^{-x^2/2}, & -1 \\le x < 0, \\\\ e^{-x^2/2}, & 0 < x \\le 1.\\end{cases}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{-x^2/2}\\left(\\frac{3}{2}-\\frac{1}{2}\\operatorname{sgn}(x)\\right)=\\begin{cases}2e^{-x^2/2},&-1\\le x<0\\\\ e^{-x^2/2},&0<x\\le 1\\end{cases}\\text{ as }\\epsilon\\to0^+}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{-x^2/2}\\left(\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases}2\\,e^{-x^{2}/2}, & -1\\le x<0,\\\\ e^{-x^{2}/2}, & 0<x\\le 1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\begin{cases}2e^{-x^2/2},&-1\\le x<0\\\\ e^{-x^2/2},&0<x\\le1\\end{cases}\\text{ as }\\epsilon\\to0^+}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\sim e^{-x^2/2}\\bigl(1+H(-x)\\bigr)}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\begin{cases} 2\\, e^{-x^{2}/2}, & -1\\le x<0,\\\\[4pt] e^{-x^{2}/2}, & 0<x\\le 1, \\end{cases} \\qquad (\\epsilon\\to0^{+}) .}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^2/2}\\left[\\frac{3}{2} - \\frac{1}{2}\\, \\operatorname{sgn}(x)\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx e^{-x^{2}/2}\\left[\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim e^{-x^{2}/2}\\left(\\frac{3}{2}-\\frac{1}{2}\\tanh\\!\\left(\\frac{x}{\\varepsilon}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x)\\sim\\begin{cases}2\\,e^{-x^{2}/2}, & -1\\le x<0,\\\\ e^{-x^{2}/2}, & 0<x\\le1,\\end{cases}\\qquad (\\epsilon\\to0^{+}).}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx e^{-x^2/2}\\left[\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\begin{cases}2\\,e^{-x^{2}/2}, & -1\\le x<0,\\\\ e^{-x^{2}/2}, & 0<x\\le1,\\end{cases}\\ (\\varepsilon\\to0^{+}) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{approx}}(x)=\\begin{cases}2e^{-x^{2}/2},&-1\\le x<0,\\\\e^{-x^{2}/2},&0<x\\le1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{-x^2/2}\\left[\\tfrac32-\\tfrac12\\tanh\\left(\\tfrac{x}{\\varepsilon}\\right)\\right]\\ (\\,\\text{equivalently }y\\approx 2e^{-x^2/2}\\text{ for }x<0,\\ y\\approx e^{-x^2/2}\\text{ for }x>0\\,)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx e^{-x^2/2}\\Bigl(\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\bigl(\\frac{x}{\\sqrt{2\\epsilon}}\\bigr)\\Bigr)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\;\\approx\\; e^{-x^{2}/2}\\left[\\frac{3}{2} - \\frac{1}{2}\\,\\operatorname{erf}\\!\\Bigl(\\frac{x}{\\sqrt{2\\epsilon}}\\Bigr)\\right]\\qquad (\\epsilon\\to0^{+}). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{ y(x) \\sim \\begin{cases}2 e^{-x^{2}/2}, & -1 \\le x < 0,\\\\ e^{-x^{2}/2}, & 0 < x \\le 1,\\end{cases}\\ (\\varepsilon \\to 0^{+}) }\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\begin{cases} 2\\, e^{-x^{2}/2}, & -1\\le x<0,\\\\ e^{-x^{2}/2}, & 0<x\\le 1, \\end{cases}\\quad\\text{as }\\epsilon\\to0^{+}.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx e^{-x^2/2}\\left(\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)\\right)\\quad\\text{as }\\varepsilon\\to0^+ }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\begin{cases}2e^{-x^2/2},&-1\\le x<0,\\\\ e^{-x^2/2},&0<x\\le1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^2/2}\\left[\\frac{3}{2} - \\frac{1}{2}\\tanh\\left(\\frac{x}{\\epsilon}\\right)\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{unif}}(x)\\approx e^{-x^{2}/2}\\left[1+\\tfrac12\\left(1-\\tanh\\!\\left(\\tfrac{x}{\\sqrt{\\epsilon}}\\right)\\right)\\right]=e^{-x^{2}/2}\\left[\\tfrac32-\\tfrac12\\tanh\\!\\left(\\tfrac{x}{\\sqrt{\\epsilon}}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle y_{\\text{unif}}(x)=e^{-x^2/2}\\left[1+\\tfrac12\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{-x^2/2}\\big(1+H(-x)\\big)=\\begin{cases}2e^{-x^2/2},&-1\\le x<0\\\\ e^{-x^2/2},&0<x\\le1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)\\sim\\begin{cases}2e^{-x^2/2},&-1\\le x<0,\\\\ e^{-x^2/2},&0<x\\le1.\\end{cases}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\approx e^{-x^2/2}\\left(\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^2/2}\\left[1 + \\frac{1}{2}\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle y(x) \\approx e^{-x^2/2}\\left[1+\\frac12\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^2/2}\\left[1 + \\frac12\\operatorname{erfc}\\!\\Big(\\frac{x}{\\sqrt{2\\epsilon}}\\Big)\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^{2}/2}\\left[1+\\tfrac12\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \u2248 e^{-x^2/2}\\left(\\frac32-\\frac12\\tanh\\left(\\frac{x}{\\varepsilon}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^2/2}\\left[1+e^{-(x+1)/\\varepsilon}\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\begin{cases} 2\\,e^{-x^{2}/2}, & -1 \\le x < 0, \\\\ e^{-x^{2}/2}, & 0 < x \\le 1. \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\begin{cases}2e^{-x^2/2},&-1\\le x<0,\\\\ e^{-x^2/2},&0<x\\le1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim e^{-x^2/2}\\left[\\tfrac{3}{2}-\\tfrac{1}{2}\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\begin{cases}2e^{-x^2/2},&-1\\le x<0\\\\ e^{-x^2/2},&0<x\\le 1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim e^{-x^{2}/2}\\left[\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim\\begin{cases}2e^{-x^2/2},&-1\\le x<0,\\\\ e^{-x^2/2},&0<x\\le1,\\end{cases}\\text{ as }\\epsilon\\to0^+\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^2/2} + e^{-1/2}\\,e^{-(x+1)/\\varepsilon} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\approx\\begin{cases}2e^{-x^2/2},&x<0,\\\\e^{-x^2/2},&x>0.\\end{cases}\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim e^{-x^{2}/2}\\left[\\frac{3}{2}-\\frac{1}{2}\\tanh\\!\\left(\\frac{x}{\\varepsilon}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases} 2e^{-x^2/2} & -1 \\le x < 0 \\\\ e^{-x^2/2} & 0 < x \\le 1 \\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases}2 e^{-x^{2}/2}, & -1 \\le x < 0, \\\\ e^{-x^{2}/2}, & 0 < x \\le 1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 2e^{-x^{2}/2}-e^{-1/2}\\exp\\!\\left(-\\frac{1-x}{\\epsilon}\\right)\\ \\ (\\epsilon\\to0^{+})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y_{\\text{unif}}(x) \\approx e^{-x^{2}/2}\\left[1+\\frac12\\operatorname{erfc}\\!\\Bigl(\\frac{x}{\\sqrt{2\\varepsilon}}\\Bigr)\\right]\\quad\\text{as }\\varepsilon\\to0^+. }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx e^{-x^2/2}\\left[\\frac{3}{2} - \\frac{1}{2}\\operatorname{erf}\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\right]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y_{\\text{unif}}(x) \\sim \\begin{cases}2e^{-x^2/2},&-1\\le x<0\\\\ e^{-x^2/2},&0<x\\le1\\end{cases}\\ (\\varepsilon\\to0^+)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^2/2} + e^{-1/2}\\,e^{-(x+1)/\\varepsilon}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim e^{-x^{2}/2}\\left[\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{-x^2/2}\\bigl(1+H(-x)\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim e^{-x^2/2}\\Bigl[\\frac{3}{2}-\\frac{1}{2}\\tanh\\!\\Bigl(\\frac{x}{\\sqrt{\\epsilon}}\\Bigr)\\Bigr]\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\begin{cases}2e^{-x^{2}/2},&x<0,\\\\e^{-x^{2}/2},&x>0.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx e^{-x^2/2}\\left(\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases}2 e^{-x^2/2}, & -1 \\le x < 0,\\\\ e^{-x^2/2}, & 0 < x \\le 1,\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim e^{-x^2/2}\\left(1+H(-x)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim e^{-x^2/2}\\,\\Bigl[ \\frac{3}{2} - \\frac12 \\tanh\\!\\bigl(\\frac{x}{\\epsilon}\\bigr) \\Bigr] \\qquad (\\epsilon\\to0^+). }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-x^2/2}\\left(\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx\\begin{cases}2e^{-x^2/2},&-1\\le x<0\\\\ e^{-x^2/2},&0<x\\le1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{-x^2/2}\\left[2\\,H(-x)+H(x)\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\displaystyle y(x) \\approx (2 - H(x))\\,e^{-x^{2}/2}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{-x^2/2}\\bigl[1+H(-x)\\bigr]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\begin{cases}2e^{-x^{2}/2},&-1\\le x<0,\\\\ e^{-x^{2}/2},&0<x\\le1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\begin{cases}2e^{-x^2/2},&-1\\le x<0\\\\e^{-x^2/2},&0<x\\le1\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx e^{-x^2/2}\\left(\\frac{3}{2}-\\frac{1}{2}\\tanh\\!\\left(\\frac{x}{\\varepsilon}\\right)\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=e^{-x^2/2}\\left[\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\begin{cases}2e^{-x^{2}/2},&-1\\le x<0,\\\\ e^{-x^{2}/2},&0<x\\le1,\\end{cases}\\ \\text{as }\\epsilon\\to0^{+}.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim \\begin{cases}2 e^{-x^2/2}, & -1 \\le x < 0,\\\\ e^{-x^2/2}, & 0 < x \\le 1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim e^{-x^{2}/2}\\left[1+\\frac{1}{2}\\operatorname{erfc}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim e^{-x^2/2}\\left(\\frac{3-\\operatorname{erf}(x/\\sqrt{2\\epsilon})}{2}\\right)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\begin{cases}2\\,e^{-x^{2}/2},&-1\\le x<0,\\\\ e^{-x^{2}/2},&0<x\\le 1,\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases} 2\\,e^{-x^{2}/2}, & -1\\le x<0,\\\\ e^{-x^{2}/2}, & 0<x\\le 1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$\\boxed{y(x)\\sim e^{-x^2/2}\\left[\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\epsilon}}\\right)\\right]}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\displaystyle y(x)\\approx e^{-x^2/2}\\,\\frac{3-\\operatorname{erf}(x/\\sqrt{\\epsilon})}{2}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim\\begin{cases}2e^{-x^2/2},&-1\\le x<0\\\\ e^{-x^2/2},&0<x\\le1\\end{cases}\\,}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\frac{e^{-x^{2}/2}}{2}\\Bigl[3-\\operatorname{erf}\\!\\Bigl(\\frac{x}{\\sqrt{2\\,\\epsilon}}\\Bigr)\\Bigr] }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx\\begin{cases}2e^{-x^2/2},&-1\\le x<0,\\\\ e^{-x^2/2},&0<x\\le 1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{e^{-x^2/2}}{2}\\Bigl(3-\\operatorname{erf}\\!\\bigl(\\frac{x}{\\sqrt{2\\varepsilon}}\\bigr)\\Bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim e^{-x^{2}/2}\\left[\\frac{3}{2}-\\frac{1}{2}\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{2\\varepsilon}}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim\\begin{cases}2e^{-x^{2}/2},&-1\\le x<0,\\\\e^{-x^{2}/2},&0<x\\le1.\\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\begin{cases} 2e^{-x^2/2}, & -1 \\le x < 0, \\\\ e^{-x^2/2}, & 0 < x \\le 1 \\end{cases}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx\\begin{cases}2e^{-x^2/2},&-1\\le x<0,\\\\e^{-x^2/2},&0<x\\le1,\\end{cases}\\ \\text{as }\\varepsilon\\to0^+}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx e^{-x^2/2}\\bigl(1 + H(-x)\\bigr)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\begin{cases} 2\\,e^{-x^{2}/2}, & -1 \\le x < 0,\\\\[4pt] e^{-x^{2}/2}, & 0 < x \\le 1. \\end{cases} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\boxed{y(x)\\approx \\begin{cases}2e^{-x^2/2},&-1\\le x<0,\\\\ e^{-x^2/2},&0<x\\le 1.\\end{cases}}\\)"
+  }
+]

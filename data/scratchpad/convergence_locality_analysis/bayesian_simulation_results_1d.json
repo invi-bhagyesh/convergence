@@ -1,0 +1,577 @@
+{
+  "bayesian_prior1_error1": {
+    "name": "Bayesian (\u03c3\u00b2_prior=1, \u03c3\u00b2_error=1)",
+    "prior_variance": 1.0,
+    "error_variance": 1.0,
+    "graph_stats": {
+      "n_nodes": 52,
+      "n_edges": 554,
+      "n_walks": 256,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.29711318219465577,
+      "locality_log_log": -0.03523685420040179,
+      "convergence_log_linear": 4.6256472799771675,
+      "locality_log_linear": 1.1249422934671074,
+      "diamond_count_raw": 129013321522357.66,
+      "v_count_raw": 640608.3844887137,
+      "lambda_count_raw": 65386141.123304784,
+      "log_diamond": 32.49093678257366,
+      "log_v": 13.370173604564693,
+      "log_lambda": 17.99582088454186
+    }
+  },
+  "bayesian_prior1_error2": {
+    "name": "Bayesian (\u03c3\u00b2_prior=1, \u03c3\u00b2_error=2)",
+    "prior_variance": 1.0,
+    "error_variance": 2.0,
+    "graph_stats": {
+      "n_nodes": 57,
+      "n_edges": 670,
+      "n_walks": 256,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.25843649831756377,
+      "locality_log_log": -0.02279734707647707,
+      "convergence_log_linear": 4.034234981216912,
+      "locality_log_linear": 0.72391779388375,
+      "diamond_count_raw": 88835675411986.28,
+      "v_count_raw": 873120.0416656784,
+      "lambda_count_raw": 49331003.291018486,
+      "log_diamond": 32.11780943538167,
+      "log_v": 13.679828330140506,
+      "log_lambda": 17.714063311357418
+    }
+  },
+  "bayesian_prior1_error4": {
+    "name": "Bayesian (\u03c3\u00b2_prior=1, \u03c3\u00b2_error=4)",
+    "prior_variance": 1.0,
+    "error_variance": 4.0,
+    "graph_stats": {
+      "n_nodes": 59,
+      "n_edges": 748,
+      "n_walks": 256,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.21821317813272278,
+      "locality_log_log": -0.01407386898277263,
+      "convergence_log_linear": 3.3963030202173474,
+      "locality_log_linear": 0.4429423320102437,
+      "diamond_count_raw": 58186100119861.55,
+      "v_count_raw": 1118737.2257468705,
+      "lambda_count_raw": 33398252.97350878,
+      "log_diamond": 31.694667612585977,
+      "log_v": 13.927711130179192,
+      "log_lambda": 17.32401415039654
+    }
+  },
+  "bayesian_prior1_error8": {
+    "name": "Bayesian (\u03c3\u00b2_prior=1, \u03c3\u00b2_error=8)",
+    "prior_variance": 1.0,
+    "error_variance": 8.0,
+    "graph_stats": {
+      "n_nodes": 64,
+      "n_edges": 758,
+      "n_walks": 256,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.18818788085228233,
+      "locality_log_log": -0.009110862973845002,
+      "convergence_log_linear": 2.900503535811408,
+      "locality_log_linear": 0.2829633690088187,
+      "diamond_count_raw": 35462520783439.11,
+      "v_count_raw": 1212282.2507497715,
+      "lambda_count_raw": 22043290.64611294,
+      "log_diamond": 31.199497502131422,
+      "log_v": 14.008015298655598,
+      "log_lambda": 16.908518834467007
+    }
+  },
+  "bayesian_prior1_error16": {
+    "name": "Bayesian (\u03c3\u00b2_prior=1, \u03c3\u00b2_error=16)",
+    "prior_variance": 1.0,
+    "error_variance": 16.0,
+    "graph_stats": {
+      "n_nodes": 64,
+      "n_edges": 727,
+      "n_walks": 256,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.1554924423552455,
+      "locality_log_log": -0.006211114598515977,
+      "convergence_log_linear": 2.3728173575478486,
+      "locality_log_linear": 0.19053632447630875,
+      "diamond_count_raw": 23127387816345.504,
+      "v_count_raw": 1334867.3538229282,
+      "lambda_count_raw": 14319887.194626054,
+      "log_diamond": 30.772038650919455,
+      "log_v": 14.104342484447649,
+      "log_lambda": 16.477159841995498
+    }
+  },
+  "bayesian_prior2_error1": {
+    "name": "Bayesian (\u03c3\u00b2_prior=2, \u03c3\u00b2_error=1)",
+    "prior_variance": 2.0,
+    "error_variance": 1.0,
+    "graph_stats": {
+      "n_nodes": 48,
+      "n_edges": 439,
+      "n_walks": 256,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.3469826019105353,
+      "locality_log_log": -0.053735203364634554,
+      "convergence_log_linear": 5.334494162616666,
+      "locality_log_linear": 1.7144392565549325,
+      "diamond_count_raw": 170579709808800.34,
+      "v_count_raw": 384863.95809270494,
+      "lambda_count_raw": 79808403.01677883,
+      "log_diamond": 32.77022380961511,
+      "log_v": 12.860645195221755,
+      "log_lambda": 18.19513935783842
+    }
+  },
+  "bayesian_prior2_error2": {
+    "name": "Bayesian (\u03c3\u00b2_prior=2, \u03c3\u00b2_error=2)",
+    "prior_variance": 2.0,
+    "error_variance": 2.0,
+    "graph_stats": {
+      "n_nodes": 52,
+      "n_edges": 554,
+      "n_walks": 256,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.29711318219465577,
+      "locality_log_log": -0.03523685420040179,
+      "convergence_log_linear": 4.6256472799771675,
+      "locality_log_linear": 1.1249422934671074,
+      "diamond_count_raw": 129013321522357.66,
+      "v_count_raw": 640608.3844887137,
+      "lambda_count_raw": 65386141.123304784,
+      "log_diamond": 32.49093678257366,
+      "log_v": 13.370173604564693,
+      "log_lambda": 17.99582088454186
+    }
+  },
+  "bayesian_prior2_error4": {
+    "name": "Bayesian (\u03c3\u00b2_prior=2, \u03c3\u00b2_error=4)",
+    "prior_variance": 2.0,
+    "error_variance": 4.0,
+    "graph_stats": {
+      "n_nodes": 57,
+      "n_edges": 670,
+      "n_walks": 256,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.25843649831756377,
+      "locality_log_log": -0.02279734707647707,
+      "convergence_log_linear": 4.034234981216912,
+      "locality_log_linear": 0.72391779388375,
+      "diamond_count_raw": 88835675411986.28,
+      "v_count_raw": 873120.0416656784,
+      "lambda_count_raw": 49331003.291018486,
+      "log_diamond": 32.11780943538167,
+      "log_v": 13.679828330140506,
+      "log_lambda": 17.714063311357418
+    }
+  },
+  "bayesian_prior2_error8": {
+    "name": "Bayesian (\u03c3\u00b2_prior=2, \u03c3\u00b2_error=8)",
+    "prior_variance": 2.0,
+    "error_variance": 8.0,
+    "graph_stats": {
+      "n_nodes": 59,
+      "n_edges": 748,
+      "n_walks": 256,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.21821317813272278,
+      "locality_log_log": -0.01407386898277263,
+      "convergence_log_linear": 3.3963030202173474,
+      "locality_log_linear": 0.4429423320102437,
+      "diamond_count_raw": 58186100119861.55,
+      "v_count_raw": 1118737.2257468705,
+      "lambda_count_raw": 33398252.97350878,
+      "log_diamond": 31.694667612585977,
+      "log_v": 13.927711130179192,
+      "log_lambda": 17.32401415039654
+    }
+  },
+  "bayesian_prior2_error16": {
+    "name": "Bayesian (\u03c3\u00b2_prior=2, \u03c3\u00b2_error=16)",
+    "prior_variance": 2.0,
+    "error_variance": 16.0,
+    "graph_stats": {
+      "n_nodes": 64,
+      "n_edges": 758,
+      "n_walks": 256,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.18818788085228233,
+      "locality_log_log": -0.009110862973845002,
+      "convergence_log_linear": 2.900503535811408,
+      "locality_log_linear": 0.2829633690088187,
+      "diamond_count_raw": 35462520783439.11,
+      "v_count_raw": 1212282.2507497715,
+      "lambda_count_raw": 22043290.64611294,
+      "log_diamond": 31.199497502131422,
+      "log_v": 14.008015298655598,
+      "log_lambda": 16.908518834467007
+    }
+  },
+  "bayesian_prior4_error1": {
+    "name": "Bayesian (\u03c3\u00b2_prior=4, \u03c3\u00b2_error=1)",
+    "prior_variance": 4.0,
+    "error_variance": 1.0,
+    "graph_stats": {
+      "n_nodes": 39,
+      "n_edges": 322,
+      "n_walks": 256,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.39299077416259065,
+      "locality_log_log": -0.07638435400457944,
+      "convergence_log_linear": 5.94679327962724,
+      "locality_log_linear": 2.433137975651224,
+      "diamond_count_raw": 233904578181269.75,
+      "v_count_raw": 231654.32327806996,
+      "lambda_count_raw": 88613505.23716362,
+      "log_diamond": 33.085934362568985,
+      "log_v": 12.35300155364526,
+      "log_lambda": 18.2997948332725
+    }
+  },
+  "bayesian_prior4_error2": {
+    "name": "Bayesian (\u03c3\u00b2_prior=4, \u03c3\u00b2_error=2)",
+    "prior_variance": 4.0,
+    "error_variance": 2.0,
+    "graph_stats": {
+      "n_nodes": 48,
+      "n_edges": 439,
+      "n_walks": 256,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.3469826019105353,
+      "locality_log_log": -0.053735203364634554,
+      "convergence_log_linear": 5.334494162616666,
+      "locality_log_linear": 1.7144392565549325,
+      "diamond_count_raw": 170579709808800.34,
+      "v_count_raw": 384863.95809270494,
+      "lambda_count_raw": 79808403.01677883,
+      "log_diamond": 32.77022380961511,
+      "log_v": 12.860645195221755,
+      "log_lambda": 18.19513935783842
+    }
+  },
+  "bayesian_prior4_error4": {
+    "name": "Bayesian (\u03c3\u00b2_prior=4, \u03c3\u00b2_error=4)",
+    "prior_variance": 4.0,
+    "error_variance": 4.0,
+    "graph_stats": {
+      "n_nodes": 52,
+      "n_edges": 554,
+      "n_walks": 256,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.29711318219465577,
+      "locality_log_log": -0.03523685420040179,
+      "convergence_log_linear": 4.6256472799771675,
+      "locality_log_linear": 1.1249422934671074,
+      "diamond_count_raw": 129013321522357.66,
+      "v_count_raw": 640608.3844887137,
+      "lambda_count_raw": 65386141.123304784,
+      "log_diamond": 32.49093678257366,
+      "log_v": 13.370173604564693,
+      "log_lambda": 17.99582088454186
+    }
+  },
+  "bayesian_prior4_error8": {
+    "name": "Bayesian (\u03c3\u00b2_prior=4, \u03c3\u00b2_error=8)",
+    "prior_variance": 4.0,
+    "error_variance": 8.0,
+    "graph_stats": {
+      "n_nodes": 57,
+      "n_edges": 670,
+      "n_walks": 256,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.25843649831756377,
+      "locality_log_log": -0.02279734707647707,
+      "convergence_log_linear": 4.034234981216912,
+      "locality_log_linear": 0.72391779388375,
+      "diamond_count_raw": 88835675411986.28,
+      "v_count_raw": 873120.0416656784,
+      "lambda_count_raw": 49331003.291018486,
+      "log_diamond": 32.11780943538167,
+      "log_v": 13.679828330140506,
+      "log_lambda": 17.714063311357418
+    }
+  },
+  "bayesian_prior4_error16": {
+    "name": "Bayesian (\u03c3\u00b2_prior=4, \u03c3\u00b2_error=16)",
+    "prior_variance": 4.0,
+    "error_variance": 16.0,
+    "graph_stats": {
+      "n_nodes": 59,
+      "n_edges": 748,
+      "n_walks": 256,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.21821317813272278,
+      "locality_log_log": -0.01407386898277263,
+      "convergence_log_linear": 3.3963030202173474,
+      "locality_log_linear": 0.4429423320102437,
+      "diamond_count_raw": 58186100119861.55,
+      "v_count_raw": 1118737.2257468705,
+      "lambda_count_raw": 33398252.97350878,
+      "log_diamond": 31.694667612585977,
+      "log_v": 13.927711130179192,
+      "log_lambda": 17.32401415039654
+    }
+  },
+  "bayesian_prior8_error1": {
+    "name": "Bayesian (\u03c3\u00b2_prior=8, \u03c3\u00b2_error=1)",
+    "prior_variance": 8.0,
+    "error_variance": 1.0,
+    "graph_stats": {
+      "n_nodes": 32,
+      "n_edges": 221,
+      "n_walks": 256,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.44313165535416443,
+      "locality_log_log": -0.101255382836968,
+      "convergence_log_linear": 6.567483811679862,
+      "locality_log_linear": 3.2100633478187675,
+      "diamond_count_raw": 299986120190263.44,
+      "v_count_raw": 130431.71107378892,
+      "lambda_count_raw": 92812222.185711,
+      "log_diamond": 33.33475732348199,
+      "log_v": 11.77860508199168,
+      "log_lambda": 18.346088893671542
+    }
+  },
+  "bayesian_prior8_error2": {
+    "name": "Bayesian (\u03c3\u00b2_prior=8, \u03c3\u00b2_error=2)",
+    "prior_variance": 8.0,
+    "error_variance": 2.0,
+    "graph_stats": {
+      "n_nodes": 39,
+      "n_edges": 322,
+      "n_walks": 256,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.39299077416259065,
+      "locality_log_log": -0.07638435400457944,
+      "convergence_log_linear": 5.94679327962724,
+      "locality_log_linear": 2.433137975651224,
+      "diamond_count_raw": 233904578181269.75,
+      "v_count_raw": 231654.32327806996,
+      "lambda_count_raw": 88613505.23716362,
+      "log_diamond": 33.085934362568985,
+      "log_v": 12.35300155364526,
+      "log_lambda": 18.2997948332725
+    }
+  },
+  "bayesian_prior8_error4": {
+    "name": "Bayesian (\u03c3\u00b2_prior=8, \u03c3\u00b2_error=4)",
+    "prior_variance": 8.0,
+    "error_variance": 4.0,
+    "graph_stats": {
+      "n_nodes": 48,
+      "n_edges": 439,
+      "n_walks": 256,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.3469826019105353,
+      "locality_log_log": -0.053735203364634554,
+      "convergence_log_linear": 5.334494162616666,
+      "locality_log_linear": 1.7144392565549325,
+      "diamond_count_raw": 170579709808800.34,
+      "v_count_raw": 384863.95809270494,
+      "lambda_count_raw": 79808403.01677883,
+      "log_diamond": 32.77022380961511,
+      "log_v": 12.860645195221755,
+      "log_lambda": 18.19513935783842
+    }
+  },
+  "bayesian_prior8_error8": {
+    "name": "Bayesian (\u03c3\u00b2_prior=8, \u03c3\u00b2_error=8)",
+    "prior_variance": 8.0,
+    "error_variance": 8.0,
+    "graph_stats": {
+      "n_nodes": 52,
+      "n_edges": 554,
+      "n_walks": 256,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.29711318219465577,
+      "locality_log_log": -0.03523685420040179,
+      "convergence_log_linear": 4.6256472799771675,
+      "locality_log_linear": 1.1249422934671074,
+      "diamond_count_raw": 129013321522357.66,
+      "v_count_raw": 640608.3844887137,
+      "lambda_count_raw": 65386141.123304784,
+      "log_diamond": 32.49093678257366,
+      "log_v": 13.370173604564693,
+      "log_lambda": 17.99582088454186
+    }
+  },
+  "bayesian_prior8_error16": {
+    "name": "Bayesian (\u03c3\u00b2_prior=8, \u03c3\u00b2_error=16)",
+    "prior_variance": 8.0,
+    "error_variance": 16.0,
+    "graph_stats": {
+      "n_nodes": 57,
+      "n_edges": 670,
+      "n_walks": 256,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.25843649831756377,
+      "locality_log_log": -0.02279734707647707,
+      "convergence_log_linear": 4.034234981216912,
+      "locality_log_linear": 0.72391779388375,
+      "diamond_count_raw": 88835675411986.28,
+      "v_count_raw": 873120.0416656784,
+      "lambda_count_raw": 49331003.291018486,
+      "log_diamond": 32.11780943538167,
+      "log_v": 13.679828330140506,
+      "log_lambda": 17.714063311357418
+    }
+  },
+  "bayesian_prior16_error1": {
+    "name": "Bayesian (\u03c3\u00b2_prior=16, \u03c3\u00b2_error=1)",
+    "prior_variance": 16.0,
+    "error_variance": 1.0,
+    "graph_stats": {
+      "n_nodes": 25,
+      "n_edges": 150,
+      "n_walks": 256,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.5030946106923033,
+      "locality_log_log": -0.1314838925359476,
+      "convergence_log_linear": 7.2596591823283845,
+      "locality_log_linear": 4.14057384557168,
+      "diamond_count_raw": 393756186711114.5,
+      "v_count_raw": 66387.22983216301,
+      "lambda_count_raw": 94387497.20595144,
+      "log_diamond": 33.606753018227145,
+      "log_v": 11.10325999516354,
+      "log_lambda": 18.362919177491925
+    }
+  },
+  "bayesian_prior16_error2": {
+    "name": "Bayesian (\u03c3\u00b2_prior=16, \u03c3\u00b2_error=2)",
+    "prior_variance": 16.0,
+    "error_variance": 2.0,
+    "graph_stats": {
+      "n_nodes": 32,
+      "n_edges": 221,
+      "n_walks": 256,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.44313165535416443,
+      "locality_log_log": -0.101255382836968,
+      "convergence_log_linear": 6.567483811679862,
+      "locality_log_linear": 3.2100633478187675,
+      "diamond_count_raw": 299986120190263.44,
+      "v_count_raw": 130431.71107378892,
+      "lambda_count_raw": 92812222.185711,
+      "log_diamond": 33.33475732348199,
+      "log_v": 11.77860508199168,
+      "log_lambda": 18.346088893671542
+    }
+  },
+  "bayesian_prior16_error4": {
+    "name": "Bayesian (\u03c3\u00b2_prior=16, \u03c3\u00b2_error=4)",
+    "prior_variance": 16.0,
+    "error_variance": 4.0,
+    "graph_stats": {
+      "n_nodes": 39,
+      "n_edges": 322,
+      "n_walks": 256,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.39299077416259065,
+      "locality_log_log": -0.07638435400457944,
+      "convergence_log_linear": 5.94679327962724,
+      "locality_log_linear": 2.433137975651224,
+      "diamond_count_raw": 233904578181269.75,
+      "v_count_raw": 231654.32327806996,
+      "lambda_count_raw": 88613505.23716362,
+      "log_diamond": 33.085934362568985,
+      "log_v": 12.35300155364526,
+      "log_lambda": 18.2997948332725
+    }
+  },
+  "bayesian_prior16_error8": {
+    "name": "Bayesian (\u03c3\u00b2_prior=16, \u03c3\u00b2_error=8)",
+    "prior_variance": 16.0,
+    "error_variance": 8.0,
+    "graph_stats": {
+      "n_nodes": 48,
+      "n_edges": 439,
+      "n_walks": 256,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.3469826019105353,
+      "locality_log_log": -0.053735203364634554,
+      "convergence_log_linear": 5.334494162616666,
+      "locality_log_linear": 1.7144392565549325,
+      "diamond_count_raw": 170579709808800.34,
+      "v_count_raw": 384863.95809270494,
+      "lambda_count_raw": 79808403.01677883,
+      "log_diamond": 32.77022380961511,
+      "log_v": 12.860645195221755,
+      "log_lambda": 18.19513935783842
+    }
+  },
+  "bayesian_prior16_error16": {
+    "name": "Bayesian (\u03c3\u00b2_prior=16, \u03c3\u00b2_error=16)",
+    "prior_variance": 16.0,
+    "error_variance": 16.0,
+    "graph_stats": {
+      "n_nodes": 52,
+      "n_edges": 554,
+      "n_walks": 256,
+      "walk_length": 2048
+    },
+    "metrics": {
+      "convergence_log_log": 0.29711318219465577,
+      "locality_log_log": -0.03523685420040179,
+      "convergence_log_linear": 4.6256472799771675,
+      "locality_log_linear": 1.1249422934671074,
+      "diamond_count_raw": 129013321522357.66,
+      "v_count_raw": 640608.3844887137,
+      "lambda_count_raw": 65386141.123304784,
+      "log_diamond": 32.49093678257366,
+      "log_v": 13.370173604564693,
+      "log_lambda": 17.99582088454186
+    }
+  }
+}

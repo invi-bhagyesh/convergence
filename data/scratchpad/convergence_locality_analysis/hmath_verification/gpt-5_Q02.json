@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x) = 1 + x - \\frac{x^2}{2} + \\frac{x^3}{3} + \\frac{x^4}{24} - \\frac{x^5}{40} + O(x^6)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+O(x^{6})\\,,\\quad x\\to 0\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6}), \\quad x \\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6})\\quad\\text{as }x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim 1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}\\ (x\\to 0)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = 1 + x - \\frac{x^2}{2} + \\frac{x^3}{3} + \\frac{x^4}{24} - \\frac{x^5}{40} + O(x^6)\\quad (x\\to 0).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6}), \\quad x \\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6})\\quad(x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} \\quad \\text{as } x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1 + x - \\frac{x^{2}}{2} + \\frac{x^{3}}{3} + \\frac{x^{4}}{24} - \\frac{x^{5}}{40} + O(x^{6})\\ \\text{as}\\ x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6})\\quad\\text{as }x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^2 + \\tfrac{1}{3}x^3 + \\tfrac{1}{24}x^4 - \\tfrac{1}{40}x^5 + O(x^6)\\quad (x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6}),\\quad x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} \\quad \\text{as } x \\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6})\\,,\\quad x\\to 0\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6})\\quad(x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+O(x^{6})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = 1 + x - \\tfrac{1}{2}x^2 + \\tfrac{1}{3}x^3 + \\tfrac{1}{24}x^4 - \\tfrac{1}{40}x^5 + O(x^6)\\quad \\text{as }x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+O(x^{6})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\frac{x^2}{2} + \\frac{x^3}{3} + \\frac{x^4}{24} - \\frac{x^5}{40} + O(x^6)\\quad\\text{as }x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6})\\quad\\text{as }x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim 1 + x - \\frac{x^2}{2} + \\frac{x^3}{3} + \\frac{x^4}{24} - \\frac{x^5}{40} + O(x^6)\\quad\\text{as }x\\to 0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6})\\quad(x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6}),\\ x\\to 0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6}),\\quad x\\to 0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O\\!\\left(x^{6}\\right)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1 + x - \\frac{x^2}{2} + \\frac{x^3}{3} + \\frac{x^4}{24} - \\frac{x^5}{40} + O(x^6)\\ (x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim 1 + x - \\frac{x^2}{2} + \\frac{x^3}{3} + \\frac{x^4}{24} - \\frac{x^5}{40} + O(x^6)\\ \\text{as } x \\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+O(x^{6}),\\quad x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6})\\quad(x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim 1 + x - \\frac{x^{2}}{2} + \\frac{x^{3}}{3} + \\frac{x^{4}}{24} - \\frac{x^{5}}{40} \\text{ as } x \\to 0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} \\text{ as } x\\to 0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x) \\sim 1 + x - \\frac{x^2}{2} + \\frac{x^3}{3} + \\frac{x^4}{24} - \\frac{x^5}{40} + O(x^6)\\quad \\text{as } x \\to 0\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\frac{x^{2}}{2} + \\frac{x^{3}}{3} + \\frac{x^{4}}{24} - \\frac{x^{5}}{40} + O(x^{6})\\quad\\text{as }x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim 1 + x - \\frac{x^2}{2} + \\frac{x^3}{3} + \\frac{x^4}{24} - \\frac{x^5}{40}\\quad\\text{as }x\\to 0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = 1 + x - \\tfrac{1}{2}x^2 + \\tfrac{1}{3}x^3 + \\tfrac{1}{24}x^4 - \\tfrac{1}{40}x^5 + O(x^6)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6}), \\quad x \\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + \\tfrac{1}{720}x^{6} \\quad (x\\to 0)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6})\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim 1 + x - \\frac{x^2}{2} + \\frac{x^3}{3} + \\frac{x^4}{24} - \\frac{x^5}{40} + O(x^6)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = 1 + x - \\frac{x^{2}}{2} + \\frac{x^{3}}{3} + \\frac{x^{4}}{24} - \\frac{x^{5}}{40} + O(x^{6})\\quad\\text{as }x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6})\\quad(x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6}), \\quad x \\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^2 + \\tfrac{1}{3}x^3 + \\tfrac{1}{24}x^4 - \\tfrac{1}{40}x^5 \\text{ as } x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim 1 + x - \\tfrac{1}{2}x^2 + \\tfrac{1}{3}x^3 + \\tfrac{1}{24}x^4 - \\tfrac{1}{40}x^5 \\quad (x\\to 0)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6}) \\quad \\text{as } x \\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim 1 + x - \\tfrac{1}{2}x^2 + \\tfrac{1}{3}x^3 + \\tfrac{1}{24}x^4 - \\tfrac{1}{40}x^5 \\quad \\text{as } x \\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6})\\quad\\text{as }x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6})\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{1}{2}x^{2}+\\frac{1}{3}x^{3}+\\frac{1}{24}x^{4}-\\frac{1}{40}x^{5}+O(x^{6})\\quad\\text{as }x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6})\\quad\\text{as }x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+O(x^{6})\\quad(x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+O(x^{6})\\quad(x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6}) \\text{ as } x\\to 0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim 1 + x - \\frac{x^2}{2} + \\frac{x^3}{3} + \\frac{x^4}{24} - \\frac{x^5}{40} + O(x^6)\\ (x\\to 0)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim 1 + x - \\tfrac{1}{2}x^2 + \\tfrac{1}{3}x^3 + \\tfrac{1}{24}x^4 - \\tfrac{1}{40}x^5 \\quad \\text{as } x \\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6})\\quad(x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^2}{2}+\\frac{x^3}{3}+\\frac{x^4}{24}-\\frac{x^5}{40}+O(x^6)\\quad(x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim 1 + x - \\tfrac{1}{2}x^2 + \\tfrac{1}{3}x^3 + \\tfrac{1}{24}x^4 - \\tfrac{1}{40}x^5 + O(x^6)\\text{ as }x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6}) \\quad (x\\to 0).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6})\\quad(x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1 + x - \\frac{x^2}{2} + \\frac{x^3}{3} + \\frac{x^4}{24} - \\frac{x^5}{40} + O(x^6)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6}), \\quad x \\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+\\tfrac{1}{720}x^{6}+O(x^{7}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = 1 + x - \\frac{x^2}{2} + \\frac{x^3}{3} + \\frac{x^4}{24} - \\frac{x^5}{40} + \\frac{x^6}{720} + O(x^7).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{1}{2}x^{2}+\\frac{1}{3}x^{3}+\\frac{1}{24}x^{4}-\\frac{1}{40}x^{5}+O(x^{6})\\quad\\text{as }x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x) = 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6})\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} \\quad \\text{as}\\ x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} \\quad \\text{as } x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6})"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x) \\sim 1 + x - \\tfrac{1}{2}x^2 + \\tfrac{1}{3}x^3 + \\tfrac{1}{24}x^4 - \\tfrac{1}{40}x^5 \\quad \\text{as } x \\to 0\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\frac{x^{2}}{2} + \\frac{x^{3}}{3} + \\frac{x^{4}}{24} - \\frac{x^{5}}{40} + O(x^{6}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\frac{x^{2}}{2} + \\frac{x^{3}}{3} + \\frac{x^{4}}{24} - \\frac{x^{5}}{40} + O(x^{6})\\quad \\text{as }x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\frac{x^2}{2} + \\frac{x^3}{3} + \\frac{x^4}{24} - \\frac{x^5}{40} + O(x^6)\\quad\\text{as }x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6})\\quad (x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x) \\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} \\quad \\text{as } x \\to 0\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x) = 1 + x - \\frac{x^{2}}{2} + \\frac{x^{3}}{3} + \\frac{x^{4}}{24} - \\frac{x^{5}}{40} + O(x^{6})\\,,\\quad x\\to 0\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\frac{x^2}{2} + \\frac{x^3}{3} + \\frac{x^4}{24} - \\frac{x^5}{40} + O(x^6)\\quad\\text{as }x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6}),\\quad x\\to 0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = 1 + x - \\frac{x^2}{2} + \\frac{x^3}{3} + \\frac{x^4}{24} - \\frac{x^5}{40} + \\frac{x^6}{720} + O(x^7)\\,, \\quad x \\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+O(x^{6})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{1}{2}x^{2}+\\frac{1}{3}x^{3}+\\frac{1}{24}x^{4}-\\frac{1}{40}x^{5}+O(x^{6}),\\quad x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\frac{x^{2}}{2} + \\frac{x^{3}}{3} + \\frac{x^{4}}{24} - \\frac{x^{5}}{40} + O(x^{6})\\quad (x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + \\tfrac{1}{720}x^{6} + O(x^{7}),\\quad x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+O(x^{6}),\\quad x\\to 0\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6})\\quad (x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6})\\quad\\text{as }x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6}),\\quad x \\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6})\\quad (x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+O(x^{6})\\quad(x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6})\\quad \\text{as } x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+\\tfrac{1}{720}x^{6}+O(x^{7})\\,,\\quad x\\to 0\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1 + x - \\frac{x^{2}}{2} + \\frac{x^{3}}{3} + \\frac{x^{4}}{24} - \\frac{x^{5}}{40} + O(x^{6})\\quad\\text{as }x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+O(x^{6}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = 1 + x - \\frac{x^2}{2} + \\frac{x^3}{3} + \\frac{x^4}{24} - \\frac{x^5}{40} + O(x^6)\\quad\\text{as }x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^2}{2}+\\frac{x^3}{3}+\\frac{x^4}{24}-\\frac{x^5}{40}+O(x^6),\\quad x\\to0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6}),\\ x\\to0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+O(x^{6}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6})\\text{ as }x\\to 0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6})\\text{ as }x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6})\\quad(x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\frac{x^{2}}{2} + \\frac{x^{3}}{3} + \\frac{x^{4}}{24} - \\frac{x^{5}}{40} + \\frac{x^{6}}{720} + O(x^{7}),\\quad x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+O(x^{6})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+O(x^{6}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = 1 + x - \\frac{x^2}{2} + \\frac{x^3}{3} + \\frac{x^4}{24} - \\frac{x^5}{40} + O(x^6)\\quad\\text{as }x \\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^2}{2}+\\frac{x^3}{3}+\\frac{x^4}{24}-\\frac{x^5}{40}+O(x^6)\\quad\\text{as }x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6})\\quad(x\\to 0).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6}),\\quad x\\to 0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+O(x^{6}),\\ x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+O(x^{6})\\quad(x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+O(x^{6})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6})\\quad\\text{as }x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+O(x^{6})\\quad\\text{as }x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim 1 + x - \\frac{1}{2}x^{2} + \\frac{1}{3}x^{3} + \\frac{1}{24}x^{4} - \\frac{1}{40}x^{5} + O(x^{6}) \\quad \\text{as } x \\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6}), \\quad x \\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim 1 + x - \\frac{x^{2}}{2} + \\frac{x^{3}}{3} + \\frac{x^{4}}{24} - \\frac{x^{5}}{40} + O(x^{6})\\,,\\quad x\\to 0\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\frac{x^2}{2} + \\frac{x^3}{3} + \\frac{x^4}{24} - \\frac{x^5}{40}\\quad\\text{as }x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+O(x^{6}),\\ x\\to 0\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+\\frac{x^{6}}{720}+O(x^{7})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = 1 + x - \\frac{x^2}{2} + \\frac{x^3}{3} + \\frac{x^4}{24} - \\frac{x^5}{40} + O(x^6)\\quad \\text{as }x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6})\\quad(x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+O(x^{6})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x) \\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6}),\\quad x\\to 0\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1+x-\\tfrac{1}{2}x^2+\\tfrac{1}{3}x^3+\\tfrac{1}{24}x^4-\\tfrac{1}{40}x^5+O(x^6)\\ (x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x) \\sim 1 + x - \\tfrac{1}{2}\\,x^{2} + \\tfrac{1}{3}\\,x^{3} + \\tfrac{1}{24}\\,x^{4} - \\tfrac{1}{40}\\,x^{5}\\quad \\text{as } x \\to 0\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{1}{2}x^{2}+\\frac{1}{3}x^{3}+\\frac{1}{24}x^{4}-\\frac{1}{40}x^{5}+O(x^{6}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+O(x^{6}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6})\\quad(x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1 + x - \\frac{x^2}{2} + \\frac{x^3}{3} + \\frac{x^4}{24} - \\frac{x^5}{40} + O(x^6)\\quad (x\\to 0).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6}),\\quad x\\to 0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+O(x^{6})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim 1 + x - \\frac{x^2}{2} + \\frac{x^3}{3} + \\frac{x^4}{24} - \\frac{x^5}{40} + O(x^6)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+O(x^{6}),\\ x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+O(x^{6}),\\quad x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = 1 + x - \\frac{x^2}{2} + \\frac{x^3}{3} + \\frac{x^4}{24} - \\frac{x^5}{40} + O(x^6)\\quad (x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6})\\quad\\text{as }x\\to 0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+\\tfrac{1}{720}x^{6}+O(x^{7})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6})\\,,\\quad x\\to 0\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^2 + \\tfrac{1}{3}x^3 + \\tfrac{1}{24}x^4 - \\tfrac{1}{40}x^5 + O(x^6)\\quad\\text{as }x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+O(x^{6})\\quad(x\\to 0)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6})\\ \\text{as}\\ x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\sim 1 + x - \\frac{x^2}{2} + \\frac{x^3}{3} + \\frac{x^4}{24} - \\frac{x^5}{40} \\quad \\text{as } x \\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6})\\,,\\quad x\\to 0\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5}\\quad\\text{as }x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6})\\quad\\text{as }x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6})\\quad(x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^2}{2}+\\frac{x^3}{3}+\\frac{x^4}{24}-\\frac{x^5}{40}+O(x^6)\\ (x\\to0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\frac{1}{2}x^{2} + \\frac{1}{3}x^{3} + \\frac{1}{24}x^{4} - \\frac{1}{40}x^{5} + O(x^{6}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} \\text{ as } x\\to 0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+O(x^{6})\\ (x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\frac{1}{2}\\,x^{2} + \\frac{1}{3}\\,x^{3} + \\frac{1}{24}\\,x^{4} - \\frac{1}{40}\\,x^{5} \\quad (x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x) = 1 + x - \\tfrac{1}{2}x^2 + \\tfrac{1}{3}x^3 + \\tfrac{1}{24}x^4 - \\tfrac{1}{40}x^5 + \\tfrac{1}{720}x^6 + O(x^7)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6}), \\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x) = 1 + x - \\tfrac{1}{2}x^2 + \\tfrac{1}{3}x^3 + \\tfrac{1}{24}x^4 - \\tfrac{1}{40}x^5 + O(x^6)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+\\tfrac{1}{720}x^{6}+\\tfrac{1}{504}x^{7}+O(x^{8})\\,(x\\to 0)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+O(x^{6}),\\quad x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+O(x^{6})\\quad(x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = 1 + x - \\frac{x^2}{2} + \\frac{x^3}{3} + \\frac{x^4}{24} - \\frac{x^5}{40} + O(x^6)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+\\tfrac{1}{720}x^{6}+O(x^{7})\\text{ as }x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{1}{2}x^{2}+\\frac{1}{3}x^{3}+\\frac{1}{24}x^{4}-\\frac{1}{40}x^{5}+O(x^{6}),\\quad x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = 1 + x - \\frac{x^2}{2} + \\frac{x^3}{3} + \\frac{x^4}{24} - \\frac{x^5}{40} + O(x^6)\\quad (x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + \\tfrac{1}{720}x^{6} + O(x^{7}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=1 + x - \\tfrac{1}{2}x^2 + \\tfrac{1}{3}x^3 + \\tfrac{1}{24}x^4 - \\tfrac{1}{40}x^5 + \\tfrac{1}{720}x^6 + \\tfrac{1}{504}x^7 + O(x^8),\\quad x\\to 0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+O(x^{6})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + \\tfrac{1}{720}x^{6} + O(x^{7}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+\\tfrac{1}{720}x^{6}+O(x^{7}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+\\tfrac{1}{720}x^{6}+\\tfrac{1}{504}x^{7}+O(x^{8})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^2}{2}+\\frac{x^3}{3}+\\frac{x^4}{24}-\\frac{x^5}{40}+\\frac{x^6}{720}+O(x^7),\\ x\\to0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+\\frac{x^{6}}{720}+\\frac{x^{7}}{504}+O(x^{8})\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = 1 + x - \\frac{1}{2}x^2 + \\frac{1}{3}x^3 + \\frac{1}{24}x^4 - \\frac{1}{40}x^5 + O(x^6)\\ \\text{as }x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + \\tfrac{1}{720}x^{6} + \\tfrac{1}{504}x^{7} + O(x^{8}), \\quad x \\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^2 + \\tfrac{1}{3}x^3 + \\tfrac{1}{24}x^4 - \\tfrac{1}{40}x^5 + \\tfrac{1}{720}x^6 + O(x^7)\\quad\\text{as }x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6})\\quad (x\\to 0).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+\\frac{x^{6}}{720}+\\frac{10\\,x^{7}}{5040}+O(x^{8})\\quad(x\\to 0).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = 1 + x - \\tfrac{1}{2}x^2 + \\tfrac{1}{3}x^3 + \\tfrac{1}{24}x^4 - \\tfrac{1}{40}x^5 + \\tfrac{1}{720}x^6 + O(x^7)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + \\tfrac{1}{720}x^{6} + O(x^{7}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+\\frac{x^{6}}{720}+O(x^{7}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}\\,x^{2} + \\tfrac{1}{3}\\,x^{3} + \\tfrac{1}{24}\\,x^{4} - \\tfrac{1}{40}\\,x^{5} + \\tfrac{1}{720}\\,x^{6} + \\tfrac{1}{504}\\,x^{7} + O(x^{8})\\quad (x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+\\frac{x^{6}}{720}+\\frac{x^{7}}{504}+O(x^{8})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim 1 + x - \\tfrac{1}{2}x^2 + \\tfrac{1}{3}x^3 + \\tfrac{1}{24}x^4 - \\tfrac{1}{40}x^5 + \\tfrac{1}{720}x^6 + \\tfrac{1}{504}x^7 + O(x^8),\\quad x\\to 0\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + \\tfrac{1}{720}x^{6} + O(x^{7})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+\\frac{x^{6}}{720}+\\frac{x^{7}}{504}+O(x^{8}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x) \\sim 1 + x - \\tfrac{1}{2}x^2 + \\tfrac{1}{3}x^3 + \\tfrac{1}{24}x^4 - \\tfrac{1}{40}x^5 + \\tfrac{1}{720}x^6 + \\tfrac{1}{504}x^7 + O(x^8)\\,,\\quad x\\to 0\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + \\tfrac{1}{720}x^{6} + O(x^{7})\\quad\\text{as }x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^2}{2}+\\frac{x^3}{3}+\\frac{x^4}{24}-\\frac{x^5}{40}+O(x^6)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^2}{2}+\\frac{x^3}{3}+\\frac{x^4}{24}-\\frac{x^5}{40}+\\frac{x^6}{720}+O(x^7)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+\\frac{x^{6}}{720}+\\frac{x^{7}}{504}+O(x^{8})\\quad(x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x) = 1 + x - \\tfrac{1}{2}x^2 + \\tfrac{1}{3}x^3 + \\tfrac{1}{24}x^4 - \\tfrac{1}{40}x^5 + O(x^6)\\quad (x\\to 0)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = 1 + x - \\tfrac{1}{2}\\,x^{2} + \\tfrac{1}{3}\\,x^{3} + \\tfrac{1}{24}\\,x^{4} - \\tfrac{1}{40}\\,x^{5} + O(x^{6})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+\\frac{x^{6}}{720}+O(x^{7})\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^2 + \\tfrac{1}{3}x^3 + \\tfrac{1}{24}x^4 - \\tfrac{1}{40}x^5 + \\tfrac{1}{720}x^6 + \\tfrac{1}{504}x^7 + O(x^8)\\quad(x\\to 0).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6})\\quad\\text{as }x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x) = 1 + x - \\frac{x^2}{2} + \\frac{x^3}{3} + \\frac{x^4}{24} - \\frac{x^5}{40} + O(x^6)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + \\tfrac{1}{720}x^{6} + \\tfrac{1}{504}x^{7} + O(x^{8}), \\quad x \\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+\\frac{x^{6}}{720}+O(x^{7})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+\\frac{x^{6}}{720}+O(x^{7})\\quad(x\\to 0).}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + \\tfrac{1}{720}x^{6} + O(x^{7})\\quad(x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+O(x^{6})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+\\tfrac{1}{720}x^{6}+\\tfrac{1}{504}x^{7}+O(x^{8})\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+\\tfrac{1}{720}x^{6}+O(x^{7})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = 1 + x - \\frac{x^2}{2} + \\frac{x^3}{3} + \\frac{x^4}{24} - \\frac{x^5}{40} + O(x^6)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = 1 + x - \\frac{x^{2}}{2} + \\frac{x^{3}}{3} + \\frac{x^{4}}{24} - \\frac{x^{5}}{40} + \\frac{x^{6}}{720} + O(x^{7}), \\quad x \\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+\\frac{x^{6}}{720}+\\frac{x^{7}}{504}+O(x^{8}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+O(x^{6}),\\quad x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + \\tfrac{1}{720}x^{6} + O(x^{7}),\\ x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+O(x^{6})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+O(x^{6})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x) \\sim 1 + x - \\tfrac{1}{2}x^2 + \\tfrac{1}{3}x^3 + \\tfrac{1}{24}x^4 - \\tfrac{1}{40}x^5 \\;(+\\; \\tfrac{1}{720}x^6)\\,,\\quad x \\to 0\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+O(x^{6})\\quad(x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+\\tfrac{1}{720}x^{6}+\\tfrac{1}{504}x^{7}+O(x^{8}),\\ x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+\\frac{x^{6}}{720}+\\frac{x^{7}}{504}+O(x^{8}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\frac{1}{2}x^2 + \\frac{1}{3}x^3 + \\frac{1}{24}x^4 - \\frac{1}{40}x^5 + O(x^6)\\quad (x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\tfrac{1}{2}x^{2}+\\tfrac{1}{3}x^{3}+\\tfrac{1}{24}x^{4}-\\tfrac{1}{40}x^{5}+\\tfrac{1}{720}x^{6}+O(x^{7}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\frac{x^{2}}{2} + \\frac{x^{3}}{3} + \\frac{x^{4}}{24} - \\frac{x^{5}}{40} + \\frac{x^{6}}{720} + \\frac{x^{7}}{504} + O(x^{8}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\frac{x^{2}}{2} + \\frac{x^{3}}{3} + \\frac{x^{4}}{24} - \\frac{x^{5}}{40} + \\frac{x^{6}}{720} + O(x^{7}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + \\tfrac{1}{720}x^{6} + \\tfrac{1}{504}x^{7} + O(x^{8})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\frac{x^{2}}{2} + \\frac{x^{3}}{3} + \\frac{x^{4}}{24} - \\frac{x^{5}}{40} + \\frac{x^{6}}{720} + \\frac{x^{7}}{504} + O(x^{8})\\quad(x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + \\tfrac{1}{720}x^{6} + O(x^{7}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1+x-\\frac{x^{2}}{2}+\\frac{x^{3}}{3}+\\frac{x^{4}}{24}-\\frac{x^{5}}{40}+\\frac{x^{6}}{720}+\\frac{x^{7}}{504}+O(x^{8}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x) \\sim 1 + x - \\tfrac{1}{2}x^2 + \\tfrac{1}{3}x^3 + \\tfrac{1}{24}x^4 - \\tfrac{1}{40}x^5 \\quad (x \\to 0)\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\frac{x^{2}}{2} + \\frac{x^{3}}{3} + \\frac{x^{4}}{24} - \\frac{x^{5}}{40} + \\frac{x^{6}}{720} + \\frac{x^{7}}{504} + O(x^{8}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6}),\\ x\\to 0}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\frac{x^{2}}{2} + \\frac{x^{3}}{3} + \\frac{x^{4}}{24} - \\frac{x^{5}}{40} + \\frac{x^{6}}{720} + \\frac{x^{7}}{504} + O(x^{8}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)\\sim 1 + x - \\frac{x^2}{2} + \\frac{x^3}{3} + \\frac{x^4}{24} - \\frac{x^5}{40} + \\frac{x^6}{720} + \\frac{x^7}{504} - \\frac{23\\,x^8}{40320} + O(x^9),\\quad x\\to 0"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + O(x^{6})\\quad\\text{as }x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^2 + \\tfrac{1}{3}x^3 + \\tfrac{1}{24}x^4 - \\tfrac{1}{40}x^5 + O(x^6)\\quad (x\\to 0)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = 1 + x - \\tfrac{1}{2}\\,x^{2} + \\tfrac{1}{3}\\,x^{3} + \\tfrac{1}{24}\\,x^{4} - \\tfrac{1}{40}\\,x^{5} + \\tfrac{1}{720}\\,x^{6} + \\tfrac{1}{504}\\,x^{7} + O(x^{8})}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + \\tfrac{1}{720}x^{6} + \\tfrac{1}{504}x^{7} + O(x^{8}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\tfrac{1}{2}x^{2} + \\tfrac{1}{3}x^{3} + \\tfrac{1}{24}x^{4} - \\tfrac{1}{40}x^{5} + \\tfrac{1}{720}x^{6} + \\tfrac{1}{504}x^{7} + O(x^{8}),\\quad x\\to 0.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\sim 1 + x - \\frac{x^2}{2} + \\frac{x^3}{3} + \\frac{x^4}{24} - \\frac{x^5}{40} + \\frac{x^6}{720} + \\frac{x^7}{504} + O(x^8)\\quad\\text{as }x\\to 0.}"
+  }
+]

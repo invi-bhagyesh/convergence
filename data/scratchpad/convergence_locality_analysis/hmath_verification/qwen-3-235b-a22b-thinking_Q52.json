@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{2+\\tanh\\left(\\frac{9x+10t}{54}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)=2+\\tanh\\!\\left(\\frac{9x+10t}{54}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)+2\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)=2+\\tanh\\!\\left(\\frac{9x+10t}{54}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{9x+10t}{54}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)=2+\\tanh\\!\\left(\\frac{9x+10t}{54}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+(10/9)t}{6}\\right)=2+\\tanh\\!\\left(\\frac{x}{6}+\\frac{5t}{27}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((x+(10/9)t)/6)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\!\\left(\\frac{x+\\frac{8}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((x+(10/9)t)/6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{1}{6}\\left(x+\\frac{10}{9}t\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh(z/2)\\) with \\(z=x+ct\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((x+(10/9)t)/6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x}{6}+\\frac{5t}{27}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((x+(10/9)t)/6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((x+(10/9)t)/6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((9x+10t)/54)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{x+\\frac{8}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+(10/9)t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{1}{6}\\left(x+\\frac{8}{9}t\\right)\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=1+\\frac{2}{1+e^{-(x+\\frac{10}{9}t)/3}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh((x+\\tfrac{8}{9}t)/6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)=2+\\tanh\\!\\left(\\frac{9x+10t}{54}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((x+(10/9)t)/6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((x+(10/9)t)/6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)=2+\\tanh\\!\\left(\\frac{1}{6}\\left(x+\\frac{10}{9}t\\right)\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{1}{4}\\left(x+\\frac{9}{8}t\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x, t) = 2 - \\tanh\\left( \\frac{x - \\frac{8}{9}t}{6} \\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\left(\\frac{x-\\frac{8}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(U(z)=2-\\tanh(z/6),\\ z=x+(8/9)t\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)=2+\\tanh\\!\\left(\\frac{1}{6}\\left(x+\\frac{10}{9}t\\right)\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)+2\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\!\\left(\\frac{x+\\frac{8}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x}{6}+\\frac{5t}{27}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{x-(8/9)t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x}{4}+\\frac{9t}{32}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)=2+\\tanh\\!\\left(\\frac{9x+10t}{54}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x, t) = 2 - \\tanh\\left( \\dfrac{x - \\dfrac{10}{9}t}{6} \\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)=2+\\tanh\\!\\left(\\frac{x}{6}+\\frac{5t}{27}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\!\\left(\\frac{x+\\frac{7}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)=2+\\tanh\\!\\left(\\frac{x}{6}+\\frac{5}{27}t\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{1}{6}\\left(x+\\frac{10}{9}t\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh((x+(8/9)t)/6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(U(\\xi)=2+2\\tanh(\\xi/2),\\ c=-1\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh\\!\\left(\\frac{1}{6}\\left(x+\\frac{10}{9}t\\right)\\right)+2\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x}{6}+\\frac{5t}{27}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\!\\left(\\frac{x+\\frac{8}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)=2+\\tanh\\!\\left(\\frac{x}{6}+\\frac{5t}{27}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh(((x+(10/9)t)/6))"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\left(\\frac{x}{6}+\\frac{5t}{27}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t) = [3 + e^{-(x + (10/9)t)/3}]/[1 + e^{-(x + (10/9)t)/3}]"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{1}{6}\\left(x+\\frac{10}{9}t\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{x-\\frac{8}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x}{6}+\\frac{5t}{27}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x}{6}+\\frac{5t}{27}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((x+\\tfrac{10}{9}t)/6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t) = 2 + \\tanh\\left( \\frac{x}{6} + \\frac{5t}{27} \\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{1}{6}\\left(x+\\frac{10}{9}t\\right)\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((x+\\tfrac{10}{9}t)/6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{1}{6}\\left(x+\\frac{10}{9}t\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{x-\\frac{8}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((x+(10/9)t)/6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)+2"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((1/6)(x+10t/9))"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x-ct}{6}\\right),\\ c=-\\frac{10}{9}\\;\\Rightarrow\\;u(x,t)=2+\\tanh\\!\\left(\\frac{1}{6}\\left(x+\\frac{10}{9}t\\right)\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((9x+10t)/54)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{x+\\frac{8}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{2 - \\tanh\\left( \\frac{x}{6} - \\frac{5t}{27} \\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{1}{6}\\left(x+\\frac{10}{9}t\\right)\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "2 - \\tanh\\left(\\frac{9x - 8t}{54}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{x-\\frac{8}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{8}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2+\\tanh((x+(8/9)t)/6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((x+(10/9)t)/6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)+2\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\!\\left(\\frac{x-\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh(((x+(10/9)t)/6))"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\big((x+3t)/2\\big)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\left(\\frac{1}{6}\\left(x+\\frac{10}{9}t\\right)\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((x+(10/9)t)/6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{1}{6}\\left(x+\\frac{10}{9}t\\right)\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{1}{6}\\left(x+\\frac{10}{9}t\\right)\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((x+\\tfrac{10}{9}t)/6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{1}{6}\\left(x+\\frac{10}{9}t\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{8}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2+\\tanh\\left(\\frac{x+\\frac{8}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\!\\left(\\frac{1}{6}\\left(x+\\frac{8}{9}t\\right)\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{9x+10t}{54}\\right)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{x+\\frac{8}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\!\\left(\\frac{9x-8t}{54}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+(10/9)t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)=2+\\tanh\\!\\left(\\frac{9x+10t}{54}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{1}{6}\\left(x+\\frac{10}{9}t\\right)\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{1}{6}\\left(x+\\frac{10}{9}t\\right)\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+(10/9)t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+(10/9)t}{6}\\right)=2+\\tanh\\!\\left(\\frac{9x+10t}{54}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{x+\\frac{8}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((x+(10/9)t)/6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{1}{6}\\left(x+\\frac{10}{9}t\\right)\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)+2"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{x+\\frac{8}{9}t}{6}\\right)=2-\\tanh\\!\\left(\\frac{x}{6}+\\frac{4t}{27}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)=2+\\tanh\\!\\left(\\frac{x}{6}+\\frac{5t}{27}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((x+(10/9)t)/6)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{x-\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((x+(10/9)t)/6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{x-\\frac{8}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\frac{e^{\\frac13\\left(x-\\frac{10}{9}t\\right)}+3}{e^{\\frac13\\left(x-\\frac{10}{9}t\\right)}+1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x}{6}+\\frac{5t}{27}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{1}{6}\\left(x+\\frac{10}{9}t\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "No traveling wave solution exists connecting u=1 to u=3."
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)+2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((x+\\tfrac{10}{9}t)/6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{x-ct}{6}\\right),\\ c=-\\frac{8}{9}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh\\!\\left(\\frac{x-\\frac{8}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((x+(10/9)t)/6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=3-\\dfrac{2}{1+e^{(x/3+8t/27)}}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((x+(10/9)t)/6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{9x+10t}{54}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((x+(10/9)t)/6)=2+\\tanh((9x+10t)/54)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{1}{6}\\left(x+\\frac{10}{9}t\\right)\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh(x/6+5t/27)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((x+(10/9)t)/6)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\coth\\!\\left(\\frac{10t-9x}{54}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{1}{6}\\left(\\frac{10}{9}t-x\\right)\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((x+(10/9)t)/6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((x+(10/9)t)/6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{x+\\frac{8}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{1}{6}\\left(x+\\frac{8}{9}t\\right)\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\boxed{2+\\tanh\\left(\\frac{9x+10t}{54}\\right)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+(10/9)t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)=2+\\tanh\\!\\left(\\frac{1}{6}\\left(x+\\frac{10}{9}t\\right)\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac14\\left(x+\\frac98\\,t\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\tanh\\!\\left(\\frac{x-\\frac{8}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{1}{6}\\left(x+\\frac{10}{9}t\\right)\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((x+(10/9)t)/6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x}{6}+\\frac{5t}{27}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh((x+(8/9)t)/6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x}{6}+\\frac{5t}{27}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{1}{6}\\left(x+\\frac{10}{9}t\\right)\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((x+(10/9)t)/6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t) = 2 + tanh((x + (10/9)t)/6)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{8}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{9x+10t}{54}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((x+(10/9)t)/6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2-\\coth\\!\\left(\\frac{9x+10t}{54}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$u(x,t)=2-\\tanh\\!\\left(\\frac{x+\\frac{8}{9}t}{6}\\right)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = 2 + \\tanh\\left( \\frac{x}{6} + \\frac{4t}{27} \\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2-\\tanh((x+(8/9)t)/6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=2+\\tanh((x+\\tfrac{10}{9}t)/6)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x}{6}+\\frac{5t}{27}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x+\\frac{10}{9}t}{6}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=2+\\tanh\\!\\left(\\frac{x}{6}+\\frac{5t}{27}\\right)\\)"
+  }
+]

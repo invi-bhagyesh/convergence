@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x)\\sim \\dfrac{2}{x}e^{-9x}\\ \\text{as}\\ x\\to\\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{2}{x}\\,e^{-9x}\\,\\bigl[1+O(1/x)\\bigr]\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{2}{x}\\,e^{-9x}\\,\\bigl(1+O(1/x)\\bigr)\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{2}{x}\\,e^{-9x}\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=e^{-9x}\\left(\\frac{2}{x}+O\\!\\left(\\frac{1}{x^2}\\right)\\right)\\quad\\text{as }x\\to\\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{2}{x}\\,e^{-9x}\\left[1+O\\!\\left(\\frac{1}{x}\\right)\\right]\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{2}{x}\\,e^{-9x}\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "e^{-9x}\\left(\\frac{2}{x}+O\\left(\\frac{1}{x^2}\\right)\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2e^{-9x}}{x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)\\sim e^{-9x}\\left(\\frac{2}{x}-\\frac{4}{9x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\right)\\quad\\text{as }x\\to\\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2\\,e^{-9x}}{x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=e^{-9x}\\left(\\frac{2}{x}+O\\!\\left(\\frac{1}{x^{2}}\\right)\\right)\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2e^{-9x}}{x} + O\\!\\left(\\frac{e^{-9x}}{x^{2}}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2e^{-9x}}{x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x)\\sim \\frac{2}{x}e^{-9x}\\text{ as }x\\to\\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2e^{-9x}}{x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x)=\\frac{2}{x}e^{-9x}\\left(1+O\\!\\left(\\frac{1}{x}\\right)\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2e^{-9x}}{x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{2}{x}\\,e^{-9x} + O\\!\\left(\\frac{e^{-9x}}{x^{2}}\\right)\\qquad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{2}{x}\\,e^{-9x}\\quad(x\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2\\,e^{-9x}}{x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\,I(x)\\;=\\;e^{-9x}\\Big(\\frac{2}{x}\\;+\\;O(x^{-2})\\Big)\\,,\\quad x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{2}{x}\\,e^{-9x}+O\\!\\left(\\frac{e^{-9x}}{x^2}\\right)\\ \\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2e^{-9x}}{x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = \\frac{2}{x} e^{-9x}\\left(1 - \\frac{2}{9x} + O\\!\\left(\\frac{1}{x^2}\\right)\\right), \\quad x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x)\\sim \\frac{2}{x}e^{-9x}\\text{ as }x\\to\\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2e^{-9x}}{x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{2\\,e^{-9x}}{x} + O\\!\\left(\\frac{e^{-9x}}{x^2}\\right)\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) \\sim \\frac{2}{x}\\,e^{-9x} \\text{ as } x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=e^{-9x}\\left(\\frac{2}{x}+O\\!\\left(\\frac{1}{x^2}\\right)\\right)\\quad\\text{as }x\\to\\infty."
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{2}{x}\\,e^{-9x}\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\,I(x)\\sim \\frac{2}{x}\\,e^{-9x}\\quad\\text{as }x\\to\\infty\\,,\\quad\\text{and more precisely}\\quad I(x)=e^{-9x}\\left(\\frac{2}{x}-\\frac{4}{9x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\right).\\,}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\frac{2}{x}\\,e^{-9x}+O\\!\\left(\\frac{e^{-9x}}{x^{2}}\\right)\\quad\\text{as }x\\to\\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{2}{x}\\,e^{-9x}\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{2}{x}\\,e^{-9x}\\left[1+O\\!\\left(\\frac{1}{x}\\right)\\right]\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=e^{-9x}\\left(\\frac{2}{x}+O\\!\\left(\\frac{1}{x^{2}}\\right)\\right)\\quad\\text{as }x\\to\\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2\\,e^{-9x}}{x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2e^{-9x}}{x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{2}{x}\\,e^{-9x}\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=e^{-9x}\\left(\\frac{2}{x}+O\\!\\left(\\frac{1}{x^{2}}\\right)\\right)\\quad (x\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x) = \\frac{2\\,e^{-9x}}{x} + O\\!\\left(\\frac{e^{-9x}}{x^2}\\right)\\quad\\text{as }x\\to\\infty."
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{2}{x}\\,e^{-9x}\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim e^{-9x}\\left(\\frac{2}{x}-\\frac{4}{9x^2}+O\\left(\\frac{1}{x^3}\\right)\\right),\\quad x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{2}{x}\\,e^{-9x}\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{2}{x}\\,e^{-9x}\\quad (x\\to\\infty)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=e^{-9x}\\left(\\frac{2}{x}+O\\!\\left(\\frac{1}{x^{2}}\\right)\\right)\\quad\\text{as }x\\to\\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2\\,e^{-9x}}{x} + O\\!\\left(\\frac{e^{-9x}}{x^2}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{2}{x}e^{-9x}\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{2}{x}\\,e^{-9x}\\left[1+O\\!\\left(\\frac{1}{x}\\right)\\right]\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{2}{x}\\,e^{-9x}\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{2}{x}\\,e^{-9x}\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}\\,e^{-9x}\\left[1 + O\\!\\left(\\frac{1}{x}\\right)\\right]\\quad\\text{as }x\\to\\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)\\sim e^{-9x}\\left(\\frac{2}{x}-\\frac{4}{9x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\right)\\quad\\text{as }x\\to\\infty."
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)\\sim e^{-9x}\\left(\\frac{2}{x}-\\frac{4}{9x^{2}}+O\\!\\left(x^{-3}\\right)\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x)=e^{-9x}\\left(\\frac{2}{x}+O\\!\\left(\\frac{1}{x^{2}}\\right)\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{2}{x}\\,e^{-9x}\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x)\\sim \\frac{2}{x}e^{-9x}\\text{ as }x\\to\\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)\\sim \\frac{2}{x}\\,e^{-9x}\\left(1-\\frac{2}{9x}+O\\!\\left(\\frac{1}{x^{2}}\\right)\\right)\\quad\\text{as }x\\to\\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{2}{x}e^{-9x}+O\\!\\left(\\frac{e^{-9x}}{x^{2}}\\right)\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2\\,e^{-9x}}{x}+O\\!\\left(\\frac{e^{-9x}}{x^2}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=e^{-9x}\\left(\\frac{2}{x}+O\\!\\left(\\frac{1}{x^{2}}\\right)\\right)\\quad\\text{as }x\\to\\infty."
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}\\,e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2e^{-9x}}{x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{2}{x}e^{-9x}\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}+O\\!\\left(\\frac{e^{-9x}}{x^{2}}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)=e^{-9x}\\!\\left(\\frac{2}{x}-\\frac{4}{9x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\right)\\quad\\text{as }x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x)\\sim e^{-9x}\\left(\\frac{2}{x}-\\frac{2}{9x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2\\,e^{-9x}}{x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\,I(x)\\sim \\dfrac{2}{x}\\,e^{-9x}\\quad\\text{as }x\\to\\infty\\,"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x)\\sim \\dfrac{2e^{-9x}}{x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x) = \\frac{2\\,e^{-9x}}{x} + O\\!\\left(\\frac{e^{-9x}}{x^2}\\right)\\quad \\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim e^{-9x}\\left(\\frac{2}{x}-\\frac{4}{9x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\right)\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x)=\\frac{2\\,e^{-9x}}{x}+O\\!\\left(\\frac{e^{-9x}}{x^{2}}\\right)\\quad(x\\to\\infty)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\,I(x)\\sim e^{-9x}\\left(\\frac{2}{x}-\\frac{2}{9x^{2}}+\\cdots\\right)=\\frac{2}{x}e^{-9x}\\left(1-\\frac{1}{9x}+O\\!\\left(\\frac{1}{x^{2}}\\right)\\right).\\,}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)\\sim e^{-9x}\\left(\\frac{2}{x}-\\frac{4}{9x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\right)\\quad\\text{as }x\\to\\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{2}{x}e^{-9x}\\left[1+O\\left(\\frac{1}{x}\\right)\\right]}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{2}{x}\\,e^{-9x}\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x)=\\frac{2}{x}\\,e^{-9x}\\left[1+O\\!\\left(\\frac{1}{x}\\right)\\right]\\quad\\text{as }x\\to\\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x)\\sim e^{-9x}\\left(\\frac{2}{x}-\\frac{4}{9x^2}+O\\!\\left(\\frac{1}{x^3}\\right)\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{2}{x}e^{-9x}+O\\!\\left(\\frac{e^{-9x}}{x^{2}}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2e^{-9x}}{x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{2}{x}\\,e^{-9x}+O\\!\\left(\\frac{e^{-9x}}{x^{2}}\\right)\\quad(x\\to\\infty).}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{2}{x}\\,e^{-9x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\,I(x)\\sim \\dfrac{2}{x}\\,e^{-9x}\\quad\\text{as }x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2\\,e^{-9x}}{x}+O\\!\\left(\\frac{e^{-9x}}{x^2}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{2}{x}\\,e^{-9x}\\left[1+O\\!\\left(\\frac{1}{x}\\right)\\right]\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x)=e^{-9x}\\left(\\frac{2}{x}-\\frac{4}{9x^2}+O\\!\\left(\\frac{1}{x^3}\\right)\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2\\,e^{-9x}}{x}\\,\\Big(1 + O\\big(\\tfrac{1}{x}\\big)\\Big)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x} + O\\!\\left(\\frac{e^{-9x}}{x^2}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{2}{x}\\,e^{-9x}\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{2e^{-9x}}{x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{2}{x}\\,e^{-9x}\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{2}{x}\\,e^{-9x}\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=e^{-9x}\\left(\\frac{2}{x}+O\\!\\left(\\frac{1}{x^2}\\right)\\right)\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x)\\sim \\frac{2}{x}e^{-9x}\\text{ as }x\\to\\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{2\\,e^{-9x}}{x}+O\\!\\left(\\frac{e^{-9x}}{x^2}\\right)\\quad(x\\to\\infty).}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}\\left[1-\\frac{2}{9x}+O\\!\\left(\\frac{1}{x^2}\\right)\\right]"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2e^{-9x}}{x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{2}{x}\\,e^{-9x}\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{2}{x}e^{-9x}\\bigl[1+O(1/x)\\bigr]\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "e^{-9x}\\left(\\frac{2}{x}-\\frac{4}{9x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}\\,e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2e^{-9x}}{x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x)\\sim e^{-9x}\\left(\\frac{2}{x}-\\frac{4}{9x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{2e^{-9x}}{x} }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2\\,e^{-9x}}{x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{2\\,e^{-9x}}{x}+O\\!\\left(\\frac{e^{-9x}}{x^2}\\right)\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{2}{x}\\,e^{-9x}\\left(1-\\frac{2}{9x}+O\\!\\left(\\frac{1}{x^2}\\right)\\right)\\quad(x\\to\\infty).}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim e^{-9x}\\,\\frac{2}{x}\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{2e^{-9x}}{x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\,I(x)\\sim e^{-9x}\\left(\\frac{2}{x}-\\frac{4}{9\\,x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\right)\\quad\\text{as }x\\to\\infty\\,}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2e^{-9x}}{x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2e^{-9x}}{x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{2}{x}e^{-9x}\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim e^{-9x}\\left(\\frac{2}{x}-\\frac{4}{9x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_0^3(\\cos(t^2)+5+2t^3)e^{-x(2e^t+7+\\sin t)}dt\\sim e^{-9x}\\left(\\frac{2}{x}-\\frac{4}{9x^2}+O\\!\\left(\\frac{1}{x^3}\\right)\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{2e^{-9x}}{x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}\\,[1+O(1/x)]"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{2}{x}\\,e^{-9x}\\left[1+O\\!\\left(\\frac{1}{x}\\right)\\right]\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}\\bigl(1+O(1/x)\\bigr)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{2}{x}\\,e^{-9x}\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{2}{x}\\,e^{-9x}\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{2}{x}\\,e^{-9x}\\left[1+O\\!\\left(\\frac{1}{x}\\right)\\right]\\quad(x\\to\\infty).}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim e^{-9x}\\left(\\frac{2}{x}-\\frac{4}{9\\,x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\right)\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{2e^{-9x}}{x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=\\frac{2}{x}\\,e^{-9x}+O\\!\\left(\\frac{e^{-9x}}{x^2}\\right)\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)\\sim e^{-9x}\\left(\\frac{2}{x}-\\frac{4}{9x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\right)\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,I(x)=\\frac{2}{x}\\,e^{-9x}\\left[1-\\frac{2}{9x}+O\\!\\left(\\frac{1}{x^2}\\right)\\right]\\,}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x} e^{-9x}\\left[1+O\\!\\left(\\frac{1}{x}\\right)\\right]"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{2}{x}e^{-9x}\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)=e^{-9x}\\left(\\frac{2}{x}+O\\!\\left(\\frac{1}{x^2}\\right)\\right)\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "I(x)\\sim \\frac{2}{x}e^{-9x}\\text{ as }x\\to\\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{2}{x}\\,e^{-9x}\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "e^{-9x}\\left(\\frac{2}{x}-\\frac{4}{9x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)\\sim e^{-9x}\\left(\\frac{2}{x}-\\frac{4}{9x^2}+O\\!\\left(\\frac{1}{x^3}\\right)\\right)\\quad\\text{as }x\\to\\infty."
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x) = e^{-9x}\\left(\\frac{2}{x} - \\frac{4}{9\\,x^2} + O\\!\\left(\\frac{1}{x^3}\\right)\\right)\\quad (x\\to\\infty).}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "e^{-9x}\\Big(\\frac{2}{x}-\\frac{4}{9x^{2}}+O(x^{-3})\\Big)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{2}{x}e^{-9x}\\text{ as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{2}{x}\\,e^{-9x}\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "I(x)=\\int_{0}^{3}\\big(\\cos(t^{2})+5+2t^{3}\\big)e^{-x\\,(2e^{t}+7+\\sin t)}\\,dt\\sim \\frac{2\\,e^{-9x}}{x}\\left(1-\\frac{2}{9x}+O\\!\\left(\\frac{1}{x^{2}}\\right)\\right)\\ \\text{as }x\\to\\infty"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "e^{-9x}\\left(\\frac{2}{x}+O\\left(\\frac{1}{x^2}\\right)\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2e^{-9x}}{x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{2}{x}e^{-9x}\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2e^{-9x}}{x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{I(x)\\sim \\frac{2}{x}\\,e^{-9x}\\quad\\text{as }x\\to\\infty.}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=e^{-9x}\\left(\\frac{2}{x}-\\frac{4}{9x^{2}}+O\\!\\left(\\frac{1}{x^{3}}\\right)\\right)\\quad\\text{as }x\\to\\infty}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{I(x)=\\frac{2\\,e^{-9x}}{x}\\Bigg[1-\\frac{2}{9x}+O\\!\\Big(\\frac{1}{x^2}\\Big)\\Bigg]\\quad (x\\to\\infty)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{2}{x}e^{-9x}"
+  }
+]

@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f(x/\\sqrt{t}),\\ \\eta=x/\\sqrt{t},\\ f''+(\\eta/2)f'+(2f-\\sqrt5)(1-f^2)=0\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\operatorname{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=U(x/\\sqrt{t})\\) where \\(U''+(2U-\\sqrt5)(1-U^2)=0,\\; U(\\pm\\infty)=\\pm1\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f\\!\\left(x-\\frac{2\\sqrt5}{3}t\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x)\\ \\text{satisfying}\\ u_{xx}+(2u-\\sqrt{5})(1-u^{2})=0\\ \\text{with}\\ u(-\\infty)=-1,\\ u(\\infty)=1\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=U\\!\\left(\\frac{x}{\\sqrt{t}}\\right)\\) with \\(U''+(2U-\\sqrt{5})(1-U^2)=0,\\ U(-\\infty)=-1,\\ U(\\infty)=1\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\operatorname{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f(x)\\) where \\(f''+(2f-\\sqrt{5})(1-f^2)=0,\\ \\lim_{x\\to-\\infty}f=-1,\\ \\lim_{x\\to\\infty}f=1\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=U\\!\\left(\\frac{x}{\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=v(x)\\) where \\(v''+(2v-\\sqrt5)(1-v^2)=0,\\ v(-\\infty)=-1,\\ v(\\infty)=1\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x)\\) satisfies \\(u_{xx}+(2u-\\sqrt{5})(1-u^2)=0\\) with \\(u(-\\infty)=-1,\\ u(\\infty)=1\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=u(x) where u''=(2u-\\sqrt5)(1-u^2), u(-\\infty)=-1, u(\\infty)=1"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=U(x/\\sqrt{t}),\\; U''+(\\eta/2)U'+(2U-\\sqrt{5})(1-U^2)=0,\\; U(-\\infty)=-1,\\; U(\\infty)=1\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=v(x/\\sqrt{t})\\) where \\(v''+(2v-\\sqrt{5})(1-v^2)=0\\) (with \\(v(-\\infty)=-1,\\ v(\\infty)=1\\))"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=U\\!\\left(x-\\frac{2\\sqrt{5}}{3}t\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f\\!\\left(\\frac{x}{\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\tfrac12\\left[1+\\operatorname{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f\\!\\left(x-\\frac{2\\sqrt5}{3}t\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f(x-ct)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2\\,\\mathrm{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)-1"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f\\!\\left(x-\\frac{2\\sqrt5}{3}t\\right)\\) (traveling wave with speed \\(c=\\frac{2\\sqrt5}{3}\\))"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\operatorname{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\operatorname{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=U\\left(\\frac{x}{\\sqrt{t}}\\right)} where $U''+\\frac{\\eta}{2}U'+(2U-\\sqrt5)(1-U^2)=0$, $U(-\\infty)=-1$, $U(\\infty)=1$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{u(x,t)=\\tanh(x-\\sqrt{5}\\,t)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\operatorname{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=f(x-ct), where f''+cf'+(2f-\\sqrt5)(1-f^2)=0, f(-\\infty)=-1, f(\\infty)=1"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f\\!\\left(\\frac{x}{\\sqrt t}\\right)\\) where \\(f''(z)+(2f-\\sqrt5)(1-f^2)=0,\\ f(-\\infty)=-1,\\ f(\\infty)=1\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=U(x)\\) where \\(U\\) satisfies \\(U''+(2U-\\sqrt5)(1-U^2)=0\\) with the given boundary conditions"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f(x)\\) where \\(f''(x)+(2f(x)-\\sqrt5)(1-f(x)^2)=0,\\ \\lim_{x\\to-\\infty}f=-1,\\ \\lim_{x\\to\\infty}f=1\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f(x-ct)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\operatorname{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=U(x/t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=w(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{4t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f\\!\\left(\\frac{x}{\\sqrt t}\\right)\\) where \\(f''(\\eta)+(2f(\\eta)-\\sqrt5)(1-f(\\eta)^2)=0,\\ f(-\\infty)=-1,\\ f(\\infty)=1\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\operatorname{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=f(x/\\sqrt{t}) with exponent 1/2"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\operatorname{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\operatorname{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2\\,\\mathrm{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)-1\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f(x-ct)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f(x/t)\\) with ODE \\(-\\xi f'=(2f-\\sqrt5)(1-f^2)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=U\\!\\left(\\frac{x}{\\sqrt{t}}-t\\right)\\) where \\(U'=-\\frac{2}{3}(2U-\\sqrt5)(1-U^2)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\operatorname{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=2\\,\\mathrm{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)-1\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=U\\!\\left(\\frac{x}{\\sqrt{t}}\\right)\\) where \\(U''+(2U-\\sqrt{5})(1-U^2)=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\operatorname{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=U\\!\\left(\\frac{x}{\\sqrt{t}}\\right)\\) where \\(U''+(2U-\\sqrt{5})(1-U^2)=0\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\operatorname{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f\\!\\left(\\frac{x}{\\sqrt{t}}\\right)\\) with \\(f''+\\frac{\\eta}{2}f'+(2f-\\sqrt5)(1-f^2)=0,\\ f(-\\infty)=-1,\\ f(\\infty)=1\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f\\!\\left(\\frac{x}{\\sqrt{t}}\\right)\\) where \\(f''(\\eta)+(2f(\\eta)-\\sqrt5)(1-f(\\eta)^2)=0\\), \\(\\lim_{\\eta\\to\\pm\\infty}f(\\eta)=\\pm1\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt5\\,t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=f\\left(\\frac{x}{\\sqrt{t}}-ct\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f\\!\\left(\\frac{x}{\\sqrt t}\\right),\\ \\ f''+\\frac12\\eta f'+(2f-\\sqrt5)(1-f^2)=0,\\ f(-\\infty)=-1,\\ f(\\infty)=1\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\operatorname{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=U(x)\\) where \\(U''+(2U-\\sqrt{5})(1-U^2)=0,\\; U(-\\infty)=-1,\\;U(\\infty)=1\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(x-\u221a5 t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(\\mathrm{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=U(x-ct)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=U\\!\\left(x-\\frac{2\\sqrt5}{3}t\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f\\!\\left(\\frac{x}{\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\operatorname{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=U(x)} where \\(U''=(2U-\\sqrt{5})(U^2-1)\\), \\(U(-\\infty)=-1\\), \\(U(\\infty)=1\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\operatorname{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\operatorname{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f\\!\\left(\\frac{x}{\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=v(x-ct) where v satisfies v''+cv'+(2v-\\sqrt5)(1-v^2)=0 with v(-\\infty)=-1, v(\\infty)=1"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=f\\left(\\frac{x}{\\sqrt{t}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\operatorname{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f\\!\\left(\\frac{x}{\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{4t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\tanh\\left(\\frac{x}{\\sqrt{2}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\operatorname{erf}(x/\\sqrt{4t})\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\operatorname{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t) = \\operatorname{erf}\\left( \\frac{x}{2\\sqrt{t}} \\right)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\operatorname{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=v\\!\\left(x-\\frac{2\\sqrt{5}}{3}\\,t\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\operatorname{erf}\\!\\big(x/(2\\sqrt{t})\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x)=f(x)\\) solving \\(u_{xx}+(2u-\\sqrt{5})(1-u^2)=0\\) with \\(u(\\pm\\infty)=\\mp1\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\operatorname{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=v\\!\\left(x-\\frac{2\\sqrt{5}}{3}t\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=U(x)\\) where \\(U''+(2U-\\sqrt5)(1-U^2)=0,\\ \\lim_{x\\to\\pm\\infty}U(x)=\\pm1\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=U(x/t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\operatorname{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\mathrm{erf}\\!\\big(x/(2\\sqrt{t})\\big)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\operatorname{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f(x-ct)\\) with \\(c=2\\sqrt{-4+2\\sqrt{5}}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=U(x) where U satisfies U''+(2U-\\sqrt5)(1-U^2)=0 with U(\\pm\\infty)=\\pm1"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=U(x)\\) where \\(U''+(2U-\\sqrt5)(1-U^2)=0,\\ \\lim_{x\\to-\\infty}U=-1,\\ \\lim_{x\\to\\infty}U=1\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f\\!\\left(x-\\frac{\\sqrt5}{3}t\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\operatorname{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=2\\,\\mathrm{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)-1"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\operatorname{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\phi\\!\\left(x+\\frac{2\\sqrt5}{3}t\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=U(x) where U''+(2U-\\sqrt{5})(1-U^2)=0 with U(-\\infty)=-1, U(\\infty)=1"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f\\!\\left(x-\\frac{2\\sqrt5}{3}t\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f\\!\\left(\\frac{x}{\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\mathrm{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=v\\!\\left(x-\\frac{2\\sqrt5}{3}\\,t\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=U\\!\\left(\\frac{x}{\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f\\!\\left(x-\\frac{2\\sqrt5}{3}t\\right)\\), where \\(f\\) satisfies \\(f''+\\frac{2\\sqrt5}{3}f'+(2f-\\sqrt5)(1-f^2)=0\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=U\\!\\left(\\frac{x}{\\sqrt{t}}\\right)\\) where \\(U''+\\frac{\\eta}{2}U'=(2U-\\sqrt5)(1-U^2)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=f(x-ct)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\mathrm{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=w(x)\\) where \\(w''+(2w-\\sqrt5)(1-w^2)=0,\\; w(-\\infty)=-1,\\; w(\\infty)=1\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\operatorname{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=U\\!\\left(x-\\frac{2\\sqrt5}{3}t\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f\\!\\left(\\frac{x}{\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f\\!\\left(x-\\frac{2\\sqrt5}{3}t\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=w\\!\\left(x-\\frac{2\\sqrt5}{3}t\\right)\\) (traveling wave with speed \\(c=\\frac{2\\sqrt5}{3}\\), \\(w(-\\infty)=-1,w(\\infty)=1\\))"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=v\\!\\left(x-\\frac{2\\sqrt5}{3}t\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=U(x/t)\\) with \\( -\\eta U'(\\eta)=(2U-\\sqrt{5})(1-U^2)\\), \\(\\eta=x/t\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f\\!\\left(\\frac{x}{\\sqrt t}\\right)\\) where \\(f''(\\eta)+(2f(\\eta)-\\sqrt5)(1-f(\\eta)^2)=0,\\ f(-\\infty)=-1,\\ f(\\infty)=1\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=U(x/\\sqrt{t}),\\; U(\\eta)=\\tfrac12\\left[1+\\operatorname{erf}(\\eta/2)\\right]\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\operatorname{erf}\\!\\left(\\frac{x}{\\sqrt{4t}}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\text{erf}\\left(\\frac{x}{2\\sqrt{t}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\erf\\!\\left(\\frac{x}{\\sqrt{4t}}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}t)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f(x)\\) where \\(f''(x)=-(2f(x)-\\sqrt{5})(1-f(x)^2),\\ \\lim_{x\\to-\\infty}f(x)=-1,\\ \\lim_{x\\to\\infty}f(x)=1\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "u(x,t)=\\mathrm{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\mathrm{erf}\\!\\left(\\frac{x}{\\sqrt{4t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f(x/t)\\) where \\(f\\) satisfies \\(-\\eta f'(\\eta)=(2f(\\eta)-\\sqrt{5})(1-f(\\eta)^2)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f\\!\\left(\\frac{x}{\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\operatorname{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}t)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f\\!\\left(x-\\frac{2\\sqrt5}{3}t\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\operatorname{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f(x/\\sqrt{t})\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\operatorname{erf}\\left(\\frac{x}{\\sqrt{4t}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\operatorname{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=u(x)\\) where \\(u''+(2u-\\sqrt5)(1-u^2)=0,\\ u(-\\infty)=-1,\\ u(\\infty)=1\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\phi\\!\\left(x-\\frac{2\\sqrt5}{3}t\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=tanh(x-\u221a5 t)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=f(x)\\text{ where }f''(x)+(2f(x)-\\sqrt{5})(1-f(x)^2)=0,\\ \\lim_{x\\to-\\infty}f(x)=-1,\\ \\lim_{x\\to\\infty}f(x)=1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)\\sim \\tfrac12\\left[1+\\operatorname{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\operatorname{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{U(x)\\text{ satisfying }U''+(2U-\\sqrt5)(1-U^2)=0\\text{ with }U(\\pm\\infty)=\\pm1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=U(x/\\sqrt{t}),\\; U''(\\eta)+(\\eta/2)U'(\\eta)+(2U(\\eta)-\\sqrt5)(1-U(\\eta)^2)=0,\\; U(-\\infty)=-1,\\;U(\\infty)=1\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\operatorname{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\operatorname{erf}\\!\\big(x/(2\\sqrt{t})\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\operatorname{erf}\\!\\big(x/(2\\sqrt{t})\\big)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{u(x,t)=\\erf\\left(\\frac{x}{2\\sqrt{t}}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f(x/\\sqrt{t})\\) where \\(f\\) solves \\(f''+\\tfrac{\\xi}{2}f'+(2f-\\sqrt5)(1-f^2)=0,\\ f(-\\infty)=-1,\\ f(\\infty)=1\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(u(x,t)=\\tanh(x-\\sqrt{5}\\,t)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=f(x)\\) where \\(f''+(2f-\\sqrt5)(1-f^2)=0,\\ f(-\\infty)=-1,\\ f(\\infty)=1\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=U\\!\\left(\\frac{x}{\\sqrt t}\\right)\\) where \\(U''(\\eta)+(2U(\\eta)-\\sqrt5)(1-U(\\eta)^2)=0,\\ U(-\\infty)=-1,\\ U(\\infty)=1\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\mathrm{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "u(x,t)=\\tanh(x-\\sqrt{5}\\,t)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(u(x,t)=\\mathrm{erf}\\!\\left(\\frac{x}{2\\sqrt{t}}\\right)\\)"
+  }
+]

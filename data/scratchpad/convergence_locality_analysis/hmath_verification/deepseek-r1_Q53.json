@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "(cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)\\approx\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{\\cos(x) - e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u2248 (cos(x) - e^{-x/\u03b5})/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u2248 [cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\dfrac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\dfrac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\frac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\dfrac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\dfrac{\\cos(x) - e^{-x/\\epsilon}}{\\cos(1)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) = \\dfrac{ \\cos(x) - \\exp\\left(-\\dfrac{x}{\\epsilon}\\right) }{ \\cos(1) } }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\dfrac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=\\sec(1)\\left(\\cos x-e^{-x/\\epsilon}\\right)=\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)\\approx\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx \\cos(1)\\left(\\frac{1}{\\cos(x)}-e^{-x/\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\[ y(x) \\sim \\frac{\\cos x - \\exp\\left(-\\frac{x}{\\epsilon}\\right)}{\\cos 1} \\]"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\( y(x) = \\dfrac{\\cos x - \\exp(-x/\\epsilon)}{\\cos 1} \\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y=\\frac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y \\sim \\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)\\approx \\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)\\approx \\frac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\frac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx\\dfrac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\cos(1)\\left(\\frac{1}{\\cos(x)}-e^{-x/\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{\\cos x-\\exp\\left(-\\dfrac{x}{\\epsilon}\\right)}{\\cos 1}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{\\cos(x) - e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\dfrac{ \\cos x - e^{-x/\\epsilon} }{ \\cos 1 } }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{\\cos(x) - e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim \\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx\\frac{\\cos(x)-\\exp(-x/\\epsilon)}{\\cos(1)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{\\cos(x)-\\exp\\left(-\\dfrac{x}{\\epsilon}\\right)}{\\cos(1)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\cos(1)\\left(\\frac{1}{\\cos x}-e^{-x/\\epsilon}\\right)=\\frac{\\cos(1)}{\\cos x}-\\cos(1)e^{-x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=\\frac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cos(1)\\left(\\frac{1}{\\cos(x)}-e^{-x/\\epsilon}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=\\frac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\approx \\frac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\[y(x)\\approx\\frac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}\\]"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x)-\\exp(-x/\\epsilon)}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=\\frac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)\\sim \\frac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx \\frac{\\cos(x)-\\exp(-x/\\epsilon)}{\\cos(1)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{app}}=\\cos(1)\\big(\\sec(x)-e^{-x/\\epsilon}\\big)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)\\approx \\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{\\cos(x) - e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\cos(x)- e^{-x/\\epsilon}}{\\cos(1)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) = \\frac{ \\cos x - e^{-x / \\epsilon} }{ \\cos 1 } }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{\\sin 1}{\\sin x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\sin(1)\\left(\\frac{1}{\\sin(x)}-\\frac{1}{x}+\\frac{1}{\\sqrt{\\epsilon}}e^{-x^{2}/(2\\epsilon)}\\int_{0}^{x/\\sqrt{\\epsilon}}e^{t^{2}/2}\\,dt\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\frac{\\sin(1)}{\\sin(x)}\\left(1-e^{-x^{2}/\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\approx \\frac{1}{\\cos 1}\\left(\\cos x-e^{-x/\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\dfrac{\\cos x-\\exp(-x/\\epsilon)}{\\cos 1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\sin(1)\\left(\\frac{1}{\\sin x}-\\frac{1}{x}+\\frac{1}{\\epsilon^{1/2}}e^{-x^{2}/(2\\epsilon)}\\int_{0}^{x/\\epsilon^{1/2}}e^{s^{2}/2}\\,ds\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\dfrac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\sin(1)\\,\\epsilon^{-1/2}\\exp\\!\\left(-\\frac{x^{2}}{2\\epsilon}\\right)\\int_{0}^{x/\\sqrt{\\epsilon}}\\exp\\!\\left(\\frac{u^{2}}{2}\\right)\\,du\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim \\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim \\sin(1)\\,\\frac{e^{\\cos x/\\epsilon}}{\\epsilon}\\int_0^x e^{-\\cos s/\\epsilon}\\,ds\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y \\approx \\frac{\\cos(x) - e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{\\cos x-\\exp(-x/\\varepsilon)}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)\\approx \\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx\\dfrac{\\cos x-\\exp(-x/\\epsilon)}{\\cos 1}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) = \\dfrac{\\cos(x) - e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\( y(x) \\approx \\frac{\\cos x - e^{-x/\\varepsilon}}{\\cos 1} \\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\[ y(x) \\approx \\frac{\\cos x - e^{-x/\\epsilon}}{\\cos 1} \\]"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\[ y \\approx \\frac{\\cos(x) - e^{-x / \\epsilon}}{\\cos(1)} \\]"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{\\cos(x)-e^{-x/\\epsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\frac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)\\sim \\frac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y_{\\text{comp}}(x)=\\frac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\approx \\dfrac{\\cos x-\\exp(-x/\\epsilon)}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{\\cos(x) - e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)\\approx\\cos(1)\\left(\\frac{1}{\\cos(x)}-e^{-x/\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\cos 1\\left(\\frac{1}{\\cos x}-e^{-x/\\epsilon}\\right)=\\frac{\\cos 1}{\\cos x}-\\cos 1\\,e^{-x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\cos(1) \\left( \\frac{1}{\\cos(x)} - e^{-x/\\epsilon} \\right) }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\approx \\sec(1)\\left(\\cos x-e^{-x/\\epsilon}\\right)=\\frac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sec(1)\\left(\\cos(x)-e^{-x/\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\cos(1)\\left(\\frac{1}{\\cos x}-e^{-x/\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\dfrac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u2248 [cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\[ y(x) \\approx \\frac{\\cos x - \\exp\\left(-\\frac{x}{\\epsilon}\\right)}{\\cos 1} \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\,y(x)\\sim \\frac{\\sin 1}{x}\\left(\\frac{x}{\\sqrt{\\epsilon}}e^{-x^{2}/(2\\epsilon)}\\int_{0}^{x/\\sqrt{\\epsilon}}e^{v^{2}/2}\\,dv\\right)\\,}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\sec(1)\\left(\\cos x-e^{-x/\\epsilon}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\frac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\frac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) = \\frac{ \\cos(x) - \\exp\\left(-\\frac{x}{\\epsilon}\\right) }{ \\cos(1) } }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\approx \\cos(1)\\left(\\sec x - e^{-x/\\epsilon}\\right)=\\frac{\\cos(1)}{\\cos x}-\\cos(1)e^{-x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ \\frac{ \\cos x - e^{-x/\\epsilon} }{ \\cos 1 } }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)\\approx \\frac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ \\dfrac{ \\cos x - \\exp\\left(-\\dfrac{x}{\\epsilon}\\right) }{ \\cos 1 } }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)\\approx\\frac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx\\dfrac{\\cos x-e^{-x/\\epsilon}}{\\cos(1)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\approx \\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\sim \\frac{\\cos x}{\\cos 1}\\left(1-e^{-x/\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)\\approx \\frac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y \\sim \\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\approx \\frac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)\\approx \\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\[ y(x) \\sim \\frac{ \\cos(x) - \\exp\\left(-\\frac{x}{\\epsilon}\\right) }{ \\cos(1) } \\]"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\frac{\\sin(1)}{\\sin(x)}\\left(1-e^{-x^2/\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\approx \\frac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos x - \\exp(-x / \\epsilon)}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim\\dfrac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ y(x) = \\frac{\\sin(1)}{\\sin(x)} + \\sin(1)\\epsilon^{-1/2}\\exp\\!\\left(-\\frac{x^2}{2\\epsilon}\\right)\\int_0^{x/\\sqrt{\\epsilon}}\\exp\\!\\left(\\frac{s^2}{2}\\right)\\,ds - \\frac{\\sin(1)}{x} \\]"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\frac{\\cos(x) - e^{-x/\\epsilon}}{\\cos(1)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ \\frac{\\sin 1}{\\sin x} + \\left( \\frac{\\sin 1}{\\sqrt{\\epsilon}} \\exp\\left( -\\frac{x^{2}}{2\\epsilon} \\right) \\int_{0}^{x / \\sqrt{\\epsilon}} \\exp\\left( \\frac{u^{2}}{2} \\right) du - \\frac{\\sin 1}{x} \\right) }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=\\frac{\\cos x-\\exp(-x/\\epsilon)}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\sin 1}{\\sin x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\frac{1}{\\cos 1}\\left(\\cos x - e^{-x/\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)\\sim \\frac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{\\cos x-\\exp\\left(-\\frac{x}{\\epsilon}\\right)}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)=\\frac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)\\sim \\frac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{\\cos x-\\exp(-x/\\epsilon)}{\\cos 1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(1)}{\\sin(x)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim\\frac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y=\\frac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim \\dfrac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)\\approx \\frac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) \\approx \\dfrac{\\cos x-\\exp(-x/\\epsilon)}{\\cos 1} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{\\sin(1)}{\\sin(x)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\sim \\dfrac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=\\dfrac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\frac{\\sin(1)}{\\sin x}\\left(1-\\exp\\!\\left(-\\frac{x^2}{\\epsilon}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)\\approx\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\cos(1) \\left( \\frac{1}{\\cos x} - e^{-x/\\epsilon} \\right) }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\cos(1)\\left(\\frac{1}{\\cos(x)}-e^{-x/\\epsilon}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{\\cos x-\\exp(-x/\\epsilon)}{\\cos 1}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{\\cos x - \\exp\\left(-\\dfrac{x}{\\epsilon}\\right)}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y \\approx \\frac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\( y(x) \\approx \\sin(1)\\left(\\frac{1}{\\sin x}-\\frac{1}{x}+\\epsilon^{-1/2}e^{-x^{2}/(2\\epsilon)}\\int_{0}^{x/\\sqrt{\\epsilon}} e^{t^{2}/2}\\,dt\\right) \\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx \\frac{\\cos(1)}{\\cos(x)}\\left(1-\\exp\\left(-\\frac{\\sin(x)}{\\epsilon}\\right)\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=\\frac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\sin 1}{\\sin x}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) = \\dfrac{ \\cos x - e^{-x/\\epsilon} }{ \\cos 1 } }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\approx \\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ \\boxed{y(x) \\approx \\frac{\\sin(1)}{\\sin(x)} - \\frac{\\sin(1)}{x} + \\sin(1) \\epsilon^{-1/2} e^{-x^{2}/(2\\epsilon)} \\int_{0}^{x/\\sqrt{\\epsilon}} e^{t^{2}/2}  dt} \\]"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\approx \\frac{\\cos x-\\exp(-x/\\epsilon)}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{\\cos x-\\exp\\left(-\\dfrac{x}{\\epsilon}\\right)}{\\cos 1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) \\sim \\dfrac{\\sin 1}{\\sin x} + \\dfrac{\\sin 1}{\\epsilon} \\exp\\left( -\\dfrac{x^{2}}{2\\epsilon} \\right) \\int_{0}^{x} \\exp\\left( \\dfrac{u^{2}}{2\\epsilon} \\right)  \\mathrm{d}u - \\dfrac{\\sin 1}{x} }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{\\text{uniform}}(x)=\\frac{\\sin 1}{\\sin x}\\left(1-e^{-x^{2}/(2\\epsilon)}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\approx\\dfrac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{ y(x) = \\frac{\\sin 1}{\\epsilon} e^{\\frac{\\cos x}{\\epsilon}} \\int_{0}^{x} e^{-\\frac{\\cos t}{\\epsilon}}  dt }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u2248 \\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)\\approx\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)\\approx\\frac{\\cos x-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\approx \\frac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)\\approx \\frac{\\cos x-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\cos(1)\\left(\\frac{1}{\\cos(x)}-e^{-x/\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)\\sim \\frac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\( y_{\\text{unif}} = \\frac{ \\cos(x) - e^{-x/\\epsilon} }{ \\cos(1) } \\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\approx\\dfrac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)\\sim \\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\[ y(x) = \\frac{ \\cos x - e^{-x / \\epsilon} }{ \\cos 1 } \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\frac{\\sin 1}{\\sin x}\\left(1-\\exp\\!\\left(-\\frac{x^2}{\\epsilon}\\right)\\right)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\sin(1)}{\\sin(x)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\sin(1)}{\\sin(x)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\dfrac{ \\cos(x) - \\exp\\left(-\\dfrac{x}{\\epsilon}\\right) }{ \\cos(1) }}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\sin(1)}{\\sin(x)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=1-e^{-\\sin(x)/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos x-\\exp(-x/\\epsilon)}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\approx \\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\[ y(x) = \\frac{ \\cos x - e^{-x/\\epsilon} }{ \\cos 1 } \\]"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{\\cos(x)-\\exp\\left(-\\dfrac{x}{\\epsilon}\\right)}{\\cos(1)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\approx \\frac{\\cos x-\\exp(-x/\\epsilon)}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\sin 1\\left(\\frac{1}{\\sin x}-\\frac{1}{x}+\\epsilon^{-1/2}e^{-x^{2}/(2\\epsilon)}\\int_{0}^{x/\\sqrt{\\epsilon}}e^{t^{2}/2}\\,dt\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y \\approx \\frac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y=\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{\\sin 1}{\\sin x}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\sin(1)}{\\sin(x)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\cos(1)\\left(\\sec(x)-e^{-x/\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=\\sec(1)\\left(\\cos(x)-e^{-x/\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\sim \\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x)=\\frac{\\sin 1}{\\sin x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) = \\sec(1)\\left(\\cos(x) - e^{-x/\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x) \\approx \\dfrac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)=\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x)-\\exp(-x/\\epsilon)}{\\cos(1)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\sin(1)}{\\sin(x)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\sec(1)\\left(\\cos x-e^{-x/\\epsilon}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\dfrac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{\\cos x-\\exp\\left(-\\dfrac{x}{\\epsilon}\\right)}{\\cos 1}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)\\approx \\frac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)\\approx \\frac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)\\approx \\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)=\\frac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y(x)\\approx \\frac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)\\approx \\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\[ y(x) = \\frac{\\cos x - e^{-x/\\epsilon}}{\\cos 1} \\]"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\sec(1)\\left(\\cos x-e^{-x/\\epsilon}\\right)=\\frac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\dfrac{\\sin(1)}{\\sin(x)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) = \\dfrac{ \\cos x - \\exp\\left( -x / \\epsilon \\right) }{ \\cos 1 } }"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{\\cos x-\\exp\\left(-\\dfrac{x}{\\epsilon}\\right)}{\\cos 1}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx \\frac{\\sin(1)}{\\sin(x)} - \\frac{\\sin(1)}{x}\\exp\\!\\left(-\\frac{x^2}{\\epsilon}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\displaystyle y \\approx \\frac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)=\\frac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\dfrac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(\\dfrac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\dfrac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(1)}{\\sin(x)}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \u2248 [cos(x) - e^{-x/\u03b5}]/cos(1)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\approx \\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\cos(1)\\left(\\frac{1}{\\cos(x)}-e^{-x/\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\cos(1)\\left(\\frac{1}{\\cos x}-e^{-x/\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\dfrac{\\sin(1)}{\\sin(x)}\\left(1-e^{-x^{2}/\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x)=\\frac{\\sin(1)}{\\sin(x)}\\cdot\\frac{x}{\\sqrt{\\epsilon}}\\exp\\!\\left(-\\frac{x^{2}}{2\\epsilon}\\right)\\int_{0}^{x/\\sqrt{\\epsilon}}\\exp\\!\\left(\\frac{v^{2}}{2}\\right)\\,dv}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)\\sim \\dfrac{\\cos(x)-\\exp\\!\\left(-\\dfrac{x}{\\epsilon}\\right)}{\\cos(1)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y \\approx \\cos(1)\\left(\\sec(x)-e^{-x/\\epsilon}\\right)=\\frac{\\cos(1)}{\\cos(x)}-\\cos(1)e^{-x/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{y(x)=\\dfrac{\\cos x-e^{-x/\\epsilon}}{\\cos 1}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\frac{\\cos(x)-e^{-x/\\epsilon}}{\\cos(1)}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x) \\approx \\frac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\( y(x) \\approx \\frac{\\sin 1}{\\sin x}\\left(1-\\exp\\left(-\\frac{2(1-\\cos x)}{\\epsilon}\\right)\\right) \\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\[ y(x) \\approx \\frac{ \\cos(x) - e^{-x/\\epsilon} }{ \\cos(1) } \\]"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\sin(1)}{\\sin(x)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{\\frac{\\sin(1)}{\\sin(x)}}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\[ y(x) = \\frac{\\sin(1)}{\\sin(x)} + \\frac{\\sin(1)}{\\epsilon} \\exp\\left( -\\frac{x^2}{2\\epsilon} \\right) \\int_0^x \\exp\\left( \\frac{t^2}{2\\epsilon} \\right) dt - \\frac{\\sin(1)}{x} \\]"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) = \\frac{\\sin(1)}{\\sin(x)} \\left(1 - e^{-x/\\epsilon}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\frac{\\sin 1}{\\sin x}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{ y(x) = \\dfrac{ \\cos x - e^{-x / \\epsilon} }{ \\cos 1 } }"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\boxed{y(x) \\approx \\sin(1)\\left(\\frac{1}{\\sin(x)}+\\frac{x}{\\epsilon}e^{-x^{2}/(2\\epsilon)}\\right)}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx \\sin(1)\\left(\\frac{1}{\\sin(x)}+\\frac{1}{\\epsilon}e^{-x^{2}/(2\\epsilon)}\\int_{0}^{x}e^{s^{2}/(2\\epsilon)}\\,ds-\\frac{1}{x}\\right)\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\boxed{\\dfrac{\\cos x-\\exp\\!\\left(-\\frac{x}{\\epsilon}\\right)}{\\cos 1}}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\dfrac{\\cos x - e^{-x/\\epsilon}}{\\cos 1}"
+  }
+]

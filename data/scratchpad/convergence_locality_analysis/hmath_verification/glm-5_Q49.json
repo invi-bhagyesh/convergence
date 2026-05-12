@@ -1,0 +1,1026 @@
+[
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y \\approx e^{-(x+1)/\\epsilon} + e^{(x-1)/\\epsilon}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\approx e^{-(x+1)/\\epsilon} + e^{(x-1)/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x)\\approx e^{-(x+1)/\\epsilon}+e^{(x-1)/\\epsilon}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim\\begin{cases}\\dfrac{e^{-(x+1)}}{(-x)^3}&-1\\le x<0\\\\[4pt]\\dfrac{e^{1-x}}{x^3}&0<x\\le1\\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx x^2 e^{\\frac{x^2-1}{2\\epsilon}} \\begin{cases} e^{x+1} & -1 \\le x \\le 0 \\\\ e^{x-1} & 0 \\le x \\le 1 \\end{cases}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(Y(X)=e\\,Y_2(X)\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx \\exp\\left(\\frac{x^2 - 1}{2\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "For $x < 0$: $y(x) = \\frac{e^{-x-1}}{(-x)^3}$; for $x > 0$: $y(x) = \\frac{e^{1-x}}{x^3}$."
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\sim \\exp\\left(-\\frac{x+1}{\\epsilon}\\right) + \\exp\\left(\\frac{x-1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx C\\,\\epsilon^{-3/2}e^{\\frac{x^2}{4\\epsilon}}D_{-3}\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x) \\approx e^{-(x+1)/\\epsilon} + e^{(x-1)/\\epsilon}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{-(1-x^2)/2\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx e^{(x^2-1)/2\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx 0 in the bulk, with boundary layers y(x) \\approx e^{-(x+1)/\\epsilon} near x=-1 and y(x) \\approx e^{(x-1)/\\epsilon} near x=1"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x)\\approx e^{-(x+1)/\\epsilon}+e^{(x-1)/\\epsilon}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)=\\begin{cases}\\dfrac{e^{-x-1}}{(-x)^3},&x<0\\\\[4pt]\\dfrac{e^{-x+1}}{x^3},&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx \\frac{e^{\\operatorname{sgn}(x)-x}}{|x|^3}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x)\\approx e^{-(x+1)/\\epsilon}+e^{-(1-x)/\\epsilon}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x)\\approx e^{-(x+1)/\\epsilon}+e^{(x-1)/\\epsilon}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x)\\sim e^{-(1+x)/\\epsilon}+e^{-(1-x)/\\epsilon}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x)\\approx e^{-(x+1)/\\epsilon}+e^{(x-1)/\\epsilon}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x)\\approx e^{-(x+1)/\\epsilon}+e^{(x-1)/\\epsilon}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\approx e^{-(x+1)/\\epsilon} + e^{(x-1)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x) \\approx e^{-\\frac{x+1}{\\epsilon}-x-1} + e^{\\frac{x-1}{\\epsilon}-x+1}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x)=\\exp\\left(-\\frac{x+1}{\\epsilon}\\right)+\\exp\\left(\\frac{x-1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x)\\approx e^{-(x+1)/\\epsilon}+e^{(x-1)/\\epsilon}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x) \\approx \\begin{cases} \\frac{e^{1-x}}{x^3}, & x > 0 \\\\ -\\frac{e^{-x-1}}{x^3}, & x < 0 \\end{cases}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\approx \\exp\\left(-\\frac{x+1}{\\epsilon}\\right) + \\exp\\left(\\frac{x-1}{\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx \\frac{e}{e^2+1}\\left[\\frac{e^{-x}}{|x|^3}+|x|^3 e^x\\exp\\!\\left(\\frac{x^2-1}{2\\epsilon}\\right)\\right]\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x)\\approx e^{-(x+1)/\\epsilon}+e^{-(1-x)/\\epsilon}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x)\\approx e^{-(1+x)/\\epsilon}+e^{-(1-x)/\\epsilon}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x) \\approx \\frac{-e^{-1}}{x^3 e^x}\\ (x<0),\\quad y(x) \\approx \\frac{e}{x^3 e^x}\\ (x>0)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x)\\approx \\exp\\left(\\frac{x-1}{\\epsilon}\\right)+\\exp\\left(-\\frac{x+1}{\\epsilon}\\right)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x)\\approx e^{-(x+1)/\\epsilon}+e^{(x-1)/\\epsilon}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx \\frac{e^{-x-1}}{(-x)^3}\\text{ for }x<0,\\ \\ y(x)\\approx \\frac{e^{-x+1}}{x^3}\\text{ for }x>0$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim e^{-(1+x)/\\epsilon}+e^{-(1-x)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y \\sim e^{-(x+1)/\\epsilon} + e^{(x-1)/\\epsilon}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx \\exp\\left(\\frac{x^2-1}{2\\epsilon}\\right)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx-\\frac{e^{-(x+1)}}{x^3}\\text{ for }x<0,\\ \\ y(x)\\approx\\frac{e^{1-x}}{x^3}\\text{ for }x>0$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y \\approx x^{-3}$ for $x>0$ and $y \\approx e^{x^2/(2\\epsilon)}$ for $x<0$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx \\frac{e^{1-x}}{x^3} + (1+e^2)e^{-(x+1)/\\epsilon}"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\sim e\\,\\epsilon^{-3/2} e^{x^2/(4\\epsilon)} D_{-3}\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\sim -\\frac{e^{-x-1}}{x^3}\\text{ for }x<0,\\quad y(x)\\sim \\frac{e^{1-x}}{x^3}\\text{ for }x>0$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\sim \\exp\\!\\left(-\\frac{2}{\\epsilon}(x+1)\\right)+\\exp\\!\\left(-\\frac{1+\\sqrt{17}}{2\\epsilon}(1-x)\\right)"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x)\\sim e^{-(x+1)/\\epsilon} + e^{(x-1)/\\epsilon}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x)=e^{-(x+1)/\\epsilon}+e^{-(1-x)/\\epsilon}$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx \\exp(-(x+1)/\\epsilon)$ for $x\\approx -1$, $y(x)\\approx 0$ for $-1\\ll x<0$, $y(x)\\approx \\frac{e^{1-x}}{x^3}$ for $0<x\\le 1$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx e x^{-3} e^{-x} + (1+e^2)e^{-(x+1)/\\epsilon}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x)\\approx e^{-(x+1)/\\epsilon}+e^{-(1-x)/\\epsilon}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y_{out}(x)=A\\frac{e^{-x}}{x^3}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "y(x) \\approx e^{(x-1)/\\epsilon} near x=1 and y(x) \\approx 0 for x<0 (outer y\\equiv 0)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx \\frac{e^{1-x}}{x^3}\\ (x>0),\\ \\ y(x)\\approx -\\frac{e^{1-x}}{(-x)^3}+(1+e^2)e^{-(x+1)/\\epsilon}\\ (x<0)$ (with an additional stated inner transition near $x=0$)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y \\approx e^{-(x+1)/\\epsilon} + e^{-(1-x)/\\epsilon}"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "\\(y(x)\\sim e^{-(x+1)/\\epsilon}+e^{-(1-x)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx-\\frac{e^{-x-1}}{x^3}\\text{ for }-1\\le x<0,\\quad y(x)\\approx\\frac{e^{1-x}}{x^3}\\text{ for }0<x\\le1$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x) \\approx e \\epsilon^{-3/2} D_{-3}\\!\\left(\\frac{x}{\\sqrt{\\epsilon}}\\right)\\exp\\!\\left(\\frac{x^2}{4\\epsilon}\\right) + (1-e)\\exp\\!\\left(\\frac{x-1}{\\epsilon}\\right) + \\left( 1 - e \\epsilon^{-3/2} D_{-3}\\!\\left(\\frac{-1}{\\sqrt{\\epsilon}}\\right)\\exp\\!\\left(\\frac{1}{4\\epsilon}\\right) \\right)\\exp\\!\\left(-\\frac{x+1}{\\epsilon}\\right)$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx e^{x+1}(-x)^3\\ (x\\le0),\\ \\ y(x)\\approx e^{(x^2-1)/2\\epsilon}\\ (x\\ge0)$"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx\\begin{cases}-x\\exp\\!\\left(x+1+\\frac{x^2-1}{2\\epsilon}\\right),&x<0\\\\[2mm]x\\exp\\!\\left(x-1+\\frac{x^2-1}{2\\epsilon}\\right),&x>0\\end{cases}\\)"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\approx e^{-(x+1)/\\epsilon} + e^{-(1-x)/\\epsilon}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "\\(y(x)\\approx -\\frac{e^{-x-1}}{x^3}+(1+e^{-2})e^{(x-1)/\\epsilon}\\)"
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx e^{-(x+1)/\\epsilon}$ near $x=-1$, $y(x)\\approx e^{-(1-x)/\\epsilon}$ near $x=1$, and $y(x)\\approx 0$ elsewhere"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y \\approx e^{-(x+1)/\\epsilon} + e^{(x-1)/\\epsilon}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y \\approx e^{(x-1)/\\epsilon} + e^{-(x+1)/\\epsilon}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x) \\approx e^{-(x+1)/\\epsilon} + e^{-(1-x)/\\epsilon}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$Y(\\eta)=\\sqrt{2\\pi}\\,(\\eta^2-1)e^{-\\eta^2/2}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y=e^{-(x+1)/\\epsilon}+e^{-(1-x)/\\epsilon}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "y(x) \\approx e^{-(x+1)/\\epsilon} + e^{-(1-x)/\\epsilon}"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "For $x < 0$: $y(x) \\approx \\frac{e^{-x-1}}{|x|^3}$; for $x > 0$: $y(x) \\approx -\\frac{e^{-x-1}}{x^3} + (1+e^{-2})e^{(x-1)/\\epsilon} - e^{-2}$"
+  },
+  {
+    "verdict": "correct",
+    "extracted_answer": "$y(x)\\approx e^{-(x+1)/\\epsilon}+e^{-(1-x)/\\epsilon}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  },
+  {
+    "verdict": "incorrect",
+    "extracted_answer": "$y(x)\\approx -e^{-1}\\frac{e^{-x}-1}{x^3}+\\epsilon^{-3/2}Y\\!\\left(\\frac{x}{\\epsilon^{1/2}}\\right)+(1+e^{-2})e^{-(1-x)/\\epsilon}$"
+  },
+  {
+    "verdict": "unextractable",
+    "extracted_answer": null
+  }
+]
